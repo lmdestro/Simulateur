@@ -1,6 +1,6 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 0.0 h simulées au total.
+Session en cours, 0.1 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@ Session en cours, 0.0 h simulées au total.
 | **Sélective** | 100.00 $ | +0.0 % | 0 | 0 | - |
 | **Repli** | 100.00 $ | +0.0 % | 0 | 0 | - |
 | **Hasard** | 100.00 $ | +0.0 % | 0 | 0 | - |
-| **IA** | 97.94 $ | -2.1 % | 0 | 0 | - |
+| **IA** | 98.13 $ | -1.9 % | 0 | 0 | - |
 
 **Trop tôt pour conclure : 0 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -36,8 +36,8 @@ Appels à l'IA cette session : 1, dont 0 ratés. [Son carnet de leçons](carnet-
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [WLCCC](https://dexscreener.com/solana/7ih3vpx5AQcsFXijt9bTzqfBc1QPioHDEyscUcJepNm3) | 50.00 $ | +0.0 % |
+| [WLCCC](https://dexscreener.com/solana/7ih3vpx5AQcsFXijt9bTzqfBc1QPioHDEyscUcJepNm3) | 50.00 $ | +0.4 % |
 
-Relevés : 7, erreurs réseau : 0. Refus fréquents : âge, liquidité, volume, données manquantes, presque personne ne vend.
+Relevés : 13, erreurs réseau : 2. Refus fréquents : âge, liquidité, volume, données manquantes, presque personne ne vend, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
