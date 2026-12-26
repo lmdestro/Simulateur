@@ -4,7 +4,7 @@ Après chaque trade (ou 45 minutes sans position), elle cherche ce qui a marché
 
 ## Version 1 (au départ)
 
-Résultat avec ces règles : aucun trade.
+Résultat avec ces règles : 6 trades, 2 gagnants, moyenne +3.26% par trade, total +2.12$.
 
 Son bilan : Bases de trader professionnel données au départ. Mise, levier, stop et objectif : à elle de juger.
 
