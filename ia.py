@@ -8,9 +8,9 @@ NOMBRE, TEXTE = {"type": "number"}, {"type": "string", "maxLength": 120}
 
 DECISION = {"type": "object", "required": ["actions", "minutes_avant_prochaine_decision"], "properties": {
     "actions": {"type": "array", "maxItems": 6, "items": {
-        "type": "object", "required": ["coin", "action", "levier", "mise_pct", "stop_pct", "objectif_pct", "raison"], "properties": {
+        "type": "object", "required": ["coin", "action", "levier", "stop_pct", "objectif_pct", "raison"], "properties": {
             "coin": {"type": "string", "maxLength": 12}, "action": {"type": "string", "enum": ["long", "short", "fermer", "regler"]}, "levier": NOMBRE,
-            "mise_pct": NOMBRE, "stop_pct": NOMBRE, "objectif_pct": NOMBRE, "raison": TEXTE}}},
+            "stop_pct": NOMBRE, "objectif_pct": NOMBRE, "raison": TEXTE}}},
     "minutes_avant_prochaine_decision": NOMBRE}}
 CARNET = {"type": "object", "required": ["causes_des_pertes", "bilan", "regles"], "properties": {
     "causes_des_pertes": {"type": "array", "maxItems": 4, "items": {"type": "string", "maxLength": 160}},
