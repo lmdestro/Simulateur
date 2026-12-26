@@ -4,17 +4,21 @@ Session en cours, 1.0 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Sélective** | 298.88 $ | -0.4 % | 3 | 1 | - |
-| **Hasard** | 249.05 $ | -17.0 % | 8 | 1 | -69.41 $ |
+| **Sélective** | 278.12 $ | -7.3 % | 3 | 1 | - |
+| **Hasard** | 246.39 $ | -17.9 % | 8 | 1 | -69.41 $ |
 | **IA** | 239.78 $ | -20.1 % | 5 | 1 | -76.44 $ |
-| **Indice** | 238.22 $ | -20.6 % | 8 | 1 | -77.15 $ |
-| **Repli** | 232.90 $ | -22.4 % | 7 | 1 | -58.16 $ |
+| **Indice** | 235.65 $ | -21.4 % | 8 | 1 | -77.15 $ |
+| **Repli** | 232.90 $ | -22.4 % | 8 | 1 | -72.14 $ |
 
 **Trop tôt pour conclure : 3 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
 ## Indice
 
 Achète les coins les mieux notés (la version d'avant, avec de plus grosses mises).
+
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 36.10 $ | -2.9 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -33,8 +37,8 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 59.97 $ | +59.8 % |
-| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 59.71 $ | -22.9 % |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 59.97 $ | -5.1 % |
+| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 59.71 $ | +6.6 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -46,12 +50,9 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 45.36 $ | -27.8 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| FRIED | -13.98 $ | -30.8 | stop-loss | 7 min |
 | TELEPAD | -5.52 $ | -12.2 | recul de 31 % depuis le plus haut | 12 min |
 | ARRAKEEN | -23.28 $ | -44.4 | stop-loss | 37 min |
 | ZANT | +15.79 $ | +30.0 | recul de 20 % depuis le plus haut | 36 min |
@@ -63,6 +64,10 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 ## Hasard
 
 Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
+
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 37.74 $ | -2.9 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -89,6 +94,6 @@ Appels à l'IA cette session : 12, dont 0 ratés. [Son carnet de leçons](carnet
 | HIGHER | +69.88 $ | +35.1 | objectif de l'IA (+40 %) | 7 min |
 | ZANT | -34.56 $ | -15.4 | stop-loss | 3 min |
 
-Relevés : 175, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
+Relevés : 181, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
