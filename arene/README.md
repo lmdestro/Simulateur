@@ -1,25 +1,27 @@
-# Simulation 2, solde : 48.61 $
+# Simulation 2, solde : 45.15 $
 
-**-51.39 $ (-51.4 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:35.
+**-54.85 $ (-54.9 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:37.
 
 | | |
 |---|---|
-| Argent libre | 1.42 $ |
-| Valeur des coins détenus | 47.20 $ |
-| **Solde total** | **48.61 $** |
-| Gains et pertes encaissés | -48.58 $ |
-| Gains et pertes en cours | -2.80 $ |
+| Argent libre | 23.48 $ |
+| Valeur des coins détenus | 21.67 $ |
+| **Solde total** | **45.15 $** |
+| Gains et pertes encaissés | -53.04 $ |
+| Gains et pertes en cours | -1.81 $ |
 
 ## Trades en cours
 
 | Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
 |---|---|---|---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 50.00 $ | 47.20 $ | 🔴 -2.80 $ (-6 %) | 0.0001605 $ | 0.0001576 $ |
+| [Freenet](https://dexscreener.com/solana/GFdtNDHzTPo7siphHngaGbLUC5mpo6pqm7rhb4CzhkM7) | 23.48 $ | 21.67 $ | 🔴 -1.81 $ (-8 %) | 0.00001576 $ | 0.00001529 $ |
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 18:36 | Achat | Freenet | -23.48 $ |  |
+| 18:36 | Vente | Pyon | +45.54 $ | 🔴 -4.46 $ |
 | 18:35 | Vente | BLASTED | +0.00 $ | 🔴 -48.58 $ |
 | 18:30 | Achat | BLASTED | -48.58 $ |  |
 | 18:18 | Achat | Pyon | -50.00 $ |  |
