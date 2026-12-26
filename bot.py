@@ -12,6 +12,7 @@ import time
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 API = "https://api.dexscreener.com"
 DOSSIER = Path(os.environ.get("DOSSIER", "resultats"))
@@ -36,6 +37,10 @@ R = {  # Les règles. Les fixer AVANT de lancer, ne pas les ajuster après chaqu
     "liquidite_morte": 1_000,   # en dessous : arnaque, position comptée à zéro
     "absence_max_s": 300,       # paire disparue 5 min : comptée à zéro
 }
+
+
+def heure(t):
+    return datetime.fromtimestamp(t, ZoneInfo("Europe/Brussels")).strftime("%H:%M:%S")
 
 
 def lire(chemin):
@@ -151,7 +156,7 @@ class Simulateur:
         self.e["cash"] += recu
         if part < 1:
             p["moitie"] = True
-            print(f"  {p['nom']} : moitié vendue ({raison})", flush=True)
+            print(f"{heure(self.horloge())}  {p['nom']} : moitié vendue ({raison})", flush=True)
             return
         gain = p["recu"] - p["mise"]
         self.e["trades"].append({"date": datetime.fromtimestamp(self.horloge(), timezone.utc).strftime("%Y-%m-%d %H:%M"),
@@ -159,7 +164,7 @@ class Simulateur:
                                  "pct": round(gain / p["mise"] * 100, 1), "raison": raison,
                                  "minutes": round((self.horloge() - p["ouvert"]) / 60), "paire": cle})
         del self.e["positions"][cle]
-        print(f"VENTE {p['nom']} {gain:+.2f} $ ({raison})", flush=True)
+        print(f"{heure(self.horloge())}  VENTE {p['nom']} {gain:+.2f} $ ({raison})", flush=True)
 
     def gerer(self, fiches, ok, t):
         for cle, p in list(self.e["positions"].items()):
@@ -210,7 +215,7 @@ class Simulateur:
                 "jeton": f["jeton"], "nom": f["nom"], "mise": mise, "jetons": acheter(mise, f["prix"], f["liq"]),
                 "entree": f["prix"], "prix": f["prix"], "liq": f["liq"], "haut": f["prix"],
                 "ouvert": t, "vu": t, "recu": 0.0, "moitie": False, "ordre": None}
-            print(f"ACHAT {f['nom']} {mise:.2f} $", flush=True)
+            print(f"{heure(t)}  ACHAT {f['nom']} {mise:.2f} $  https://dexscreener.com/{R['chaine']}/{cle}", flush=True)
         places = R["positions_max"] - len(self.e["positions"])
         candidats, pris = [], {p["jeton"] for p in self.e["positions"].values()} | self.vus
         for f in fiches.values():
@@ -241,6 +246,11 @@ class Simulateur:
         self.e["haut"] = max(self.e["haut"], v)
         self.e["chute"] = max(self.e["chute"], 1 - v / self.e["haut"])
         return v
+
+    def direct(self, v):
+        """Une ligne par minute dans le journal en direct."""
+        pos = " | ".join(f"{p['nom']} {(p['prix'] / p['entree'] - 1) * 100:+.0f} %" for p in self.e["positions"].values())
+        print(f"{heure(self.horloge())}  Total {v:.2f} $  Libre {self.e['cash']:.2f} $  [{pos or 'aucune position'}]", flush=True)
 
     def cloturer(self):
         for cle in list(self.e["positions"]):
@@ -283,7 +293,7 @@ class Simulateur:
              f"| Relevés reçus / erreurs (cette session) | {self.releves} / {self.erreurs} |", ""]
         if e["positions"]:
             L += ["## Positions ouvertes", "", "| Coin | Mise | Variation |", "|---|---|---|"]
-            L += [f"| {p['nom']} | {p['mise']:.2f} $ | {(p['prix'] / p['entree'] - 1) * 100:+.1f} % |" for p in e["positions"].values()]
+            L += [f"| [{p['nom']}](https://dexscreener.com/{R['chaine']}/{k}) | {p['mise']:.2f} $ | {(p['prix'] / p['entree'] - 1) * 100:+.1f} % |" for k, p in e["positions"].items()]
             L.append("")
         if tr:
             L += ["## 30 derniers trades", "", "| Coin | Gain | % | Sortie | Durée |", "|---|---|---|---|---|"]
@@ -340,9 +350,11 @@ def main():
             s.erreurs += 1
             print("Découverte indisponible :", err, flush=True)
         v = s.releve()
+        if s.releves % 3 == 1:
+            s.direct(v)
         s.e["secondes"] += t - dernier
         dernier = t
-        if t - sauvegarde >= 1800:
+        if t - sauvegarde >= 300:
             sauvegarde = t
             s.e["courbe"].append(round(v, 2))
             s.sauver(en_cours=True)
