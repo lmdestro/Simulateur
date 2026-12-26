@@ -1,23 +1,26 @@
-# Solde : 266.41 $
+# Solde : 251.71 $
 
-**-33.59 $ (-11.2 %)** depuis le départ à 300.00 $ fictifs. Mis à jour à 21:06.
+**-48.29 $ (-16.1 %)** depuis le départ à 300.00 $ fictifs. Mis à jour à 21:08.
 
 | | |
 |---|---|
-| Argent libre | 266.41 $ |
-| Valeur des coins détenus | 0.00 $ |
-| **Solde total** | **266.41 $** |
+| Argent libre | 66.60 $ |
+| Valeur des coins détenus | 185.10 $ |
+| **Solde total** | **251.71 $** |
 | Gains et pertes encaissés | -33.59 $ |
-| Gains et pertes en cours | +0.00 $ |
+| Gains et pertes en cours | -14.71 $ |
 
 ## Trades en cours
 
-Aucun.
+| Coin | Payé | Vaut | Résultat | Gain estimé | Prix d'achat | Prix actuel |
+|---|---|---|---|---|---|---|
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 199.81 $ | 185.10 $ | 🔴 -14.71 $ (-7 %) | +20 % | 0.0008757 $ | 0.0008404 $ |
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 21:06 | Achat | ARRAKEEN | -199.81 $ |  |
 | 20:51 | Vente | TELEPAD | +193.05 $ | 🔴 -27.03 $ |
 | 20:50 | Achat | TELEPAD | -220.08 $ |  |
 | 20:44 | Vente | TELEPAD | +209.61 $ | 🔴 -41.88 $ |
