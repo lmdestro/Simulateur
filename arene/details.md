@@ -1,14 +1,14 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 0.6 h simulées au total.
+Session en cours, 0.7 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
 | **IA** | 113.81 $ | +13.8 % | 5 | 3 | -4.89 $ |
 | **Sélective** | 100.00 $ | +0.0 % | 0 | 0 | - |
-| **Repli** | 87.71 $ | -12.3 % | 3 | 0 | - |
-| **Hasard** | 86.21 $ | -13.8 % | 4 | 0 | -3.28 $ |
-| **Indice** | 85.34 $ | -14.7 % | 6 | 0 | -8.26 $ |
+| **Repli** | 87.71 $ | -12.3 % | 4 | 0 | -4.45 $ |
+| **Hasard** | 87.36 $ | -12.6 % | 5 | 0 | -6.28 $ |
+| **Indice** | 85.33 $ | -14.7 % | 6 | 0 | -8.26 $ |
 
 **Trop tôt pour conclure : 0 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -18,7 +18,7 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 13.19 $ | -4.7 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 13.19 $ | -4.8 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -37,12 +37,9 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 18.00 $ | -12.4 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| Freenet | -3.14 $ | -17.5 | recul de 23 % depuis le plus haut | 32 min |
 | GOAT | -3.12 $ | -18.0 | recul de 13 % depuis le plus haut | 14 min |
 | FlyTrader | -4.45 $ | -24.8 | recul de 20 % depuis le plus haut | 17 min |
 | Pyon | -1.58 $ | -8.9 | recul de 31 % depuis le plus haut | 3 min |
@@ -53,12 +50,12 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.34 $ | -10.4 % |
-| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 14.36 $ | +1.1 % |
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +0.3 % |
+| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 14.36 $ | -2.5 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +13.3 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| Freenet | -2.45 $ | -16.0 | recul de 23 % depuis le plus haut | 30 min |
 | FlyTrader | -3.00 $ | -19.6 | recul de 20 % depuis le plus haut | 15 min |
 | ARRAKEEN | -0.76 $ | -5.1 | recul de 5 % depuis le plus haut | 25 min |
 | SolZ | -3.28 $ | -22.4 | stop-loss | 3 min |
@@ -68,7 +65,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 6, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 0 version(s).
+Appels à l'IA cette session : 7, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -78,6 +75,6 @@ Appels à l'IA cette session : 6, dont 0 ratés. [Son carnet de leçons](carnet-
 | WLCCC | -4.57 $ | -9.1 | stop-loss | 17 min |
 | SINCO | +8.41 $ | +43.1 | objectif de l'IA (+50 %) | 5 min |
 
-Relevés : 115, erreurs réseau : 47. Refus fréquents : liquidité, âge, volume, arnaque probable, données manquantes, liquidité trop mince pour sa valeur.
+Relevés : 121, erreurs réseau : 47. Refus fréquents : liquidité, âge, volume, arnaque probable, données manquantes, liquidité trop mince pour sa valeur.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
