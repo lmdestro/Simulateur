@@ -34,6 +34,6 @@ Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règ
 
 Appels à l'IA cette session : 1, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
 
-Relevés : 13, erreurs réseau : 0. Refus fréquents : âge, liquidité, volume, données manquantes.
+Relevés : 19, erreurs réseau : 0. Refus fréquents : âge, liquidité, volume, données manquantes, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
