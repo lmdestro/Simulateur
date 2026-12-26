@@ -2,4 +2,4 @@
 
 Règles qu'elle a écrites elle-même, de la plus récente à la plus ancienne.
 
-Rien encore : premier bilan après 5 trades.
+Simulation 2 : elle garde sa logique d'origine et ne réécrit jamais ses règles.
