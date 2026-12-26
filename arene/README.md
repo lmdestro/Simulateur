@@ -1,25 +1,24 @@
-# Solde : 55.77 $
+# Solde : 56.59 $
 
-**-44.23 $ (-44.2 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 16:55.
+**-43.41 $ (-43.4 %)** depuis le départ à 100.00 $ fictifs. Session terminée.
 
 | | |
 |---|---|
-| Argent libre | 28.45 $ |
-| Valeur des coins détenus | 27.31 $ |
-| **Solde total** | **55.77 $** |
-| Gains et pertes encaissés | -43.10 $ |
-| Gains et pertes en cours | -1.14 $ |
+| Argent libre | 56.59 $ |
+| Valeur des coins détenus | 0.00 $ |
+| **Solde total** | **56.59 $** |
+| Gains et pertes encaissés | -43.41 $ |
+| Gains et pertes en cours | +0.00 $ |
 
 ## Trades en cours
 
-| Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
-|---|---|---|---|---|---|
-| [FCR](https://dexscreener.com/solana/CgjGtBXwYiBqpGF5bccg2d88aZVL3HzUXp2BRMjSpqUN) | 28.45 $ | 27.31 $ | 🔴 -1.14 $ (-4 %) | 0.00003799 $ | 0.00003809 $ |
+Aucun.
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 16:57 | Vente | FCR | +28.14 $ | 🔴 -0.31 $ |
 | 16:53 | Achat | FCR | -28.45 $ |  |
 | 16:49 | Vente | NEXAi | +0.00 $ | 🔴 -56.91 $ |
 | 16:47 | Achat | NEXAi | -56.91 $ |  |
