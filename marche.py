@@ -36,6 +36,7 @@ class Marche:
         self.coins, self.source = [], ""
         self.cote, self.mesures = {}, {}         # coin -> (achat, vente) ; coin -> indicateurs
         self.releves = self.erreurs = 0
+        self.heures, self.t_heures = {}, 0        # coin -> clôtures 1 h, pour la MA200 de fond
         self.noms, self.actus, self.lire_texte, self.journaux_ok = {}, [], lire_texte, []
 
     def essai(self, quoi, url):
@@ -126,6 +127,12 @@ class Marche:
                      + (f", avant ton objectif de {x['objectif'] * 100:g}%" if x["objectif"] and obstacle < x["objectif"] * 100 else ""))
         if x["stop"] and k0.get("agitation") and x["stop"] * 100 < k0["agitation"]:
             L.append(f"stop de {x['stop'] * 100:g}% plus petit que l'agitation normale sur 1h ({k0['agitation']:.1f}%)")
+        if k0.get("score") is not None:
+            L.append(f"graphique à l'entrée : score {k0['score'] * x['sens']:+d}/5 dans ton sens" + (" : tu es entré contre le graphique" if k0["score"] * x["sens"] < 0 else ""))
+            if k0.get("ma200h") is not None and k0["ma200h"] * x["sens"] < 0:
+                L.append("trade contre la MA200 1h, donc contre la tendance de fond")
+            if (k0["bollinger"] > 95 and x["sens"] > 0) or (k0["bollinger"] < 5 and x["sens"] < 0):
+                L.append("entrée au bord de la bande de Bollinger : mouvement déjà étiré")
         coin, general = self.actus_de(x["coin"], debut - 3 * 3600, x["ferme"] + 600)
         L.append("actualité sur ce coin : " + (" ; ".join(a["titre"] for a in coin) or "aucune trouvée"))
         if general:
@@ -133,12 +140,19 @@ class Marche:
         return L
 
     def mesurer(self):
-        """Indicateurs tirés de 25 h de bougies de 5 minutes."""
+        """Indicateurs tirés de 25 h de bougies de 5 minutes et de 10 jours de bougies d'une heure."""
+        if self.horloge() - self.t_heures >= 1800:
+            self.t_heures = self.horloge()
+            for c in self.coins:
+                k = self.essai("Bougies 1h " + c, f"{BINANCE}/klines?symbol={c}USDT&interval=1h&limit=250")
+                time.sleep(self.pause)
+                if k:
+                    self.heures[c] = [float(x[4]) for x in k]
         for c in self.coins:
             k = self.essai("Historique " + c, f"{BINANCE}/klines?symbol={c}USDT&interval=5m&limit=300")
             time.sleep(self.pause)
             if k and len(k) >= 60:
-                self.mesures[c] = indicateurs(k)
+                self.mesures[c] = {**indicateurs(k), **graphique(k, self.heures.get(c, []))}
 
 
 def indicateurs(k):
@@ -161,3 +175,54 @@ def indicateurs(k):
             "place": (p[-1] - bas) / (haut - bas) * 100 if haut > bas else 50.0,
             "volume": recent / normal if normal else 1.0,
             "agitation": math.sqrt(sum(x * x for x in logs) / len(logs) * 12) * 100}
+
+
+# --- Lecture du graphique
+def moyenne(p, n, decalage=0):
+    fin = len(p) - decalage
+    return sum(p[fin - n:fin]) / n if fin >= n else None
+
+
+def exponentielle(p, n):
+    k, sortie = 2 / (n + 1), [p[0]]
+    for x in p[1:]:
+        sortie.append(x * k + sortie[-1] * (1 - k))
+    return sortie
+
+
+def bougie(k):
+    """Figure formée par les deux dernières bougies terminées."""
+    (o1, h1, b1, c1), (o, h, b, c) = [[float(x[i]) for i in (1, 2, 3, 4)] for x in k[-3:-1]]
+    corps, taille = abs(c - o), (h - b) or 1e-12
+    if c > o and c1 < o1 and c >= o1 and o <= c1:
+        return "avalement haussier"
+    if c < o and c1 > o1 and c <= o1 and o >= c1:
+        return "avalement baissier"
+    if corps < taille * 0.1:
+        return "doji"
+    if min(o, c) - b > 2 * corps and h - max(o, c) < corps:
+        return "marteau"
+    if h - max(o, c) > 2 * corps and min(o, c) - b < corps:
+        return "étoile filante"
+    return "-"
+
+
+def graphique(k, heures):
+    """MA20, MA50, MA200, MACD, Bollinger, croisements et figures. Score de -5 (tout baissier) à +5 (tout haussier)."""
+    p = [float(x[4]) for x in k]
+    m20, m50, m200 = moyenne(p, 20), moyenne(p, 50), moyenne(p, 200)
+    fond = moyenne(heures, 200)
+    macd = [a - b for a, b in zip(exponentielle(p, 12), exponentielle(p, 26))]
+    signal = exponentielle(macd, 9)
+    h, avant = macd[-1] - signal[-1], macd[-4] - signal[-4]
+    ecart = math.sqrt(sum((x - m20) ** 2 for x in p[-20:]) / 20)
+    croix = "-"
+    if m200 and len(p) >= 212:
+        a50, a200 = moyenne(p, 50, 12), moyenne(p, 200, 12)
+        croix = "croix dorée" if m50 > m200 and a50 <= a200 else "croix de la mort" if m50 < m200 and a50 >= a200 else "-"
+    signe = lambda x: 0 if x is None else (x > 0) - (x < 0)
+    dist = lambda m: None if m is None else (p[-1] / m - 1) * 100
+    return {"ma200h": dist(fond), "ma200": dist(m200), "ma20_50": (m20 / m50 - 1) * 100, "macd": h / p[-1] * 100,
+            "macd_croise": "hausse" if h > 0 >= avant else "baisse" if h < 0 <= avant else "-",
+            "bollinger": (p[-1] - (m20 - 2 * ecart)) / (4 * ecart) * 100 if ecart else 50.0, "croix": croix, "bougie": bougie(k),
+            "score": signe(dist(fond)) + signe(dist(m200)) + signe(m20 - m50) + signe(h) + signe(p[-1] - m20)}
