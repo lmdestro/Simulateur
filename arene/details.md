@@ -4,11 +4,11 @@ Session en cours, 0.7 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Repli** | 85.76 $ | -14.2 % | 3 | 1 | - |
 | **Sélective** | 85.58 $ | -14.4 % | 2 | 0 | - |
-| **Indice** | 76.88 $ | -23.1 % | 7 | 1 | -21.29 $ |
-| **Hasard** | 72.95 $ | -27.1 % | 8 | 0 | -20.77 $ |
-| **IA** | 58.90 $ | -41.1 % | 3 | 1 | - |
+| **Repli** | 84.46 $ | -15.5 % | 3 | 1 | - |
+| **Indice** | 75.41 $ | -24.6 % | 7 | 1 | -21.29 $ |
+| **IA** | 72.44 $ | -27.6 % | 4 | 2 | -22.39 $ |
+| **Hasard** | 72.09 $ | -27.9 % | 8 | 0 | -20.77 $ |
 
 **Trop tôt pour conclure : 2 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -18,9 +18,9 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 15.37 $ | +3.7 % |
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 11.81 $ | +3.9 % |
-| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 11.70 $ | +3.8 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 15.37 $ | -5.8 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 11.81 $ | -0.4 % |
+| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 11.70 $ | +7.5 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -47,10 +47,10 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 18.61 $ | +15.9 % |
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 18.34 $ | +11.9 % |
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 18.19 $ | -2.1 % |
-| [DEX](https://dexscreener.com/solana/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH) | 16.49 $ | -11.0 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 18.61 $ | +11.1 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 18.34 $ | +21.9 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 18.19 $ | -11.1 % |
+| [DEX](https://dexscreener.com/solana/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH) | 16.49 $ | -15.2 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -64,9 +64,9 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 15.01 $ | -2.0 % |
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 14.10 $ | +3.7 % |
-| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 11.33 $ | +1.0 % |
+| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 15.01 $ | -1.1 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 14.10 $ | -5.8 % |
+| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 11.33 $ | +3.7 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -87,14 +87,15 @@ Appels à l'IA cette session : 7, dont 0 ratés. [Son carnet de leçons](carnet-
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Hinode](https://dexscreener.com/solana/FL3GTppNjvmFqd9nLgG1Z4ZoTbJgB8GusJWMJB7yBPhM) | 19.38 $ | -98.9 % |
+| [Hinode](https://dexscreener.com/solana/FL3GTppNjvmFqd9nLgG1Z4ZoTbJgB8GusJWMJB7yBPhM) | 19.38 $ | -98.8 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| FRIED | +13.54 $ | +46.0 | objectif de l'IA (+40 %) | 1 min |
 | ZCAT | -22.39 $ | -46.0 | liquidité retirée | 21 min |
 | USOV | +3.39 $ | +14.3 | IA : P2 a atteint son objectif de +30% et pourrait être vendue pour réaliser les gains. | 5 min |
 | FlyTrader | -2.72 $ | -5.4 | IA : P1 a atteint son sommet et présente une variation négative récente, ce qui pourrait être une bonne occasion de prendre盈利 | 13 min |
 
-Relevés : 115, erreurs réseau : 1. Refus fréquents : âge, liquidité, arnaque probable, presque personne ne vend, volume, données manquantes.
+Relevés : 121, erreurs réseau : 1. Refus fréquents : âge, liquidité, arnaque probable, presque personne ne vend, volume, données manquantes.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.

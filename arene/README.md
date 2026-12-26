@@ -1,25 +1,27 @@
-# Simulation 2, solde : 58.90 $
+# Simulation 2, solde : 72.44 $
 
-**-41.10 $ (-41.1 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:01.
+**-27.56 $ (-27.6 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:03.
 
 | | |
 |---|---|
-| Argent libre | 58.90 $ |
+| Argent libre | 72.44 $ |
 | Valeur des coins détenus | 0.00 $ |
-| **Solde total** | **58.90 $** |
-| Gains et pertes encaissés | -21.72 $ |
+| **Solde total** | **72.44 $** |
+| Gains et pertes encaissés | -8.18 $ |
 | Gains et pertes en cours | -19.38 $ |
 
 ## Trades en cours
 
 | Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
 |---|---|---|---|---|---|
-| [Hinode](https://dexscreener.com/solana/FL3GTppNjvmFqd9nLgG1Z4ZoTbJgB8GusJWMJB7yBPhM) | 19.38 $ | 0.00 $ | 🔴 -19.38 $ (-100 %) | 0.0001061 $ | 0.000001215 $ |
+| [Hinode](https://dexscreener.com/solana/FL3GTppNjvmFqd9nLgG1Z4ZoTbJgB8GusJWMJB7yBPhM) | 19.38 $ | 0.00 $ | 🔴 -19.38 $ (-100 %) | 0.0001061 $ | 0.000001242 $ |
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 18:02 | Vente | FRIED | +42.99 $ | 🟢 +13.54 $ |
+| 18:01 | Achat | FRIED | -29.45 $ |  |
 | 17:58 | Vente | ZCAT | +0.00 $ | 🔴 -24.32 $ |
 | 17:55 | Vente | ZCAT | +26.25 $ | 🟢 +1.93 $ |
 | 17:48 | Achat | Hinode | -19.38 $ |  |
