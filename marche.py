@@ -17,7 +17,7 @@ RUG = "https://api.rugcheck.xyz/v1/tokens"
 R = {  # Les règles. Les fixer AVANT de lancer, ne pas les ajuster après chaque perte.
     "chaine": "solana",
     "pas_s": 20,                # un relevé de prix toutes les 20 s
-    "decouverte_s": 60,         # recherche de nouveaux coins
+    "decouverte_s": 300,        # recherche de nouveaux coins, toutes les 5 min
     "positions_max": 10,
     # Mises plus grosses qu'avant : sur 8 $, les frais fixes pesaient trop lourd.
     "indice_min": 45, "part_min": 0.15, "part_max": 0.20,
@@ -170,6 +170,8 @@ def amplitude(f, h):
 class Marche:
     """Données partagées par toutes les stratégies : elles voient exactement les mêmes prix."""
 
+    pause_gecko = 3                   # secondes entre deux demandes à GeckoTerminal
+
     def __init__(self, lire=lire, horloge=time.time):
         self.lire, self.horloge = lire, horloge
         self.suivis, self.histo, self.fiches, self.ok = {}, {}, {}, set()
@@ -182,7 +184,8 @@ class Marche:
             return self.lire(url)
         except Exception as err:
             self.erreurs += 1
-            print(f"{quoi} indisponible : {err}", flush=True)
+            if quoi != "GeckoTerminal":          # sans effet sur les prix : compté, pas affiché
+                print(f"{quoi} indisponible : {err}", flush=True)
 
     def decouvrir(self):
         t, jetons = self.horloge(), []
@@ -191,6 +194,7 @@ class Marche:
                 if x.get("chainId") == R["chaine"]:
                     jetons.append(x.get("tokenAddress"))
         for ch in ("trending_pools?page=1", "trending_pools?page=2", "new_pools?page=1"):
+            time.sleep(self.pause_gecko)
             for x in (self._essai("GeckoTerminal", f"{GECKO}/{ch}") or {}).get("data") or []:
                 ident = (((x.get("relationships") or {}).get("base_token") or {}).get("data") or {}).get("id", "")
                 jetons.append(ident.removeprefix("solana_"))
