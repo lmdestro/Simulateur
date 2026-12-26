@@ -1,25 +1,24 @@
 # Simulation 2, solde : 41.83 $
 
-**-58.17 $ (-58.2 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:57.
+**-58.17 $ (-58.2 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:59.
 
 | | |
 |---|---|
-| Argent libre | 16.24 $ |
-| Valeur des coins détenus | 25.58 $ |
+| Argent libre | 41.83 $ |
+| Valeur des coins détenus | 0.00 $ |
 | **Solde total** | **41.83 $** |
-| Gains et pertes encaissés | -67.51 $ |
-| Gains et pertes en cours | +9.34 $ |
+| Gains et pertes encaissés | -58.17 $ |
+| Gains et pertes en cours | +0.00 $ |
 
 ## Trades en cours
 
-| Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
-|---|---|---|---|---|---|
-| [QLAUNCH](https://dexscreener.com/solana/Cjh5j6LGNRw9X8NFvuRqFYk7S4uS4zxw2qHSrawR9dPJ) | 16.24 $ | 25.58 $ | 🟢 +9.34 $ (+58 %) | 0.00001291 $ | 0.00002146 $ |
+Aucun.
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 18:58 | Vente | QLAUNCH | +25.58 $ | 🟢 +9.34 $ |
 | 18:54 | Achat | QLAUNCH | -16.24 $ |  |
 | 18:52 | Vente | Freenet | +32.49 $ | 🟢 +9.01 $ |
 | 18:43 | Vente | didi | +0.00 $ | 🔴 -23.48 $ |
