@@ -1,25 +1,24 @@
-# Solde : 111.69 $
+# Solde : 56.91 $
 
-**+11.69 $ (+11.7 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 16:47.
+**-43.09 $ (-43.1 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 16:49.
 
 | | |
 |---|---|
 | Argent libre | 56.91 $ |
-| Valeur des coins détenus | 54.79 $ |
-| **Solde total** | **111.69 $** |
-| Gains et pertes encaissés | +13.81 $ |
-| Gains et pertes en cours | -2.12 $ |
+| Valeur des coins détenus | 0.00 $ |
+| **Solde total** | **56.91 $** |
+| Gains et pertes encaissés | -43.10 $ |
+| Gains et pertes en cours | +0.00 $ |
 
 ## Trades en cours
 
-| Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
-|---|---|---|---|---|---|
-| [NEXAi](https://dexscreener.com/solana/3bC2ftMmrv1Mny2RLhxYiEnTa1p8M3UjLJDPTym7pvZ3) | 56.91 $ | 54.79 $ | 🔴 -2.12 $ (-4 %) | 0.00004894 $ | 0.00004894 $ |
+Aucun.
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 16:49 | Vente | NEXAi | +0.00 $ | 🔴 -56.91 $ |
 | 16:47 | Achat | NEXAi | -56.91 $ |  |
 | 16:27 | Vente | INFR | +37.12 $ | 🟢 +5.01 $ |
 | 16:22 | Vente | SINCO | +25.99 $ | 🟢 +5.28 $ |

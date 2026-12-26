@@ -4,11 +4,11 @@ Session en cours, 0.9 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **IA** | 111.69 $ | +11.7 % | 5 | 3 | -4.89 $ |
-| **Sélective** | 100.19 $ | +0.2 % | 0 | 0 | - |
-| **Hasard** | 92.10 $ | -7.9 % | 6 | 0 | -8.98 $ |
+| **Sélective** | 101.39 $ | +1.4 % | 0 | 0 | - |
+| **Hasard** | 94.10 $ | -5.9 % | 6 | 0 | -8.98 $ |
 | **Repli** | 87.71 $ | -12.3 % | 4 | 0 | -4.45 $ |
 | **Indice** | 82.54 $ | -17.5 % | 7 | 0 | -12.53 $ |
+| **IA** | 56.91 $ | -43.1 % | 6 | 3 | -61.80 $ |
 
 **Trop tôt pour conclure : 0 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -32,7 +32,7 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 20.00 $ | +6.5 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 20.00 $ | +12.7 % |
 
 ## Repli
 
@@ -51,7 +51,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +58.2 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +74.0 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -68,18 +68,15 @@ Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règ
 
 Appels à l'IA cette session : 10, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [NEXAi](https://dexscreener.com/solana/3bC2ftMmrv1Mny2RLhxYiEnTa1p8M3UjLJDPTym7pvZ3) | 56.91 $ | +0.0 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| NEXAi | -56.91 $ | -100.0 | liquidité retirée | 2 min |
 | INFR | +5.01 $ | +15.6 | IA : P1 a atteint son stop-loss et il n'y a pas de signe de reprise proche, il est donc judicieux de vendre. | 7 min |
 | SINCO | +5.28 $ | +25.5 | objectif de l'IA (+30 %) | 9 min |
 | Freenet | -0.32 $ | -1.5 | IA : P1 a atteint son stop-loss et il n'y a pas de signe de reprise proche. | 6 min |
 | WLCCC | -4.57 $ | -9.1 | stop-loss | 17 min |
 | SINCO | +8.41 $ | +43.1 | objectif de l'IA (+50 %) | 5 min |
 
-Relevés : 163, erreurs réseau : 47. Refus fréquents : liquidité, âge, arnaque probable, données manquantes, volume, presque personne ne vend.
+Relevés : 169, erreurs réseau : 47. Refus fréquents : liquidité, âge, arnaque probable, données manquantes, volume, presque personne ne vend.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
