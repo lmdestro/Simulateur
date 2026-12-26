@@ -69,6 +69,15 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 00:00, TAO : estimé -1.5 %, obtenu +3.2 % (+1.62 $)**
+
+- Bilan : La version 3 semble être la plus performante avec une moyenne de 4.28% par trade et un total de 6.42$. Cependant, le levier trop élevé a été un facteur majeur de pertes.
+- Ce qui marche : Les règles qui prennent en compte l'élan 1h et 4h, les excès RSI, et la gestion des leviers et des stops ont fonctionné. Les trades gagnants ont été principalement basés sur ces critères.
+- Problème : Le levier trop gros a été une cause majeure de pertes, notamment dans le trade GRAM long x10 où un levier de 10 a conduit à une perte de 21.5%.
+- Problème : L'entrée trop tardive a également été un facteur, comme dans le trade GRAM long x10 où le prix a continué à baisser après la sortie.
+- Problème : Le stop trop serré a également été un facteur de perte, comme dans le trade GRAM long x10 où le prix a rebondi après la sortie.
+- Décision : règles gardées
+
 **26/12 23:33, STRK : estimé +2.4 %, obtenu +4.5 % (+2.23 $) ; PUMP : estimé +2.5 %, obtenu +5.1 % (+2.56 $)**
 
 - Bilan : La version 3 semble être la plus performante avec une moyenne de +4.79% par trade.
