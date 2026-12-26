@@ -1,0 +1,38 @@
+name: Simulateur memecoins
+
+on:
+  workflow_dispatch:
+    inputs:
+      heures:
+        description: "Durée en heures (5.5 maximum)"
+        default: "5"
+      capital:
+        description: "Capital fictif en dollars (premier lancement ou remise à zéro)"
+        default: "100"
+      remise_a_zero:
+        description: "Effacer l'historique et repartir de zéro"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: simulateur
+
+jobs:
+  simuler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Simuler
+        env:
+          HEURES: ${{ inputs.heures }}
+          CAPITAL: ${{ inputs.capital }}
+          REMISE_A_ZERO: ${{ inputs.remise_a_zero }}
+          PUBLIER: "1"
+        run: |
+          git config user.name "simulateur"
+          git config user.email "simulateur@users.noreply.github.com"
+          exec python3 bot.py
