@@ -1,0 +1,40 @@
+date,strategie,coin,indice,mise,gain,pct,max_pct,raison,minutes,paire
+2026-12-26 19:21,Hasard,FRIED,40,47.15,-15.76,-33.4,0.0,stop-loss,5,8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya
+2026-12-26 19:28,IA,ZANT,76,225.0,-34.56,-15.4,0.0,stop-loss,3,4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF
+2026-12-26 19:29,Indice,Freenet,52,46.3,-7.74,-16.7,1.6,recul de 15 % depuis le plus haut,11,3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx
+2026-12-26 19:29,Indice,Scanny,56,46.88,-6.71,-14.3,2.1,recul de 13 % depuis le plus haut,8,4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq
+2026-12-26 19:29,Repli,Scanny,52,53.34,-8.1,-15.2,1.0,recul de 13 % depuis le plus haut,8,4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq
+2026-12-26 19:29,Hasard,Scanny,56,45.31,-6.5,-14.3,2.1,recul de 13 % depuis le plus haut,8,4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq
+2026-12-26 19:30,Indice,FRIED,45,45.36,-16.91,-37.3,0.0,stop-loss,3,8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya
+2026-12-26 19:31,Hasard,BLASTED,39,43.52,-13.45,-30.9,0.0,stop-loss,4,E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ
+2026-12-26 19:35,Hasard,Freenet,18,45.16,-8.33,-18.4,0.3,recul de 15 % depuis le plus haut,13,3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx
+2026-12-26 19:36,Repli,Freenet,32,51.19,-8.23,-16.1,0.0,recul de 13 % depuis le plus haut,6,3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx
+2026-12-26 19:40,IA,HIGHER,84,199.08,69.88,35.1,41.2,objectif de l'IA (+40 %),7,G25sfmo3F9wdseVC2WKHaWdnvQvzZ2esquqdEkDZj3MK
+2026-12-26 19:44,Repli,Pyon,28,54.0,-5.24,-9.7,0.2,recul de 6 % depuis le plus haut,23,Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m
+2026-12-26 19:44,IA,TELEPAD,60,251.49,-41.88,-16.7,2.0,stop-loss,3,dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio
+2026-12-26 19:46,Indice,BLASTED,47,43.57,-19.63,-45.0,0.0,stop-loss,14,E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ
+2026-12-26 19:46,Repli,BLASTED,42,53.6,-18.55,-34.6,2.0,stop-loss,7,E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ
+2026-12-26 19:51,IA,TELEPAD,62,220.08,-27.03,-12.3,0.0,stop-loss,1,dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio
+2026-12-26 19:58,Repli,ZANT,77,52.73,15.79,30.0,68.7,recul de 20 % depuis le plus haut,36,4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF
+2026-12-26 19:59,Indice,ZANT,55,47.15,28.18,59.8,104.2,recul de 20 % depuis le plus haut,42,4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF
+2026-12-26 19:59,Indice,ARRAKEEN,46,46.65,-20.01,-42.9,9.6,stop-loss,38,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
+2026-12-26 19:59,Sélective,ZANT,71,60.0,20.25,33.8,70.8,recul de 20 % depuis le plus haut,39,4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF
+2026-12-26 19:59,Sélective,FRIED,63,64.08,-20.38,-31.8,0.0,stop-loss,2,8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya
+2026-12-26 19:59,Repli,ARRAKEEN,52,52.41,-23.28,-44.4,6.5,stop-loss,37,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
+2026-12-26 19:59,Hasard,ZANT,51,46.11,32.09,69.6,116.8,recul de 20 % depuis le plus haut,40,4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF
+2026-12-26 19:59,Hasard,ARRAKEEN,47,42.29,-20.0,-47.3,1.4,stop-loss,26,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
+2026-12-26 20:04,Indice,FRIED,63,44.04,-12.86,-29.2,0.1,stop-loss,3,6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x
+2026-12-26 20:04,Hasard,FRIED,63,40.59,-11.87,-29.3,0.1,stop-loss,3,6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x
+2026-12-26 20:09,IA,ARRAKEEN,46,199.81,-26.63,-13.3,0.0,stop-loss,3,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
+2026-12-26 20:14,Indice,TELEPAD,50,38.94,-6.1,-15.7,27.1,recul de 31 % depuis le plus haut,12,dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio
+2026-12-26 20:14,Sélective,TELEPAD,68,58.89,-18.26,-31.0,3.7,stop-loss,3,dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio
+2026-12-26 20:14,Repli,TELEPAD,44,45.43,-5.52,-12.2,32.2,recul de 31 % depuis le plus haut,12,dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio
+2026-12-26 20:14,Repli,FRIED,76,45.36,-13.98,-30.8,0.0,stop-loss,7,6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x
+2026-12-26 20:14,Hasard,TELEPAD,50,45.91,-7.13,-15.5,27.1,recul de 31 % depuis le plus haut,12,dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio
+2026-12-26 20:17,Sélective,ARRAKEEN,68,59.97,-4.57,-7.6,61.8,recul de 41 % depuis le plus haut,14,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
+2026-12-26 20:18,IA,FRIED,50,179.84,-30.91,-17.2,0.0,stop-loss,1,8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya
+2026-12-26 20:35,Indice,Pyon,47,36.1,-0.28,-0.8,8.5,recul de 11 % depuis le plus haut,20,Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m
+2026-12-26 20:35,Hasard,Pyon,47,37.74,-0.27,-0.7,8.5,recul de 11 % depuis le plus haut,20,Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m
+2026-12-26 20:53,IA,ZANT,41,156.66,8.06,5.1,11.2,"IA : P1 est déjà au-dessus de mon objectif de +40%, il vaut mieux le vendre.",7,4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF
+2026-12-26 20:54,IA,TELEPAD,69,162.7,-48.04,-29.5,4.2,stop-loss,1,dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio
+2026-12-26 20:56,Sélective,FRIED,71,59.71,-59.52,-99.7,62.7,stop-loss,53,6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x
