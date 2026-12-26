@@ -1,6 +1,6 @@
 # Top 50 AGRESSIF, levier x10 ou x20, solde : 10000.00 $
 
-**+0.00 $ (+0.00 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 22:40.
+**+0.00 $ (+0.00 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 22:43.
 
 | | |
 |---|---|
@@ -27,7 +27,7 @@ Déjà déduit du solde.
 |---|---|
 | IA | 10000.00 $ |
 | Hasard | 10000.00 $ |
-| Garder du Bitcoin | 9998.00 $ |
+| Garder du Bitcoin | 9994.84 $ |
 
 « Hasard » ouvre et ferme en même temps que l'IA, même mise et même levier, mais coin et sens tirés au sort. « Garder du Bitcoin » est sans levier.
 
@@ -52,4 +52,4 @@ Long = pari sur la hausse, short = pari sur la baisse. Frais (0.05% de la positi
 
 Actualité lue : Cointelegraph, Decrypt (66 titres). Dernier : US crypto regulation: The year in review and what s at stake in 2027
 
-Technique : 1 appels à l'IA, 0 ratés ; 9 relevés, 1 erreurs ; 0.1 h simulées au total.
+Technique : 1 appels à l'IA, 0 ratés ; 14 relevés, 1 erreurs ; 0.1 h simulées au total.
