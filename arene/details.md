@@ -6,9 +6,9 @@ Session en cours, 0.1 h simulées au total.
 |---|---|---|---|---|---|
 | **Sélective** | 100.00 $ | +0.0 % | 0 | 0 | - |
 | **Repli** | 100.00 $ | +0.0 % | 0 | 0 | - |
-| **Indice** | 98.11 $ | -1.9 % | 0 | 0 | - |
-| **Hasard** | 97.57 $ | -2.4 % | 1 | 0 | - |
-| **IA** | 97.16 $ | -2.8 % | 0 | 0 | - |
+| **Hasard** | 97.93 $ | -2.1 % | 1 | 0 | - |
+| **IA** | 97.79 $ | -2.2 % | 0 | 0 | - |
+| **Indice** | 97.29 $ | -2.7 % | 0 | 0 | - |
 
 **Trop tôt pour conclure : 0 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -18,8 +18,8 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 16.13 $ | +0.6 % |
-| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 14.93 $ | -0.9 % |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 16.13 $ | -0.8 % |
+| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 14.93 $ | -5.1 % |
 
 ## Sélective
 
@@ -35,7 +35,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 15.01 $ | -3.1 % |
+| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 15.01 $ | -0.6 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -49,8 +49,8 @@ Appels à l'IA cette session : 1, dont 0 ratés. [Son carnet de leçons](carnet-
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 50.00 $ | -1.3 % |
+| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 50.00 $ | +1.3 % |
 
-Relevés : 7, erreurs réseau : 1. Refus fréquents : âge, liquidité, volume, données manquantes.
+Relevés : 13, erreurs réseau : 1. Refus fréquents : âge, liquidité, volume, données manquantes, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
