@@ -21,3 +21,8 @@ date,strategie,coin,indice,mise,gain,pct,max_pct,raison,minutes,paire
 2026-12-26 16:45,IA,ARRAKEEN,41,28.39,-6.19,-21.8,2.0,stop-loss,4,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
 2026-12-26 16:50,Indice,Hinode,55,14.43,-5.13,-35.6,10.7,stop-loss,3,FL3GTppNjvmFqd9nLgG1Z4ZoTbJgB8GusJWMJB7yBPhM
 2026-12-26 16:50,Repli,Hinode,61,16.8,-6.98,-41.5,0.0,stop-loss,1,FL3GTppNjvmFqd9nLgG1Z4ZoTbJgB8GusJWMJB7yBPhM
+2026-12-26 16:57,Indice,Pyon,46,13.17,-2.07,-15.7,0.0,essoufflement (santé 20),6,Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m
+2026-12-26 16:57,Repli,Pyon,30,17.43,-2.54,-14.5,1.1,essoufflement (santé 20),15,Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m
+2026-12-26 16:57,Hasard,Pyon,46,14.35,-2.21,-15.4,0.0,essoufflement (santé 20),6,Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m
+2026-12-26 16:58,Indice,DEX,37,12.92,-2.76,-21.4,0.0,recul de 15 % depuis le plus haut,6,2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH
+2026-12-26 16:58,Hasard,DEX,37,13.98,-2.95,-21.1,0.0,recul de 15 % depuis le plus haut,6,2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH
