@@ -1,32 +1,27 @@
 # Simulateur memecoins (argent fictif)
 
-**95.08 $** pour 100 $ de départ, soit **-4.92 $ (-4.9 %)**
+**95.04 $** pour 100 $ de départ, soit **-4.96 $ (-5.0 %)**
 
-`██▁▂▁▁`
+`██▁▂▁▁▁`
 
-**Trop tôt pour conclure : 2 trades sur 200 minimum.**
+**Trop tôt pour conclure : 3 trades sur 200 minimum.**
 
 | | |
 |---|---|
-| État | en cours |
+| État | terminé |
 | Durée totale simulée | 0.3 h |
-| Trades clôturés | 2 |
-| Gagnants / perdants | 0 / 2 |
+| Trades clôturés | 3 |
+| Gagnants / perdants | 0 / 3 |
 | Pire chute | -5.0 % |
 | Résultat sans les 3 meilleurs trades | +0.00 $ |
 | Coins tombés à zéro | 0 |
-| Relevés reçus / erreurs (cette session) | 61 / 0 |
-
-## Positions ouvertes
-
-| Coin | Indice d'achat | Mise | Variation | Santé |
-|---|---|---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 42 | 8.16 $ | +5.7 % | 54 |
+| Relevés reçus / erreurs (cette session) | 63 / 0 |
 
 ## 30 derniers trades
 
 | Coin | Indice | Mise | Gain | % | Sortie | Durée |
 |---|---|---|---|---|---|---|
+| Freenet | 42 | 8.16 $ | -0.37 $ | -4.5 | fin de session | 14 min |
 | Pyon | 48 | 9.17 $ | -1.21 $ | -13.2 | recul de 8 % depuis le plus haut | 10 min |
 | WLCCC | 53 | 10.61 $ | -3.38 $ | -31.8 | stop-loss | 3 min |
 
