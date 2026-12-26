@@ -4,11 +4,11 @@ Session en cours, 1.3 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **IA** | 98.03 $ | -2.0 % | 3 | 1 | - |
+| **IA** | 98.25 $ | -1.7 % | 3 | 1 | - |
 | **Sélective** | 96.82 $ | -3.2 % | 2 | 0 | - |
-| **Hasard** | 90.14 $ | -9.9 % | 8 | 1 | -9.97 $ |
+| **Hasard** | 90.43 $ | -9.6 % | 8 | 1 | -9.97 $ |
 | **Indice** | 80.27 $ | -19.7 % | 9 | 0 | -16.96 $ |
-| **Repli** | 78.89 $ | -21.1 % | 11 | 1 | -20.28 $ |
+| **Repli** | 78.97 $ | -21.0 % | 11 | 1 | -20.28 $ |
 
 **Trop tôt pour conclure : 2 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -53,8 +53,8 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.12 $ | +13.2 % |
-| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 14.30 $ | -0.9 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.12 $ | +15.2 % |
+| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 14.30 $ | +1.9 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.00 $ | +14.8 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.00 $ | +16.8 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -96,7 +96,7 @@ Appels à l'IA cette session : 10, dont 0 ratés. [Son carnet de leçons](carnet
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [量子猫](https://dexscreener.com/solana/D3DtPBSf3vgHsyoCGbfqd1hVpoX9Hata39dbR2coW2dV) | 24.72 $ | +1.2 % |
+| [量子猫](https://dexscreener.com/solana/D3DtPBSf3vgHsyoCGbfqd1hVpoX9Hata39dbR2coW2dV) | 24.72 $ | +2.1 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -104,6 +104,6 @@ Appels à l'IA cette session : 10, dont 0 ratés. [Son carnet de leçons](carnet
 | ARRAKEEN | -6.19 $ | -21.8 | stop-loss | 4 min |
 | DOG | +13.56 $ | +54.2 | objectif de l'IA (+40 %) | 1 min |
 
-Relevés : 175, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
+Relevés : 181, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
