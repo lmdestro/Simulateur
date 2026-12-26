@@ -13,3 +13,9 @@ date,strategie,coin,indice,mise,gain,pct,max_pct,raison,minutes,paire
 2026-12-26 16:50,Indice,ARRAKEEN,70,17.43,-3.59,-20.6,11.6,recul de 24 % depuis le plus haut,15,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
 2026-12-26 16:50,Repli,Hinode,62,18.24,-7.63,-41.8,0.0,stop-loss,1,FL3GTppNjvmFqd9nLgG1Z4ZoTbJgB8GusJWMJB7yBPhM
 2026-12-26 16:50,Hasard,Hinode,54,14.3,-5.35,-37.4,8.5,stop-loss,3,FL3GTppNjvmFqd9nLgG1Z4ZoTbJgB8GusJWMJB7yBPhM
+2026-12-26 16:55,Indice,VANCE,63,15.49,-8.78,-56.7,11.9,stop-loss,5,CWxrgzEb5G2RgLB3j7YgyZj22BkG7YqDP8wqSDnbA6rW
+2026-12-26 16:55,Sélective,VANCE,62,19.48,-11.8,-60.6,1.0,stop-loss,4,CWxrgzEb5G2RgLB3j7YgyZj22BkG7YqDP8wqSDnbA6rW
+2026-12-26 16:55,Repli,VANCE,62,16.31,-8.83,-54.1,0.0,stop-loss,1,CWxrgzEb5G2RgLB3j7YgyZj22BkG7YqDP8wqSDnbA6rW
+2026-12-26 16:55,Hasard,VANCE,62,12.92,-7.93,-61.4,1.7,stop-loss,5,CWxrgzEb5G2RgLB3j7YgyZj22BkG7YqDP8wqSDnbA6rW
+2026-12-26 16:56,Indice,Pyon,28,13.87,-1.32,-9.5,3.1,essoufflement (santé 24),6,Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m
+2026-12-26 16:57,Hasard,Pyon,46,14.8,-2.27,-15.4,0.0,essoufflement (santé 25),7,Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m
