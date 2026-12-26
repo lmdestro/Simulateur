@@ -4,25 +4,22 @@ Session en cours, 0.7 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Sélective** | 304.20 $ | +1.4 % | 0 | 0 | - |
-| **Hasard** | 283.48 $ | -5.5 % | 4 | 0 | -15.76 $ |
-| **Indice** | 275.83 $ | -8.1 % | 4 | 0 | -19.63 $ |
-| **Repli** | 274.06 $ | -8.6 % | 4 | 0 | -18.55 $ |
+| **Sélective** | 299.87 $ | -0.0 % | 2 | 1 | - |
+| **Hasard** | 268.06 $ | -10.6 % | 6 | 1 | -49.21 $ |
 | **IA** | 266.41 $ | -11.2 % | 4 | 1 | -41.88 $ |
+| **Indice** | 257.17 $ | -14.3 % | 6 | 1 | -56.55 $ |
+| **Repli** | 252.40 $ | -15.9 % | 6 | 1 | -50.06 $ |
 
-**Trop tôt pour conclure : 0 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
+**Trop tôt pour conclure : 2 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
 ## Indice
 
 Achète les coins les mieux notés (la version d'avant, avec de plus grosses mises).
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 47.15 $ | +62.7 % |
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 46.65 $ | +3.2 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| ARRAKEEN | -20.01 $ | -42.9 | stop-loss | 38 min |
+| ZANT | +28.18 $ | +59.8 | recul de 20 % depuis le plus haut | 42 min |
 | BLASTED | -19.63 $ | -45.0 | stop-loss | 14 min |
 | FRIED | -16.91 $ | -37.3 | stop-loss | 3 min |
 | Scanny | -6.71 $ | -14.3 | recul de 13 % depuis le plus haut | 8 min |
@@ -32,22 +29,19 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 60.00 $ | +36.1 % |
-| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 64.08 $ | -20.0 % |
+| Vendu | Gain | % | Raison | Durée |
+|---|---|---|---|---|
+| FRIED | -20.38 $ | -31.8 | stop-loss | 2 min |
+| ZANT | +20.25 $ | +33.8 | recul de 20 % depuis le plus haut | 39 min |
 
 ## Repli
 
 Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 52.73 $ | +34.4 % |
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 52.41 $ | +0.3 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| ARRAKEEN | -23.28 $ | -44.4 | stop-loss | 37 min |
+| ZANT | +15.79 $ | +30.0 | recul de 20 % depuis le plus haut | 36 min |
 | BLASTED | -18.55 $ | -34.6 | stop-loss | 7 min |
 | Pyon | -5.24 $ | -9.7 | recul de 6 % depuis le plus haut | 23 min |
 | Freenet | -8.23 $ | -16.1 | recul de 13 % depuis le plus haut | 6 min |
@@ -57,13 +51,10 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 46.11 $ | +72.8 % |
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 42.29 $ | -4.5 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| ARRAKEEN | -20.00 $ | -47.3 | stop-loss | 26 min |
+| ZANT | +32.09 $ | +69.6 | recul de 20 % depuis le plus haut | 40 min |
 | Freenet | -8.33 $ | -18.4 | recul de 15 % depuis le plus haut | 13 min |
 | BLASTED | -13.45 $ | -30.9 | stop-loss | 4 min |
 | Scanny | -6.50 $ | -14.3 | recul de 13 % depuis le plus haut | 8 min |
@@ -82,6 +73,6 @@ Appels à l'IA cette session : 9, dont 0 ratés. [Son carnet de leçons](carnet-
 | HIGHER | +69.88 $ | +35.1 | objectif de l'IA (+40 %) | 7 min |
 | ZANT | -34.56 $ | -15.4 | stop-loss | 3 min |
 
-Relevés : 127, erreurs réseau : 0. Refus fréquents : liquidité, âge, données manquantes, presque personne ne vend, volume, arnaque probable.
+Relevés : 133, erreurs réseau : 0. Refus fréquents : liquidité, âge, données manquantes, presque personne ne vend, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
