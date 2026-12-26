@@ -1,27 +1,28 @@
 # Simulateur memecoins (argent fictif)
 
-**88.27 $** pour 100 $ de départ, soit **-11.73 $ (-11.7 %)**
+**80.39 $** pour 100 $ de départ, soit **-19.61 $ (-19.6 %)**
 
-`█▆▂▁▁▁`
+`█▆▄▃▃▁▁`
 
 **Trop tôt pour conclure : 3 trades sur 200 minimum.**
 
 | | |
 |---|---|
 | État | en cours |
-| Durée totale simulée | 2.0 h |
+| Durée totale simulée | 2.5 h |
 | Trades clôturés | 3 |
 | Gagnants / perdants | 0 / 3 |
-| Pire chute | -14.7 % |
+| Pire chute | -19.7 % |
 | Résultat sans les 3 meilleurs trades | +0.00 $ |
 | Coins tombés à zéro | 0 |
-| Relevés reçus / erreurs (cette session) | 361 / 0 |
+| Relevés reçus / erreurs (cette session) | 451 / 0 |
 
 ## Positions ouvertes
 
 | Coin | Mise | Variation |
 |---|---|---|
-| Pyon | 17.37 $ | +14.6 % |
+| Pyon | 17.37 $ | -10.3 % |
+| SolZ | 16.65 $ | -17.2 % |
 
 ## 30 derniers trades
 
