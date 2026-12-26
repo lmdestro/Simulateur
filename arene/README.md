@@ -1,14 +1,14 @@
-# Top 50 AGRESSIF, levier x10 ou x20, solde : 9998.63 $
+# Top 50 AGRESSIF, levier x10 ou x20, solde : 9997.47 $
 
-**-1.37 $ (-0.01 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 22:47.
+**-2.53 $ (-0.03 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 22:49.
 
 | | |
 |---|---|
 | Argent libre | 9800.00 $ |
-| Valeur des coins détenus | 198.63 $ |
-| **Solde total** | **9998.63 $** |
+| Valeur des coins détenus | 197.47 $ |
+| **Solde total** | **9997.47 $** |
 | Gains et pertes encaissés | +0.00 $ |
-| Gains et pertes en cours | -1.37 $ |
+| Gains et pertes en cours | -2.53 $ |
 
 ## Ce que coûtent les trades
 
@@ -25,9 +25,9 @@ Déjà déduit du solde.
 
 | | Solde |
 |---|---|
-| IA | 9998.63 $ |
-| Garder du Bitcoin | 9995.25 $ |
-| Hasard | 9994.20 $ |
+| Garder du Bitcoin | 10000.58 $ |
+| IA | 9997.47 $ |
+| Hasard | 9995.91 $ |
 
 « Hasard » ouvre et ferme en même temps que l'IA, même mise et même levier, mais coin et sens tirés au sort. « Garder du Bitcoin » est sans levier.
 
@@ -39,9 +39,9 @@ Approche en cours : **suivi de tendance**. Dernière décision de l'IA : 22:44, 
 
 | Coin | Sens | Graphique | Misé | Vaut | Résultat | Estimé | Prix d'entrée | Prix actuel | Stop / objectif |
 |---|---|---|---|---|---|---|---|---|---|
-| TAO | Long x20 | +1/5 | 50.00 $ | 51.70 $ | 🟢 +1.70 $ (+3.4 %) | +1.5 % | 185.20 $ | 185.70 $ | -1 % / +1.5 % |
+| TAO | Long x20 | +1/5 | 50.00 $ | 49.54 $ | 🔴 -0.46 $ (-0.9 %) | +1.5 % | 185.20 $ | 185.30 $ | -1 % / +1.5 % |
 | ZRO | Short x10 | -5/5 | 50.00 $ | 48.69 $ | 🔴 -1.31 $ (-2.6 %) | +1.5 % | 0.617 $ | 0.618 $ | -1 % / +1.5 % |
-| STRK | Long x20 | -1/5 | 50.00 $ | 50.33 $ | 🟢 +0.33 $ (+0.7 %) | +1.2 % | 0.06017 $ | 0.06025 $ | -1 % / +1.2 % |
+| STRK | Long x20 | -1/5 | 50.00 $ | 51.33 $ | 🟢 +1.33 $ (+2.7 %) | +1.2 % | 0.06017 $ | 0.06031 $ | -1 % / +1.2 % |
 | SHIB | Short x10 | -3/5 | 50.00 $ | 47.92 $ | 🔴 -2.08 $ (-4.2 %) | +1.2 % | 0.00000316 $ | 0.00000317 $ | -1 % / +1.2 % |
 
 4 trades ouverts, 0 fermés dont 0 gagnants. Mise fixe : 50 $ par trade, avant levier. Il faut 50 $ libres pour en ouvrir un.
@@ -61,4 +61,4 @@ Long = pari sur la hausse, short = pari sur la baisse. Frais (0.05% de la positi
 
 Actualité lue : Cointelegraph, Decrypt (66 titres). Dernier : US crypto regulation: The year in review and what s at stake in 2027
 
-Technique : 2 appels à l'IA, 0 ratés ; 26 relevés, 2 erreurs ; 0.2 h simulées au total.
+Technique : 2 appels à l'IA, 0 ratés ; 31 relevés, 2 erreurs ; 0.2 h simulées au total.
