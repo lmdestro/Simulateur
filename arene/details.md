@@ -4,11 +4,11 @@ Session en cours, 0.4 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Sélective** | 320.23 $ | +6.7 % | 0 | 0 | - |
-| **IA** | 307.80 $ | +2.6 % | 1 | 0 | - |
-| **Repli** | 295.33 $ | -1.6 % | 2 | 0 | - |
-| **Hasard** | 284.38 $ | -5.2 % | 4 | 0 | -15.76 $ |
-| **Indice** | 284.01 $ | -5.3 % | 3 | 0 | - |
+| **IA** | 335.32 $ | +11.8 % | 2 | 1 | - |
+| **Sélective** | 319.53 $ | +6.5 % | 0 | 0 | - |
+| **Repli** | 291.73 $ | -2.8 % | 2 | 0 | - |
+| **Indice** | 287.07 $ | -4.3 % | 3 | 0 | - |
+| **Hasard** | 284.63 $ | -5.1 % | 4 | 0 | -15.76 $ |
 
 **Trop tôt pour conclure : 0 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -18,9 +18,9 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 47.15 $ | +65.3 % |
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 46.65 $ | +2.4 % |
-| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 43.57 $ | -24.9 % |
+| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 47.15 $ | +63.8 % |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 46.65 $ | +4.9 % |
+| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 43.57 $ | -18.7 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 60.00 $ | +38.2 % |
+| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 60.00 $ | +37.0 % |
 
 ## Repli
 
@@ -42,9 +42,10 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 54.00 $ | -2.1 % |
-| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 52.73 $ | +36.5 % |
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 52.41 $ | -0.5 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 54.00 $ | -2.5 % |
+| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 52.73 $ | +35.3 % |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 52.41 $ | +2.0 % |
+| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 53.60 $ | -3.5 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -57,8 +58,8 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 46.11 $ | +75.5 % |
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 42.29 $ | -5.2 % |
+| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 46.11 $ | +73.9 % |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 42.29 $ | -2.9 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -71,16 +72,13 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 4, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 2 version(s).
-
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [HIGHER](https://dexscreener.com/solana/G25sfmo3F9wdseVC2WKHaWdnvQvzZ2esquqdEkDZj3MK) | 199.08 $ | +26.7 % |
+Appels à l'IA cette session : 5, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 2 version(s).
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| HIGHER | +69.88 $ | +35.1 | objectif de l'IA (+40 %) | 7 min |
 | ZANT | -34.56 $ | -15.4 | stop-loss | 3 min |
 
-Relevés : 67, erreurs réseau : 0. Refus fréquents : âge, liquidité, données manquantes, volume, presque personne ne vend, arnaque probable.
+Relevés : 73, erreurs réseau : 0. Refus fréquents : liquidité, âge, données manquantes, volume, presque personne ne vend, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
