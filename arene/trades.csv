@@ -1,2 +1,15 @@
 date,strategie,coin,indice,mise,gain,pct,max_pct,raison,minutes,paire
 2026-12-26 16:11,IA,DOG,72,25.0,13.56,54.2,59.4,objectif de l'IA (+40 %),1,8AQuak6TpQmr4fwcas1oRMASGtim5ywNnEDfWgGjWF1m
+2026-12-26 16:21,Indice,Pyon,48,15.29,-2.17,-14.2,0.5,fin de session,3,Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m
+2026-12-26 16:21,Indice,Scanny,52,15.2,-1.08,-7.1,0.5,fin de session,3,4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq
+2026-12-26 16:21,Indice,ARRAKEEN,67,16.59,-0.39,-2.3,3.4,fin de session,3,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
+2026-12-26 16:21,Sélective,ARRAKEEN,67,20.0,-0.39,-2.0,3.2,fin de session,2,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
+2026-12-26 16:21,Repli,TAPP,32,18.0,-0.9,-5.0,4.0,fin de session,7,HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN
+2026-12-26 16:21,Repli,Pyon,31,17.89,0.05,0.3,16.5,fin de session,7,Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m
+2026-12-26 16:21,Repli,GOAT,30,17.6,-0.46,-2.6,5.3,fin de session,6,4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP
+2026-12-26 16:21,Repli,ARRAKEEN,67,18.08,-0.37,-2.1,3.4,fin de session,3,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
+2026-12-26 16:21,Repli,Freenet,26,17.99,-1.31,-7.3,1.1,fin de session,2,3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx
+2026-12-26 16:21,Repli,FlyTrader,35,10.43,-1.08,-10.4,0.0,fin de session,1,AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz
+2026-12-26 16:21,Hasard,Freenet,21,15.29,-1.06,-6.9,3.8,fin de session,3,3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx
+2026-12-26 16:21,Hasard,FlyTrader,32,15.25,-1.51,-9.9,0.0,fin de session,3,AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz
+2026-12-26 16:21,Hasard,Scanny,52,16.67,-1.09,-6.5,0.8,fin de session,3,4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq

@@ -1,56 +1,67 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 0.3 h simulées au total.
+Session terminée, 0.3 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
 | **IA** | 113.56 $ | +13.6 % | 1 | 1 | - |
-| **Sélective** | 98.99 $ | -1.0 % | 0 | 0 | - |
-| **Repli** | 98.95 $ | -1.1 % | 0 | 0 | - |
-| **Indice** | 96.08 $ | -3.9 % | 0 | 0 | - |
-| **Hasard** | 95.64 $ | -4.4 % | 0 | 0 | - |
+| **Sélective** | 99.61 $ | -0.4 % | 1 | 0 | - |
+| **Indice** | 96.36 $ | -3.6 % | 3 | 0 | - |
+| **Hasard** | 96.34 $ | -3.7 % | 3 | 0 | - |
+| **Repli** | 95.94 $ | -4.1 % | 6 | 1 | -3.29 $ |
 
-**Trop tôt pour conclure : 0 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
+**Trop tôt pour conclure : 1 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
+
+## Que deviennent les coins notés ?
+
+0 observations suivies au moins 30 minutes, achetées ou non. Avant frais.
+
+| Groupe | Coins | Variation médiane à 30 min | En hausse |
+|---|---|---|---|
+| Indice 45 et plus | 0 | - | - |
+| Indice sous 45 | 0 | - | - |
+| Refusés par l'anti-arnaque | 0 | - | - |
 
 ## Indice
 
 Achète les coins les mieux notés (la version d'avant, avec de plus grosses mises).
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 15.29 $ | -0.7 % |
-| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 15.20 $ | -7.2 % |
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 16.59 $ | +0.2 % |
+| Vendu | Gain | % | Raison | Durée |
+|---|---|---|---|---|
+| ARRAKEEN | -0.39 $ | -2.3 | fin de session | 3 min |
+| Scanny | -1.08 $ | -7.1 | fin de session | 3 min |
+| Pyon | -2.17 $ | -14.2 | fin de session | 3 min |
 
 ## Sélective
 
 Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 20.00 $ | +0.0 % |
+| Vendu | Gain | % | Raison | Durée |
+|---|---|---|---|---|
+| ARRAKEEN | -0.39 $ | -2.0 | fin de session | 2 min |
 
 ## Repli
 
 Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 18.00 $ | +4.0 % |
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 17.89 $ | +15.1 % |
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 17.60 $ | +3.4 % |
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 18.08 $ | +0.2 % |
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 17.99 $ | +0.0 % |
+| Vendu | Gain | % | Raison | Durée |
+|---|---|---|---|---|
+| FlyTrader | -1.08 $ | -10.4 | fin de session | 1 min |
+| Freenet | -1.31 $ | -7.3 | fin de session | 2 min |
+| ARRAKEEN | -0.37 $ | -2.1 | fin de session | 3 min |
+| GOAT | -0.46 $ | -2.6 | fin de session | 6 min |
+| Pyon | +0.05 $ | +0.3 | fin de session | 7 min |
+| TAPP | -0.90 $ | -5.0 | fin de session | 7 min |
 
 ## Hasard
 
 Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.29 $ | +0.9 % |
-| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 15.25 $ | -3.7 % |
-| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 16.67 $ | -6.9 % |
+| Vendu | Gain | % | Raison | Durée |
+|---|---|---|---|---|
+| Scanny | -1.09 $ | -6.5 | fin de session | 3 min |
+| FlyTrader | -1.51 $ | -9.9 | fin de session | 3 min |
+| Freenet | -1.06 $ | -6.9 | fin de session | 3 min |
 
 ## IA
 
@@ -62,6 +73,6 @@ Appels à l'IA cette session : 3, dont 0 ratés. [Son carnet de leçons](carnet-
 |---|---|---|---|---|
 | DOG | +13.56 $ | +54.2 | objectif de l'IA (+40 %) | 1 min |
 
-Relevés : 49, erreurs réseau : 0. Refus fréquents : âge, liquidité, données manquantes, volume, arnaque probable.
+Relevés : 54, erreurs réseau : 0. Refus fréquents : âge, liquidité, données manquantes, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
