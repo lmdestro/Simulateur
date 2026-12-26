@@ -25,3 +25,4 @@ date,strategie,coin,indice,mise,gain,pct,max_pct,raison,minutes,paire
 2026-12-26 19:59,Hasard,ARRAKEEN,47,42.29,-20.0,-47.3,1.4,stop-loss,26,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
 2026-12-26 20:04,Indice,FRIED,63,44.04,-12.86,-29.2,0.1,stop-loss,3,6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x
 2026-12-26 20:04,Hasard,FRIED,63,40.59,-11.87,-29.3,0.1,stop-loss,3,6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x
+2026-12-26 20:09,IA,ARRAKEEN,46,199.81,-26.63,-13.3,0.0,stop-loss,3,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
