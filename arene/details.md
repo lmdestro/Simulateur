@@ -1,16 +1,16 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 0.9 h simulées au total.
+Session en cours, 1.0 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Sélective** | 101.39 $ | +1.4 % | 0 | 0 | - |
-| **Hasard** | 94.10 $ | -5.9 % | 6 | 0 | -8.98 $ |
 | **Repli** | 87.71 $ | -12.3 % | 4 | 0 | -4.45 $ |
-| **Indice** | 82.54 $ | -17.5 % | 7 | 0 | -12.53 $ |
+| **Sélective** | 81.21 $ | -18.8 % | 1 | 0 | - |
+| **Hasard** | 77.38 $ | -22.6 % | 7 | 0 | -24.30 $ |
+| **Indice** | 68.93 $ | -31.1 % | 8 | 0 | -26.14 $ |
 | **IA** | 56.91 $ | -43.1 % | 6 | 3 | -61.80 $ |
 
-**Trop tôt pour conclure : 0 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
+**Trop tôt pour conclure : 1 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
 ## Indice
 
@@ -18,6 +18,7 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| BTC3 | -13.61 $ | -100.0 | stop-loss | 1 min |
 | GOAT | -4.27 $ | -32.4 | stop-loss | 4 min |
 | Pyon | -2.55 $ | -17.8 | recul de 17 % depuis le plus haut | 9 min |
 | Freenet | -2.41 $ | -14.8 | recul de 17 % depuis le plus haut | 19 min |
@@ -32,7 +33,11 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 20.00 $ | +12.7 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 20.00 $ | +13.7 % |
+
+| Vendu | Gain | % | Raison | Durée |
+|---|---|---|---|---|
+| BTC3 | -20.36 $ | -100.0 | stop-loss | 1 min |
 
 ## Repli
 
@@ -51,10 +56,11 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +74.0 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +62.9 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| BTC3 | -15.32 $ | -100.0 | stop-loss | 1 min |
 | TAPP | -2.19 $ | -15.2 | recul de 11 % depuis le plus haut | 18 min |
 | Freenet | -2.45 $ | -16.0 | recul de 23 % depuis le plus haut | 30 min |
 | FlyTrader | -3.00 $ | -19.6 | recul de 20 % depuis le plus haut | 15 min |
@@ -77,6 +83,6 @@ Appels à l'IA cette session : 10, dont 0 ratés. [Son carnet de leçons](carnet
 | WLCCC | -4.57 $ | -9.1 | stop-loss | 17 min |
 | SINCO | +8.41 $ | +43.1 | objectif de l'IA (+50 %) | 5 min |
 
-Relevés : 169, erreurs réseau : 47. Refus fréquents : liquidité, âge, arnaque probable, données manquantes, volume, presque personne ne vend.
+Relevés : 175, erreurs réseau : 47. Refus fréquents : liquidité, âge, arnaque probable, données manquantes, volume, presque personne ne vend.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
