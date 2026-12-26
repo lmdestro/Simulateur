@@ -1,8 +1,8 @@
 """Stratégie confiée à une petite IA (modèle ouvert, exécuté sur la machine GitHub).
 
 Carte blanche : elle fixe ses mises (jusqu'à tout le capital), ses stops, ses objectifs, son rythme,
-et peut acheter un coin signalé dangereux. Elle relit ses résultats au moins tous les 5 trades, ou quand
-elle le demande, et réécrit son carnet de règles, conservé d'une session à l'autre.
+et peut acheter un coin signalé dangereux. Quand son solde est sous le capital de départ, et seulement
+alors, elle relit ses résultats (tous les 5 trades, ou quand elle le demande) et réécrit son carnet de règles, conservé d'une session à l'autre.
 Seules restent les contraintes d'un vrai marché : frais, glissement, liquidité.
 """
 import json
@@ -94,7 +94,9 @@ class IA(Strategie):
             return
         self.prochaine = t + self.pause_s
         neufs = len(self.e["trades"]) - self.e["lecon_a"]
-        if neufs >= LECON_TOUS_LES or self.bilan_demande and neufs >= 2:
+        # Règle imposée : tant que le solde dépasse le départ, elle ne touche pas à ses règles.
+        en_perte = self.total() < self.e["depart"]
+        if en_perte and (neufs >= LECON_TOUS_LES or self.bilan_demande and neufs >= 2):
             self.bilan_demande = False
             self._lancer("carnet", self._question_bilan(), CARNET)
         elif candidats or self.e["positions"]:
@@ -198,4 +200,4 @@ class IA(Strategie):
             fin = C[i + 1]["a"] if i + 1 < len(C) else len(tr)
             L += [f"## Version {C[i]['numero']}", "", f"Résultat avec ces règles : {self._resultat(tr[C[i]['a']:fin])}.", "",
                   f"Son bilan : {C[i]['bilan']}", ""] + [f"- {x}" for x in C[i]["lecons"]] + [""]
-        return "\n".join(L if C else L + [f"Rien encore : premier bilan après {LECON_TOUS_LES} trades."]) + "\n"
+        return "\n".join(L if C else L + [f"Rien encore : ses règles ne changent pas tant que le solde dépasse le départ."]) + "\n"

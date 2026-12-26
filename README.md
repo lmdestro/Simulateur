@@ -6,4 +6,4 @@ Cinq stratégies de trading de memecoins en concurrence, avec de l'argent **fict
 - **Achats, ventes et solde de l'IA :** [arene](arene), mis à jour toutes les 2 minutes.
 - **Comparaison des stratégies :** [details.md](arene/details.md).
 - **Ce que l'IA apprend :** [carnet-ia.md](arene/carnet-ia.md).
-- **Anciens essais :** [resultats](resultats).
+- **Anciens essais :** [archives](archives) et [resultats](resultats).
