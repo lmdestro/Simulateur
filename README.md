@@ -1,6 +1,6 @@
-# Simulateur top 50 crypto
+# Top 50 crypto, version agressive
 
-Une IA parie à la hausse ou à la baisse sur les 50 plus grosses cryptos, avec un levier de 3 à 10, de l'argent **fictif** et de vrais prix. Elle s'améliore d'après ses résultats.
+Une IA ouvre beaucoup de trades de 50 $ avec un levier de 10 ou 20, de l'argent **fictif** et de vrais prix. Chaque trade perdant est analysé : volume, Bitcoin, résistances, stop, actualité.
 
-- **Solde, achats et ventes :** [arene](arene)
-- **Ses règles :** [carnet-ia.md](arene/carnet-ia.md)
+- **Solde et trades :** [arene](arene)
+- **Analyses et règles :** [carnet-ia.md](arene/carnet-ia.md)
