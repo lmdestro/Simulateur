@@ -1,23 +1,26 @@
-# Solde : 208.88 $
+# Solde : 208.24 $
 
-**-91.12 $ (-30.4 %)** depuis le départ à 300.00 $ fictifs. Mis à jour à 21:44.
+**-91.76 $ (-30.6 %)** depuis le départ à 300.00 $ fictifs. Mis à jour à 21:46.
 
 | | |
 |---|---|
-| Argent libre | 208.88 $ |
-| Valeur des coins détenus | 0.00 $ |
-| **Solde total** | **208.88 $** |
+| Argent libre | 52.22 $ |
+| Valeur des coins détenus | 156.02 $ |
+| **Solde total** | **208.24 $** |
 | Gains et pertes encaissés | -91.13 $ |
-| Gains et pertes en cours | +0.00 $ |
+| Gains et pertes en cours | -0.63 $ |
 
 ## Trades en cours
 
-Aucun.
+| Coin | Payé | Vaut | Résultat | Gain estimé | Prix d'achat | Prix actuel |
+|---|---|---|---|---|---|---|
+| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 156.66 $ | 156.02 $ | 🔴 -0.63 $ (-0 %) | -5 % | 0.0004256 $ | 0.0004380 $ |
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 21:45 | Achat | ZANT | -156.66 $ |  |
 | 21:18 | Vente | FRIED | +148.93 $ | 🔴 -30.91 $ |
 | 21:17 | Achat | FRIED | -179.84 $ |  |
 | 21:09 | Vente | ARRAKEEN | +173.18 $ | 🔴 -26.63 $ |
