@@ -5,18 +5,15 @@ on:
     inputs:
       heures:
         description: "Durée en heures (5.5 maximum)"
-        default: "5"
+        default: "3"
       capital:
-        description: "Capital fictif en dollars (premier lancement ou remise à zéro)"
+        description: "Capital fictif par stratégie, en dollars (premier lancement ou remise à zéro)"
         default: "100"
-      indice_min:
-        description: "Indice de satisfaction minimum pour acheter (30 à 95)"
-        default: "45"
       perte_max:
-        description: "Arrêt si la perte atteint ce pourcentage du départ"
+        description: "Une stratégie s'arrête si elle perd ce pourcentage"
         default: "50"
       remise_a_zero:
-        description: "Effacer l'historique et repartir de zéro"
+        description: "Tout effacer, y compris ce que l'IA a appris"
         type: boolean
         default: false
 
@@ -24,19 +21,28 @@ permissions:
   contents: write
 
 concurrency:
-  group: simulateur-${{ github.ref }}
+  group: arene-${{ github.ref }}
 
 jobs:
   simuler:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 355
+    env:
+      MODELE_IA: "qwen2.5:7b"
     steps:
       - uses: actions/checkout@v4
+      - name: Installer l'IA
+        continue-on-error: true
+        timeout-minutes: 12
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sleep 3
+          curl -sf http://127.0.0.1:11434/api/version || (nohup ollama serve >/tmp/ollama.log 2>&1 & sleep 5)
+          ollama pull "$MODELE_IA" 2>&1 | tail -1
       - name: Simuler
         env:
           HEURES: ${{ inputs.heures }}
           CAPITAL: ${{ inputs.capital }}
-          INDICE_MIN: ${{ inputs.indice_min }}
           PERTE_MAX: ${{ inputs.perte_max }}
           REMISE_A_ZERO: ${{ inputs.remise_a_zero }}
           PUBLIER: "1"
