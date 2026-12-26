@@ -1,6 +1,6 @@
 # Arène memecoins (argent fictif)
 
-Session terminée, 0.1 h simulées au total.
+Session en cours, 0.0 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
@@ -32,8 +32,8 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 1, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 0 version(s).
+Appels à l'IA cette session : 1, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
 
-Relevés : 10, erreurs réseau : 0. Refus fréquents : âge, liquidité, volume, données manquantes.
+Relevés : 7, erreurs réseau : 0. Refus fréquents : âge, liquidité, volume, données manquantes.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
