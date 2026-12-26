@@ -10,6 +10,7 @@ ZERO = ("paire disparue", "liquidité retirée")
 class Strategie:
     part_max, positions_max = R["part_max"], R["positions_max"]
     voit_dangers = arret_auto = None
+    part_liquidite = 0.01
     nom, but = "Indice", "Achète les coins les mieux notés (la version d'avant, avec de plus grosses mises)."
 
     def __init__(self, marche, capital, etat=None):
@@ -56,7 +57,7 @@ class Strategie:
             print(f"{heure(self.m.horloge())}  {texte}", flush=True)
 
     def ouvrir(self, f, part):
-        mise = min(self.total() * min(part, self.part_max), self.e["cash"], f["liq"] * 0.01)
+        mise = min(self.total() * min(part, self.part_max), self.e["cash"], f["liq"] * self.part_liquidite)
         if mise < 5 or len(self.e["positions"]) >= self.positions_max or f["paire"] in self.e["positions"]:
             return
         t = self.m.horloge()

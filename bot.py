@@ -126,11 +126,11 @@ class Arene:
              f"| Gains et pertes encaissés | {b['realise']:+.2f} $ |",
              f"| Gains et pertes en cours | {b['en_cours']:+.2f} $ |", "", "## Trades en cours", ""]
         if e["positions"]:
-            L += ["| Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |", "|---|---|---|---|---|---|"]
+            L += ["| Coin | Payé | Vaut | Résultat | Gain estimé | Prix d'achat | Prix actuel |", "|---|---|---|---|---|---|---|"]
             for k, p in e["positions"].items():
                 g = s.valeur(p) - p["base"]
                 L.append(f"| [{p['nom']}](https://dexscreener.com/{R['chaine']}/{k}) | {p['base']:.2f} $ | {s.valeur(p):.2f} $ | "
-                         f"{'🟢' if g > 0 else '🔴'} {g:+.2f} $ ({g / p['base'] * 100:+.0f} %) | {prix(p['entree'])} | {prix(p['prix'])} |")
+                         f"{'🟢' if g > 0 else '🔴'} {g:+.2f} $ ({g / p['base'] * 100:+.0f} %) | {p.get('estime', 0):+g} % | {prix(p['entree'])} | {prix(p['prix'])} |")
         else:
             L.append("Aucun.")
         L += ["", "## Achats et ventes", "", "| Heure | | Coin | Montant | Résultat |", "|---|---|---|---|---|"]
@@ -139,7 +139,7 @@ class Arene:
             L.append(f"| {o['heure']} | {o['sorte'].capitalize()} | {o['coin']} | {o['montant']:+.2f} $ | "
                      + ("" if g is None else f"{'🟢' if g > 0 else '🔴'} {g:+.2f} $") + " |")
         return "\n".join(L + ["", "Frais et glissement déjà déduits partout.", "",
-                              "[Détails et comparaison avec les autres stratégies](details.md)"]) + "\n"
+                              "[Analyse de chaque trade et règles de l'IA](carnet-ia.md)", "", "[Détails et comparaison avec les autres stratégies](details.md)"]) + "\n"
 
     def cloturer(self):
         for s in self.s:

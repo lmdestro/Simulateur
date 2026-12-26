@@ -1,8 +1,8 @@
 """Stratégie confiée à une petite IA (modèle ouvert, exécuté sur la machine GitHub).
 
 Carte blanche : elle fixe ses mises (jusqu'à tout le capital), ses stops, ses objectifs, son rythme,
-et peut acheter un coin signalé dangereux. Quand son solde est sous le capital de départ, et seulement
-alors, elle relit ses résultats (tous les 5 trades, ou quand elle le demande) et réécrit son carnet de règles, conservé d'une session à l'autre.
+et peut acheter un coin signalé dangereux. Avant chaque achat elle estime son gain ; après
+chaque trade elle analyse l'écart et corrige ses règles si besoin. Seul interdit, demandé par le propriétaire : les coins « un seul détenteur ».
 Seules restent les contraintes d'un vrai marché : frais, glissement, liquidité.
 """
 import json
@@ -10,28 +10,28 @@ import os
 import threading
 import urllib.request
 
-from marche import cout, pression, variation
+from marche import cout, heure, pression, variation
 from strategies import Strategie
 
 MODELE = os.environ.get("MODELE_IA", "qwen2.5:7b")
-LECON_TOUS_LES = 5
-
-# Méthode de départ, relevée sur ses 3 trades gagnants du 26/12 entre 16:00 et 16:27 (100 $ -> 113,81 $).
-DEPART = {"numero": 1, "a": 0, "bilan": "Méthode reprise de la session du 26/12, de 100 $ à 113,81 $.", "lecons": [
-    "Acheter un coin jeune (8 à 25 min) avec un indice d'au moins 65 et une hausse 5 min d'au moins +10 %",
-    "Éviter les coins d'indice inférieur à 40 : ils ont perdu",
-    "Miser 20 à 30 % du capital par coin, pas plus",
-    "Mettre un objectif de +30 à +50 % et un stop de -15 %",
-    "Ne pas garder un coin plus de 10 minutes : les gains ont été pris entre 5 et 9 minutes",
+# Règles de la session n° 12, celles qui l'ont fait passer d'environ 100 $ à 171,78 $ le 26/12 entre 18:45 et 19:15.
+DEPART = {"numero": 1, "a": 0, "bilan": "Règles reprises de la session n° 12, de 100 $ à 171,78 $.", "lecons": [
+    "Acheter des coins jeunes (8 à 25 min) avec un indice d'au moins 70 et une hausse 5 min d'au moins +20 %",
+    "Miser 60 à 80 % du capital par coin",
+    "Objectif de +40 à +60 % et stop de -10 %",
+    "Vendre entre 5 et 10 minutes après l'achat si l'objectif n'est pas atteint",
+    "Éviter les coins d'indice inférieur à 50 : ils ont tendance à perdre",
+    "Garder un coin 15 minutes au maximum",
 ]}
 
 DECISION = {"type": "object", "required": ["actions", "minutes_avant_prochaine_decision", "faire_un_bilan"], "properties": {
     "minutes_avant_prochaine_decision": {"type": "number"}, "faire_un_bilan": {"type": "boolean"}, "actions": {"type": "array", "maxItems": 8, "items": {
-    "type": "object", "required": ["id", "action", "mise_pct", "stop_pct", "objectif_pct", "raison"], "properties": {
+    "type": "object", "required": ["id", "action", "gain_estime_pct", "mise_pct", "stop_pct", "objectif_pct", "raison"], "properties": {
         "id": {"type": "string"}, "action": {"type": "string", "enum": ["acheter", "vendre", "alleger", "regler"]},
-        "mise_pct": {"type": "number"}, "stop_pct": {"type": "number"}, "objectif_pct": {"type": "number"}, "raison": {"type": "string", "maxLength": 120}}}}}}
-CARNET = {"type": "object", "required": ["bilan", "lecons"], "properties": {
-    "bilan": {"type": "string", "maxLength": 300},
+        "gain_estime_pct": {"type": "number"}, "mise_pct": {"type": "number"}, "stop_pct": {"type": "number"}, "objectif_pct": {"type": "number"}, "raison": {"type": "string", "maxLength": 120}}}}}}
+CARNET = {"type": "object", "required": ["analyse", "ce_qui_marche", "ce_qui_rate", "corriger", "lecons"], "properties": {
+    "analyse": {"type": "string", "maxLength": 400}, "ce_qui_marche": {"type": "string", "maxLength": 200},
+    "ce_qui_rate": {"type": "string", "maxLength": 200}, "corriger": {"type": "boolean"},
     "lecons": {"type": "array", "minItems": 1, "maxItems": 6, "items": {"type": "string", "maxLength": 160}}}}
 
 ROLE = ("Tu gères un portefeuille FICTIF de memecoins très risqués. Ton seul but : finir avec plus d'argent. "
@@ -51,6 +51,7 @@ def demander(message, schema):
 
 class IA(Strategie):
     nom, but = "IA", f"Une IA ({MODELE}) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout."
+    part_liquidite = 1.0      # aucune limite : une grosse mise paie simplement plus de glissement
     part_max, positions_max, voit_dangers, arret_auto = 1.0, 99, True, False
     demander = staticmethod(demander)
     pause_s = 90
@@ -94,6 +95,7 @@ class IA(Strategie):
         p, reglage = self.e["positions"].get(f["paire"]), self.reglages.pop(f["paire"], None)
         if p and reglage:
             p.update(reglage)
+            self.dire(f"  estimation pour {f['nom']} : {p.get('estime', 0):+g} %")
 
     def choisir(self, candidats):
         t = self.m.horloge()
@@ -108,9 +110,7 @@ class IA(Strategie):
             return
         self.prochaine = t + self.pause_s
         neufs = len(self.e["trades"]) - self.e["lecon_a"]
-        # Règle imposée : tant que le solde dépasse le départ, elle ne touche pas à ses règles.
-        en_perte = self.total() < self.e["depart"]
-        if en_perte and (neufs >= LECON_TOUS_LES or self.bilan_demande and neufs >= 2):
+        if neufs >= 1:                             # un bilan après chaque trade, gagnant ou perdant
             self.bilan_demande = False
             self._lancer("carnet", self._question_bilan(), CARNET)
         elif candidats or self.e["positions"]:
@@ -153,7 +153,8 @@ class IA(Strategie):
                 "Tu as carte blanche, aucune limite imposée. Actions : acheter un C, vendre un P, alleger un P (moitié), "
                 "regler un P (changer son stop et son objectif). mise_pct = % du capital à miser, 0 sinon. "
                 "stop_pct (ex. -20) et objectif_pct (ex. 40) sont exécutés toutes les 20 s même quand tu ne regardes pas ; 0 = aucun. "
-                "Tiens compte des frais aller-retour dans ton objectif. Liste vide pour attendre. "
+                "Avant chaque achat, estime honnêtement ton résultat final dans gain_estime_pct (en % de la mise, frais déduits, tous risques compris) : "
+                "il sera comparé au vrai résultat. Liste vide pour attendre. "
                 "Choisis aussi dans combien de minutes tu veux redécider (1 à 15) et si tu veux faire un bilan de tes trades maintenant.")
 
     def _appliquer(self, r):
@@ -162,13 +163,14 @@ class IA(Strategie):
         for a in (r.get("actions") or [])[:8]:
             stop, objectif = float(a.get("stop_pct") or 0), float(a.get("objectif_pct") or 0)
             reglage = {"stop": -min(abs(stop), 100) / 100 if stop else -9.0, "objectif": abs(objectif) / 100 or None}
+            estime = round(float(a.get("gain_estime_pct") or 0), 1)
             cle, quoi, raison = self.ids.get(a.get("id")), a.get("action"), " ".join(str(a.get("raison", "")).split())[:120].replace("|", "/")
             p = self.e["positions"].get(cle)
             if quoi == "acheter" and cle and not p and float(a.get("mise_pct") or 0) > 0:
                 f = self.m.fiches.get(cle)
                 if f:
                     self.ordres[cle] = min(float(a["mise_pct"]) / 100, 1.0)
-                    self.reglages[cle] = reglage
+                    self.reglages[cle] = {**reglage, "estime": estime, "pourquoi": raison}
             elif p and not p["ordre"] and (quoi == "vendre" or quoi == "alleger" and not p["moitie"]):
                 p["ordre"] = (1 if quoi == "vendre" else 0.5, "IA : " + raison)
             elif p and quoi == "regler":
@@ -180,38 +182,59 @@ class IA(Strategie):
         return (f"{n} trades, moyenne {sum(x['pct'] for x in trades) / n:+.1f}% par trade, "
                 f"{sum(x['gain'] > 0 for x in trades)} gagnants") if n else "aucun trade"
 
+    def encaisser(self, cle, part, raison, zero=False):
+        p, n = self.e["positions"][cle], len(self.e["trades"])
+        super().encaisser(cle, part, raison, zero)
+        if len(self.e["trades"]) > n:
+            self.e["trades"][-1].update(estime=p.get("estime", 0), pourquoi=p.get("pourquoi", ""))
+
+    @staticmethod
+    def _ligne(x):
+        c = x["contexte"]
+        return (f"- estimé {x.get('estime', 0):+g}%, obtenu {x['pct']:+.1f}% (écart {x['pct'] - x.get('estime', 0):+.1f}), au mieux {x['max_pct']:+.1f}%, "
+                f"mise {x['mise']:.0f}$, résultat {x['gain']:+.2f}$, {x['minutes']} min, sortie : {x['raison'][:70]} ; à l'achat : indice {c['indice']}, "
+                f"hausse 5 min {c['hausse_5m']:+.0f}%, part d'achats {c['part_achats']:.0%}, liquidité {c['liquidite']}$, volume {c['volume_5m']}$, âge {c['age_min']} min")
+
     def _question_bilan(self):
-        tr, L = self.e["trades"], []
-        for x in tr[-15:]:
-            c = x["contexte"]
-            L.append(f"- {x['pct']:+.1f}% (sommet {x['max_pct']:+.1f}%), {x['minutes']} min, sortie : {x['raison'][:60]} ; à l'achat : "
-                     f"indice {c['indice']}, hausse 5 min {c['hausse_5m']:+.0f}%, part d'achats {c['part_achats']:.0%}, "
-                     f"liquidité {c['liquidite']}$, volume {c['volume_5m']}$, âge {c['age_min']} min")
-        V = []
-        for i, k in enumerate(self.e["carnets"][-4:]):
-            suite = self.e["carnets"][-4:][i + 1]["a"] if i + 1 < len(self.e["carnets"][-4:]) else len(tr)
-            V.append(f"Version {k['numero']} -> {self._resultat(tr[k['a']:suite])}. Règles : " + " / ".join(k["lecons"]))
-        return ("Fais le bilan de tes trades et réécris ton carnet de règles.\n\n"
-                f"RÉSULTAT GLOBAL : {self._resultat(tr)}.\n\nTES DERNIERS TRADES :\n{chr(10).join(L)}\n\n"
-                f"TES CARNETS PRÉCÉDENTS ET CE QU'ILS ONT DONNÉ :\n{chr(10).join(V) or 'aucun'}\n\n"
-                "Garde les règles qui ont aidé, corrige ou retire celles qui ont perdu, reviens à une ancienne version si elle marchait mieux. "
-                "Écris 1 à 6 règles courtes et chiffrées (quand acheter, combien miser, quand vendre). "
-                "Une règle se justifie par plusieurs trades, pas un seul. Tu es entièrement libre de ta méthode.")
+        tr, C = self.e["trades"], self.e["carnets"]
+        neufs, avant = tr[self.e["lecon_a"]:], tr[:self.e["lecon_a"]][-12:]
+        V = [f"Version {k['numero']} -> {self._resultat(tr[k['a']:C[i + 1]['a'] if i + 1 < len(C) else len(tr)])}. Règles : " + " / ".join(k["lecons"])
+             for i, k in list(enumerate(C))[-4:]]
+        nouveaux = "\n".join(self._ligne(x) + f". Ta raison à l'achat : {x.get('pourquoi', '')}" for x in neufs[-5:])
+        anciens = "\n".join(self._ligne(x) for x in avant)
+        return ("Un trade vient de se terminer. Compare ton estimation au vrai résultat et trouve pourquoi il y a un écart.\n\n"
+                f"TRADE(S) À ANALYSER :\n{nouveaux}\n\nTRADES PRÉCÉDENTS :\n{anciens or 'aucun'}\n\n"
+                f"Solde {self.total():.2f}$, départ {self.e['depart']:.0f}$. Global : {self._resultat(tr)}.\n\n"
+                f"TES RÈGLES ACTUELLES (la dernière) ET LES PRÉCÉDENTES, AVEC LEUR RÉSULTAT :\n{chr(10).join(V)}\n\n"
+                "analyse : pourquoi ce résultat, et pourquoi l'écart avec l'estimation (entrée trop tardive, mise, stop, objectif, coin dangereux, sortie trop tôt ou trop tard, malchance). "
+                "ce_qui_marche et ce_qui_rate : d'après l'ensemble de tes trades. corriger : true seulement si une correction est utile pour le trade suivant, "
+                "false si tes règles fonctionnent et que rien n'est à changer. lecons : tes règles complètes pour la suite (1 à 6, courtes, chiffrées, mise comprise), "
+                "identiques si corriger vaut false. Tu es entièrement libre de ta méthode.")
 
     def _noter(self, r):
-        lecons = [" ".join(str(x).split())[:160] for x in r["lecons"] if str(x).strip()][:6]
-        if not lecons:
-            raise ValueError("carnet vide")
         n = len(self.e["trades"])
-        self.e["carnets"].append({"numero": len(self.e["carnets"]) + 1, "a": n, "lecons": lecons,
-                                  "bilan": " ".join(str(r.get("bilan", "")).split())[:300]})
+        texte = lambda k, m: " ".join(str(r.get(k, "")).split())[:m]
+        neufs = self.e["trades"][self.e["lecon_a"]:]
+        lecons = [" ".join(str(x).split())[:160] for x in r["lecons"] if str(x).strip()][:6]
+        change = r.get("corriger") is True and bool(lecons) and lecons != self.e["carnets"][-1]["lecons"]
+        self.e.setdefault("analyses", []).append({
+            "heure": heure(self.m.horloge())[:5], "change": change, "analyse": texte("analyse", 400), "marche": texte("ce_qui_marche", 200), "rate": texte("ce_qui_rate", 200),
+            "trades": [f"{x['coin']} : estimé {x.get('estime', 0):+g} %, obtenu {x['pct']:+.1f} % ({x['gain']:+.2f} $)" for x in neufs]})
         self.e["lecon_a"] = n
-        self.dire("NOUVEAU CARNET : " + " / ".join(lecons))
+        if change:
+            self.e["carnets"].append({"numero": len(self.e["carnets"]) + 1, "a": n, "lecons": lecons, "bilan": texte("analyse", 300)})
+            self.dire("RÈGLES CORRIGÉES : " + " / ".join(lecons))
+        else:
+            self.dire("Bilan fait, règles gardées")
 
     def carnet_md(self):
-        L, C, tr = ["# Carnet de l'IA", "", "Règles qu'elle a écrites elle-même, de la plus récente à la plus ancienne.", ""], self.e["carnets"], self.e["trades"]
+        L, C, tr = ["# Carnet de l'IA", "", "Après chaque trade, elle compare son estimation au résultat, puis corrige ses règles si besoin.", ""], self.e["carnets"], self.e["trades"]
         for i in range(len(C) - 1, -1, -1):
             fin = C[i + 1]["a"] if i + 1 < len(C) else len(tr)
             L += [f"## Version {C[i]['numero']}", "", f"Résultat avec ces règles : {self._resultat(tr[C[i]['a']:fin])}.", "",
                   f"Son bilan : {C[i]['bilan']}", ""] + [f"- {x}" for x in C[i]["lecons"]] + [""]
-        return "\n".join(L if C else L + [f"Rien encore : ses règles ne changent pas tant que le solde dépasse le départ."]) + "\n"
+        A = ["## Analyse de chaque trade", ""]
+        for a in self.e.get("analyses", [])[-60:][::-1]:
+            A += [f"**{a['heure']}, {' ; '.join(a['trades'])}**", "", f"- Pourquoi : {a['analyse']}", f"- Ce qui marche : {a['marche']}", f"- Ce qui rate : {a['rate']}",
+                  f"- Décision : {'règles corrigées' if a['change'] else 'règles gardées'}", ""]
+        return "\n".join(L + A) + "\n"
