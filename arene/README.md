@@ -1,26 +1,28 @@
-# Simulation 2, solde : 95.92 $
+# Simulation 2, solde : 97.77 $
 
-**-4.08 $ (-4.1 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 17:47.
+**-2.23 $ (-2.2 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 17:49.
 
 | | |
 |---|---|
-| Argent libre | 24.94 $ |
-| Valeur des coins détenus | 70.97 $ |
-| **Solde total** | **95.92 $** |
-| Gains et pertes encaissés | -2.72 $ |
-| Gains et pertes en cours | -1.36 $ |
+| Argent libre | 32.64 $ |
+| Valeur des coins détenus | 65.12 $ |
+| **Solde total** | **97.77 $** |
+| Gains et pertes encaissés | +0.67 $ |
+| Gains et pertes en cours | -2.89 $ |
 
 ## Trades en cours
 
 | Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
 |---|---|---|---|---|---|
-| [ZCAT](https://dexscreener.com/solana/HjH7UupHZg3L7EUJQLSKnVrETfidn2FjTBko3RECWPNf) | 48.64 $ | 45.37 $ | 🔴 -3.27 $ (-7 %) | 0.00001995 $ | 0.00001935 $ |
-| [USOV](https://dexscreener.com/solana/8NApHZNae6EjVqQmYJjST8szRM7usZXM67K67Wjq9h44) | 23.70 $ | 25.60 $ | 🟢 +1.91 $ (+8 %) | 0.00002582 $ | 0.00002924 $ |
+| [ZCAT](https://dexscreener.com/solana/HjH7UupHZg3L7EUJQLSKnVrETfidn2FjTBko3RECWPNf) | 48.64 $ | 45.58 $ | 🔴 -3.06 $ (-6 %) | 0.00001995 $ | 0.00001944 $ |
+| [Hinode](https://dexscreener.com/solana/FL3GTppNjvmFqd9nLgG1Z4ZoTbJgB8GusJWMJB7yBPhM) | 19.38 $ | 19.54 $ | 🟢 +0.16 $ (+1 %) | 0.0001061 $ | 0.0001130 $ |
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 17:48 | Achat | Hinode | -19.38 $ |  |
+| 17:48 | Vente | USOV | +27.08 $ | 🟢 +3.39 $ |
 | 17:44 | Achat | USOV | -23.70 $ |  |
 | 17:37 | Achat | ZCAT | -48.64 $ |  |
 | 17:31 | Vente | FlyTrader | +23.70 $ | 🔴 -1.30 $ |
