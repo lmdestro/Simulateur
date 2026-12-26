@@ -23,3 +23,5 @@ date,strategie,coin,indice,mise,gain,pct,max_pct,raison,minutes,paire
 2026-12-26 19:59,Repli,ARRAKEEN,52,52.41,-23.28,-44.4,6.5,stop-loss,37,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
 2026-12-26 19:59,Hasard,ZANT,51,46.11,32.09,69.6,116.8,recul de 20 % depuis le plus haut,40,4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF
 2026-12-26 19:59,Hasard,ARRAKEEN,47,42.29,-20.0,-47.3,1.4,stop-loss,26,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
+2026-12-26 20:04,Indice,FRIED,63,44.04,-12.86,-29.2,0.1,stop-loss,3,6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x
+2026-12-26 20:04,Hasard,FRIED,63,40.59,-11.87,-29.3,0.1,stop-loss,3,6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x

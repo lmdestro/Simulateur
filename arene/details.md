@@ -4,11 +4,11 @@ Session en cours, 0.8 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Sélective** | 297.86 $ | -0.7 % | 2 | 1 | - |
+| **Sélective** | 287.10 $ | -4.3 % | 2 | 1 | - |
 | **IA** | 266.41 $ | -11.2 % | 4 | 1 | -41.88 $ |
-| **Hasard** | 262.96 $ | -12.3 % | 6 | 1 | -49.21 $ |
-| **Indice** | 252.45 $ | -15.9 % | 6 | 1 | -56.55 $ |
-| **Repli** | 250.60 $ | -16.5 % | 6 | 1 | -50.06 $ |
+| **Hasard** | 249.59 $ | -16.8 % | 7 | 1 | -61.08 $ |
+| **Repli** | 247.44 $ | -17.5 % | 6 | 1 | -50.06 $ |
+| **Indice** | 238.68 $ | -20.4 % | 7 | 1 | -69.41 $ |
 
 **Trop tôt pour conclure : 2 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -18,11 +18,11 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 44.04 $ | +0.1 % |
-| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 38.94 $ | -3.8 % |
+| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 38.94 $ | -10.8 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| FRIED | -12.86 $ | -29.2 | stop-loss | 3 min |
 | ARRAKEEN | -20.01 $ | -42.9 | stop-loss | 38 min |
 | ZANT | +28.18 $ | +59.8 | recul de 20 % depuis le plus haut | 42 min |
 | BLASTED | -19.63 $ | -45.0 | stop-loss | 14 min |
@@ -36,7 +36,8 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 59.97 $ | +0.0 % |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 59.97 $ | +2.4 % |
+| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 59.71 $ | -17.1 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -49,7 +50,7 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 45.43 $ | +0.0 % |
+| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 45.43 $ | -7.2 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -66,11 +67,11 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 45.91 $ | -3.8 % |
-| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 40.59 $ | +0.1 % |
+| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 45.91 $ | -10.8 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| FRIED | -11.87 $ | -29.3 | stop-loss | 3 min |
 | ARRAKEEN | -20.00 $ | -47.3 | stop-loss | 26 min |
 | ZANT | +32.09 $ | +69.6 | recul de 20 % depuis le plus haut | 40 min |
 | Freenet | -8.33 $ | -18.4 | recul de 15 % depuis le plus haut | 13 min |
@@ -91,6 +92,6 @@ Appels à l'IA cette session : 9, dont 0 ratés. [Son carnet de leçons](carnet-
 | HIGHER | +69.88 $ | +35.1 | objectif de l'IA (+40 %) | 7 min |
 | ZANT | -34.56 $ | -15.4 | stop-loss | 3 min |
 
-Relevés : 139, erreurs réseau : 0. Refus fréquents : liquidité, âge, données manquantes, presque personne ne vend, volume, arnaque probable.
+Relevés : 145, erreurs réseau : 0. Refus fréquents : liquidité, âge, données manquantes, presque personne ne vend, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
