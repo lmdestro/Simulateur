@@ -4,7 +4,7 @@ Après chaque trade, elle compare son estimation au résultat, puis corrige ses 
 
 ## Version 2
 
-Résultat avec ces règles : 1 trades, moyenne +35.1% par trade, 1 gagnants.
+Résultat avec ces règles : 2 trades, moyenne +9.2% par trade, 1 gagnants.
 
 Son bilan : Le résultat est nettement inférieur à l'estimation initiale. L'écart est dû à une entrée trop tardive et à un stop-loss trop tôt. Le coin a continué à baisser après la sortie, ce qui explique la perte significative.
 
