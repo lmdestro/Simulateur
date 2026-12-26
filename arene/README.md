@@ -1,25 +1,24 @@
-# Simulation 2, solde : 57.77 $
+# Simulation 2, solde : 25.52 $
 
-**-42.23 $ (-42.2 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:19.
+**-74.48 $ (-74.5 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:21.
 
 | | |
 |---|---|
 | Argent libre | 25.52 $ |
-| Valeur des coins détenus | 32.25 $ |
-| **Solde total** | **57.77 $** |
-| Gains et pertes encaissés | -48.96 $ |
-| Gains et pertes en cours | +6.73 $ |
+| Valeur des coins détenus | 0.00 $ |
+| **Solde total** | **25.52 $** |
+| Gains et pertes encaissés | -74.48 $ |
+| Gains et pertes en cours | +0.00 $ |
 
 ## Trades en cours
 
-| Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
-|---|---|---|---|---|---|
-| [SLOTLY](https://dexscreener.com/solana/8Ra8icbCKgaKPVzmTiEmeGxPZyAtk3QMGgLXwTZZ8SHX) | 25.52 $ | 32.25 $ | 🟢 +6.73 $ (+26 %) | 0.00002470 $ | 0.00003268 $ |
+Aucun.
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 19:21 | Vente | SLOTLY | +0.00 $ | 🔴 -25.52 $ |
 | 19:18 | Achat | SLOTLY | -25.52 $ |  |
 | 19:18 | Vente | ZCAT | +51.04 $ | 🟢 +9.21 $ |
 | 19:06 | Achat | ZCAT | -41.83 $ |  |
