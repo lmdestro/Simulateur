@@ -1,13 +1,13 @@
-# Solde : 33.96 $
+# Solde : 30.29 $
 
-**-66.04 $ (-66.0 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:40.
+**-69.71 $ (-69.7 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:42.
 
 | | |
 |---|---|
-| Argent libre | 33.96 $ |
+| Argent libre | 30.29 $ |
 | Valeur des coins détenus | 0.00 $ |
-| **Solde total** | **33.96 $** |
-| Gains et pertes encaissés | -66.04 $ |
+| **Solde total** | **30.29 $** |
+| Gains et pertes encaissés | -69.71 $ |
 | Gains et pertes en cours | +0.00 $ |
 
 ## Trades en cours
@@ -18,6 +18,8 @@ Aucun.
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 19:42 | Vente | didi | +20.10 $ | 🔴 -3.67 $ |
+| 19:41 | Achat | didi | -23.77 $ |  |
 | 19:38 | Vente | BLASTED | +22.57 $ | 🔴 -4.00 $ |
 | 19:35 | Achat | BLASTED | -26.57 $ |  |
 | 19:29 | Vente | Bagcrab | +0.00 $ | 🔴 -88.56 $ |
