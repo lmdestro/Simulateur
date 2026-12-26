@@ -30,6 +30,13 @@ Son bilan : Règles reprises de la session n° 12, de 100 $ à 171,78 $.
 
 ## Analyse de chaque trade
 
+**20:48, HIGHER : estimé +25 %, obtenu +35.1 % (+69.88 $) ; TELEPAD : estimé +20 %, obtenu -16.7 % (-41.88 $)**
+
+- Pourquoi : Le trade a été estimé à +20%, mais a obtenu -16.7%, ce qui est un écart de -36.7%. Cette mauvaise estimation est due à une entrée trop tardive, car la hausse 5 min était négative (-1%). De plus, le stop-loss a été activé trop tôt, ce qui a entraîné une perte significative. Les règles fonctionnent globalement, mais une mise plus réduite aurait limité les pertes.
+- Ce qui marche : 1. Respecter l'indice d'au moins 70 et une hausse 5 min d'au moins +20%. 2. Miser 60 à 80% du capital par coin. 3. Objectif de +20% et stop de -5%. 4. Acheter des coins jeunes (8 à 25 min). 5. Garder
+- Ce qui rate : L'entrée trop tardive et le stop-loss activé trop tôt.
+- Décision : règles gardées
+
 **20:32, ZANT : estimé +50 %, obtenu -15.4 % (-34.56 $)**
 
 - Pourquoi : Le résultat est nettement inférieur à l'estimation initiale. L'écart est dû à une entrée trop tardive et à un stop-loss trop tôt. Le coin a continué à baisser après la sortie, ce qui explique la perte significative.
