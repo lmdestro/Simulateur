@@ -69,6 +69,15 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**26/12 23:33, STRK : estimé +2.4 %, obtenu +4.5 % (+2.23 $) ; PUMP : estimé +2.5 %, obtenu +5.1 % (+2.56 $)**
+
+- Bilan : La version 3 semble être la plus performante avec une moyenne de +4.79% par trade.
+- Ce qui marche : Les règles de suivi de l'élan et de prise des excès fonctionnent bien, surtout avec un levier de 3 à 10. Les sorties prises par l'IA sont également efficaces.
+- Problème : Le levier était trop élevé dans le trade GRAM, ce qui a amplifié la perte.
+- Problème : Le stop a été atteint trop tôt dans le trade GRAM, ce qui a coupé la position trop tôt.
+- Problème : Le trade GRAM a été ouvert trop tardivement, manquant peut-être de l'élan initial de la tendance.
+- Décision : règles gardées
+
 **26/12 23:14, UNI : estimé +2 %, obtenu +2.0 % (+1.01 $)**
 
 - Bilan : Version 2 des règles a été plus efficace que la version 1, donc gardons les principes de base de la version 2 mais améliorons les détails.
