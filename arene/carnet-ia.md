@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 3 (26/12 23:14)
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : Version 2 des règles a été plus efficace que la version 1, donc gardons les principes de base de la version 2 mais améliorons les détails.
+
+Causes des pertes, selon elle :
+
+- Le trade GRAM long x10 a été entré trop tardivement, le prix a commencé à baisser immédiatement après l'entrée, ce qui a conduit à une perte importante.
+- Le trade GRAM a également été ouvert avec un levier trop élevé (10), ce qui a amplifié la perte.
+- Le trade GRAM a également été fermé trop tôt avec un stop trop serré, laissant le prix repartir dans le sens attendu après la sortie.
+
+Ses nouvelles règles :
+
+- Suivre l'élan : long si 1h et 4h montent, short si 1h et 4h baissent, avec un volume supérieur à la normale (levier 3 à 10).
+- Prendre les excès : short après une forte hausse si RSI au-dessus de 75, long après une forte chute si RSI sous 25 (levier 3 à 10).
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens.
+- Fermer vite un trade dont l'élan 15min et 1h se retourne, et réutiliser les 50$ sur une meilleure occasion (levier 3 à 10).
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Réduire le levier à 3 ou 4 pour limiter les pertes potentielles.
+
 ## Version 2 (26/12 22:35)
 
 Résultat avec ces règles : 1 trades, 1 gagnants, moyenne +2.03% par trade, total +1.01$.
@@ -46,6 +67,15 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 3 trades, 3 gagnants, moyenne +4.50% par trade, total +6.75$
 
 ## Analyse de chaque trade
+
+**26/12 23:14, UNI : estimé +2 %, obtenu +2.0 % (+1.01 $)**
+
+- Bilan : Version 2 des règles a été plus efficace que la version 1, donc gardons les principes de base de la version 2 mais améliorons les détails.
+- Ce qui marche : Les trades TAO et NIGHT ont été gagnants, indiquant que l'analyse des indicateurs techniques (RSI, volume, agitation) peut être efficace. Les règles de gestion du levier et de la taille des positions,
+- Problème : Le trade GRAM long x10 a été entré trop tardivement, le prix a commencé à baisser immédiatement après l'entrée, ce qui a conduit à une perte importante.
+- Problème : Le trade GRAM a également été ouvert avec un levier trop élevé (10), ce qui a amplifié la perte.
+- Problème : Le trade GRAM a également été fermé trop tôt avec un stop trop serré, laissant le prix repartir dans le sens attendu après la sortie.
+- Décision : règles corrigées
 
 **26/12 22:35, GRAM : estimé +0.5 %, obtenu -21.5 % (-10.77 $)**
 
