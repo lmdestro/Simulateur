@@ -18,6 +18,15 @@ COLONNES = ["date", "coin", "jeton", "danger", "indice", "part_achats", "hausse_
             "liquidite", "age_min"] + [f"apres_{m}m" for m in HORIZONS]
 
 
+def prix(x):
+    """Prix lisible, même minuscule : 0.00001234 plutôt que 1.23e-05."""
+    if x >= 1:
+        return f"{x:.2f} $"
+    n = f"{x:.12f}"
+    k = len(n) - len(n[2:].lstrip("0"))
+    return n[:k + 4] + " $"
+
+
 class Observatoire:
     """Note tous les coins qui passent les filtres, achetés ou non, et ce que devient leur prix."""
 
@@ -98,20 +107,39 @@ class Arene:
         self.cand = cand
 
     def direct(self):
-        e = self.s[4].e
-        print(f"{heure(self.m.horloge())}  solde {e['cash']:.2f} $", flush=True)
+        b = self.s[4].bilan()
+        print(f"{heure(self.m.horloge())}  SOLDE {b['total']:.2f} $  (libre {b['libre']:.2f} + coins {b['valeur']:.2f})  "
+              f"en cours {b['en_cours']:+.2f} $", flush=True)
 
     def compte(self, en_cours):
-        """La page simple : achats, ventes, solde de l'IA."""
+        """La page simple, présentée comme un compte de courtier : celui de l'IA."""
         s = self.s[4]
-        e, investi = s.e, s.total() - s.e["cash"]
-        L = [f"# Solde de l'IA : {e['cash']:.2f} $", "", f"Départ : {e['depart']:.2f} $ fictifs. {'En cours.' if en_cours else 'Terminé.'}", ""]
+        e, b, t = s.e, s.bilan(), self.m.horloge()
+        diff = b["total"] - e["depart"]
+        L = [f"# Solde : {b['total']:.2f} $", "",
+             f"**{diff:+.2f} $ ({diff / e['depart'] * 100:+.1f} %)** depuis le départ à {e['depart']:.2f} $ fictifs. "
+             f"{'Mis à jour à ' + heure(t)[:5] if en_cours else 'Session terminée'}.", "",
+             "| | |", "|---|---|",
+             f"| Argent libre | {b['libre']:.2f} $ |",
+             f"| Valeur des coins détenus | {b['valeur']:.2f} $ |",
+             f"| **Solde total** | **{b['total']:.2f} $** |",
+             f"| Gains et pertes encaissés | {b['realise']:+.2f} $ |",
+             f"| Gains et pertes en cours | {b['en_cours']:+.2f} $ |", "", "## Trades en cours", ""]
         if e["positions"]:
-            L += [f"Coins pas encore vendus : {investi:.2f} $ s'ils étaient vendus maintenant ({', '.join(p['nom'] for p in e['positions'].values())}).", ""]
-        L += ["| Heure | | Coin | Montant | Solde |", "|---|---|---|---|---|"]
-        L += [f"| {o['heure']} | {'🔴 Achat' if o['sorte'] == 'ACHAT' else '🟢 Vente'} | {o['coin']} | {o['montant']:+.2f} $ | **{o['solde']:.2f} $** |"
-              for o in e["operations"][-200:][::-1]] or ["| | | Aucune opération | | |"]
-        return "\n".join(L + ["", "[Détails et comparaison avec les autres stratégies](details.md)"]) + "\n"
+            L += ["| Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |", "|---|---|---|---|---|---|"]
+            for k, p in e["positions"].items():
+                g = s.valeur(p) - p["base"]
+                L.append(f"| [{p['nom']}](https://dexscreener.com/{R['chaine']}/{k}) | {p['base']:.2f} $ | {s.valeur(p):.2f} $ | "
+                         f"{'🟢' if g > 0 else '🔴'} {g:+.2f} $ ({g / p['base'] * 100:+.0f} %) | {prix(p['entree'])} | {prix(p['prix'])} |")
+        else:
+            L.append("Aucun.")
+        L += ["", "## Achats et ventes", "", "| Heure | | Coin | Montant | Résultat |", "|---|---|---|---|---|"]
+        for o in e["operations"][-200:][::-1]:
+            g = o["gain"]
+            L.append(f"| {o['heure']} | {o['sorte'].capitalize()} | {o['coin']} | {o['montant']:+.2f} $ | "
+                     + ("" if g is None else f"{'🟢' if g > 0 else '🔴'} {g:+.2f} $") + " |")
+        return "\n".join(L + ["", "Frais et glissement déjà déduits partout.", "",
+                              "[Détails et comparaison avec les autres stratégies](details.md)"]) + "\n"
 
     def cloturer(self):
         for s in self.s:
@@ -195,12 +223,12 @@ def main():
             decouverte = t
             a.m.decouvrir()
         a.releve(perte_max)
-        if n % 15 == 0:
+        if n % 3 == 0:
             a.direct()
         n += 1
         a.secondes += t - dernier
         dernier = t
-        if t - sauvegarde >= 300:
+        if t - sauvegarde >= 120:
             sauvegarde = t
             a.sauver(en_cours=True)
             publier()

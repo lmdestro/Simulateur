@@ -24,7 +24,7 @@ class Strategie:
     # --- Argent
     bavard = False            # seule l'IA s'affiche dans le journal en direct
 
-    def operation(self, sorte, coin, montant):
+    def operation(self, sorte, coin, montant, gain=None):
         """Seul endroit où le solde change. Refuse toute dépense supérieure au solde."""
         nouveau = self.e["cash"] + montant
         if nouveau < -0.005:
@@ -32,12 +32,24 @@ class Strategie:
         self.e["cash"] = max(0.0, nouveau)
         h = heure(self.m.horloge())
         self.e["operations"].append({"heure": h[:5], "sorte": sorte, "coin": coin, "montant": round(montant, 2),
-                                     "solde": round(self.e["cash"], 2)})
+                                     "libre": round(self.e["cash"], 2), "gain": None if gain is None else round(gain, 2)})
         if self.bavard:
-            print(f"{h}  {sorte:<5}  {coin:<12}  {montant:+8.2f} $   solde {self.e['cash']:.2f} $", flush=True)
+            print(f"{h}  {sorte:<5}  {coin:<12}  {montant:+8.2f} $" + ("" if gain is None else f"   résultat {gain:+.2f} $"), flush=True)
 
     def total(self):
         return self.e["cash"] + sum(vendre(p["jetons"], p["prix"], p["liq"]) for p in self.e["positions"].values())
+
+    def valeur(self, p):
+        """Ce que rapporterait la vente maintenant, frais et glissement déduits."""
+        return vendre(p["jetons"], p["prix"], p["liq"])
+
+    def bilan(self):
+        """Comme chez un courtier. total = départ + gains réalisés + gains en cours."""
+        pos = self.e["positions"].values()
+        investi, valeur = sum(p["base"] for p in pos), sum(self.valeur(p) for p in pos)
+        realise = sum(o["gain"] for o in self.e["operations"] if o["gain"] is not None)
+        return {"libre": self.e["cash"], "investi": investi, "valeur": valeur, "realise": realise,
+                "en_cours": valeur - investi, "total": self.e["cash"] + valeur}
 
     def dire(self, texte):
         if self.bavard:
@@ -51,7 +63,7 @@ class Strategie:
         self.vus.add(f["jeton"])
         self.operation("ACHAT", f["nom"], -mise)
         self.e["positions"][f["paire"]] = {
-            "jeton": f["jeton"], "nom": f["nom"], "mise": mise, "jetons": acheter(mise, f["prix"], f["liq"]),
+            "jeton": f["jeton"], "nom": f["nom"], "mise": mise, "base": mise, "jetons": acheter(mise, f["prix"], f["liq"]),
             "entree": f["prix"], "prix": f["prix"], "liq": f["liq"], "haut": f["prix"], "ouvert": t, "vu": t,
             "recu": 0.0, "indice": f.get("indice", 0), "sante": 60.0, "vol_entree": f["vol"],
             "moitie": False, "ordre": None, "contexte": self.contexte(f)}
@@ -68,7 +80,9 @@ class Strategie:
         recu = 0.0 if zero else vendre(q, p["prix"], p["liq"])
         p["jetons"] -= q
         p["recu"] += recu
-        self.operation("VENTE", p["nom"], recu)
+        achat = p["base"] * part                   # prix payé pour la part vendue
+        p["base"] -= achat
+        self.operation("VENTE", p["nom"], recu, recu - achat)
         if part < 1:
             p["moitie"] = True
             return
