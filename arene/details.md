@@ -4,27 +4,31 @@ Session en cours, 2.4 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **IA** | 124.15 $ | +24.2 % | 12 | 6 | -37.55 $ |
 | **Sélective** | 96.26 $ | -3.7 % | 6 | 2 | -15.90 $ |
-| **Hasard** | 90.42 $ | -9.6 % | 14 | 3 | -21.80 $ |
-| **Indice** | 79.26 $ | -20.7 % | 14 | 2 | -30.48 $ |
-| **Repli** | 71.94 $ | -28.1 % | 17 | 3 | -32.49 $ |
+| **Hasard** | 89.51 $ | -10.5 % | 14 | 3 | -21.80 $ |
+| **Indice** | 78.38 $ | -21.6 % | 14 | 2 | -30.48 $ |
+| **Repli** | 70.42 $ | -29.6 % | 17 | 3 | -32.49 $ |
+| **IA** | 37.95 $ | -62.0 % | 13 | 6 | -126.11 $ |
 
 **Trop tôt pour conclure : 6 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
 ## Que deviennent les coins notés ?
 
-25 observations suivies au moins 30 minutes, achetées ou non. Avant frais.
+26 observations suivies au moins 30 minutes, achetées ou non. Avant frais.
 
 | Groupe | Coins | Variation médiane à 30 min | En hausse |
 |---|---|---|---|
 | Indice 45 et plus | 7 | -11.5 % | 14% |
-| Indice sous 45 | 12 | -2.3 % | 50% |
+| Indice sous 45 | 13 | -6.6 % | 46% |
 | Refusés par l'anti-arnaque | 6 | -100.0 % | 17% |
 
 ## Indice
 
 Achète les coins les mieux notés (la version d'avant, avec de plus grosses mises).
+
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.49 $ | +0.0 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -58,7 +62,8 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 14.77 $ | -10.2 % |
+| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 14.77 $ | -14.7 % |
+| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.83 $ | +0.0 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -76,6 +81,10 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 ## Hasard
 
 Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
+
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [WIN](https://dexscreener.com/solana/GJxAfVi3KwyGuKPMHGx7aLKCnFLvQBPbUDyFDQvtCk1S) | 14.25 $ | +0.0 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -96,12 +105,9 @@ Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règ
 
 Appels à l'IA cette session : 21, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 2 version(s).
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [Bagcrab](https://dexscreener.com/solana/7pi96CNcsB8o4SUntHVm9kHRrBoQqTiQKJzbBmMf8zzH) | 88.56 $ | +1.1 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| Bagcrab | -88.56 $ | -100.0 | liquidité retirée | 2 min |
 | WIN | -14.99 $ | -15.1 | stop-loss | 3 min |
 | didi | -17.74 $ | -15.9 | stop-loss | 5 min |
 | ZCAT | +25.82 $ | +37.7 | IA : Objectif de +50% atteint | 11 min |
@@ -111,8 +117,7 @@ Appels à l'IA cette session : 21, dont 0 ratés. [Son carnet de leçons](carnet
 | ATTENTION | +0.99 $ | +4.0 | IA : Objectif de +45% atteint | 26 min |
 | FlyTrader | -0.28 $ | -1.1 | IA : Dernière variation négative, risque de perte importante | 12 min |
 | 量子猫 | +0.50 $ | +2.0 | IA : Gains déjà pris et risque de perte importante. | 6 min |
-| OWL | -8.50 $ | -31.7 | stop-loss | 8 min |
 
-Relevés : 379, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
+Relevés : 385, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.

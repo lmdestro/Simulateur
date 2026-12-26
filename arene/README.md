@@ -1,25 +1,24 @@
-# Solde : 124.15 $
+# Solde : 37.95 $
 
-**+24.15 $ (+24.2 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:28.
+**-62.05 $ (-62.0 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:30.
 
 | | |
 |---|---|
 | Argent libre | 37.95 $ |
-| Valeur des coins détenus | 86.20 $ |
-| **Solde total** | **124.15 $** |
-| Gains et pertes encaissés | +26.52 $ |
-| Gains et pertes en cours | -2.36 $ |
+| Valeur des coins détenus | 0.00 $ |
+| **Solde total** | **37.95 $** |
+| Gains et pertes encaissés | -62.04 $ |
+| Gains et pertes en cours | +0.00 $ |
 
 ## Trades en cours
 
-| Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
-|---|---|---|---|---|---|
-| [Bagcrab](https://dexscreener.com/solana/7pi96CNcsB8o4SUntHVm9kHRrBoQqTiQKJzbBmMf8zzH) | 88.56 $ | 86.20 $ | 🔴 -2.36 $ (-3 %) | 0.03942 $ | 0.03986 $ |
+Aucun.
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 19:29 | Vente | Bagcrab | +0.00 $ | 🔴 -88.56 $ |
 | 19:27 | Achat | Bagcrab | -88.56 $ |  |
 | 19:24 | Vente | WIN | +84.06 $ | 🔴 -14.99 $ |
 | 19:21 | Achat | WIN | -99.05 $ |  |
