@@ -1,25 +1,25 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 1.7 h simulées au total.
+Session en cours, 1.8 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **IA** | 98.41 $ | -1.6 % | 5 | 2 | -14.69 $ |
+| **IA** | 98.22 $ | -1.8 % | 5 | 2 | -14.69 $ |
 | **Sélective** | 96.82 $ | -3.2 % | 2 | 0 | - |
-| **Hasard** | 81.66 $ | -18.3 % | 10 | 1 | -17.34 $ |
-| **Indice** | 74.28 $ | -25.7 % | 10 | 0 | -22.68 $ |
+| **Hasard** | 81.11 $ | -18.9 % | 10 | 1 | -17.34 $ |
+| **Indice** | 73.81 $ | -26.2 % | 10 | 0 | -22.68 $ |
 | **Repli** | 71.94 $ | -28.1 % | 14 | 1 | -27.66 $ |
 
 **Trop tôt pour conclure : 2 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
 ## Que deviennent les coins notés ?
 
-11 observations suivies au moins 30 minutes, achetées ou non. Avant frais.
+12 observations suivies au moins 30 minutes, achetées ou non. Avant frais.
 
 | Groupe | Coins | Variation médiane à 30 min | En hausse |
 |---|---|---|---|
 | Indice 45 et plus | 4 | -48.1 % | 0% |
-| Indice sous 45 | 5 | +1.9 % | 60% |
+| Indice sous 45 | 6 | -2.3 % | 50% |
 | Refusés par l'anti-arnaque | 2 | -100.0 % | 0% |
 
 ## Indice
@@ -28,8 +28,8 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 11.84 $ | +8.0 % |
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 11.55 $ | +4.9 % |
+| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 11.84 $ | +3.4 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 11.55 $ | +5.3 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -77,7 +77,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 | En portefeuille | Mise | Variation |
 |---|---|---|
 | [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 13.12 $ | -1.3 % |
-| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 12.81 $ | +8.0 % |
+| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 12.81 $ | +3.4 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -96,12 +96,12 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 14, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
+Appels à l'IA cette session : 15, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 2 version(s).
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ATTENTION](https://dexscreener.com/solana/J75qU421TRQWiwX9L2Jc3ysUTAsuQAivPfVT2Afbr3VJ) | 24.84 $ | +10.8 % |
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 19.61 $ | -2.9 % |
+| [ATTENTION](https://dexscreener.com/solana/J75qU421TRQWiwX9L2Jc3ysUTAsuQAivPfVT2Afbr3VJ) | 24.84 $ | +11.2 % |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 19.61 $ | -4.1 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -111,6 +111,6 @@ Appels à l'IA cette session : 14, dont 0 ratés. [Son carnet de leçons](carnet
 | ARRAKEEN | -6.19 $ | -21.8 | stop-loss | 4 min |
 | DOG | +13.56 $ | +54.2 | objectif de l'IA (+40 %) | 1 min |
 
-Relevés : 259, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
+Relevés : 265, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.

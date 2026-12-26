@@ -1,21 +1,21 @@
-# Solde : 98.41 $
+# Solde : 98.22 $
 
-**-1.59 $ (-1.6 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:48.
+**-1.78 $ (-1.8 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:50.
 
 | | |
 |---|---|
 | Argent libre | 67.33 $ |
-| Valeur des coins détenus | 31.07 $ |
-| **Solde total** | **98.41 $** |
+| Valeur des coins détenus | 30.89 $ |
+| **Solde total** | **98.22 $** |
 | Gains et pertes encaissés | -0.63 $ |
-| Gains et pertes en cours | -0.96 $ |
+| Gains et pertes en cours | -1.14 $ |
 
 ## Trades en cours
 
 | Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
 |---|---|---|---|---|---|
-| [ATTENTION](https://dexscreener.com/solana/J75qU421TRQWiwX9L2Jc3ysUTAsuQAivPfVT2Afbr3VJ) | 12.42 $ | 13.02 $ | 🟢 +0.59 $ (+5 %) | 0.00007597 $ | 0.00008418 $ |
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 19.61 $ | 18.06 $ | 🔴 -1.55 $ (-8 %) | 0.001660 $ | 0.001612 $ |
+| [ATTENTION](https://dexscreener.com/solana/J75qU421TRQWiwX9L2Jc3ysUTAsuQAivPfVT2Afbr3VJ) | 12.42 $ | 13.06 $ | 🟢 +0.64 $ (+5 %) | 0.00007597 $ | 0.00008445 $ |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 19.61 $ | 17.83 $ | 🔴 -1.78 $ (-9 %) | 0.001660 $ | 0.001592 $ |
 
 ## Achats et ventes
 
