@@ -1,3 +1,7 @@
 date,strategie,coin,indice,mise,gain,pct,max_pct,raison,minutes,paire
 2026-12-26 19:21,Hasard,FRIED,40,47.15,-15.76,-33.4,0.0,stop-loss,5,8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya
 2026-12-26 19:28,IA,ZANT,76,225.0,-34.56,-15.4,0.0,stop-loss,3,4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF
+2026-12-26 19:29,Indice,Freenet,52,46.3,-7.74,-16.7,1.6,recul de 15 % depuis le plus haut,11,3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx
+2026-12-26 19:29,Indice,Scanny,56,46.88,-6.71,-14.3,2.1,recul de 13 % depuis le plus haut,8,4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq
+2026-12-26 19:29,Repli,Scanny,52,53.34,-8.1,-15.2,1.0,recul de 13 % depuis le plus haut,8,4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq
+2026-12-26 19:29,Hasard,Scanny,56,45.31,-6.5,-14.3,2.1,recul de 13 % depuis le plus haut,8,4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq
