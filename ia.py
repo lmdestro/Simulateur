@@ -86,6 +86,10 @@ class IA(Strategie):
         return (1, f"objectif de l'IA ({p['objectif'] * 100:+.0f} %)") if p.get("objectif") and var >= p["objectif"] else None
 
     def ouvrir(self, f, part):
+        if self.m.interdit(f["jeton"]):            # verrou du programme, hors de portée de l'IA
+            self.reglages.pop(f["paire"], None)
+            self.dire(f"achat de {f['nom']} BLOQUÉ : alerte arnaque")
+            return
         super().ouvrir(f, part)
         p, reglage = self.e["positions"].get(f["paire"]), self.reglages.pop(f["paire"], None)
         if p and reglage:
@@ -93,6 +97,7 @@ class IA(Strategie):
 
     def choisir(self, candidats):
         t = self.m.horloge()
+        candidats = [f for f in candidats if not self.m.interdit(f["jeton"])]
         if self.reponse:
             (sorte, r), self.reponse, self.fil = self.reponse, None, None
             try:
