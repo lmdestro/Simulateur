@@ -1,37 +1,34 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 3.0 h simulées au total.
+Session terminée, 3.0 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Sélective** | 104.84 $ | +4.8 % | 6 | 2 | -15.90 $ |
-| **Indice** | 86.28 $ | -13.7 % | 15 | 2 | -32.75 $ |
+| **Sélective** | 102.04 $ | +2.0 % | 7 | 3 | -16.29 $ |
 | **Hasard** | 85.37 $ | -14.6 % | 15 | 3 | -26.85 $ |
-| **Repli** | 78.88 $ | -21.1 % | 18 | 3 | -37.49 $ |
+| **Indice** | 84.08 $ | -15.9 % | 16 | 3 | -33.14 $ |
+| **Repli** | 76.62 $ | -23.4 % | 19 | 4 | -37.44 $ |
 | **IA** | 33.58 $ | -66.4 % | 16 | 7 | -130.49 $ |
 
-**Trop tôt pour conclure : 6 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
+**Trop tôt pour conclure : 7 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
 ## Que deviennent les coins notés ?
 
-39 observations suivies au moins 30 minutes, achetées ou non. Avant frais.
+54 observations suivies au moins 30 minutes, achetées ou non. Avant frais.
 
 | Groupe | Coins | Variation médiane à 30 min | En hausse |
 |---|---|---|---|
-| Indice 45 et plus | 12 | -7.2 % | 42% |
-| Indice sous 45 | 17 | -7.1 % | 41% |
-| Refusés par l'anti-arnaque | 10 | -100.0 % | 30% |
+| Indice 45 et plus | 17 | -9.4 % | 41% |
+| Indice sous 45 | 21 | -7.1 % | 43% |
+| Refusés par l'anti-arnaque | 16 | -100.0 % | 31% |
 
 ## Indice
 
 Achète les coins les mieux notés (la version d'avant, avec de plus grosses mises).
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.49 $ | +85.5 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| FRIED | +7.10 $ | +56.8 | recul de 30 % depuis le plus haut | 33 min |
 | FlyTrader | -2.27 $ | -19.6 | recul de 16 % depuis le plus haut | 16 min |
 | GOT | +1.64 $ | +11.7 | recul de 42 % depuis le plus haut | 31 min |
 | BLASTED | +8.50 $ | +71.8 | recul de 21 % depuis le plus haut | 38 min |
@@ -41,18 +38,14 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 | GOAT | -1.83 $ | -12.7 | recul de 15 % depuis le plus haut | 22 min |
 | DEX | -2.76 $ | -21.4 | recul de 15 % depuis le plus haut | 6 min |
 | Pyon | -2.07 $ | -15.7 | essoufflement (santé 20) | 6 min |
-| Hinode | -5.13 $ | -35.6 | stop-loss | 3 min |
 
 ## Sélective
 
 Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 19.25 $ | +52.0 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| FRIED | +5.77 $ | +30.0 | recul de 30 % depuis le plus haut | 25 min |
 | GOT | +2.39 $ | +11.9 | recul de 42 % depuis le plus haut | 30 min |
 | BLASTED | +10.17 $ | +52.5 | recul de 21 % depuis le plus haut | 33 min |
 | didi | -6.73 $ | -28.2 | stop-loss | 9 min |
@@ -64,12 +57,9 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.83 $ | +85.5 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| FRIED | +7.32 $ | +57.0 | recul de 30 % depuis le plus haut | 33 min |
 | FlyTrader | -5.00 $ | -33.8 | stop-loss | 18 min |
 | GOT | +1.57 $ | +11.5 | recul de 42 % depuis le plus haut | 31 min |
 | BLASTED | +5.15 $ | +39.8 | recul de 22 % depuis le plus haut | 34 min |
@@ -79,7 +69,6 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 | Freenet | -0.10 $ | -0.6 | recul de 10 % depuis le plus haut | 33 min |
 | GOAT | -2.67 $ | -16.1 | recul de 15 % depuis le plus haut | 18 min |
 | DEX | -3.43 $ | -22.6 | recul de 18 % depuis le plus haut | 8 min |
-| Pyon | -2.54 $ | -14.5 | essoufflement (santé 20) | 15 min |
 
 ## Hasard
 
@@ -117,6 +106,6 @@ Appels à l'IA cette session : 27, dont 0 ratés. [Son carnet de leçons](carnet
 | ARRAKEEN | -2.88 $ | -14.7 | stop-loss | 28 min |
 | BLASTED | +11.54 $ | +16.8 | IA : Objectif de +50% atteint | 6 min |
 
-Relevés : 481, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
+Relevés : 486, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
