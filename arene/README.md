@@ -1,25 +1,27 @@
-# Simulation 2, solde : 36.22 $
+# Simulation 2, solde : 35.83 $
 
-**-63.78 $ (-63.8 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:13.
+**-64.17 $ (-64.2 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:15.
 
 | | |
 |---|---|
-| Argent libre | 36.22 $ |
-| Valeur des coins détenus | 0.00 $ |
-| **Solde total** | **36.22 $** |
+| Argent libre | 25.35 $ |
+| Valeur des coins détenus | 10.48 $ |
+| **Solde total** | **35.83 $** |
 | Gains et pertes encaissés | -44.40 $ |
-| Gains et pertes en cours | -19.38 $ |
+| Gains et pertes en cours | -19.77 $ |
 
 ## Trades en cours
 
 | Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
 |---|---|---|---|---|---|
 | [Hinode](https://dexscreener.com/solana/FL3GTppNjvmFqd9nLgG1Z4ZoTbJgB8GusJWMJB7yBPhM) | 19.38 $ | 0.00 $ | 🔴 -19.38 $ (-100 %) | 0.0001061 $ | 0.000001445 $ |
+| [OWL](https://dexscreener.com/solana/9jmm1W2WYsTT3Qv9PoKG1pe9PABe1ewtWfewDQvWB1VC) | 10.87 $ | 10.48 $ | 🔴 -0.39 $ (-4 %) | 0.00002943 $ | 0.00003067 $ |
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 18:14 | Achat | OWL | -10.87 $ |  |
 | 18:09 | Vente | OWL | +0.00 $ | 🔴 -36.22 $ |
 | 18:08 | Achat | OWL | -36.22 $ |  |
 | 18:02 | Vente | FRIED | +42.99 $ | 🟢 +13.54 $ |
