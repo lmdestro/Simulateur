@@ -4,10 +4,10 @@ Session en cours, 0.9 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Sélective** | 294.46 $ | -1.8 % | 2 | 1 | - |
-| **Hasard** | 264.38 $ | -11.9 % | 7 | 1 | -61.08 $ |
-| **Repli** | 258.34 $ | -13.9 % | 6 | 1 | -50.06 $ |
-| **Indice** | 251.22 $ | -16.3 % | 7 | 1 | -69.41 $ |
+| **Sélective** | 298.29 $ | -0.6 % | 2 | 1 | - |
+| **Hasard** | 266.39 $ | -11.2 % | 7 | 1 | -61.08 $ |
+| **Repli** | 261.71 $ | -12.8 % | 6 | 1 | -50.06 $ |
+| **Indice** | 252.92 $ | -15.7 % | 7 | 1 | -69.41 $ |
 | **IA** | 239.78 $ | -20.1 % | 5 | 1 | -76.44 $ |
 
 **Trop tôt pour conclure : 2 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
@@ -18,7 +18,7 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 38.94 $ | +22.6 % |
+| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 38.94 $ | +27.1 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -36,8 +36,9 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 59.97 $ | -2.6 % |
-| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 59.71 $ | +0.7 % |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 59.97 $ | +1.1 % |
+| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 59.71 $ | +3.8 % |
+| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 58.89 $ | +3.7 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -50,8 +51,8 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 45.43 $ | +27.5 % |
-| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 45.36 $ | -5.8 % |
+| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 45.43 $ | +32.2 % |
+| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 45.36 $ | -2.8 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -68,7 +69,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 45.91 $ | +22.6 % |
+| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 45.91 $ | +27.1 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -84,7 +85,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 10, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 3 version(s).
+Appels à l'IA cette session : 11, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 3 version(s).
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -94,6 +95,6 @@ Appels à l'IA cette session : 10, dont 0 ratés. [Son carnet de leçons](carnet
 | HIGHER | +69.88 $ | +35.1 | objectif de l'IA (+40 %) | 7 min |
 | ZANT | -34.56 $ | -15.4 | stop-loss | 3 min |
 
-Relevés : 163, erreurs réseau : 0. Refus fréquents : liquidité, âge, données manquantes, presque personne ne vend, volume, arnaque probable.
+Relevés : 169, erreurs réseau : 0. Refus fréquents : liquidité, âge, données manquantes, presque personne ne vend, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
