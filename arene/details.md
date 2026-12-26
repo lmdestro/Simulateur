@@ -1,13 +1,13 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 2.6 h simulées au total.
+Session en cours, 2.7 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Sélective** | 95.14 $ | -4.9 % | 6 | 2 | -15.90 $ |
+| **Sélective** | 94.97 $ | -5.0 % | 6 | 2 | -15.90 $ |
 | **Hasard** | 85.37 $ | -14.6 % | 15 | 3 | -26.85 $ |
-| **Indice** | 78.99 $ | -21.0 % | 14 | 2 | -30.48 $ |
-| **Repli** | 71.06 $ | -28.9 % | 18 | 3 | -37.49 $ |
+| **Indice** | 78.74 $ | -21.3 % | 14 | 2 | -30.48 $ |
+| **Repli** | 70.92 $ | -29.1 % | 18 | 3 | -37.49 $ |
 | **IA** | 30.29 $ | -69.7 % | 15 | 6 | -133.78 $ |
 
 **Trop tôt pour conclure : 6 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
@@ -28,8 +28,8 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.49 $ | +21.5 % |
-| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 11.61 $ | -10.0 % |
+| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.49 $ | +20.4 % |
+| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 11.61 $ | -11.0 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -50,7 +50,7 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 19.25 $ | -0.4 % |
+| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 19.25 $ | -1.4 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -67,7 +67,7 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.83 $ | +21.5 % |
+| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.83 $ | +20.4 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -118,6 +118,6 @@ Appels à l'IA cette session : 24, dont 0 ratés. [Son carnet de leçons](carnet
 | BLASTED | +11.54 $ | +16.8 | IA : Objectif de +50% atteint | 6 min |
 | ATTENTION | +0.99 $ | +4.0 | IA : Objectif de +45% atteint | 26 min |
 
-Relevés : 421, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
+Relevés : 427, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
