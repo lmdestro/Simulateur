@@ -4,7 +4,7 @@ Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché
 
 ## Version 1 (au départ)
 
-Résultat avec ces règles : aucun trade.
+Résultat avec ces règles : 2 trades, 0 gagnants, moyenne -11.33% par trade, total -11.33$.
 
 Son bilan : Bases souples et très agressives données au départ. Mise fixe de 50 $. Levier, stop et objectif : à elle de juger.
 
@@ -16,7 +16,14 @@ Son bilan : Bases souples et très agressives données au départ. Mise fixe de 
 
 ## Ce qui gagne et ce qui perd
 
-- aucun trade
+- long : 2 trades, 0 gagnants, moyenne -11.33% par trade, total -11.33$
+- dans le sens de 1h et 4h : 1 trades, 0 gagnants, moyenne -12.70% par trade, total -6.35$
+- contre 1h ou 4h : 1 trades, 0 gagnants, moyenne -9.96% par trade, total -4.98$
+- levier 20 : 2 trades, 0 gagnants, moyenne -11.33% par trade, total -11.33$
+- volume faible (moins de x0,8) : 1 trades, 0 gagnants, moyenne -9.96% par trade, total -4.98$
+- entrée collée à une résistance (long) ou un support (short) : 1 trades, 0 gagnants, moyenne -9.96% par trade, total -4.98$
+- moins de 15 min : 2 trades, 0 gagnants, moyenne -11.33% par trade, total -11.33$
+- sortie au stop : 2 trades, 0 gagnants, moyenne -11.33% par trade, total -11.33$
 
 ## Analyse de chaque trade
 

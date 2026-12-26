@@ -1,14 +1,14 @@
-# Top 50 AGRESSIF, levier x10 ou x20, solde : 9992.63 $
+# Top 50 AGRESSIF, levier x10 ou x20, solde : 9989.84 $
 
-**-7.37 $ (-0.07 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 22:30.
+**-10.16 $ (-0.10 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 22:32.
 
 | | |
 |---|---|
-| Argent libre | 9800.00 $ |
-| Valeur des coins détenus | 192.63 $ |
-| **Solde total** | **9992.63 $** |
-| Gains et pertes encaissés | +0.00 $ |
-| Gains et pertes en cours | -7.37 $ |
+| Argent libre | 9888.67 $ |
+| Valeur des coins détenus | 101.18 $ |
+| **Solde total** | **9989.84 $** |
+| Gains et pertes encaissés | -11.33 $ |
+| Gains et pertes en cours | +1.18 $ |
 
 ## Ce que coûtent les trades
 
@@ -25,9 +25,9 @@ Déjà déduit du solde.
 
 | | Solde |
 |---|---|
-| Hasard | 9995.38 $ |
-| IA | 9992.63 $ |
-| Garder du Bitcoin | 9977.65 $ |
+| Hasard | 9994.78 $ |
+| IA | 9989.84 $ |
+| Garder du Bitcoin | 9960.25 $ |
 
 « Hasard » ouvre et ferme en même temps que l'IA, même mise et même levier, mais coin et sens tirés au sort. « Garder du Bitcoin » est sans levier.
 
@@ -37,17 +37,17 @@ Dernière décision de l'IA : 22:28, long TAO, short NEAR, long STRK, short ICP 
 
 | Coin | Sens | Misé | Vaut | Résultat | Estimé | Prix d'entrée | Prix actuel | Stop / objectif |
 |---|---|---|---|---|---|---|---|---|
-| TAO | Long x20 | 50.00 $ | 45.79 $ | 🔴 -4.21 $ (-8.4 %) | +1.8 % | 186.90 $ | 186.30 $ | -0.5 % / +1.5 % |
-| NEAR | Short x10 | 50.00 $ | 49.50 $ | 🔴 -0.50 $ (-1.0 %) | +1.2 % | 2.228 $ | 2.228 $ | -0.5 % / +1 % |
-| STRK | Long x20 | 50.00 $ | 47.84 $ | 🔴 -2.16 $ (-4.3 %) | +0.6 % | 0.0603 $ | 0.06023 $ | -0.3 % / +0.5 % |
-| ICP | Short x10 | 50.00 $ | 49.50 $ | 🔴 -0.50 $ (-1.0 %) | +0.8 % | 1.422 $ | 1.422 $ | -0.4 % / +0.7 % |
+| NEAR | Short x10 | 50.00 $ | 50.62 $ | 🟢 +0.62 $ (+1.2 %) | +1.2 % | 2.228 $ | 2.223 $ | -0.5 % / +1 % |
+| ICP | Short x10 | 50.00 $ | 50.55 $ | 🟢 +0.55 $ (+1.1 %) | +0.8 % | 1.422 $ | 1.419 $ | -0.4 % / +0.7 % |
 
-4 trades ouverts, 0 fermés dont 0 gagnants. Mise fixe : 50 $ par trade, avant levier. Il faut 50 $ libres pour en ouvrir un.
+2 trades ouverts, 2 fermés dont 0 gagnants. Mise fixe : 50 $ par trade, avant levier. Il faut 50 $ libres pour en ouvrir un.
 
 ## Achats et ventes
 
 | Quand | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 26/12 22:31 | Fermé | STRK | +45.02 $ | 🔴 -4.98 $ |
+| 26/12 22:31 | Fermé | TAO | +43.65 $ | 🔴 -6.35 $ |
 | 26/12 22:28 | Short x10 | ICP | -50.00 $ |  |
 | 26/12 22:28 | Long x20 | STRK | -50.00 $ |  |
 | 26/12 22:28 | Short x10 | NEAR | -50.00 $ |  |
@@ -59,4 +59,4 @@ Long = pari sur la hausse, short = pari sur la baisse. Frais (0.05% de la positi
 
 Actualité lue : Cointelegraph, Decrypt (66 titres). Dernier : US crypto regulation: The year in review and what s at stake in 2027
 
-Technique : 1 appels à l'IA, 0 ratés ; 19 relevés, 1 erreurs ; 0.1 h simulées au total.
+Technique : 2 appels à l'IA, 0 ratés ; 25 relevés, 1 erreurs ; 0.1 h simulées au total.
