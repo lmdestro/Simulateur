@@ -1,10 +1,10 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 0.1 h simulées au total.
+Session en cours, 0.2 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **IA** | 103.78 $ | +3.8 % | 0 | 0 | - |
+| **IA** | 113.56 $ | +13.6 % | 1 | 1 | - |
 | **Indice** | 100.00 $ | +0.0 % | 0 | 0 | - |
 | **Sélective** | 100.00 $ | +0.0 % | 0 | 0 | - |
 | **Repli** | 100.00 $ | +0.0 % | 0 | 0 | - |
@@ -34,10 +34,10 @@ Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règ
 
 Appels à l'IA cette session : 2, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [DOG](https://dexscreener.com/solana/8AQuak6TpQmr4fwcas1oRMASGtim5ywNnEDfWgGjWF1m) | 25.00 $ | +20.7 % |
+| Vendu | Gain | % | Raison | Durée |
+|---|---|---|---|---|
+| DOG | +13.56 $ | +54.2 | objectif de l'IA (+40 %) | 1 min |
 
-Relevés : 25, erreurs réseau : 0. Refus fréquents : âge, liquidité, volume, données manquantes, arnaque probable.
+Relevés : 31, erreurs réseau : 0. Refus fréquents : âge, liquidité, volume, données manquantes, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
