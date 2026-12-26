@@ -19,7 +19,7 @@ LECON_TOUS_LES = 5
 DECISION = {"type": "object", "required": ["actions", "minutes_avant_prochaine_decision", "faire_un_bilan"], "properties": {
     "minutes_avant_prochaine_decision": {"type": "number"}, "faire_un_bilan": {"type": "boolean"}, "actions": {"type": "array", "maxItems": 8, "items": {
     "type": "object", "required": ["id", "action", "mise_pct", "stop_pct", "objectif_pct", "raison"], "properties": {
-        "id": {"type": "string"}, "action": {"type": "string", "enum": ["acheter", "vendre", "alleger", "regler"]},
+        "id": {"type": "string"}, "action": {"type": "string", "enum": ["acheter", "vendre", "regler"]},
         "mise_pct": {"type": "number"}, "stop_pct": {"type": "number"}, "objectif_pct": {"type": "number"}, "raison": {"type": "string", "maxLength": 120}}}}}}
 CARNET = {"type": "object", "required": ["bilan", "lecons"], "properties": {
     "bilan": {"type": "string", "maxLength": 300},
@@ -76,6 +76,9 @@ class IA(Strategie):
             return p["ordre"]
         var = p["prix"] / p["entree"] - 1
         return (1, f"objectif de l'IA ({p['objectif'] * 100:+.0f} %)") if p.get("objectif") and var >= p["objectif"] else None
+
+    def encaisser(self, cle, part, raison, zero=False):
+        super().encaisser(cle, 1, raison, zero)    # règle imposée : on vend tout, jamais une portion
 
     def ouvrir(self, f, part):
         if self.m.interdit(f["jeton"]):            # verrou du programme, hors de portée de l'IA
@@ -141,7 +144,7 @@ class IA(Strategie):
                 f"TES LEÇONS, écrites par toi d'après tes résultats :\n{self._lecons()}\n\n"
                 f"TES POSITIONS :\n{chr(10).join(L) or 'aucune'}\n\nCOINS ACHETABLES :\n{chr(10).join(C) or 'aucun'}\n\n"
                 f"Tes derniers trades : {', '.join(T) or 'aucun'}.\n\n"
-                "Tu as carte blanche, aucune limite imposée. Actions : acheter un C, vendre un P, alleger un P (moitié), "
+                "Tu as carte blanche, aucune limite imposée. Actions : acheter un C, vendre un P (toujours en entier), "
                 "regler un P (changer son stop et son objectif). mise_pct = % du capital à miser, 0 sinon. "
                 "stop_pct (ex. -20) et objectif_pct (ex. 40) sont exécutés toutes les 20 s même quand tu ne regardes pas ; 0 = aucun. "
                 "Tiens compte des frais aller-retour dans ton objectif. Liste vide pour attendre. "
@@ -160,8 +163,8 @@ class IA(Strategie):
                 if f:
                     self.ordres[cle] = min(float(a["mise_pct"]) / 100, 1.0)
                     self.reglages[cle] = reglage
-            elif p and not p["ordre"] and (quoi == "vendre" or quoi == "alleger" and not p["moitie"]):
-                p["ordre"] = (1 if quoi == "vendre" else 0.5, "IA : " + raison)
+            elif p and not p["ordre"] and quoi == "vendre":
+                p["ordre"] = (1, "IA : " + raison)
             elif p and quoi == "regler":
                 p.update(reglage)
 
