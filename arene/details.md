@@ -5,8 +5,8 @@ Session en cours, 0.8 h simulées au total.
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
 | **IA** | 113.81 $ | +13.8 % | 5 | 3 | -4.89 $ |
-| **Sélective** | 101.80 $ | +1.8 % | 0 | 0 | - |
-| **Hasard** | 91.89 $ | -8.1 % | 6 | 0 | -8.98 $ |
+| **Sélective** | 100.55 $ | +0.6 % | 0 | 0 | - |
+| **Hasard** | 91.23 $ | -8.8 % | 6 | 0 | -8.98 $ |
 | **Repli** | 87.71 $ | -12.3 % | 4 | 0 | -4.45 $ |
 | **Indice** | 82.54 $ | -17.5 % | 7 | 0 | -12.53 $ |
 
@@ -32,7 +32,7 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 20.00 $ | +14.8 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 20.00 $ | +8.3 % |
 
 ## Repli
 
@@ -51,7 +51,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +56.6 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +51.4 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -76,6 +76,6 @@ Appels à l'IA cette session : 9, dont 0 ratés. [Son carnet de leçons](carnet-
 | WLCCC | -4.57 $ | -9.1 | stop-loss | 17 min |
 | SINCO | +8.41 $ | +43.1 | objectif de l'IA (+50 %) | 5 min |
 
-Relevés : 145, erreurs réseau : 47. Refus fréquents : liquidité, âge, arnaque probable, volume, données manquantes, presque personne ne vend.
+Relevés : 151, erreurs réseau : 47. Refus fréquents : liquidité, âge, arnaque probable, volume, données manquantes, presque personne ne vend.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
