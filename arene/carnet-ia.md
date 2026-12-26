@@ -4,7 +4,7 @@ Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché
 
 ## Version 1 (au départ), approche : suivi de tendance
 
-Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$.
+Résultat avec ces règles : 3 trades, 0 gagnants, moyenne -13.66% par trade, total -20.49$.
 
 Son bilan : Bases souples et très agressives données au départ. Mise fixe de 50 $. Levier, stop et objectif : à elle de juger.
 
@@ -19,21 +19,26 @@ Son bilan : Bases souples et très agressives données au départ. Mise fixe de 
 
 | Approche | Trades | Gagnants | Moyenne par trade | Total |
 |---|---|---|---|---|
-| suivi de tendance (en cours) | 1 | 0 | -6.10 % | -3.05 $ |
+| suivi de tendance (en cours) | 3 | 0 | -13.66 % | -20.49 $ |
 
 Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 
 ## Ce qui gagne et ce qui perd
 
-- short : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
-- contre 1h ou 4h : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
-- levier 10 : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
+- long : 1 trades, 0 gagnants, moyenne -22.53% par trade, total -11.26$
+- short : 2 trades, 0 gagnants, moyenne -9.23% par trade, total -9.23$
+- dans le sens de 1h et 4h : 1 trades, 0 gagnants, moyenne -12.35% par trade, total -6.17$
+- contre 1h ou 4h : 2 trades, 0 gagnants, moyenne -14.31% par trade, total -14.31$
+- levier 10 : 2 trades, 0 gagnants, moyenne -9.23% par trade, total -9.23$
+- levier 20 : 1 trades, 0 gagnants, moyenne -22.53% par trade, total -11.26$
+- avec la MA200 1h : 2 trades, 0 gagnants, moyenne -17.44% par trade, total -17.44$
 - contre la MA200 1h : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
-- score graphique 3 à 5 dans le sens du trade : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
+- score graphique 3 à 5 dans le sens du trade : 2 trades, 0 gagnants, moyenne -9.23% par trade, total -9.23$
 - volume fort à l'entrée (x1,5 et plus) : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
-- entrée collée à une résistance (long) ou un support (short) : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
+- entrée collée à une résistance (long) ou un support (short) : 2 trades, 0 gagnants, moyenne -9.23% par trade, total -9.23$
 - moins de 15 min : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
-- sortie au stop : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
+- 15 min et plus : 2 trades, 0 gagnants, moyenne -17.44% par trade, total -17.44$
+- sortie au stop : 3 trades, 0 gagnants, moyenne -13.66% par trade, total -20.49$
 
 ## Analyse de chaque trade
 
