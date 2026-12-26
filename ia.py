@@ -13,7 +13,7 @@ DECISION = {"type": "object", "required": ["actions", "minutes_avant_prochaine_d
             "mise_pct": NOMBRE, "stop_pct": NOMBRE, "objectif_pct": NOMBRE, "raison": TEXTE}}},
     "minutes_avant_prochaine_decision": NOMBRE}}
 CARNET = {"type": "object", "required": ["causes_des_pertes", "bilan", "regles"], "properties": {
-    "causes_des_pertes": {"type": "array", "minItems": 1, "maxItems": 4, "items": {"type": "string", "maxLength": 160}},
+    "causes_des_pertes": {"type": "array", "maxItems": 4, "items": {"type": "string", "maxLength": 160}},
     "bilan": {"type": "string", "maxLength": 300},
     "regles": {"type": "array", "minItems": 1, "maxItems": 6, "items": {"type": "string", "maxLength": 160}}}}
 
