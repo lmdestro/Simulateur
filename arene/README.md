@@ -1,20 +1,20 @@
-# Solde : 103.36 $
+# Solde : 104.81 $
 
-**+3.36 $ (+3.4 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 16:15.
+**+4.81 $ (+4.8 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 16:17.
 
 | | |
 |---|---|
 | Argent libre | 82.81 $ |
-| Valeur des coins détenus | 20.55 $ |
-| **Solde total** | **103.36 $** |
+| Valeur des coins détenus | 22.00 $ |
+| **Solde total** | **104.81 $** |
 | Gains et pertes encaissés | +3.52 $ |
-| Gains et pertes en cours | -0.15 $ |
+| Gains et pertes en cours | +1.30 $ |
 
 ## Trades en cours
 
 | Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
 |---|---|---|---|---|---|
-| [SINCO](https://dexscreener.com/solana/26sM1jhVsfWoaUBwuxEhxK4YLZY14QQeCYZG84UnMgfK) | 20.70 $ | 20.55 $ | 🔴 -0.15 $ (-1 %) | 0.00001743 $ | 0.00001823 $ |
+| [SINCO](https://dexscreener.com/solana/26sM1jhVsfWoaUBwuxEhxK4YLZY14QQeCYZG84UnMgfK) | 20.70 $ | 22.00 $ | 🟢 +1.30 $ (+6 %) | 0.00001743 $ | 0.00001950 $ |
 
 ## Achats et ventes
 
