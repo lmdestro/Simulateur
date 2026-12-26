@@ -5,8 +5,8 @@ Session en cours, 1.0 h simulées au total.
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
 | **Repli** | 87.71 $ | -12.3 % | 4 | 0 | -4.45 $ |
-| **Sélective** | 81.21 $ | -18.8 % | 1 | 0 | - |
-| **Hasard** | 77.38 $ | -22.6 % | 7 | 0 | -24.30 $ |
+| **Hasard** | 79.85 $ | -20.2 % | 7 | 0 | -24.30 $ |
+| **Sélective** | 79.46 $ | -20.5 % | 1 | 0 | - |
 | **Indice** | 68.93 $ | -31.1 % | 8 | 0 | -26.14 $ |
 | **IA** | 56.91 $ | -43.1 % | 6 | 3 | -61.80 $ |
 
@@ -33,7 +33,7 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 20.00 $ | +13.7 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 20.00 $ | +4.5 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -56,7 +56,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +62.9 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +82.4 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -72,7 +72,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 10, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
+Appels à l'IA cette session : 11, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -83,6 +83,6 @@ Appels à l'IA cette session : 10, dont 0 ratés. [Son carnet de leçons](carnet
 | WLCCC | -4.57 $ | -9.1 | stop-loss | 17 min |
 | SINCO | +8.41 $ | +43.1 | objectif de l'IA (+50 %) | 5 min |
 
-Relevés : 175, erreurs réseau : 47. Refus fréquents : liquidité, âge, arnaque probable, données manquantes, volume, presque personne ne vend.
+Relevés : 181, erreurs réseau : 47. Refus fréquents : liquidité, âge, arnaque probable, données manquantes, volume, presque personne ne vend.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
