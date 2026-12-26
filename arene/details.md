@@ -1,12 +1,12 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 0.8 h simulées au total.
+Session en cours, 0.9 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
 | **Sélective** | 85.58 $ | -14.4 % | 2 | 0 | - |
-| **Repli** | 79.57 $ | -20.4 % | 5 | 1 | -16.46 $ |
-| **Indice** | 74.63 $ | -25.4 % | 9 | 1 | -25.57 $ |
+| **Repli** | 78.52 $ | -21.5 % | 6 | 1 | -20.36 $ |
+| **Indice** | 74.67 $ | -25.3 % | 9 | 1 | -25.57 $ |
 | **Hasard** | 70.83 $ | -29.2 % | 11 | 0 | -25.51 $ |
 | **IA** | 36.22 $ | -63.8 % | 5 | 2 | -58.61 $ |
 
@@ -18,7 +18,7 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 11.81 $ | +2.7 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 11.81 $ | +3.0 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -47,13 +47,13 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 18.61 $ | +14.5 % |
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 18.34 $ | +6.4 % |
-| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 14.98 $ | -3.4 % |
-| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 14.81 $ | +0.4 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 18.61 $ | +14.9 % |
+| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 14.98 $ | -8.0 % |
+| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 14.81 $ | +0.3 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| Pyon | -0.33 $ | -1.8 | recul de 15 % depuis le plus haut | 30 min |
 | GOAT | -2.88 $ | -15.8 | recul de 15 % depuis le plus haut | 18 min |
 | DEX | -3.90 $ | -23.6 | recul de 17 % depuis le plus haut | 13 min |
 | VANCE | -8.83 $ | -54.1 | stop-loss | 1 min |
@@ -81,7 +81,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 8, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 0 version(s).
+Appels à l'IA cette session : 9, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 0 version(s).
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
@@ -95,6 +95,6 @@ Appels à l'IA cette session : 8, dont 0 ratés. [Son carnet de leçons](carnet-
 | USOV | +3.39 $ | +14.3 | IA : P2 a atteint son objectif de +30% et pourrait être vendue pour réaliser les gains. | 5 min |
 | FlyTrader | -2.72 $ | -5.4 | IA : P1 a atteint son sommet et présente une variation négative récente, ce qui pourrait être une bonne occasion de prendre盈利 | 13 min |
 
-Relevés : 145, erreurs réseau : 1. Refus fréquents : âge, liquidité, arnaque probable, presque personne ne vend, volume, données manquantes.
+Relevés : 151, erreurs réseau : 1. Refus fréquents : âge, liquidité, arnaque probable, presque personne ne vend, volume, données manquantes.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
