@@ -1,10 +1,10 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 1.3 h simulées au total.
+Session en cours, 1.4 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Sélective** | 288.71 $ | -3.8 % | 4 | 1 | -20.38 $ |
+| **Sélective** | 305.07 $ | +1.7 % | 4 | 1 | -20.38 $ |
 | **Hasard** | 248.78 $ | -17.1 % | 9 | 1 | -76.54 $ |
 | **Indice** | 237.94 $ | -20.7 % | 9 | 1 | -83.86 $ |
 | **Repli** | 232.90 $ | -22.4 % | 8 | 1 | -72.14 $ |
@@ -44,7 +44,7 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 59.71 $ | +24.3 % |
+| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 59.71 $ | +52.7 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 15, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 4 version(s).
+Appels à l'IA cette session : 16, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 4 version(s).
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -99,6 +99,6 @@ Appels à l'IA cette session : 15, dont 0 ratés. [Son carnet de leçons](carnet
 | HIGHER | +69.88 $ | +35.1 | objectif de l'IA (+40 %) | 7 min |
 | ZANT | -34.56 $ | -15.4 | stop-loss | 3 min |
 
-Relevés : 241, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
+Relevés : 247, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
