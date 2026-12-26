@@ -1,23 +1,26 @@
-# Simulation 2, solde : 41.83 $
+# Simulation 2, solde : 41.06 $
 
-**-58.17 $ (-58.2 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:05.
+**-58.94 $ (-58.9 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:07.
 
 | | |
 |---|---|
-| Argent libre | 41.83 $ |
-| Valeur des coins détenus | 0.00 $ |
-| **Solde total** | **41.83 $** |
+| Argent libre | 0.00 $ |
+| Valeur des coins détenus | 41.06 $ |
+| **Solde total** | **41.06 $** |
 | Gains et pertes encaissés | -58.17 $ |
-| Gains et pertes en cours | +0.00 $ |
+| Gains et pertes en cours | -0.76 $ |
 
 ## Trades en cours
 
-Aucun.
+| Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
+|---|---|---|---|---|---|
+| [ZCAT](https://dexscreener.com/solana/HzBXkSN7xGMhzWqVwcLzfH3KfMgXcRp1v4JsPcdR3TVQ) | 41.83 $ | 41.06 $ | 🔴 -0.76 $ (-2 %) | 0.00001920 $ | 0.00001962 $ |
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 19:06 | Achat | ZCAT | -41.83 $ |  |
 | 18:58 | Vente | QLAUNCH | +25.58 $ | 🟢 +9.34 $ |
 | 18:54 | Achat | QLAUNCH | -16.24 $ |  |
 | 18:52 | Vente | Freenet | +32.49 $ | 🟢 +9.01 $ |
