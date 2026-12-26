@@ -19,12 +19,29 @@ class Strategie:
         self.e = etat or {"depart": capital, "cash": capital, "positions": {}, "trades": [],
                           "courbe": [capital], "haut": capital, "chute": 0.0, "arret": False}
 
+        self.e.setdefault("operations", [])
+
     # --- Argent
+    bavard = False            # seule l'IA s'affiche dans le journal en direct
+
+    def operation(self, sorte, coin, montant):
+        """Seul endroit où le solde change. Refuse toute dépense supérieure au solde."""
+        nouveau = self.e["cash"] + montant
+        if nouveau < -0.005:
+            raise RuntimeError(f"{self.nom} : dépense de {-montant:.2f} $ pour un solde de {self.e['cash']:.2f} $")
+        self.e["cash"] = max(0.0, nouveau)
+        h = heure(self.m.horloge())
+        self.e["operations"].append({"heure": h[:5], "sorte": sorte, "coin": coin, "montant": round(montant, 2),
+                                     "solde": round(self.e["cash"], 2)})
+        if self.bavard:
+            print(f"{h}  {sorte:<5}  {coin:<12}  {montant:+8.2f} $   solde {self.e['cash']:.2f} $", flush=True)
+
     def total(self):
         return self.e["cash"] + sum(vendre(p["jetons"], p["prix"], p["liq"]) for p in self.e["positions"].values())
 
     def dire(self, texte):
-        print(f"{heure(self.m.horloge())}  [{self.nom}] {texte}", flush=True)
+        if self.bavard:
+            print(f"{heure(self.m.horloge())}  {texte}", flush=True)
 
     def ouvrir(self, f, part):
         mise = min(self.total() * min(part, self.part_max), self.e["cash"], f["liq"] * 0.01)
@@ -32,13 +49,12 @@ class Strategie:
             return
         t = self.m.horloge()
         self.vus.add(f["jeton"])
-        self.e["cash"] -= mise
+        self.operation("ACHAT", f["nom"], -mise)
         self.e["positions"][f["paire"]] = {
             "jeton": f["jeton"], "nom": f["nom"], "mise": mise, "jetons": acheter(mise, f["prix"], f["liq"]),
             "entree": f["prix"], "prix": f["prix"], "liq": f["liq"], "haut": f["prix"], "ouvert": t, "vu": t,
             "recu": 0.0, "indice": f.get("indice", 0), "sante": 60.0, "vol_entree": f["vol"],
             "moitie": False, "ordre": None, "contexte": self.contexte(f)}
-        self.dire(f"ACHAT {f['nom']} {mise:.2f} $ (indice {f.get('indice', 0):.0f})  https://dexscreener.com/{R['chaine']}/{f['paire']}")
 
     def contexte(self, f):
         """Ce qu'on savait à l'achat, pour en tirer des leçons ensuite."""
@@ -52,10 +68,9 @@ class Strategie:
         recu = 0.0 if zero else vendre(q, p["prix"], p["liq"])
         p["jetons"] -= q
         p["recu"] += recu
-        self.e["cash"] += recu
+        self.operation("VENTE", p["nom"], recu)
         if part < 1:
             p["moitie"] = True
-            self.dire(f"{p['nom']} : moitié vendue ({raison})")
             return
         t, gain = self.m.horloge(), p["recu"] - p["mise"]
         self.e["trades"].append({
@@ -64,7 +79,6 @@ class Strategie:
             "pct": round(gain / p["mise"] * 100, 1), "max_pct": round((p["haut"] / p["entree"] - 1) * 100, 1),
             "raison": raison, "minutes": round((t - p["ouvert"]) / 60), "paire": cle, "contexte": p["contexte"]})
         del self.e["positions"][cle]
-        self.dire(f"VENTE {p['nom']} {gain:+.2f} $ ({raison})")
 
     # --- Un relevé
     def releve(self, candidats, perte_max):

@@ -98,9 +98,20 @@ class Arene:
         self.cand = cand
 
     def direct(self):
-        surs = [f for f in self.cand if not f["danger"]]
-        print(f"{heure(self.m.horloge())}  " + "  ".join(f"{s.nom} {s.total():.2f}$ ({len(s.e['positions'])})" for s in self.s)
-              + f"  | {len(self.m.fiches)} paires, {len(self.cand)} filtrées, {len(surs)} sûres", flush=True)
+        e = self.s[4].e
+        print(f"{heure(self.m.horloge())}  solde {e['cash']:.2f} $", flush=True)
+
+    def compte(self, en_cours):
+        """La page simple : achats, ventes, solde de l'IA."""
+        s = self.s[4]
+        e, investi = s.e, s.total() - s.e["cash"]
+        L = [f"# Solde de l'IA : {e['cash']:.2f} $", "", f"Départ : {e['depart']:.2f} $ fictifs. {'En cours.' if en_cours else 'Terminé.'}", ""]
+        if e["positions"]:
+            L += [f"Coins pas encore vendus : {investi:.2f} $ s'ils étaient vendus maintenant ({', '.join(p['nom'] for p in e['positions'].values())}).", ""]
+        L += ["| Heure | | Coin | Montant | Solde |", "|---|---|---|---|---|"]
+        L += [f"| {o['heure']} | {'🔴 Achat' if o['sorte'] == 'ACHAT' else '🟢 Vente'} | {o['coin']} | {o['montant']:+.2f} $ | **{o['solde']:.2f} $** |"
+              for o in e["operations"][-200:][::-1]] or ["| | | Aucune opération | | |"]
+        return "\n".join(L + ["", "[Détails et comparaison avec les autres stratégies](details.md)"]) + "\n"
 
     def cloturer(self):
         for s in self.s:
@@ -141,7 +152,8 @@ class Arene:
         DOSSIER.mkdir(parents=True, exist_ok=True)
         self.obs.sauver(tout=not en_cours)
         (DOSSIER / "etat.json").write_text(json.dumps({"secondes": self.secondes, "strategies": {s.nom: s.e for s in self.s}}), encoding="utf-8")
-        (DOSSIER / "README.md").write_text(self.rapport(en_cours), encoding="utf-8")
+        (DOSSIER / "README.md").write_text(self.compte(en_cours), encoding="utf-8")
+        (DOSSIER / "details.md").write_text(self.rapport(en_cours), encoding="utf-8")
         (DOSSIER / "carnet-ia.md").write_text(self.s[4].carnet_md(), encoding="utf-8")
         with open(DOSSIER / "trades.csv", "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, ["date", "strategie", "coin", "indice", "mise", "gain", "pct", "max_pct", "raison", "minutes", "paire"], extrasaction="ignore")
@@ -183,7 +195,7 @@ def main():
             decouverte = t
             a.m.decouvrir()
         a.releve(perte_max)
-        if n % 3 == 0:
+        if n % 15 == 0:
             a.direct()
         n += 1
         a.secondes += t - dernier
@@ -199,7 +211,7 @@ def main():
     a.cloturer()
     a.sauver()
     publier()
-    rapport = a.rapport(False)
+    rapport = a.compte(False)
     print(rapport)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:

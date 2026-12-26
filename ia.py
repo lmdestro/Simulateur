@@ -45,6 +45,7 @@ class IA(Strategie):
     part_max, positions_max, voit_dangers, arret_auto = 1.0, 99, True, False
     demander = staticmethod(demander)
     pause_s = 90
+    bavard = True
     en_fil = True             # False dans les tests
 
     def __init__(self, *a, **k):
@@ -152,7 +153,6 @@ class IA(Strategie):
                 if f:
                     self.ordres[cle] = min(float(a["mise_pct"]) / 100, 1.0)
                     self.reglages[cle] = reglage
-                    self.dire(f"veut acheter {f['nom']} (stop {stop:+.0f} %, objectif {objectif:+.0f} %) : {raison}")
             elif p and not p["ordre"] and (quoi == "vendre" or quoi == "alleger" and not p["moitie"]):
                 p["ordre"] = (1 if quoi == "vendre" else 0.5, "IA : " + raison)
             elif p and quoi == "regler":
