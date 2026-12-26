@@ -1,26 +1,27 @@
 # Simulateur memecoins (argent fictif)
 
-**79.12 $** pour 100 $ de départ, soit **-20.88 $ (-20.9 %)**
+**73.29 $** pour 100 $ de départ, soit **-26.71 $ (-26.7 %)**
 
-`█▆▄▃▄▁▁▁▁`
+`█▇▅▄▄▂▂▂▁▁`
 
-**Trop tôt pour conclure : 5 trades sur 200 minimum.**
+**Trop tôt pour conclure : 6 trades sur 200 minimum.**
 
 | | |
 |---|---|
 | État | en cours |
-| Durée totale simulée | 3.5 h |
-| Trades clôturés | 5 |
-| Gagnants / perdants | 0 / 5 |
-| Pire chute | -21.5 % |
-| Résultat sans les 3 meilleurs trades | -13.05 $ |
+| Durée totale simulée | 4.0 h |
+| Trades clôturés | 6 |
+| Gagnants / perdants | 0 / 6 |
+| Pire chute | -26.7 % |
+| Résultat sans les 3 meilleurs trades | -18.88 $ |
 | Coins tombés à zéro | 0 |
-| Relevés reçus / erreurs (cette session) | 631 / 0 |
+| Relevés reçus / erreurs (cette session) | 721 / 0 |
 
 ## 30 derniers trades
 
 | Coin | Gain | % | Sortie | Durée |
 |---|---|---|---|---|
+| Happyfeet | -5.83 $ | -36.8 | stop-loss | 4 min |
 | Pyon | -2.15 $ | -12.4 | durée max | 60 min |
 | SolZ | -5.55 $ | -33.4 | stop-loss | 5 min |
 | WLCCC | -5.60 $ | -29.8 | stop-loss | 24 min |
