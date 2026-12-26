@@ -4,11 +4,11 @@ Session en cours, 0.6 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Sélective** | 97.01 $ | -3.0 % | 1 | 0 | - |
-| **Indice** | 96.24 $ | -3.8 % | 2 | 0 | - |
-| **Repli** | 95.48 $ | -4.5 % | 2 | 0 | - |
-| **Hasard** | 93.60 $ | -6.4 % | 2 | 0 | - |
-| **IA** | 30.92 $ | -69.1 % | 3 | 0 | - |
+| **Sélective** | 95.06 $ | -4.9 % | 1 | 0 | - |
+| **Indice** | 94.30 $ | -5.7 % | 2 | 0 | - |
+| **Repli** | 94.28 $ | -5.7 % | 2 | 0 | - |
+| **Hasard** | 92.11 $ | -7.9 % | 2 | 0 | - |
+| **IA** | 32.49 $ | -67.5 % | 4 | 1 | -48.58 $ |
 
 **Trop tôt pour conclure : 1 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -18,8 +18,9 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 15.60 $ | +17.0 % |
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.05 $ | +0.8 % |
+| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 15.60 $ | +8.5 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.05 $ | +2.0 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 14.71 $ | +0.6 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -29,6 +30,10 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 ## Sélective
 
 Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
+
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 19.40 $ | -4.9 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -40,7 +45,7 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 17.36 $ | +0.0 % |
+| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 17.36 $ | -7.2 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -53,8 +58,9 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 15.43 $ | +17.0 % |
-| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 14.71 $ | -2.8 % |
+| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 15.43 $ | +8.5 % |
+| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 14.71 $ | +1.5 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 14.51 $ | +0.6 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -65,18 +71,15 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 6, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 0 version(s).
-
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [Freenet](https://dexscreener.com/solana/GFdtNDHzTPo7siphHngaGbLUC5mpo6pqm7rhb4CzhkM7) | 23.48 $ | +37.9 % |
+Appels à l'IA cette session : 7, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 0 version(s).
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| Freenet | +9.01 $ | +38.4 | objectif de l'IA (+40 %) | 16 min |
 | didi | -23.48 $ | -100.0 | liquidité retirée | 1 min |
 | Pyon | -4.46 $ | -8.9 | IA : Position en forte baisse et stop à perte déjà en place. | 18 min |
 | BLASTED | -48.58 $ | -100.0 | liquidité retirée | 5 min |
 
-Relevés : 103, erreurs réseau : 0. Refus fréquents : âge, liquidité, volume, presque personne ne vend, données manquantes, arnaque probable.
+Relevés : 109, erreurs réseau : 0. Refus fréquents : âge, liquidité, volume, presque personne ne vend, données manquantes, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
