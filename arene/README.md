@@ -1,25 +1,27 @@
-# Solde : 103.16 $
+# Solde : 103.36 $
 
-**+3.16 $ (+3.2 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 16:13.
+**+3.36 $ (+3.4 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 16:15.
 
 | | |
 |---|---|
-| Argent libre | 82.54 $ |
-| Valeur des coins détenus | 20.61 $ |
-| **Solde total** | **103.16 $** |
-| Gains et pertes encaissés | +3.84 $ |
-| Gains et pertes en cours | -0.68 $ |
+| Argent libre | 82.81 $ |
+| Valeur des coins détenus | 20.55 $ |
+| **Solde total** | **103.36 $** |
+| Gains et pertes encaissés | +3.52 $ |
+| Gains et pertes en cours | -0.15 $ |
 
 ## Trades en cours
 
 | Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
 |---|---|---|---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 21.29 $ | 20.61 $ | 🔴 -0.68 $ (-3 %) | 0.0001809 $ | 0.0001844 $ |
+| [SINCO](https://dexscreener.com/solana/26sM1jhVsfWoaUBwuxEhxK4YLZY14QQeCYZG84UnMgfK) | 20.70 $ | 20.55 $ | 🔴 -0.15 $ (-1 %) | 0.00001743 $ | 0.00001823 $ |
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 16:14 | Achat | SINCO | -20.70 $ |  |
+| 16:14 | Vente | Freenet | +20.97 $ | 🔴 -0.32 $ |
 | 16:12 | Vente | WLCCC | +21.41 $ | 🔴 -3.59 $ |
 | 16:07 | Achat | Freenet | -21.29 $ |  |
 | 16:07 | Vente | WLCCC | +24.02 $ | 🔴 -0.98 $ |
