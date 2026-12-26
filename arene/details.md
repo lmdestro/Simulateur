@@ -4,8 +4,8 @@ Session en cours, 1.8 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Hasard** | 247.56 $ | -17.5 % | 9 | 1 | -76.54 $ |
-| **Indice** | 236.75 $ | -21.1 % | 9 | 1 | -83.86 $ |
+| **Hasard** | 248.08 $ | -17.3 % | 9 | 1 | -76.54 $ |
+| **Indice** | 237.26 $ | -20.9 % | 9 | 1 | -83.86 $ |
 | **Repli** | 232.90 $ | -22.4 % | 8 | 1 | -72.14 $ |
 | **Sélective** | 217.51 $ | -27.5 % | 5 | 1 | -79.90 $ |
 | **IA** | 168.89 $ | -43.7 % | 8 | 2 | -182.42 $ |
@@ -28,7 +28,7 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [BEEBRAIN](https://dexscreener.com/solana/BGABAfNxsGsRBZ64ynMU7Dc7g1Tf9HmmMTnwZAA23f5a) | 36.38 $ | +1.1 % |
+| [BEEBRAIN](https://dexscreener.com/solana/BGABAfNxsGsRBZ64ynMU7Dc7g1Tf9HmmMTnwZAA23f5a) | 36.38 $ | +2.5 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [BEEBRAIN](https://dexscreener.com/solana/BGABAfNxsGsRBZ64ynMU7Dc7g1Tf9HmmMTnwZAA23f5a) | 38.04 $ | +1.1 % |
+| [BEEBRAIN](https://dexscreener.com/solana/BGABAfNxsGsRBZ64ynMU7Dc7g1Tf9HmmMTnwZAA23f5a) | 38.04 $ | +2.5 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -106,6 +106,6 @@ Appels à l'IA cette session : 20, dont 0 ratés. [Son carnet de leçons](carnet
 | HIGHER | +69.88 $ | +35.1 | objectif de l'IA (+40 %) | 7 min |
 | ZANT | -34.56 $ | -15.4 | stop-loss | 3 min |
 
-Relevés : 319, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
+Relevés : 325, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
