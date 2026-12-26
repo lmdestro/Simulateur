@@ -6,8 +6,8 @@ Session en cours, 0.7 h simulées au total.
 |---|---|---|---|---|---|
 | **IA** | 113.81 $ | +13.8 % | 5 | 3 | -4.89 $ |
 | **Sélective** | 100.00 $ | +0.0 % | 0 | 0 | - |
+| **Hasard** | 87.91 $ | -12.1 % | 6 | 0 | -8.98 $ |
 | **Repli** | 87.71 $ | -12.3 % | 4 | 0 | -4.45 $ |
-| **Hasard** | 87.61 $ | -12.4 % | 5 | 0 | -6.28 $ |
 | **Indice** | 82.54 $ | -17.5 % | 7 | 0 | -12.53 $ |
 
 **Trop tôt pour conclure : 0 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
@@ -47,11 +47,11 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 14.36 $ | -4.5 % |
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +17.4 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +25.2 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| TAPP | -2.19 $ | -15.2 | recul de 11 % depuis le plus haut | 18 min |
 | Freenet | -2.45 $ | -16.0 | recul de 23 % depuis le plus haut | 30 min |
 | FlyTrader | -3.00 $ | -19.6 | recul de 20 % depuis le plus haut | 15 min |
 | ARRAKEEN | -0.76 $ | -5.1 | recul de 5 % depuis le plus haut | 25 min |
@@ -72,6 +72,6 @@ Appels à l'IA cette session : 8, dont 0 ratés. [Son carnet de leçons](carnet-
 | WLCCC | -4.57 $ | -9.1 | stop-loss | 17 min |
 | SINCO | +8.41 $ | +43.1 | objectif de l'IA (+50 %) | 5 min |
 
-Relevés : 127, erreurs réseau : 47. Refus fréquents : liquidité, âge, volume, arnaque probable, données manquantes, presque personne ne vend.
+Relevés : 133, erreurs réseau : 47. Refus fréquents : liquidité, âge, volume, arnaque probable, données manquantes, presque personne ne vend.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
