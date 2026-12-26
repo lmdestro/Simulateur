@@ -4,7 +4,7 @@ Règles qu'elle a écrites elle-même, de la plus récente à la plus ancienne.
 
 ## Version 1
 
-Résultat avec ces règles : 1 trades, moyenne +54.2% par trade, 1 gagnants.
+Résultat avec ces règles : 2 trades, moyenne +16.2% par trade, 1 gagnants.
 
 Son bilan : Méthode reprise de la session du 26/12, de 100 $ à 113,81 $.
 

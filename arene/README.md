@@ -1,25 +1,24 @@
-# Solde : 110.28 $
+# Solde : 107.37 $
 
-**+10.28 $ (+10.3 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 17:44.
+**+7.37 $ (+7.4 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 17:46.
 
 | | |
 |---|---|
-| Argent libre | 85.17 $ |
-| Valeur des coins détenus | 25.11 $ |
-| **Solde total** | **110.28 $** |
-| Gains et pertes encaissés | +13.56 $ |
-| Gains et pertes en cours | -3.28 $ |
+| Argent libre | 107.37 $ |
+| Valeur des coins détenus | 0.00 $ |
+| **Solde total** | **107.37 $** |
+| Gains et pertes encaissés | +7.37 $ |
+| Gains et pertes en cours | +0.00 $ |
 
 ## Trades en cours
 
-| Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
-|---|---|---|---|---|---|
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 28.39 $ | 25.11 $ | 🔴 -3.28 $ (-12 %) | 0.002484 $ | 0.002295 $ |
+Aucun.
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 17:45 | Vente | ARRAKEEN | +22.20 $ | 🔴 -6.19 $ |
 | 17:41 | Achat | ARRAKEEN | -28.39 $ |  |
 | 17:11 | Vente | DOG | +38.56 $ | 🟢 +13.56 $ |
 | 17:10 | Achat | DOG | -25.00 $ |  |
