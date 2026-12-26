@@ -173,11 +173,14 @@ class Arene:
         self.ia.suivre_apres()
         self.hasard.surveiller(liquidation_seule=True)
         self._penser()
-        for c, j in list(self.jumeaux.items()):           # le hasard vend en même temps que l'IA
+        for c in list(self.jumeaux):           # le hasard vend en même temps que l'IA
             if c not in self.ia.e["positions"]:
-                if j in self.hasard.e["positions"]:
-                    self.hasard.fermer(j, "en même temps que l'IA")
-                del self.jumeaux[c]
+                self._fermer_jumeau(c)
+
+    def _fermer_jumeau(self, c):
+        j = self.jumeaux.pop(c, None)
+        if j in self.hasard.e["positions"]:
+            self.hasard.fermer(j, "en même temps que l'IA")
 
     def _penser(self):
         t = self.m.horloge()
@@ -248,6 +251,10 @@ class Arene:
             if quoi in ("long", "short") and c in self.m.coins:
                 sens, levier = (1 if quoi == "long" else -1), round(min(LEVIER_MAX, max(LEVIER_MIN, float(a.get("levier") or LEVIER_MIN))))
                 part = min(abs(float(a.get("mise_pct") or 0)), 100) / 100
+                p = self.ia.e["positions"].get(c)
+                if p and p["sens"] != sens:            # ordre inverse : on ferme d'abord, comme sur une vraie plateforme
+                    self.ia.fermer(c, f"IA, ordre inverse : {raison}")
+                    self._fermer_jumeau(c)
                 if self.ia.ouvrir(c, part, sens, levier, stop, objectif, raison):
                     self.dernier_achat = self.m.horloge()
                     j = random.choice([x for x in self.m.coins if x in self.m.cote and x not in self.hasard.e["positions"]])
