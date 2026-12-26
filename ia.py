@@ -8,16 +8,18 @@ NOMBRE, TEXTE = {"type": "number"}, {"type": "string", "maxLength": 120}
 
 DECISION = {"type": "object", "required": ["actions", "minutes_avant_prochaine_decision"], "properties": {
     "actions": {"type": "array", "maxItems": 6, "items": {
-        "type": "object", "required": ["coin", "action", "mise_pct", "stop_pct", "objectif_pct", "raison"], "properties": {
-            "coin": {"type": "string", "maxLength": 12}, "action": {"type": "string", "enum": ["acheter", "vendre", "regler"]},
+        "type": "object", "required": ["coin", "action", "levier", "mise_pct", "stop_pct", "objectif_pct", "raison"], "properties": {
+            "coin": {"type": "string", "maxLength": 12}, "action": {"type": "string", "enum": ["long", "short", "fermer", "regler"]}, "levier": NOMBRE,
             "mise_pct": NOMBRE, "stop_pct": NOMBRE, "objectif_pct": NOMBRE, "raison": TEXTE}}},
     "minutes_avant_prochaine_decision": NOMBRE}}
-CARNET = {"type": "object", "required": ["bilan", "regles"], "properties": {
+CARNET = {"type": "object", "required": ["causes_des_pertes", "bilan", "regles"], "properties": {
+    "causes_des_pertes": {"type": "array", "minItems": 1, "maxItems": 4, "items": {"type": "string", "maxLength": 160}},
     "bilan": {"type": "string", "maxLength": 300},
     "regles": {"type": "array", "minItems": 1, "maxItems": 6, "items": {"type": "string", "maxLength": 160}}}}
 
-ROLE = ("Tu gères un portefeuille FICTIF de grandes cryptomonnaies, à l'achat seulement, sans levier. Ton seul but : finir avec "
-        "plus d'argent. Chaque aller-retour coûte environ 0,2 % de frais : un gain visé trop petit est mangé par les frais. "
+ROLE = ("Tu es un trader professionnel et tu gères un portefeuille FICTIF de contrats sur de grandes cryptos, avec un levier de 3 à 10. "
+        "long gagne quand le prix monte, short gagne quand il baisse. Le levier multiplie aussi les pertes et les frais : un aller-retour "
+        "coûte environ 0,12 % du prix, multiplié par le levier. Ton seul but : finir avec plus d'argent. "
         "Réponds en français, uniquement avec le JSON demandé.")
 
 
