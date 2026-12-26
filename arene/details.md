@@ -1,14 +1,14 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 1.0 h simulées au total.
+Session en cours, 1.1 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
 | **IA** | 107.37 $ | +7.4 % | 2 | 1 | - |
 | **Sélective** | 96.82 $ | -3.2 % | 2 | 0 | - |
-| **Hasard** | 89.12 $ | -10.9 % | 7 | 1 | -8.56 $ |
+| **Hasard** | 89.45 $ | -10.5 % | 8 | 1 | -9.97 $ |
 | **Indice** | 80.27 $ | -19.7 % | 9 | 0 | -16.96 $ |
-| **Repli** | 78.92 $ | -21.1 % | 11 | 1 | -20.28 $ |
+| **Repli** | 79.25 $ | -20.7 % | 11 | 1 | -20.28 $ |
 
 **Trop tôt pour conclure : 2 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -53,7 +53,7 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.12 $ | +6.2 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.12 $ | +8.5 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -74,11 +74,11 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 16.13 $ | -3.1 % |
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.00 $ | +7.7 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.00 $ | +10.0 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| TAPP | -1.41 $ | -8.8 | recul de 7 % depuis le plus haut | 37 min |
 | GOAT | -1.89 $ | -12.6 | recul de 15 % depuis le plus haut | 22 min |
 | DEX | -2.95 $ | -21.1 | recul de 15 % depuis le plus haut | 6 min |
 | Pyon | -2.21 $ | -15.4 | essoufflement (santé 20) | 6 min |
@@ -98,6 +98,6 @@ Appels à l'IA cette session : 8, dont 0 ratés. [Son carnet de leçons](carnet-
 | ARRAKEEN | -6.19 $ | -21.8 | stop-loss | 4 min |
 | DOG | +13.56 $ | +54.2 | objectif de l'IA (+40 %) | 1 min |
 
-Relevés : 133, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
+Relevés : 139, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
