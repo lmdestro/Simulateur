@@ -4,7 +4,7 @@ Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché
 
 ## Version 2 (26/12 23:11), approche : suivi de tendance
 
-Résultat avec ces règles : 5 trades, 0 gagnants, moyenne -13.36% par trade, total -33.40$.
+Résultat avec ces règles : 6 trades, 0 gagnants, moyenne -12.22% par trade, total -36.67$.
 
 Son bilan : 3 trades, 0 gagnants, moyenne -13.66% par trade, total -20.49$
 
@@ -41,32 +41,41 @@ Son bilan : Bases souples et très agressives données au départ. Mise fixe de 
 
 | Approche | Trades | Gagnants | Moyenne par trade | Total |
 |---|---|---|---|---|
-| suivi de tendance (en cours) | 9 | 1 | -9.50 % | -42.76 $ |
+| suivi de tendance (en cours) | 10 | 1 | -9.21 % | -46.04 $ |
 
 Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 
 ## Ce qui gagne et ce qui perd
 
 - long : 6 trades, 1 gagnants, moyenne -8.93% par trade, total -26.78$
-- short : 3 trades, 0 gagnants, moyenne -10.66% par trade, total -15.98$
-- dans le sens de 1h et 4h : 3 trades, 0 gagnants, moyenne -14.12% par trade, total -21.18$
+- short : 4 trades, 0 gagnants, moyenne -9.63% par trade, total -19.26$
+- dans le sens de 1h et 4h : 4 trades, 0 gagnants, moyenne -12.23% par trade, total -24.45$
 - contre 1h ou 4h : 6 trades, 1 gagnants, moyenne -7.19% par trade, total -21.58$
-- levier 10 : 4 trades, 0 gagnants, moyenne -9.88% par trade, total -19.75$
+- levier 10 : 5 trades, 0 gagnants, moyenne -9.21% par trade, total -23.03$
 - levier 20 : 5 trades, 1 gagnants, moyenne -9.20% par trade, total -23.01$
-- avec la MA200 1h : 6 trades, 1 gagnants, moyenne -8.57% par trade, total -25.71$
+- avec la MA200 1h : 7 trades, 1 gagnants, moyenne -8.28% par trade, total -28.98$
 - contre la MA200 1h : 3 trades, 0 gagnants, moyenne -11.37% par trade, total -17.06$
-- score graphique 3 à 5 dans le sens du trade : 4 trades, 0 gagnants, moyenne -12.11% par trade, total -24.23$
+- score graphique 3 à 5 dans le sens du trade : 5 trades, 0 gagnants, moyenne -11.00% par trade, total -27.50$
 - score graphique négatif dans le sens du trade : 3 trades, 1 gagnants, moyenne -0.34% par trade, total -0.51$
 - MACD qui vient de croiser dans le bon sens : 2 trades, 0 gagnants, moyenne -15.00% par trade, total -15.00$
-- volume fort à l'entrée (x1,5 et plus) : 2 trades, 0 gagnants, moyenne -9.81% par trade, total -9.81$
+- volume fort à l'entrée (x1,5 et plus) : 3 trades, 0 gagnants, moyenne -8.72% par trade, total -13.08$
 - volume faible (moins de x0,8) : 3 trades, 0 gagnants, moyenne -12.52% par trade, total -18.78$
-- entrée collée à une résistance (long) ou un support (short) : 6 trades, 1 gagnants, moyenne -5.62% par trade, total -16.87$
+- entrée collée à une résistance (long) ou un support (short) : 7 trades, 1 gagnants, moyenne -5.76% par trade, total -20.15$
 - moins de 15 min : 5 trades, 0 gagnants, moyenne -11.43% par trade, total -28.58$
-- 15 min et plus : 4 trades, 1 gagnants, moyenne -7.09% par trade, total -14.18$
-- sortie au stop : 8 trades, 0 gagnants, moyenne -13.47% par trade, total -53.89$
+- 15 min et plus : 5 trades, 1 gagnants, moyenne -6.98% par trade, total -17.45$
+- sortie au stop : 9 trades, 0 gagnants, moyenne -12.70% par trade, total -57.16$
 - sortie à l'objectif : 1 trades, 1 gagnants, moyenne +22.26% par trade, total +11.13$
 
 ## Analyse de chaque trade
+
+**26/12 23:58, TAO : estimé +2.5 %, obtenu -13.5 % (-6.76 $)**
+
+- Bilan : 9 trades, 1 gagnant, moyenne -9.50% par trade, total -42.76$
+- Ce qui marche : Les trades longs avec un bon score graphique et un volume suffisant ont tendance à réussir. Le MACD qui vient de croiser dans le bon sens semble être un bon indicateur.
+- Enquête TAO : volume pendant le trade : x2.9 la normale (x1.6 à l'entrée) ; part des achats pendant le trade : 51% ; Bitcoin a fait +0.17% pendant le trade : le marché entier est allé contre toi ; support à 3.43% du prix d'entrée ; stop de 1.2% plus petit que l'agitation normale sur 1h (1.5%) ; graphique à l'entrée : score +1/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : JUP short x10 : le prix a fait +0.46% après la sortie, indiquant un stop trop serré. Le volume était faible (x2.1) et le score graphique négatif, ce qui a peut-
+- Cause selon l'IA : ZRO short x10 : le prix a fait +1.44% après la sortie, indiquant un stop trop serré. Le volume était faible (x1.0) et le score graphique très négatif (-5), ce q
+- Décision : règles gardées
 
 **26/12 23:35, ZEC : estimé +1.5 %, obtenu -15.7 % (-7.87 $) ; NEAR : estimé +1 %, obtenu -14.5 % (-7.25 $) ; ALGO : estimé +0.7 %, obtenu -7.5 % (-3.77 $) ; INJ : estimé +1 %, obtenu -15.5 % (-7.76 $)**
 
