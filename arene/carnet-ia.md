@@ -2,6 +2,19 @@
 
 Règles qu'elle a écrites elle-même, de la plus récente à la plus ancienne.
 
+## Version 3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : Moyenne de -4.1% par trade, 6 gagnants sur 13 trades
+
+- Acheter des coins jeunes (8 à 25 min) avec un indice d'au moins 70 et une hausse 5 min d'au moins +20%
+- Miser 60 à 80% du capital par coin, pas plus
+- Placer un objectif de +40 à +60% et un stop de -10%
+- Vendre entre 5 et 10 minutes après l'achat si l'objectif n'est pas atteint
+- Éviter les coins d'indice inférieur à 50 : ils ont tendance à perdre
+- Garder un coin jusqu'à 15 minutes maximum, mais prendre les gains entre 5 et 10 minutes
+
 ## Version 2
 
 Résultat avec ces règles : 8 trades, moyenne -6.9% par trade, 4 gagnants.
