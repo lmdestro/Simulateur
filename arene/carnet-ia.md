@@ -2,6 +2,19 @@
 
 Après chaque trade, elle compare son estimation au résultat, puis corrige ses règles si besoin.
 
+## Version 3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : Le trade a malheureusement mal tourné car l'indice et la hausse 5 min ne sont pas suffisamment élevés pour justifier l'estimation. La mise est correcte, mais le stop-loss a été activé trop tôt, entraînant une perte. Les règles fonctionnent bien, mais une légère correction est nécessaire pour éviter 
+
+- 1. Respecter l'indice d'au moins 75 et une hausse 5 min d'au moins +25%
+- 2. Miser 65 à 75% du capital par coin
+- 3. Objectif de +25% et stop de -10%
+- 4. Acheter des coins jeunes (8 à 20 min)
+- 5. Garder un coin 10 minutes au maximum
+- 6. Mise : 220$
+
 ## Version 2
 
 Résultat avec ces règles : 3 trades, moyenne +2.0% par trade, 1 gagnants.
@@ -29,6 +42,13 @@ Son bilan : Règles reprises de la session n° 12, de 100 $ à 171,78 $.
 - Garder un coin 15 minutes au maximum
 
 ## Analyse de chaque trade
+
+**20:58, TELEPAD : estimé +20 %, obtenu -12.3 % (-27.03 $)**
+
+- Pourquoi : Le trade a malheureusement mal tourné car l'indice et la hausse 5 min ne sont pas suffisamment élevés pour justifier l'estimation. La mise est correcte, mais le stop-loss a été activé trop tôt, entraînant une perte. Les règles fonctionnent bien, mais une légère correction est nécessaire pour éviter les coins jeunes avec un indice faible.
+- Ce qui marche : 1. Respecter l'indice d'au moins 70 et une hausse 5 min d'au moins +20% / 2. Miser 60 à 80% du capital par coin / 3. Objectif de +20% et stop de -5% / 4. Acheter des coins jeunes (8 à 25 min) / 5. Gar
+- Ce qui rate : 5. Garder un coin 15 minutes au maximum / 6. Mise : 225$
+- Décision : règles corrigées
 
 **20:48, HIGHER : estimé +25 %, obtenu +35.1 % (+69.88 $) ; TELEPAD : estimé +20 %, obtenu -16.7 % (-41.88 $)**
 
