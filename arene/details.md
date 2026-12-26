@@ -1,20 +1,25 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 0.7 h simulées au total.
+Session en cours, 0.8 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Sélective** | 299.87 $ | -0.0 % | 2 | 1 | - |
-| **Hasard** | 268.06 $ | -10.6 % | 6 | 1 | -49.21 $ |
+| **Sélective** | 297.86 $ | -0.7 % | 2 | 1 | - |
 | **IA** | 266.41 $ | -11.2 % | 4 | 1 | -41.88 $ |
-| **Indice** | 257.17 $ | -14.3 % | 6 | 1 | -56.55 $ |
-| **Repli** | 252.40 $ | -15.9 % | 6 | 1 | -50.06 $ |
+| **Hasard** | 262.96 $ | -12.3 % | 6 | 1 | -49.21 $ |
+| **Indice** | 252.45 $ | -15.9 % | 6 | 1 | -56.55 $ |
+| **Repli** | 250.60 $ | -16.5 % | 6 | 1 | -50.06 $ |
 
 **Trop tôt pour conclure : 2 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
 ## Indice
 
 Achète les coins les mieux notés (la version d'avant, avec de plus grosses mises).
+
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 44.04 $ | +0.1 % |
+| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 38.94 $ | -3.8 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -29,6 +34,10 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 59.97 $ | +0.0 % |
+
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
 | FRIED | -20.38 $ | -31.8 | stop-loss | 2 min |
@@ -37,6 +46,10 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 ## Repli
 
 Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
+
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 45.43 $ | +0.0 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -50,6 +63,11 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 ## Hasard
 
 Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
+
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 45.91 $ | -3.8 % |
+| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 40.59 $ | +0.1 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -73,6 +91,6 @@ Appels à l'IA cette session : 9, dont 0 ratés. [Son carnet de leçons](carnet-
 | HIGHER | +69.88 $ | +35.1 | objectif de l'IA (+40 %) | 7 min |
 | ZANT | -34.56 $ | -15.4 | stop-loss | 3 min |
 
-Relevés : 133, erreurs réseau : 0. Refus fréquents : liquidité, âge, données manquantes, presque personne ne vend, volume, arnaque probable.
+Relevés : 139, erreurs réseau : 0. Refus fréquents : liquidité, âge, données manquantes, presque personne ne vend, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
