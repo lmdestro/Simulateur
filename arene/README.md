@@ -1,0 +1,47 @@
+# Top 50 crypto avec levier, solde : 100.00 $
+
+**+0.00 $ (+0.00 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:04.
+
+| | |
+|---|---|
+| Argent libre | 100.00 $ |
+| Valeur des coins détenus | 0.00 $ |
+| **Solde total** | **100.00 $** |
+| Gains et pertes encaissés | +0.00 $ |
+| Gains et pertes en cours | +0.00 $ |
+
+## Ce que coûtent les trades
+
+Déjà déduit du solde.
+
+| | |
+|---|---|
+| Frais d'ordres | -0.00 $ |
+| Spread (écart achat/vente) | -0.00 $ |
+| Financement du levier | -0.00 $ |
+| **Total** | **-0.00 $** |
+
+## L'IA fait-elle mieux ?
+
+| | Solde |
+|---|---|
+| Garder du Bitcoin | 100.02 $ |
+| IA | 100.00 $ |
+| Hasard | 100.00 $ |
+
+« Hasard » ouvre et ferme en même temps que l'IA, même mise et même levier, mais coin et sens tirés au sort. « Garder du Bitcoin » est sans levier.
+
+## Trades en cours
+
+Aucun.
+
+## Achats et ventes
+
+| Quand | | Coin | Montant | Résultat |
+|---|---|---|---|---|
+
+Long = pari sur la hausse, short = pari sur la baisse. Frais (0.05% de la position par ordre), financement et écart achat/vente déjà déduits. [Ce que l'IA apprend](carnet-ia.md)
+
+50 cryptos suivies, choisies par capitalisation : BTC, ETH, BNB, XRP, SOL, TRX, HYPE, ZEC, DOGE, LINK, ADA, XLM, BCH, LTC, NEAR, UNI, AVAX, SUI, GRAM, TAO, HBAR, SHIB, U, ENA, QNT, PEPE, AAVE, JST, MORPHO, PUMP, SKY, ASTER, WLD, ALGO, DOT, ICP, ETC, ARB, ONDO, JUP, NIGHT, POL, RENDER, CAKE, ATOM, NEXO, INJ, STRK, ZRO, DASH.
+
+Technique : 1 appels à l'IA, 0 ratés ; 7 relevés, 0 erreurs ; 0.0 h simulées au total.
