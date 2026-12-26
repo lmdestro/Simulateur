@@ -173,6 +173,7 @@ class Marche:
     def __init__(self, lire=lire, horloge=time.time):
         self.lire, self.horloge = lire, horloge
         self.suivis, self.histo, self.fiches, self.ok = {}, {}, {}, set()
+        self.alertes = {}             # jeton -> liste complète des alertes graves
         self.rug = {}                 # jeton -> (heure, danger ou None si sûr)
         self.refus = {}
         self.releves = self.erreurs = 0
@@ -234,9 +235,18 @@ class Marche:
             d = "contrôle impossible"
         else:
             graves = [str(x.get("name"))[:40] for x in rep.get("risks") or [] if x.get("level") == "danger"]
+            self.alertes[jeton] = graves
             d = "arnaque probable : " + ", ".join(graves[:2]) if graves else None
         self.rug[jeton] = (t, d)
         return d
+
+    def interdit(self, jeton):
+        """Coins comme NEXAi (-56,91 $) : toute alerte que les trades gagnants n'avaient pas.
+
+        Les gagnants n'avaient que « Large Amount of LP Unlocked ». Sans contrôle réussi : interdit aussi.
+        """
+        graves = self.alertes.get(jeton)
+        return graves is None or any(g != "Large Amount of LP Unlocked" for g in graves)
 
     def candidats(self):
         """Une paire par coin (la plus liquide) qui passe les filtres, avec son indice."""
