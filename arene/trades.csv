@@ -1,3 +1,5 @@
 date,strategie,coin,indice,mise,gain,pct,max_pct,raison,minutes,paire
 2026-12-26 15:06,IA,SINCO,73,19.51,8.41,43.1,50.4,objectif de l'IA (+50 %),5,C2ooKcZKJ6xpW5QgowXYKbbrGHBYxXfFhCmUZeDmJasU
 2026-12-26 15:09,Repli,Pyon,32,17.75,-1.58,-8.9,39.8,recul de 31 % depuis le plus haut,3,Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m
+2026-12-26 15:12,Hasard,WLCCC,11,16.2,-2.7,-16.7,13.7,recul de 22 % depuis le plus haut,6,7ih3vpx5AQcsFXijt9bTzqfBc1QPioHDEyscUcJepNm3
+2026-12-26 15:12,IA,WLCCC,0,50.0,-4.57,-9.1,15.0,stop-loss,17,7ih3vpx5AQcsFXijt9bTzqfBc1QPioHDEyscUcJepNm3
