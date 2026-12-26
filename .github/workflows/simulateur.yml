@@ -5,7 +5,7 @@ on:
     inputs:
       heures:
         description: "Durée en heures (5.5 maximum)"
-        default: "3"
+        default: "5"
       capital:
         description: "Capital fictif par stratégie, en dollars (premier lancement ou remise à zéro)"
         default: "100"

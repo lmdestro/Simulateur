@@ -1,199 +1,280 @@
-"""Arène : cinq stratégies en concurrence sur les mêmes vrais prix, argent 100 % fictif."""
-import csv
+"""Simulateur top 50 crypto : une IA qui s'améliore, argent 100 % fictif, vrais prix.
+
+Aucune fonction d'achat réel, aucun portefeuille, aucune clé.
+Règles imposées : elle vend toujours une position en entier, et ne réécrit ses règles que si le solde est sous le départ.
+"""
 import json
 import os
+import random
 import signal
-import statistics
 import subprocess
+import threading
 import time
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
-from ia import IA
-from marche import R, Marche, heure, nombre, pression
-from strategies import Hasard, Repli, Selective, Strategie
+import ia
+from marche import Marche
 
 DOSSIER = Path(os.environ.get("DOSSIER", "arene"))
-HORIZONS = (5, 15, 30, 60)
-COLONNES = ["date", "coin", "jeton", "danger", "indice", "part_achats", "hausse_5m", "volume_5m", "volume_1h",
-            "liquidite", "age_min"] + [f"apres_{m}m" for m in HORIZONS]
+FRAIS = 0.001                 # 0,1 % par ordre ; l'écart achat/vente réel s'ajoute
+BILAN_TOUS_LES = 5
+MISE_MIN = 5
+
+
+def heure(t):
+    return datetime.fromtimestamp(t, ZoneInfo("Europe/Brussels")).strftime("%H:%M")
+
+
+def jour(t):
+    return datetime.fromtimestamp(t, ZoneInfo("Europe/Brussels")).strftime("%d/%m %H:%M")
 
 
 def prix(x):
-    """Prix lisible, même minuscule : 0.00001234 plutôt que 1.23e-05."""
-    if x >= 1:
-        return f"{x:.2f} $"
-    n = f"{x:.12f}"
-    k = len(n) - len(n[2:].lstrip("0"))
-    return n[:k + 4] + " $"
+    return f"{x:,.2f} $".replace(",", " ") if x >= 100 else f"{x:.4g} $" if x >= 0.001 else f"{x:.8f} $"
 
 
-class Observatoire:
-    """Note tous les coins qui passent les filtres, achetés ou non, et ce que devient leur prix."""
+class Compte:
+    def __init__(self, nom, marche, capital, etat=None, bavard=False):
+        self.nom, self.m, self.bavard = nom, marche, bavard
+        self.e = etat or {"depart": capital, "libre": capital, "positions": {}, "operations": [], "trades": []}
 
-    def __init__(self, marche):
-        self.m, self.cours, self.finies, self.derniere = marche, [], [], {}
+    def valeur(self, c):
+        p = self.e["positions"][c]
+        return p["quantite"] * self.m.cote.get(c, (0, p["entree"]))[1] * (1 - FRAIS)
 
-    def jetons(self):
-        return [o["jeton"] for o in self.cours]
+    def total(self):
+        return self.e["libre"] + sum(self.valeur(c) for c in self.e["positions"])
 
-    def releve(self, candidats):
+    def _noter(self, sorte, c, montant, gain=None):
+        libre = self.e["libre"] + montant
+        if libre < -0.005:
+            raise RuntimeError(f"dépense de {-montant:.2f} $ pour {self.e['libre']:.2f} $ libres")
+        self.e["libre"] = max(0.0, libre)
         t = self.m.horloge()
-        for f in candidats:
-            if f["danger"] in ("contrôle en attente", "contrôle impossible") or t - self.derniere.get(f["jeton"], 0) < 1800 or len(self.cours) >= 150:
-                continue
-            self.derniere[f["jeton"]] = t
-            self.cours.append({"t": t, "paire": f["paire"], "prix": f["prix"], "date": time.strftime("%Y-%m-%d %H:%M", time.gmtime(t)),
-                               "coin": f["nom"], "jeton": f["jeton"], "danger": f["danger"] or "", "indice": round(f["indice"]),
-                               "part_achats": round(pression(f), 2), "hausse_5m": f["hausse"], "volume_5m": round(f["vol"]),
-                               "volume_1h": round(f["vol_h1"]), "liquidite": round(f["liq"]), "age_min": round((t - f["cree"]) / 60)})
-        for o in list(self.cours):
-            f = self.m.fiches.get(o["paire"])
-            for m in HORIZONS:
-                if f"apres_{m}m" not in o and t - o["t"] >= m * 60:
-                    if f and f["prix"] > 0:
-                        o[f"apres_{m}m"] = -100.0 if f["liq"] < R["liquidite_morte"] else round((f["prix"] / o["prix"] - 1) * 100, 1)
-                    elif o["jeton"] in self.m.ok and t - o["t"] >= m * 60 + R["absence_max_s"]:
-                        o[f"apres_{m}m"] = -100.0
-            if t - o["t"] >= 3600 + 2 * R["absence_max_s"] or f"apres_{HORIZONS[-1]}m" in o:
-                self.cours.remove(o)
-                self.finies.append(o)
+        self.e["operations"].append({"quand": jour(t), "sorte": sorte, "coin": c, "montant": montant, "gain": gain})
+        if self.bavard:
+            print(f"{heure(t)}  {sorte:<5}  {c:<8} {montant:+9.2f} $" + ("" if gain is None else f"   résultat {gain:+.2f} $"), flush=True)
 
-    def sauver(self, tout=False):
-        lignes = self.finies + ([o for o in self.cours if "apres_5m" in o] if tout else [])
-        self.finies = []
-        if lignes:
-            chemin = DOSSIER / "observations.csv"
-            neuf = not chemin.exists()
-            with open(chemin, "a", newline="", encoding="utf-8") as f:
-                w = csv.DictWriter(f, COLONNES, extrasaction="ignore", restval="")
-                if neuf:
-                    w.writeheader()
-                w.writerows(lignes)
+    def acheter(self, c, part, stop=0.0, objectif=0.0, raison=""):
+        mise = min(self.total() * min(max(part, 0), 1), self.e["libre"])
+        if c in self.e["positions"] or c not in self.m.cote or mise < MISE_MIN:
+            return False
+        achat = self.m.cote[c][0]
+        self._noter("ACHAT", c, -mise)
+        self.e["positions"][c] = {"mise": mise, "quantite": mise * (1 - FRAIS) / achat, "entree": achat, "haut": achat,
+                                  "ouvert": self.m.horloge(), "stop": stop, "objectif": objectif, "raison": raison,
+                                  "contexte": self.m.mesures.get(c, {})}
+        return True
 
-    @staticmethod
-    def bilan():
-        chemin = DOSSIER / "observations.csv"
-        if not chemin.exists():
-            return []
-        with open(chemin, encoding="utf-8") as f:
-            obs = [o for o in csv.DictReader(f) if o["apres_30m"]]
-        L = ["## Que deviennent les coins notés ?", "", f"{len(obs)} observations suivies au moins 30 minutes, achetées ou non. Avant frais.", ""]
-        groupes = [("Indice 45 et plus", [o for o in obs if not o["danger"] and float(o["indice"]) >= 45]),
-                   ("Indice sous 45", [o for o in obs if not o["danger"] and float(o["indice"]) < 45]),
-                   ("Refusés par l'anti-arnaque", [o for o in obs if o["danger"]])]
-        L += ["| Groupe | Coins | Variation médiane à 30 min | En hausse |", "|---|---|---|---|"]
-        for nom, g in groupes:
-            v = [float(o["apres_30m"]) for o in g]
-            L.append(f"| {nom} | {len(v)} | " + (f"{statistics.median(v):+.1f} % | {sum(x > 0 for x in v) / len(v):.0%} |" if v else "- | - |"))
-        return L + [""]
+    def vendre(self, c, raison):
+        """Toujours la position entière."""
+        recu = self.valeur(c)
+        p = self.e["positions"].pop(c)
+        gain = recu - p["mise"]
+        self._noter("VENTE", c, recu, gain)
+        self.e["trades"].append({"coin": c, "pct": gain / p["mise"] * 100, "gain": gain, "mise": p["mise"], "raison": raison,
+                                 "minutes": round((self.m.horloge() - p["ouvert"]) / 60), "haut_pct": (p["haut"] / p["entree"] - 1) * 100,
+                                 "contexte": p["contexte"], "pourquoi_achat": p["raison"]})
+
+    def surveiller(self):
+        for c, p in list(self.e["positions"].items()):
+            v = self.m.cote.get(c, (0, p["entree"]))[1]
+            p["haut"] = max(p["haut"], v)
+            var = v / p["entree"] - 1
+            if p["stop"] and var <= -p["stop"]:
+                self.vendre(c, f"stop à -{p['stop'] * 100:g} %")
+            elif p["objectif"] and var >= p["objectif"]:
+                self.vendre(c, f"objectif à +{p['objectif'] * 100:g} %")
 
 
 class Arene:
-    def __init__(self, capital, marche=None, etat=None):
-        self.m = marche or Marche()
-        etat = etat or {"secondes": 0, "strategies": {}}
-        self.secondes = etat["secondes"]
-        self.s = [c(self.m, capital, etat["strategies"].get(c.nom)) for c in (Strategie, Selective, Repli, Hasard, IA)]
-        self.s[3].modele = self.s[0]
-        self.obs = Observatoire(self.m)
+    def __init__(self, capital, marche, etat=None, demander=ia.demander, en_fil=True):
+        etat = etat or {}
+        self.m, self.demander, self.en_fil = marche, demander, en_fil
+        self.ia = Compte("IA", marche, capital, etat.get("ia"), bavard=True)
+        self.hasard = Compte("Hasard", marche, capital, etat.get("hasard"))
+        self.btc = Compte("Garder du Bitcoin", marche, capital, etat.get("btc"))
+        self.jumeaux = etat.get("jumeaux", {})            # coin de l'IA -> coin tiré au sort
+        self.carnets = etat.get("carnets", [])
+        self.secondes, self.bilan_a = etat.get("secondes", 0), etat.get("bilan_a", 0)
+        self.fil = self.reponse = None
+        self.prochaine, self.dernier_achat = 0, marche.horloge()
+        self.appels = self.echecs = 0
 
-    def releve(self, perte_max=0.5):
-        tenus = [p["jeton"] for s in self.s for p in s.e["positions"].values()]
-        self.m.actualiser(tenus + self.obs.jetons())
-        cand = self.m.candidats()
-        self.obs.releve(cand)
-        for s in self.s:
-            s.releve(cand, perte_max)
-        self.cand = cand
+    def etat(self):
+        return {"ia": self.ia.e, "hasard": self.hasard.e, "btc": self.btc.e, "jumeaux": self.jumeaux,
+                "carnets": self.carnets, "secondes": self.secondes, "bilan_a": self.bilan_a}
 
-    def direct(self):
-        b = self.s[4].bilan()
-        print(f"{heure(self.m.horloge())}  SOLDE {b['total']:.2f} $  (libre {b['libre']:.2f} + coins {b['valeur']:.2f})  "
-              f"en cours {b['en_cours']:+.2f} $", flush=True)
+    # --- Un relevé, toutes les 20 s
+    def releve(self):
+        if not self.m.coter():
+            return
+        if not self.btc.e["operations"]:
+            self.btc.acheter("BTC", 1)
+        self.ia.surveiller()
+        self._penser()
+        for c, j in list(self.jumeaux.items()):           # le hasard vend en même temps que l'IA
+            if c not in self.ia.e["positions"]:
+                if j in self.hasard.e["positions"]:
+                    self.hasard.vendre(j, "en même temps que l'IA")
+                del self.jumeaux[c]
 
-    def compte(self, en_cours):
-        """La page simple, présentée comme un compte de courtier : celui de l'IA."""
-        s = self.s[4]
-        e, b, t = s.e, s.bilan(), self.m.horloge()
-        diff = b["total"] - e["depart"]
-        L = [f"# Solde : {b['total']:.2f} $", "",
-             f"**{diff:+.2f} $ ({diff / e['depart'] * 100:+.1f} %)** depuis le départ à {e['depart']:.2f} $ fictifs. "
-             f"{'Mis à jour à ' + heure(t)[:5] if en_cours else 'Session terminée'}.", "",
-             "| | |", "|---|---|",
-             f"| Argent libre | {b['libre']:.2f} $ |",
-             f"| Valeur des coins détenus | {b['valeur']:.2f} $ |",
-             f"| **Solde total** | **{b['total']:.2f} $** |",
-             f"| Gains et pertes encaissés | {b['realise']:+.2f} $ |",
-             f"| Gains et pertes en cours | {b['en_cours']:+.2f} $ |", "", "## Trades en cours", ""]
+    def _penser(self):
+        t = self.m.horloge()
+        if self.reponse:
+            (sorte, r), self.reponse, self.fil = self.reponse, None, None
+            try:
+                {"decision": self._appliquer, "carnet": self._carnet, "echec": self._echec}[sorte](r)
+            except Exception as err:
+                self._echec(f"réponse inutilisable : {err}")
+        if self.fil or t < self.prochaine or not self.m.mesures:
+            return
+        self.prochaine = t + 120
+        neufs = len(self.ia.e["trades"]) - self.bilan_a
+        bloquee = neufs >= 1 and not self.ia.e["positions"] and t - self.dernier_achat > 3600
+        if self.ia.total() < self.ia.e["depart"] and (neufs >= BILAN_TOUS_LES or bloquee):
+            self._lancer("carnet", self.question_bilan(), ia.CARNET)
+        else:
+            self._lancer("decision", self.question_marche(), ia.DECISION)
+
+    def _lancer(self, sorte, message, schema):
+        def travail():
+            try:
+                self.reponse = (sorte, self.demander(message, schema))
+            except Exception as err:
+                self.reponse = ("echec", str(err)[:150])
+        self.appels += 1
+        self.fil = threading.Thread(target=travail, daemon=True)
+        self.fil.start()
+        if not self.en_fil:
+            self.fil.join()
+
+    def _echec(self, err):
+        self.echecs += 1
+        print(f"{heure(self.m.horloge())}  IA sans réponse exploitable ({err})", flush=True)
+
+    # --- Décider
+    def question_marche(self):
+        L = ["coin | 15min | 1h | 4h | 24h | RSI | place dans les 24h (0=bas,100=haut) | volume/normal | agitation 1h"]
+        for c in self.m.coins:
+            x = self.m.mesures.get(c)
+            if x and c in self.m.cote:
+                L.append(f"{c} | {x['m15']:+.1f} | {x['h1']:+.1f} | {x['h4']:+.1f} | {x['h24']:+.1f} | {x['rsi']:.0f} | {x['place']:.0f} | {x['volume']:.1f} | {x['agitation']:.1f}")
+        P = []
+        for c, p in self.ia.e["positions"].items():
+            var = (self.m.cote[c][1] / p["entree"] - 1) * 100 if c in self.m.cote else 0
+            P.append(f"{c}: {var:+.2f}% (sommet {(p['haut'] / p['entree'] - 1) * 100:+.2f}%), depuis {(self.m.horloge() - p['ouvert']) / 60:.0f} min, "
+                     f"misé {p['mise']:.0f}$, stop -{p['stop'] * 100:g}%, objectif +{p['objectif'] * 100:g}%")
+        T = [f"{x['coin']} {x['pct']:+.1f}%" for x in self.ia.e["trades"][-8:]]
+        regles = "\n".join("- " + r for r in self.carnets[-1]["regles"]) if self.carnets else "Aucune pour l'instant."
+        return (f"MARCHÉ (variations en %) :\n{chr(10).join(L)}\n\nTES RÈGLES, écrites par toi d'après tes résultats :\n{regles}\n\n"
+                f"Capital {self.ia.total():.2f}$ (départ {self.ia.e['depart']:.0f}$), libre {self.ia.e['libre']:.2f}$.\n"
+                f"TES POSITIONS :\n{chr(10).join(P) or 'aucune'}\nDerniers trades : {', '.join(T) or 'aucun'}.\n\n"
+                "Tu as carte blanche. acheter un coin du tableau (mise_pct = % du capital), vendre une position (toujours en entier), "
+                "ou regler son stop et son objectif. stop_pct et objectif_pct sont en % du prix d'achat, exécutés automatiquement, 0 = aucun ; "
+                "adapte-les à l'agitation du coin. Liste vide pour attendre. Dis dans combien de minutes tu veux redécider (2 à 20).")
+
+    def _appliquer(self, r):
+        self.prochaine = self.m.horloge() + 60 * min(20, max(2, float(r.get("minutes_avant_prochaine_decision") or 5)))
+        for a in (r.get("actions") or [])[:6]:
+            c, quoi = str(a.get("coin", "")).upper().strip(), a.get("action")
+            raison = " ".join(str(a.get("raison", "")).split())[:120].replace("|", "/")
+            stop, objectif = min(abs(float(a.get("stop_pct") or 0)), 99) / 100, abs(float(a.get("objectif_pct") or 0)) / 100
+            if quoi == "acheter" and c in self.m.coins:
+                part = min(abs(float(a.get("mise_pct") or 0)), 100) / 100
+                if self.ia.acheter(c, part, stop, objectif, raison):
+                    self.dernier_achat = self.m.horloge()
+                    libres = [x for x in self.m.coins if x in self.m.cote and x not in self.hasard.e["positions"]]
+                    j = random.choice(libres)
+                    if self.hasard.acheter(j, part):
+                        self.jumeaux[c] = j
+            elif c in self.ia.e["positions"]:
+                if quoi == "vendre":
+                    self.ia.vendre(c, "IA : " + raison)
+                elif quoi == "regler":
+                    self.ia.e["positions"][c].update(stop=stop, objectif=objectif)
+
+    # --- S'améliorer
+    @staticmethod
+    def resume(tr):
+        return (f"{len(tr)} trades, {sum(x['gain'] > 0 for x in tr)} gagnants, moyenne {sum(x['pct'] for x in tr) / len(tr):+.2f}% par trade, "
+                f"total {sum(x['gain'] for x in tr):+.2f}$") if tr else "aucun trade"
+
+    def _versions(self):
+        tr = self.ia.e["trades"]
+        for i, k in enumerate(self.carnets):
+            yield k, tr[k["a"]:self.carnets[i + 1]["a"] if i + 1 < len(self.carnets) else len(tr)]
+
+    def question_bilan(self):
+        L = []
+        for x in self.ia.e["trades"][-15:]:
+            k = x["contexte"]
+            L.append(f"- {x['coin']} {x['pct']:+.2f}% (sommet {x['haut_pct']:+.2f}%), {x['minutes']} min, sortie : {x['raison'][:70]}"
+                     + (f" ; à l'achat : 1h {k['h1']:+.1f}%, 4h {k['h4']:+.1f}%, 24h {k['h24']:+.1f}%, RSI {k['rsi']:.0f}, place {k['place']:.0f}, volume x{k['volume']:.1f}" if k else ""))
+        V = [f"Version {k['numero']} -> {self.resume(tr)}. Règles : {' / '.join(k['regles'])}" for k, tr in list(self._versions())[-4:]]
+        return (f"Ton solde est sous le capital de départ. Fais ton bilan et réécris tes règles.\n\nGLOBAL : {self.resume(self.ia.e['trades'])}.\n"
+                f"DERNIERS TRADES :\n{chr(10).join(L)}\n\nTES RÈGLES PRÉCÉDENTES ET LEUR RÉSULTAT :\n{chr(10).join(V) or 'aucune'}\n\n"
+                "Garde ce qui a aidé, corrige ce qui a perdu, reviens à une ancienne version si elle marchait mieux. Écris 1 à 6 règles courtes et "
+                "chiffrées : quand acheter, combien miser, quel stop, quel objectif. Une règle se justifie par plusieurs trades, pas un seul. "
+                "Si tu n'achètes plus rien, assouplis tes règles.")
+
+    def _carnet(self, r):
+        regles = [" ".join(str(x).split())[:160] for x in r["regles"] if str(x).strip()][:6]
+        if not regles:
+            raise ValueError("carnet vide")
+        self.bilan_a, self.dernier_achat = len(self.ia.e["trades"]), self.m.horloge()
+        self.carnets.append({"numero": len(self.carnets) + 1, "a": self.bilan_a, "quand": jour(self.m.horloge()), "regles": regles,
+                             "bilan": " ".join(str(r.get("bilan", "")).split())[:300]})
+        print(f"{heure(self.m.horloge())}  NOUVELLES RÈGLES : " + " / ".join(regles), flush=True)
+
+    # --- Pages
+    def page(self, en_cours):
+        s, e, t = self.ia, self.ia.e, self.m.horloge()
+        total, diff = s.total(), s.total() - e["depart"]
+        valeur = total - e["libre"]
+        en_attente = valeur - sum(p["mise"] for p in e["positions"].values())
+        L = [f"# Top 50 crypto, solde : {total:.2f} $", "",
+             f"**{diff:+.2f} $ ({diff / e['depart'] * 100:+.2f} %)** depuis le départ à {e['depart']:.2f} $ fictifs. "
+             + (f"Mis à jour à {heure(t)}." if en_cours else "Session terminée."), "", "| | |", "|---|---|",
+             f"| Argent libre | {e['libre']:.2f} $ |", f"| Valeur des coins détenus | {valeur:.2f} $ |", f"| **Solde total** | **{total:.2f} $** |",
+             f"| Gains et pertes encaissés | {sum(x['gain'] for x in e['trades']):+.2f} $ |", f"| Gains et pertes en cours | {en_attente:+.2f} $ |", "",
+             "## L'IA fait-elle mieux ?", "", "| | Solde |", "|---|---|"]
+        L += [f"| {c.nom} | {c.total():.2f} $ |" for c in sorted((self.ia, self.hasard, self.btc), key=lambda c: -c.total())]
+        L += ["", "« Hasard » achète en même temps que l'IA, avec la même mise, mais un coin tiré au sort.", "", "## Trades en cours", ""]
         if e["positions"]:
-            L += ["| Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |", "|---|---|---|---|---|---|"]
-            for k, p in e["positions"].items():
-                g = s.valeur(p) - p["base"]
-                L.append(f"| [{p['nom']}](https://dexscreener.com/{R['chaine']}/{k}) | {p['base']:.2f} $ | {s.valeur(p):.2f} $ | "
-                         f"{'🟢' if g > 0 else '🔴'} {g:+.2f} $ ({g / p['base'] * 100:+.0f} %) | {prix(p['entree'])} | {prix(p['prix'])} |")
+            L += ["| Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel | Stop / objectif |", "|---|---|---|---|---|---|---|"]
+            for c, p in e["positions"].items():
+                g = s.valeur(c) - p["mise"]
+                L.append(f"| {c} | {p['mise']:.2f} $ | {s.valeur(c):.2f} $ | {'🟢' if g > 0 else '🔴'} {g:+.2f} $ ({g / p['mise'] * 100:+.1f} %) | {prix(p['entree'])} | "
+                         f"{prix(self.m.cote.get(c, (0, p['entree']))[1])} | {f'-{p['stop'] * 100:g} %' if p['stop'] else 'aucun'} / {f'+{p['objectif'] * 100:g} %' if p['objectif'] else 'aucun'} |")
         else:
             L.append("Aucun.")
-        L += ["", "## Achats et ventes", "", "| Heure | | Coin | Montant | Résultat |", "|---|---|---|---|---|"]
+        L += ["", "## Achats et ventes", "", "| Quand | | Coin | Montant | Résultat |", "|---|---|---|---|---|"]
         for o in e["operations"][-200:][::-1]:
             g = o["gain"]
-            L.append(f"| {o['heure']} | {o['sorte'].capitalize()} | {o['coin']} | {o['montant']:+.2f} $ | "
-                     + ("" if g is None else f"{'🟢' if g > 0 else '🔴'} {g:+.2f} $") + " |")
-        return "\n".join(L + ["", "Frais et glissement déjà déduits partout.", "",
-                              "[Détails et comparaison avec les autres stratégies](details.md)"]) + "\n"
+            L.append(f"| {o['quand']} | {o['sorte'].capitalize()} | {o['coin']} | {o['montant']:+.2f} $ | " + ("" if g is None else f"{'🟢' if g > 0 else '🔴'} {g:+.2f} $") + " |")
+        return "\n".join(L + ["", f"Frais de {FRAIS:.1%} par ordre et écart achat/vente déjà déduits. [Ce que l'IA apprend](carnet-ia.md)", "",
+                              f"{len(self.m.coins)} cryptos suivies, choisies par {self.m.source} : {', '.join(self.m.coins)}.", "",
+                              f"Technique : {self.appels} appels à l'IA, {self.echecs} ratés ; {self.m.releves} relevés, {self.m.erreurs} erreurs ; {self.secondes / 3600:.1f} h simulées au total."]) + "\n"
 
-    def cloturer(self):
-        for s in self.s:
-            s.cloturer()
+    def carnet_md(self):
+        L = ["# Ce que l'IA apprend", "", "Elle réécrit ses règles après 5 trades, seulement si son solde est sous le départ.", ""]
+        for k, tr in reversed(list(self._versions())):
+            L += [f"## Version {k['numero']} ({k['quand']})", "", f"Résultat avec ces règles : {self.resume(tr)}.", "", f"Son bilan : {k['bilan']}", ""] + ["- " + x for x in k["regles"]] + [""]
+        return "\n".join(L if self.carnets else L + ["Pas encore de règles écrites."]) + "\n"
 
-    def rapport(self, en_cours):
-        hasard = self.s[3]
-        L = ["# Arène memecoins (argent fictif)", "",
-             f"{'Session en cours' if en_cours else 'Session terminée'}, {self.secondes / 3600:.1f} h simulées au total.", "",
-             "| Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |", "|---|---|---|---|---|---|"]
-        for s in sorted(self.s, key=lambda s: -s.total()):
-            tr = s.e["trades"]
-            g = sorted((x["gain"] for x in tr), reverse=True)
-            L.append(f"| **{s.nom}**{' (arrêtée)' if s.e['arret'] else ''} | {s.total():.2f} $ | {(s.total() / s.e['depart'] - 1) * 100:+.1f} % | {len(tr)} | "
-                     f"{sum(x > 0 for x in g)} | {f'{sum(g[3:]):+.2f} $' if len(g) > 3 else '-'} |")
-        n = min(len(s.e["trades"]) for s in self.s)
-        L += ["", f"**{'Trop tôt pour conclure' if n < 200 else 'Assez de trades pour comparer'} : {n} trades pour la stratégie la moins active, 200 minimum.** "
-              f"Une stratégie qui ne bat ni 0 % ni « {hasard.nom} » ne vaut rien.", ""]
-        if not self.m.releves:
-            L += ["⚠️ Aucun prix reçu cette session.", ""]
-        L += self.obs.bilan()
-        for s in self.s:
-            L += [f"## {s.nom}", "", s.but, ""]
-            if isinstance(s, IA):
-                L += [f"Appels à l'IA cette session : {s.appels}, dont {s.echecs} ratés. [Son carnet de leçons](carnet-ia.md) : {len(s.e['carnets'])} version(s).", ""]
-            if s.e["positions"]:
-                L += ["| En portefeuille | Mise | Variation |", "|---|---|---|"]
-                L += [f"| [{p['nom']}](https://dexscreener.com/{R['chaine']}/{k}) | {p['mise']:.2f} $ | {(p['prix'] / p['entree'] - 1) * 100:+.1f} % |" for k, p in s.e["positions"].items()] + [""]
-            if s.e["trades"]:
-                L += ["| Vendu | Gain | % | Raison | Durée |", "|---|---|---|---|---|"]
-                L += [f"| {x['coin']} | {x['gain']:+.2f} $ | {x['pct']:+.1f} | {x['raison']} | {x['minutes']} min |" for x in s.e["trades"][-10:][::-1]] + [""]
-        L += [f"Relevés : {self.m.releves}, erreurs réseau : {self.m.erreurs}. Refus fréquents : "
-              + (", ".join(k for k, _ in sorted(self.m.refus.items(), key=lambda kv: -kv[1])[:6]) or "aucun") + ".", "",
-              f"Hypothèses : {R['frais']:.0%} de frais + {R['frais_fixes']:.2f} $ par ordre, glissement selon la liquidité, exécution au relevé suivant."]
-        return "\n".join(L) + "\n"
-
-    def sauver(self, en_cours=False):
+    def sauver(self, en_cours):
         DOSSIER.mkdir(parents=True, exist_ok=True)
-        self.obs.sauver(tout=not en_cours)
-        (DOSSIER / "etat.json").write_text(json.dumps({"secondes": self.secondes, "strategies": {s.nom: s.e for s in self.s}}), encoding="utf-8")
-        (DOSSIER / "README.md").write_text(self.compte(en_cours), encoding="utf-8")
-        (DOSSIER / "details.md").write_text(self.rapport(en_cours), encoding="utf-8")
-        (DOSSIER / "carnet-ia.md").write_text(self.s[4].carnet_md(), encoding="utf-8")
-        with open(DOSSIER / "trades.csv", "w", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, ["date", "strategie", "coin", "indice", "mise", "gain", "pct", "max_pct", "raison", "minutes", "paire"], extrasaction="ignore")
-            w.writeheader()
-            w.writerows(sorted((x for s in self.s for x in s.e["trades"]), key=lambda x: x["date"]))
+        for nom, texte in (("etat.json", json.dumps(self.etat())), ("README.md", self.page(en_cours)), ("carnet-ia.md", self.carnet_md())):
+            (DOSSIER / nom).write_text(texte, encoding="utf-8")
 
 
 def publier():
-    """Enregistre les résultats dans le dépôt (seulement sur GitHub)."""
     if os.environ.get("PUBLIER") != "1":
         return
-    for cmd in (["add", str(DOSSIER)], ["commit", "-qm", "Résultats de l'arène"], ["pull", "-q", "--rebase"], ["push", "-q"]):
+    for cmd in (["add", str(DOSSIER)], ["commit", "-qm", "Résultats top 50"], ["pull", "-q", "--rebase"], ["push", "-q"]):
         r = subprocess.run(["git", *cmd], capture_output=True, text=True)
         if r.returncode:
             print("git", cmd[0], ":", (r.stderr or r.stdout).strip()[:200], flush=True)
@@ -204,47 +285,42 @@ def publier():
 
 
 def main():
-    heures = min(max(nombre(os.environ.get("HEURES", "3")), 0.02), 5.5)
-    capital = max(nombre(os.environ.get("CAPITAL", "100")), 25)
-    perte_max = min(max(nombre(os.environ.get("PERTE_MAX", "50")), 5), 100) / 100
+    heures = min(max(float(os.environ.get("HEURES") or 5), 0.02), 5.5)
+    capital = max(float(os.environ.get("CAPITAL") or 100), 25)
     chemin, etat = DOSSIER / "etat.json", None
-    if os.environ.get("REMISE_A_ZERO") == "true":
-        (DOSSIER / "observations.csv").unlink(missing_ok=True)
-    elif chemin.exists():
+    if chemin.exists() and os.environ.get("REMISE_A_ZERO") != "true":
         etat = json.loads(chemin.read_text(encoding="utf-8"))
-    a, stop = Arene(capital, etat=etat), []
+    m = Marche()
+    a = Arene(capital, m, etat)
+    m.choisir_top([c for x in (a.ia, a.hasard, a.btc) for c in x.e["positions"]])
+    if not m.coins:
+        raise SystemExit("Aucune crypto trouvée : Binance n'a pas répondu.")
+    print(f"{len(m.coins)} cryptos par {m.source} : {' '.join(m.coins)}", flush=True)
+    stop = []
     for sig in (signal.SIGINT, signal.SIGTERM):
         signal.signal(sig, lambda *_: stop.append(1))
     debut = dernier = sauvegarde = time.time()
-    decouverte, n = 0, 0
+    mesure, n = 0, 0
     while time.time() < debut + heures * 3600 and not stop:
         t = time.time()
-        if t - decouverte >= R["decouverte_s"]:
-            decouverte = t
-            a.m.decouvrir()
-        a.releve(perte_max)
+        if t - mesure >= 300:
+            mesure = t
+            m.mesurer()
+        a.releve()
         if n % 3 == 0:
-            a.direct()
+            print(f"{heure(t)}  SOLDE {a.ia.total():.2f} $  (libre {a.ia.e['libre']:.2f})  hasard {a.hasard.total():.2f}  bitcoin {a.btc.total():.2f}", flush=True)
         n += 1
         a.secondes += t - dernier
         dernier = t
         if t - sauvegarde >= 120:
             sauvegarde = t
-            a.sauver(en_cours=True)
+            a.sauver(True)
             publier()
-        if all(s.e["arret"] for s in a.s):
-            print("Toutes les stratégies sont arrêtées.", flush=True)
-            break
-        time.sleep(max(1, R["pas_s"] - (time.time() - t)))
-    a.cloturer()
-    a.sauver()
+        time.sleep(max(1, 20 - (time.time() - t)))
+    a.sauver(False)          # les positions restent ouvertes pour la session suivante
     publier()
-    rapport = a.compte(False)
-    print(rapport)
-    if os.environ.get("GITHUB_STEP_SUMMARY"):
-        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
-            f.write(rapport)
-    if not a.m.releves:
+    print(a.page(False))
+    if not m.releves:
         raise SystemExit("Aucun prix reçu.")
 
 
