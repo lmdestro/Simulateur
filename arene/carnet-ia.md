@@ -2,6 +2,19 @@
 
 Après chaque trade, elle compare son estimation au résultat, puis corrige ses règles si besoin.
 
+## Version 4
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : Le trade a malheureusement mal tourné, avec un écart de -12.2% entre l'estimation et le résultat. La mise a été trop importante (180$) et le stop-loss a été activé trop tôt, ce qui a entraîné une perte plus importante que prévu. La règle de l'indice supérieur à 75 et de la hausse de 5 minutes supéri
+
+- 1. Respecter l'indice d'au moins 75 et une hausse 5 min d'au moins +25%.
+- 2. Miser 60 à 80% du capital par coin.
+- 3. Objectif de +40% et stop de -10%.
+- 4. Acheter des coins jeunes (8 à 25 min).
+- 5. Garder un coin 15 minutes au maximum.
+- 6. Mise : 150$.
+
 ## Version 3
 
 Résultat avec ces règles : 2 trades, moyenne -15.2% par trade, 0 gagnants.
@@ -42,6 +55,13 @@ Son bilan : Règles reprises de la session n° 12, de 100 $ à 171,78 $.
 - Garder un coin 15 minutes au maximum
 
 ## Analyse de chaque trade
+
+**21:24, FRIED : estimé -5 %, obtenu -17.2 % (-30.91 $)**
+
+- Pourquoi : Le trade a malheureusement mal tourné, avec un écart de -12.2% entre l'estimation et le résultat. La mise a été trop importante (180$) et le stop-loss a été activé trop tôt, ce qui a entraîné une perte plus importante que prévu. La règle de l'indice supérieur à 75 et de la hausse de 5 minutes supérieure à +25% n'a pas été respectée, ce qui a également contribué au mauvais résultat. Le coin a fini,
+- Ce qui marche : La règle de l'objectif de +40% a été respectée, ce qui a permis de limiter les pertes.
+- Ce qui rate : La mise a été trop importante et le stop-loss a été activé trop tôt. La règle de l'indice et de la hausse de 5 minutes n'a pas été respectée.
+- Décision : règles corrigées
 
 **21:14, ARRAKEEN : estimé +20 %, obtenu -13.3 % (-26.63 $)**
 
