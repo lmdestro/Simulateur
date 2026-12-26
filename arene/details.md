@@ -1,14 +1,14 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 0.5 h simulées au total.
+Session en cours, 0.6 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
 | **IA** | 113.56 $ | +13.6 % | 1 | 1 | - |
-| **Sélective** | 98.17 $ | -1.8 % | 1 | 0 | - |
-| **Hasard** | 97.17 $ | -2.8 % | 3 | 0 | - |
-| **Repli** | 95.83 $ | -4.2 % | 6 | 1 | -3.29 $ |
-| **Indice** | 93.20 $ | -6.8 % | 4 | 0 | -3.00 $ |
+| **Sélective** | 99.29 $ | -0.7 % | 1 | 0 | - |
+| **Hasard** | 98.07 $ | -1.9 % | 3 | 0 | - |
+| **Repli** | 96.86 $ | -3.1 % | 6 | 1 | -3.29 $ |
+| **Indice** | 94.13 $ | -5.9 % | 4 | 0 | -3.00 $ |
 
 **Trop tôt pour conclure : 1 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -28,7 +28,7 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 15.55 $ | +5.0 % |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 15.55 $ | +11.3 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 19.92 $ | -2.2 % |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 19.92 $ | +3.6 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 17.27 $ | +5.0 % |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 17.27 $ | +11.3 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -72,8 +72,8 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 15.79 $ | +21.9 % |
-| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 16.13 $ | -4.1 % |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 15.79 $ | +29.1 % |
+| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 16.13 $ | -5.4 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -91,6 +91,6 @@ Appels à l'IA cette session : 3, dont 0 ratés. [Son carnet de leçons](carnet-
 |---|---|---|---|---|
 | DOG | +13.56 $ | +54.2 | objectif de l'IA (+40 %) | 1 min |
 
-Relevés : 43, erreurs réseau : 0. Refus fréquents : âge, liquidité, volume, données manquantes, presque personne ne vend, arnaque probable.
+Relevés : 49, erreurs réseau : 0. Refus fréquents : âge, liquidité, volume, données manquantes, presque personne ne vend, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
