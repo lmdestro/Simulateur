@@ -1,6 +1,6 @@
 # Simulation 2, solde : 36.22 $
 
-**-63.78 $ (-63.8 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:09.
+**-63.78 $ (-63.8 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:11.
 
 | | |
 |---|---|

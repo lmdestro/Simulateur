@@ -5,8 +5,8 @@ Session en cours, 0.8 h simulées au total.
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
 | **Sélective** | 85.58 $ | -14.4 % | 2 | 0 | - |
-| **Repli** | 82.51 $ | -17.5 % | 5 | 1 | -16.46 $ |
-| **Indice** | 75.18 $ | -24.8 % | 9 | 1 | -25.57 $ |
+| **Repli** | 79.57 $ | -20.4 % | 5 | 1 | -16.46 $ |
+| **Indice** | 74.63 $ | -25.4 % | 9 | 1 | -25.57 $ |
 | **Hasard** | 70.83 $ | -29.2 % | 11 | 0 | -25.51 $ |
 | **IA** | 36.22 $ | -63.8 % | 5 | 2 | -58.61 $ |
 
@@ -18,7 +18,7 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 11.81 $ | +7.6 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 11.81 $ | +2.7 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -47,9 +47,10 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 18.61 $ | +20.0 % |
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 18.34 $ | +11.8 % |
-| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 14.98 $ | -2.5 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 18.61 $ | +14.5 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 18.34 $ | +6.4 % |
+| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 14.98 $ | -3.4 % |
+| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 14.81 $ | +0.4 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -94,6 +95,6 @@ Appels à l'IA cette session : 8, dont 0 ratés. [Son carnet de leçons](carnet-
 | USOV | +3.39 $ | +14.3 | IA : P2 a atteint son objectif de +30% et pourrait être vendue pour réaliser les gains. | 5 min |
 | FlyTrader | -2.72 $ | -5.4 | IA : P1 a atteint son sommet et présente une variation négative récente, ce qui pourrait être une bonne occasion de prendre盈利 | 13 min |
 
-Relevés : 139, erreurs réseau : 1. Refus fréquents : âge, liquidité, arnaque probable, presque personne ne vend, volume, données manquantes.
+Relevés : 145, erreurs réseau : 1. Refus fréquents : âge, liquidité, arnaque probable, presque personne ne vend, volume, données manquantes.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
