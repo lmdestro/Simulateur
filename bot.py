@@ -244,7 +244,7 @@ class Arene:
                 f"Tu peux ouvrir {int((self.ia.e['libre'] + 0.005) // MISE)} position(s) de plus maintenant ; pour en ouvrir d'autres, ferme d'abord. "
                 "stop_pct et objectif_pct = mouvement du PRIX en %, "
                 "avant levier, exécutés automatiquement. 0 = aucun. Sans stop, un mouvement d'environ 9 % (levier 10) ou 4 % (levier 20) contre toi efface toute la mise. "
-                "Tu juges seul du levier, du stop et de l'objectif. Objectif : beaucoup de trades. Propose 4 à 12 ouvertures à chaque fois tant qu'il y a de l'argent libre. Dis dans combien de minutes tu veux redécider (1 à 5). "
+                "Tu juges seul du levier, du stop et de l'objectif. Objectif : beaucoup de trades. Propose 4 à 12 ouvertures sur des coins TOUS DIFFÉRENTS, un seul sens par coin, tant qu'il y a de l'argent libre. Dis dans combien de minutes tu veux redécider (1 à 5). "
                 "Avant chaque entrée, estime ton résultat final dans gain_estime_pct (en % de la mise, frais déduits ; positif = tu gagnes, même pour un short) : il sera comparé au vrai résultat.")
 
     def _appliquer(self, r):
@@ -252,7 +252,11 @@ class Arene:
         faits = [f"{a.get('action')} {str(a.get('coin', ''))[:12]}" for a in (r.get("actions") or [])[:14]]
         self.derniere = f"{heure(self.m.horloge())}, {', '.join(faits) or 'attendre'} ; prochaine décision vers {heure(self.prochaine)}".replace("|", "/")
         print(f"{heure(self.m.horloge())}  IA : {self.derniere}", flush=True)
+        vus = set()
         for a in (r.get("actions") or [])[:14]:
+            if str(a.get("coin", "")).upper().strip() in vus:
+                continue                               # un seul ordre par coin : sinon long puis short se paient des frais pour rien
+            vus.add(str(a.get("coin", "")).upper().strip())
             c, quoi = str(a.get("coin", "")).upper().strip(), a.get("action")
             raison = " ".join(str(a.get("raison", "")).split())[:120].replace("|", "/")
             stop, objectif = min(abs(float(a.get("stop_pct") or 0)), 99) / 100, abs(float(a.get("objectif_pct") or 0)) / 100
@@ -263,7 +267,7 @@ class Arene:
                     self.ia.fermer(c, f"IA, ordre inverse : {raison}")
                     self._fermer_jumeau(c)
                 if self.ia.ouvrir(c, MISE, sens, levier, stop, objectif, raison):
-                    self.ia.e["positions"][c]["estime"] = round(float(a.get("gain_estime_pct") or 0), 1)
+                    self.ia.e["positions"][c]["estime"] = round(abs(float(a.get("gain_estime_pct") or 0)), 1)   # elle compte parfois la baisse du prix en négatif
                     self.dernier_achat = self.m.horloge()
                     libres = [x for x in self.m.coins if x in self.m.cote and x not in self.hasard.e["positions"]]
                     j = random.choice(libres) if libres else c
