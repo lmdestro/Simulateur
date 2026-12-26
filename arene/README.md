@@ -1,6 +1,6 @@
 # Simulation 2, solde : 58.90 $
 
-**-41.10 $ (-41.1 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 17:59.
+**-41.10 $ (-41.1 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:01.
 
 | | |
 |---|---|
@@ -14,7 +14,7 @@
 
 | Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
 |---|---|---|---|---|---|
-| [Hinode](https://dexscreener.com/solana/FL3GTppNjvmFqd9nLgG1Z4ZoTbJgB8GusJWMJB7yBPhM) | 19.38 $ | 0.00 $ | 🔴 -19.38 $ (-100 %) | 0.0001061 $ | 0.000001217 $ |
+| [Hinode](https://dexscreener.com/solana/FL3GTppNjvmFqd9nLgG1Z4ZoTbJgB8GusJWMJB7yBPhM) | 19.38 $ | 0.00 $ | 🔴 -19.38 $ (-100 %) | 0.0001061 $ | 0.000001215 $ |
 
 ## Achats et ventes
 
