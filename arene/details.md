@@ -4,11 +4,11 @@ Session en cours, 0.4 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Repli** | 101.11 $ | +1.1 % | 1 | 1 | - |
-| **Indice** | 100.61 $ | +0.6 % | 2 | 1 | - |
+| **Repli** | 101.01 $ | +1.0 % | 1 | 1 | - |
 | **Sélective** | 97.38 $ | -2.6 % | 1 | 0 | - |
-| **IA** | 96.53 $ | -3.5 % | 1 | 0 | - |
-| **Hasard** | 92.33 $ | -7.7 % | 3 | 0 | - |
+| **IA** | 96.90 $ | -3.1 % | 1 | 0 | - |
+| **Indice** | 96.31 $ | -3.7 % | 2 | 1 | - |
+| **Hasard** | 90.64 $ | -9.4 % | 4 | 0 | -2.18 $ |
 
 **Trop tôt pour conclure : 1 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -18,8 +18,8 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 17.43 $ | +9.0 % |
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 15.37 $ | +1.9 % |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 17.43 $ | -11.3 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 15.37 $ | -4.1 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -40,8 +40,8 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 18.61 $ | -2.1 % |
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 18.34 $ | +0.7 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 18.61 $ | +2.3 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 18.34 $ | -4.3 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -53,12 +53,12 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 15.01 $ | -3.4 % |
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.68 $ | -0.5 % |
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 14.10 $ | +1.9 % |
+| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 15.01 $ | -6.0 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 14.10 $ | -4.1 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| Freenet | -1.52 $ | -9.7 | recul de 10 % depuis le plus haut | 14 min |
 | Scanny | -2.18 $ | -12.8 | essoufflement (santé 20) | 5 min |
 | ARRAKEEN | -1.35 $ | -8.7 | recul de 31 % depuis le plus haut | 6 min |
 | Freenet | -1.07 $ | -6.7 | recul de 6 % depuis le plus haut | 6 min |
@@ -71,12 +71,13 @@ Appels à l'IA cette session : 4, dont 0 ratés. [Son carnet de leçons](carnet-
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ZCAT](https://dexscreener.com/solana/HjH7UupHZg3L7EUJQLSKnVrETfidn2FjTBko3RECWPNf) | 48.64 $ | +2.4 % |
+| [ZCAT](https://dexscreener.com/solana/HjH7UupHZg3L7EUJQLSKnVrETfidn2FjTBko3RECWPNf) | 48.64 $ | +2.6 % |
+| [USOV](https://dexscreener.com/solana/8NApHZNae6EjVqQmYJjST8szRM7usZXM67K67Wjq9h44) | 23.70 $ | +6.1 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
 | FlyTrader | -2.72 $ | -5.4 | IA : P1 a atteint son sommet et présente une variation négative récente, ce qui pourrait être une bonne occasion de prendre盈利 | 13 min |
 
-Relevés : 61, erreurs réseau : 1. Refus fréquents : âge, liquidité, arnaque probable, volume, presque personne ne vend, données manquantes.
+Relevés : 67, erreurs réseau : 1. Refus fréquents : âge, liquidité, arnaque probable, volume, presque personne ne vend, données manquantes.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
