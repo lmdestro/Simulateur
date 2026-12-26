@@ -6,9 +6,9 @@ Session en cours, 0.8 h simulées au total.
 |---|---|---|---|---|---|
 | **IA** | 107.37 $ | +7.4 % | 2 | 1 | - |
 | **Sélective** | 96.82 $ | -3.2 % | 2 | 0 | - |
-| **Hasard** | 95.02 $ | -5.0 % | 4 | 1 | -1.51 $ |
-| **Indice** | 87.19 $ | -12.8 % | 5 | 0 | -5.17 $ |
-| **Repli** | 86.29 $ | -13.7 % | 7 | 1 | -4.66 $ |
+| **Hasard** | 91.60 $ | -8.4 % | 4 | 1 | -1.51 $ |
+| **Indice** | 84.63 $ | -15.4 % | 6 | 0 | -10.30 $ |
+| **Repli** | 84.57 $ | -15.4 % | 8 | 1 | -11.64 $ |
 
 **Trop tôt pour conclure : 2 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -28,11 +28,13 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 14.37 $ | +8.5 % |
-| [Hinode](https://dexscreener.com/solana/FL3GTppNjvmFqd9nLgG1Z4ZoTbJgB8GusJWMJB7yBPhM) | 14.43 $ | -30.5 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 14.37 $ | +4.3 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.17 $ | -1.7 % |
+| [DEX](https://dexscreener.com/solana/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH) | 12.92 $ | +0.0 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| Hinode | -5.13 $ | -35.6 | stop-loss | 3 min |
 | ARRAKEEN | -1.29 $ | -8.3 | recul de 32 % depuis le plus haut | 14 min |
 | Scanny | -3.00 $ | -19.0 | essoufflement (santé 19) | 8 min |
 | ARRAKEEN | -0.39 $ | -2.3 | fin de session | 3 min |
@@ -54,12 +56,13 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 17.43 $ | +0.2 % |
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 16.62 $ | +3.8 % |
-| [Hinode](https://dexscreener.com/solana/FL3GTppNjvmFqd9nLgG1Z4ZoTbJgB8GusJWMJB7yBPhM) | 16.80 $ | -37.2 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 17.43 $ | -1.5 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 16.62 $ | -0.2 % |
+| [DEX](https://dexscreener.com/solana/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH) | 15.18 $ | +1.0 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| Hinode | -6.98 $ | -41.5 | stop-loss | 1 min |
 | ARRAKEEN | -1.37 $ | -7.9 | recul de 32 % depuis le plus haut | 14 min |
 | FlyTrader | -1.08 $ | -10.4 | fin de session | 1 min |
 | Freenet | -1.31 $ | -7.3 | fin de session | 2 min |
@@ -74,9 +77,11 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 16.13 $ | -2.0 % |
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 15.04 $ | +8.5 % |
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.00 $ | -3.6 % |
+| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 16.13 $ | -1.9 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 15.04 $ | +4.3 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.00 $ | -9.0 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 14.35 $ | -1.7 % |
+| [DEX](https://dexscreener.com/solana/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH) | 13.98 $ | +0.0 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -89,13 +94,13 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 5, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
+Appels à l'IA cette session : 6, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
 | ARRAKEEN | -6.19 $ | -21.8 | stop-loss | 4 min |
 | DOG | +13.56 $ | +54.2 | objectif de l'IA (+40 %) | 1 min |
 
-Relevés : 85, erreurs réseau : 0. Refus fréquents : liquidité, âge, volume, presque personne ne vend, données manquantes, arnaque probable.
+Relevés : 91, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
