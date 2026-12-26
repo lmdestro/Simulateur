@@ -4,9 +4,9 @@ Session en cours, 1.3 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Sélective** | 301.24 $ | +0.4 % | 4 | 1 | -20.38 $ |
-| **Hasard** | 246.15 $ | -18.0 % | 8 | 1 | -69.41 $ |
-| **Indice** | 235.42 $ | -21.5 % | 8 | 1 | -77.15 $ |
+| **Sélective** | 288.71 $ | -3.8 % | 4 | 1 | -20.38 $ |
+| **Hasard** | 248.78 $ | -17.1 % | 9 | 1 | -76.54 $ |
+| **Indice** | 237.94 $ | -20.7 % | 9 | 1 | -83.86 $ |
 | **Repli** | 232.90 $ | -22.4 % | 8 | 1 | -72.14 $ |
 | **IA** | 208.88 $ | -30.4 % | 6 | 1 | -107.35 $ |
 
@@ -26,12 +26,9 @@ Session en cours, 1.3 h simulées au total.
 
 Achète les coins les mieux notés (la version d'avant, avec de plus grosses mises).
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 36.10 $ | -3.6 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| Pyon | -0.28 $ | -0.8 | recul de 11 % depuis le plus haut | 20 min |
 | TELEPAD | -6.10 $ | -15.7 | recul de 31 % depuis le plus haut | 12 min |
 | FRIED | -12.86 $ | -29.2 | stop-loss | 3 min |
 | ARRAKEEN | -20.01 $ | -42.9 | stop-loss | 38 min |
@@ -47,7 +44,7 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 59.71 $ | +46.0 % |
+| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 59.71 $ | +24.3 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -75,12 +72,9 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 37.74 $ | -3.6 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| Pyon | -0.27 $ | -0.7 | recul de 11 % depuis le plus haut | 20 min |
 | TELEPAD | -7.13 $ | -15.5 | recul de 31 % depuis le plus haut | 12 min |
 | FRIED | -11.87 $ | -29.3 | stop-loss | 3 min |
 | ARRAKEEN | -20.00 $ | -47.3 | stop-loss | 26 min |
@@ -105,6 +99,6 @@ Appels à l'IA cette session : 15, dont 0 ratés. [Son carnet de leçons](carnet
 | HIGHER | +69.88 $ | +35.1 | objectif de l'IA (+40 %) | 7 min |
 | ZANT | -34.56 $ | -15.4 | stop-loss | 3 min |
 
-Relevés : 235, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
+Relevés : 241, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
