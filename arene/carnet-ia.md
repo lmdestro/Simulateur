@@ -4,7 +4,7 @@ Après chaque trade, elle compare son estimation au résultat, puis corrige ses 
 
 ## Version 4
 
-Résultat avec ces règles : aucun trade.
+Résultat avec ces règles : 2 trades, moyenne -12.2% par trade, 1 gagnants.
 
 Son bilan : Le trade a malheureusement mal tourné, avec un écart de -12.2% entre l'estimation et le résultat. La mise a été trop importante (180$) et le stop-loss a été activé trop tôt, ce qui a entraîné une perte plus importante que prévu. La règle de l'indice supérieur à 75 et de la hausse de 5 minutes supéri
 

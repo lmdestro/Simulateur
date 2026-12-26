@@ -1,25 +1,26 @@
-# Solde : 220.74 $
+# Solde : 168.89 $
 
-**-79.26 $ (-26.4 %)** depuis le départ à 300.00 $ fictifs. Mis à jour à 21:52.
+**-131.11 $ (-43.7 %)** depuis le départ à 300.00 $ fictifs. Mis à jour à 21:54.
 
 | | |
 |---|---|
-| Argent libre | 52.22 $ |
-| Valeur des coins détenus | 168.52 $ |
-| **Solde total** | **220.74 $** |
-| Gains et pertes encaissés | -91.13 $ |
-| Gains et pertes en cours | +11.87 $ |
+| Argent libre | 168.89 $ |
+| Valeur des coins détenus | 0.00 $ |
+| **Solde total** | **168.89 $** |
+| Gains et pertes encaissés | -131.11 $ |
+| Gains et pertes en cours | +0.00 $ |
 
 ## Trades en cours
 
-| Coin | Payé | Vaut | Résultat | Gain estimé | Prix d'achat | Prix actuel |
-|---|---|---|---|---|---|---|
-| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 156.66 $ | 168.52 $ | 🟢 +11.87 $ (+8 %) | -5 % | 0.0004256 $ | 0.0004731 $ |
+Aucun.
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 21:54 | Vente | TELEPAD | +114.66 $ | 🔴 -48.04 $ |
+| 21:53 | Achat | TELEPAD | -162.70 $ |  |
+| 21:53 | Vente | ZANT | +164.71 $ | 🟢 +8.06 $ |
 | 21:45 | Achat | ZANT | -156.66 $ |  |
 | 21:18 | Vente | FRIED | +148.93 $ | 🔴 -30.91 $ |
 | 21:17 | Achat | FRIED | -179.84 $ |  |
