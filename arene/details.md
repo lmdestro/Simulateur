@@ -1,27 +1,24 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 0.9 h simulées au total.
+Session en cours, 1.0 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Sélective** | 298.29 $ | -0.6 % | 2 | 1 | - |
-| **Hasard** | 266.39 $ | -11.2 % | 7 | 1 | -61.08 $ |
-| **Repli** | 261.71 $ | -12.8 % | 6 | 1 | -50.06 $ |
-| **Indice** | 252.92 $ | -15.7 % | 7 | 1 | -69.41 $ |
+| **Sélective** | 298.88 $ | -0.4 % | 3 | 1 | - |
+| **Hasard** | 249.05 $ | -17.0 % | 8 | 1 | -69.41 $ |
 | **IA** | 239.78 $ | -20.1 % | 5 | 1 | -76.44 $ |
+| **Indice** | 238.22 $ | -20.6 % | 8 | 1 | -77.15 $ |
+| **Repli** | 232.90 $ | -22.4 % | 7 | 1 | -58.16 $ |
 
-**Trop tôt pour conclure : 2 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
+**Trop tôt pour conclure : 3 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
 ## Indice
 
 Achète les coins les mieux notés (la version d'avant, avec de plus grosses mises).
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 38.94 $ | +27.1 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| TELEPAD | -6.10 $ | -15.7 | recul de 31 % depuis le plus haut | 12 min |
 | FRIED | -12.86 $ | -29.2 | stop-loss | 3 min |
 | ARRAKEEN | -20.01 $ | -42.9 | stop-loss | 38 min |
 | ZANT | +28.18 $ | +59.8 | recul de 20 % depuis le plus haut | 42 min |
@@ -36,12 +33,12 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 59.97 $ | +1.1 % |
-| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 59.71 $ | +3.8 % |
-| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 58.89 $ | +3.7 % |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 59.97 $ | +59.8 % |
+| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 59.71 $ | -22.9 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| TELEPAD | -18.26 $ | -31.0 | stop-loss | 3 min |
 | FRIED | -20.38 $ | -31.8 | stop-loss | 2 min |
 | ZANT | +20.25 $ | +33.8 | recul de 20 % depuis le plus haut | 39 min |
 
@@ -51,11 +48,11 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 45.43 $ | +32.2 % |
-| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 45.36 $ | -2.8 % |
+| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 45.36 $ | -27.8 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| TELEPAD | -5.52 $ | -12.2 | recul de 31 % depuis le plus haut | 12 min |
 | ARRAKEEN | -23.28 $ | -44.4 | stop-loss | 37 min |
 | ZANT | +15.79 $ | +30.0 | recul de 20 % depuis le plus haut | 36 min |
 | BLASTED | -18.55 $ | -34.6 | stop-loss | 7 min |
@@ -67,12 +64,9 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 45.91 $ | +27.1 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| TELEPAD | -7.13 $ | -15.5 | recul de 31 % depuis le plus haut | 12 min |
 | FRIED | -11.87 $ | -29.3 | stop-loss | 3 min |
 | ARRAKEEN | -20.00 $ | -47.3 | stop-loss | 26 min |
 | ZANT | +32.09 $ | +69.6 | recul de 20 % depuis le plus haut | 40 min |
@@ -85,7 +79,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 11, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 3 version(s).
+Appels à l'IA cette session : 12, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 3 version(s).
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -95,6 +89,6 @@ Appels à l'IA cette session : 11, dont 0 ratés. [Son carnet de leçons](carnet
 | HIGHER | +69.88 $ | +35.1 | objectif de l'IA (+40 %) | 7 min |
 | ZANT | -34.56 $ | -15.4 | stop-loss | 3 min |
 
-Relevés : 169, erreurs réseau : 0. Refus fréquents : liquidité, âge, données manquantes, presque personne ne vend, volume, arnaque probable.
+Relevés : 175, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.

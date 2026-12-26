@@ -43,6 +43,13 @@ Son bilan : Règles reprises de la session n° 12, de 100 $ à 171,78 $.
 
 ## Analyse de chaque trade
 
+**21:14, ARRAKEEN : estimé +20 %, obtenu -13.3 % (-26.63 $)**
+
+- Pourquoi : Le trade a mal tourné car l'indice du coin était faible (46) et la liquidité était moyenne (64439$), ce qui a conduit à une sortie prématurée via le stop-loss. L'estimation initiale était optimiste, ce qui a conduit à une mise plus importante que nécessaire.
+- Ce qui marche : La mise de stop-loss a été respectée, ce qui a limité les pertes.
+- Ce qui rate : L'indice du coin était faible et la liquidité moyenne, ce qui a conduit à une sortie prématurée. L'estimation initiale était optimiste, ce qui a conduit à une mise plus importante que nécessaire.
+- Décision : règles gardées
+
 **20:58, TELEPAD : estimé +20 %, obtenu -12.3 % (-27.03 $)**
 
 - Pourquoi : Le trade a malheureusement mal tourné car l'indice et la hausse 5 min ne sont pas suffisamment élevés pour justifier l'estimation. La mise est correcte, mais le stop-loss a été activé trop tôt, entraînant une perte. Les règles fonctionnent bien, mais une légère correction est nécessaire pour éviter les coins jeunes avec un indice faible.
