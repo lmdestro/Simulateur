@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 2 (26/12 23:11), approche : suivi de tendance
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 3 trades, 0 gagnants, moyenne -13.66% par trade, total -20.49$
+
+Causes des pertes, selon elle :
+
+- JUP short x10: Entrée collée à un support, stop trop serré (0.5%) par rapport à l'agitation normale (0.5%), levier 10, graphique à l'entrée score +3/5 dans le s
+- >// Entrée collée à l'obstacle, stop trop serré, levier 10, graphique à l'entrée favorable, volume normal.
+- ZRO short x10: Entrée collée à un support, stop trop serré (1%) par rapport à l'agitation normale (0.8%), levier 10, graphique à l'entrée score +5/5 dans le sen
+- >// Entrée collée à l'obstacle, stop trop serré, levier 10, graphique à l'entrée favorable, volume faible.
+
+Ses nouvelles règles :
+
+- Sens du trade: Préférer les longs au-dessus de la MA200 1h et les shorts en dessous
+- Entrée: Utiliser des signaux de graphique (score graphique, croisement MACD, rebond sur moyenne mobile) avec un volume suffisant (x1,5 minimum)
+- Levier: 10 si le score est de 3 à 5, 20 si le score est de 4 ou 5
+- Stop: 0,5 à 1,2 % du prix, ajusté en fonction de l'agitation du marché (stop de 1% plus petit que l'agitation normale sur 1h)
+- Objectif: 0,8 à 2 % du prix, ajusté en fonction des conditions du marché
+- Mise: 50$
+
 ## Version 1 (au départ), approche : suivi de tendance
 
 Résultat avec ces règles : 4 trades, 1 gagnants, moyenne -4.68% par trade, total -9.36$.
@@ -43,4 +65,19 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 - sortie à l'objectif : 1 trades, 1 gagnants, moyenne +22.26% par trade, total +11.13$
 
 ## Analyse de chaque trade
+
+**26/12 23:11, JUP : estimé +1.5 %, obtenu -6.1 % (-3.05 $) ; ZRO : estimé +1.5 %, obtenu -12.3 % (-6.17 $) ; TAO : estimé +1.5 %, obtenu -22.5 % (-11.26 $) ; STRK : estimé +1.2 %, obtenu +22.3 % (+11.13 $)**
+
+- Bilan : 3 trades, 0 gagnants, moyenne -13.66% par trade, total -20.49$
+- Ce qui marche : Suivre la tendance de fond, utiliser des leviers adaptés aux conditions du marché, ajuster les stops en fonction de l'agitation du marché, utiliser un volume suffisant pour la taille du trade.
+- Enquête JUP : volume pendant le trade : x2.0 la normale (x2.1 à l'entrée) ; part des achats pendant le trade : 74% ; Bitcoin a fait +0.24% pendant le trade : le marché entier est allé contre toi ; support à 0.05% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +3/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête ZRO : volume pendant le trade : x0.5 la normale (x1.0 à l'entrée) ; part des achats pendant le trade : 9% ; Bitcoin a fait +0.31% pendant le trade : le marché entier est allé contre toi ; support à 0.16% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête TAO : volume pendant le trade : x1.7 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 61% ; Bitcoin a fait +0.27% pendant le trade ; résistance à 2.91% du prix d'entrée ; stop de 1% plus petit que l'agitation normale sur 1h (1.5%) ; graphique à l'entrée : score +1/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : JUP short x10: Entrée collée à un support, stop trop serré (0.5%) par rapport à l'agitation normale (0.5%), levier 10, graphique à l'entrée score +3/5 dans le s
+- Cause selon l'IA : >// Entrée collée à l'obstacle, stop trop serré, levier 10, graphique à l'entrée favorable, volume normal.
+- Cause selon l'IA : ZRO short x10: Entrée collée à un support, stop trop serré (1%) par rapport à l'agitation normale (0.8%), levier 10, graphique à l'entrée score +5/5 dans le sen
+- Cause selon l'IA : >// Entrée collée à l'obstacle, stop trop serré, levier 10, graphique à l'entrée favorable, volume faible.
+- Cause selon l'IA : TAO long x20: Entrée trop tardive, stop trop serré (1%) par rapport à l'agitation normale (1.5%), levier 20, graphique à l'entrée score +1/5 dans le sens du tra
+- Cause selon l'IA : >// Entrée trop tardive, stop trop serré, levier 20, graphique à l'entrée défavorable, volume normal.
+- Décision : règles corrigées
 
