@@ -14,12 +14,12 @@ Session en cours, 1.7 h simulées au total.
 
 ## Que deviennent les coins notés ?
 
-18 observations suivies au moins 30 minutes, achetées ou non. Avant frais.
+19 observations suivies au moins 30 minutes, achetées ou non. Avant frais.
 
 | Groupe | Coins | Variation médiane à 30 min | En hausse |
 |---|---|---|---|
 | Indice 45 et plus | 5 | -8.3 % | 20% |
-| Indice sous 45 | 7 | -11.8 % | 14% |
+| Indice sous 45 | 8 | -9.7 % | 25% |
 | Refusés par l'anti-arnaque | 6 | -100.0 % | 17% |
 
 ## Indice
@@ -98,6 +98,6 @@ Appels à l'IA cette session : 19, dont 0 ratés. [Son carnet de leçons](carnet
 | HIGHER | +69.88 $ | +35.1 | objectif de l'IA (+40 %) | 7 min |
 | ZANT | -34.56 $ | -15.4 | stop-loss | 3 min |
 
-Relevés : 307, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
+Relevés : 313, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
