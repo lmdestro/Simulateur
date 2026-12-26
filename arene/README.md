@@ -1,25 +1,27 @@
-# Solde : 98.89 $
+# Solde : 98.17 $
 
-**-1.11 $ (-1.1 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:24.
+**-1.83 $ (-1.8 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:26.
 
 | | |
 |---|---|
-| Argent libre | 74.15 $ |
-| Valeur des coins détenus | 24.74 $ |
-| **Solde total** | **98.89 $** |
-| Gains et pertes encaissés | -1.13 $ |
-| Gains et pertes en cours | +0.03 $ |
+| Argent libre | 74.52 $ |
+| Valeur des coins détenus | 23.65 $ |
+| **Solde total** | **98.17 $** |
+| Gains et pertes encaissés | -0.63 $ |
+| Gains et pertes en cours | -1.20 $ |
 
 ## Trades en cours
 
 | Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
 |---|---|---|---|---|---|
-| [量子猫](https://dexscreener.com/solana/D3DtPBSf3vgHsyoCGbfqd1hVpoX9Hata39dbR2coW2dV) | 24.72 $ | 24.74 $ | 🟢 +0.03 $ (+0 %) | 0.000002020 $ | 0.000002117 $ |
+| [ATTENTION](https://dexscreener.com/solana/J75qU421TRQWiwX9L2Jc3ysUTAsuQAivPfVT2Afbr3VJ) | 24.84 $ | 23.65 $ | 🔴 -1.20 $ (-5 %) | 0.00007597 $ | 0.00007571 $ |
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 18:26 | Achat | ATTENTION | -24.84 $ |  |
+| 18:26 | Vente | 量子猫 | +25.22 $ | 🟢 +0.50 $ |
 | 18:20 | Achat | 量子猫 | -24.72 $ |  |
 | 18:19 | Vente | OWL | +18.34 $ | 🔴 -8.50 $ |
 | 18:10 | Achat | OWL | -26.84 $ |  |
