@@ -1,25 +1,24 @@
-# Solde : 110.75 $
+# Solde : 113.81 $
 
-**+10.75 $ (+10.8 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 16:25.
+**+13.81 $ (+13.8 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 16:27.
 
 | | |
 |---|---|
-| Argent libre | 76.69 $ |
-| Valeur des coins détenus | 34.06 $ |
-| **Solde total** | **110.75 $** |
-| Gains et pertes encaissés | +8.80 $ |
-| Gains et pertes en cours | +1.95 $ |
+| Argent libre | 113.81 $ |
+| Valeur des coins détenus | 0.00 $ |
+| **Solde total** | **113.81 $** |
+| Gains et pertes encaissés | +13.81 $ |
+| Gains et pertes en cours | +0.00 $ |
 
 ## Trades en cours
 
-| Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
-|---|---|---|---|---|---|
-| [INFR](https://dexscreener.com/solana/GVCyuyTtrVoy86J7UsQGo81Gf7Gibt7K5hzmMVxyvcSn) | 32.11 $ | 34.06 $ | 🟢 +1.95 $ (+6 %) | 0.00002129 $ | 0.00002356 $ |
+Aucun.
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 16:27 | Vente | INFR | +37.12 $ | 🟢 +5.01 $ |
 | 16:22 | Vente | SINCO | +25.99 $ | 🟢 +5.28 $ |
 | 16:20 | Achat | INFR | -32.11 $ |  |
 | 16:14 | Achat | SINCO | -20.70 $ |  |
