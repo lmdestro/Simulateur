@@ -9,3 +9,7 @@ date,strategie,coin,indice,mise,gain,pct,max_pct,raison,minutes,paire
 2026-12-26 15:16,Indice,FlyTrader,59,15.27,-2.05,-13.4,6.6,recul de 17 % depuis le plus haut,14,AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz
 2026-12-26 15:17,Indice,SolZ,47,14.72,-3.3,-22.4,0.0,stop-loss,3,7NmdEvcugSoMPrps5ijNSJd9DFQj6EnnNSzE3ERGxY1x
 2026-12-26 15:17,Hasard,SolZ,47,14.64,-3.28,-22.4,0.0,stop-loss,3,7NmdEvcugSoMPrps5ijNSJd9DFQj6EnnNSzE3ERGxY1x
+2026-12-26 15:22,Repli,FlyTrader,54,17.93,-4.45,-24.8,0.0,recul de 20 % depuis le plus haut,17,AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz
+2026-12-26 15:22,Hasard,ARRAKEEN,42,15.02,-0.76,-5.1,6.6,recul de 5 % depuis le plus haut,25,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
+2026-12-26 15:22,Hasard,FlyTrader,40,15.31,-3.0,-19.6,6.9,recul de 20 % depuis le plus haut,15,AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz
+2026-12-26 15:22,IA,SINCO,65,20.7,5.28,25.5,31.9,objectif de l'IA (+30 %),9,26sM1jhVsfWoaUBwuxEhxK4YLZY14QQeCYZG84UnMgfK
