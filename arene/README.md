@@ -1,20 +1,20 @@
-# Solde : 209.49 $
+# Solde : 210.95 $
 
-**-90.51 $ (-30.2 %)** depuis le départ à 300.00 $ fictifs. Mis à jour à 21:48.
+**-89.05 $ (-29.7 %)** depuis le départ à 300.00 $ fictifs. Mis à jour à 21:50.
 
 | | |
 |---|---|
 | Argent libre | 52.22 $ |
-| Valeur des coins détenus | 157.27 $ |
-| **Solde total** | **209.49 $** |
+| Valeur des coins détenus | 158.73 $ |
+| **Solde total** | **210.95 $** |
 | Gains et pertes encaissés | -91.13 $ |
-| Gains et pertes en cours | +0.61 $ |
+| Gains et pertes en cours | +2.07 $ |
 
 ## Trades en cours
 
 | Coin | Payé | Vaut | Résultat | Gain estimé | Prix d'achat | Prix actuel |
 |---|---|---|---|---|---|---|
-| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 156.66 $ | 157.27 $ | 🟢 +0.61 $ (+0 %) | -5 % | 0.0004256 $ | 0.0004415 $ |
+| [ZANT](https://dexscreener.com/solana/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF) | 156.66 $ | 158.73 $ | 🟢 +2.07 $ (+1 %) | -5 % | 0.0004256 $ | 0.0004456 $ |
 
 ## Achats et ventes
 
