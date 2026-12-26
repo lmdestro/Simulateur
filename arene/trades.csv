@@ -53,3 +53,8 @@ date,strategie,coin,indice,mise,gain,pct,max_pct,raison,minutes,paire
 2026-12-26 18:15,IA,ZCAT,80,68.52,25.82,37.7,42.0,IA : Objectif de +50% atteint,11,HzBXkSN7xGMhzWqVwcLzfH3KfMgXcRp1v4JsPcdR3TVQ
 2026-12-26 18:20,IA,didi,63,111.47,-17.74,-15.9,16.6,stop-loss,5,AmgDxuLzeKijupt2eVXZ6MeottxWxYYoaYAv28FEQd7y
 2026-12-26 18:24,Sélective,didi,67,23.89,-6.73,-28.2,14.6,stop-loss,9,AmgDxuLzeKijupt2eVXZ6MeottxWxYYoaYAv28FEQd7y
+2026-12-26 18:24,IA,WIN,60,99.05,-14.99,-15.1,0.0,stop-loss,3,GJxAfVi3KwyGuKPMHGx7aLKCnFLvQBPbUDyFDQvtCk1S
+2026-12-26 18:25,Indice,BLASTED,54,11.84,8.5,71.8,130.9,recul de 21 % depuis le plus haut,38,E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ
+2026-12-26 18:25,Sélective,BLASTED,64,19.36,10.17,52.5,102.2,recul de 21 % depuis le plus haut,33,E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ
+2026-12-26 18:25,Repli,BLASTED,56,12.95,5.15,39.8,92.5,recul de 22 % depuis le plus haut,34,E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ
+2026-12-26 18:25,Hasard,BLASTED,54,12.81,9.27,72.3,130.9,recul de 21 % depuis le plus haut,38,E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ

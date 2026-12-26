@@ -1,25 +1,24 @@
-# Solde : 125.85 $
+# Solde : 126.51 $
 
-**+25.85 $ (+25.9 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:24.
+**+26.51 $ (+26.5 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:26.
 
 | | |
 |---|---|
-| Argent libre | 42.45 $ |
-| Valeur des coins détenus | 83.40 $ |
-| **Solde total** | **125.85 $** |
-| Gains et pertes encaissés | +41.51 $ |
-| Gains et pertes en cours | -15.65 $ |
+| Argent libre | 126.51 $ |
+| Valeur des coins détenus | 0.00 $ |
+| **Solde total** | **126.51 $** |
+| Gains et pertes encaissés | +26.52 $ |
+| Gains et pertes en cours | +0.00 $ |
 
 ## Trades en cours
 
-| Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
-|---|---|---|---|---|---|
-| [WIN](https://dexscreener.com/solana/GJxAfVi3KwyGuKPMHGx7aLKCnFLvQBPbUDyFDQvtCk1S) | 99.05 $ | 83.40 $ | 🔴 -15.65 $ (-16 %) | 0.0001145 $ | 0.0001007 $ |
+Aucun.
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 19:24 | Vente | WIN | +84.06 $ | 🔴 -14.99 $ |
 | 19:21 | Achat | WIN | -99.05 $ |  |
 | 19:20 | Vente | didi | +93.73 $ | 🔴 -17.74 $ |
 | 19:15 | Achat | didi | -111.47 $ |  |
