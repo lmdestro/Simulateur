@@ -3,3 +3,21 @@ date,strategie,coin,indice,mise,gain,pct,max_pct,raison,minutes,paire
 2026-12-26 14:21,IA,WLCCC,49,9.63,-4.13,-42.9,0.0,stop-loss,5,7ih3vpx5AQcsFXijt9bTzqfBc1QPioHDEyscUcJepNm3
 2026-12-26 14:25,Hasard,Freenet,31,15.29,-2.61,-17.1,3.6,recul de 12 % depuis le plus haut,12,3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx
 2026-12-26 14:28,Repli,GOAT,39,13.74,-2.74,-20.0,3.9,recul de 17 % depuis le plus haut,5,4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP
+2026-12-26 14:30,Repli,FlyTrader,42,17.83,-3.99,-22.4,0.6,recul de 18 % depuis le plus haut,13,AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz
+2026-12-26 14:31,Indice,Pyon,71,16.58,7.2,43.4,51.5,fin de session,10,Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m
+2026-12-26 14:31,Indice,TAPP,45,14.94,-0.39,-2.6,3.6,fin de session,9,HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN
+2026-12-26 14:31,Indice,Freenet,52,15.65,-1.11,-7.1,0.0,fin de session,3,3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx
+2026-12-26 14:31,Sélective,Pyon,54,20.0,6.05,30.3,37.0,fin de session,9,Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m
+2026-12-26 14:31,Repli,ARRAKEEN,51,18.0,-1.77,-9.8,0.0,fin de session,14,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
+2026-12-26 14:31,Repli,WLCCC,32,17.05,-2.62,-15.4,0.0,fin de session,11,7ih3vpx5AQcsFXijt9bTzqfBc1QPioHDEyscUcJepNm3
+2026-12-26 14:31,Repli,Pyon,71,16.53,7.18,43.4,51.5,fin de session,10,Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m
+2026-12-26 14:31,Repli,TAPP,53,16.85,-0.67,-4.0,1.7,fin de session,8,HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN
+2026-12-26 14:31,Repli,Freenet,52,11.0,-0.95,-8.6,0.0,fin de session,3,3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx
+2026-12-26 14:31,Hasard,ARRAKEEN,48,16.92,-0.81,-4.8,2.4,fin de session,10,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
+2026-12-26 14:31,Hasard,TAPP,45,15.0,-0.39,-2.6,3.6,fin de session,9,HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN
+2026-12-26 14:31,Hasard,GOAT,18,14.88,-1.0,-6.7,1.3,fin de session,3,4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP
+2026-12-26 14:31,IA,ARRAKEEN,52,20.0,-3.74,-18.7,0.0,fin de session,17,DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah
+2026-12-26 14:31,IA,FlyTrader,31,9.31,-1.69,-18.1,3.4,fin de session,12,AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz
+2026-12-26 14:31,IA,Freenet,0,9.06,-1.63,-18.0,0.0,fin de session,10,3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx
+2026-12-26 14:31,IA,Pyon,46,18.01,5.52,30.6,37.7,fin de session,7,Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m
+2026-12-26 14:31,IA,GOAT,19,17.89,-3.2,-17.9,0.0,fin de session,5,4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP
