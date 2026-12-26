@@ -25,6 +25,13 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**26/12 21:58, NIGHT : estimé -1.5 %, obtenu +2.8 % (+1.38 $)**
+
+- Bilan : La stratégie semble efficace avec un taux de gain de 100% et une moyenne de +5.74% par trade. Les règles de trading sont bien appliquées et produisent des résultats positifs.
+- Ce qui marche : Les règles de trading sont efficaces avec des gains constatés sur tous les trades. Il faut poursuivre cette stratégie.
+- Problème : Pas de perdants dans ce cas, donc pas de causes à analyser.
+- Décision : règles gardées
+
 **26/12 21:43, TAO : estimé +2.5 %, obtenu +8.7 % (+4.35 $)**
 
 - Bilan : La stratégie actuelle semble performante avec un seul trade gagnant de +8.71% sur 50$, soit +4.35$ de bénéfice total. Les critères d'entrée et de sortie semblent être efficaces, mais il est toujours bon de rester vigilant sur les frais et le levier.
