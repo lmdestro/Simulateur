@@ -1,13 +1,13 @@
-# Solde : 239.78 $
+# Solde : 208.88 $
 
-**-60.22 $ (-20.1 %)** depuis le départ à 300.00 $ fictifs. Mis à jour à 21:16.
+**-91.12 $ (-30.4 %)** depuis le départ à 300.00 $ fictifs. Mis à jour à 21:18.
 
 | | |
 |---|---|
-| Argent libre | 239.78 $ |
+| Argent libre | 208.88 $ |
 | Valeur des coins détenus | 0.00 $ |
-| **Solde total** | **239.78 $** |
-| Gains et pertes encaissés | -60.22 $ |
+| **Solde total** | **208.88 $** |
+| Gains et pertes encaissés | -91.13 $ |
 | Gains et pertes en cours | +0.00 $ |
 
 ## Trades en cours
@@ -18,6 +18,8 @@ Aucun.
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 21:18 | Vente | FRIED | +148.93 $ | 🔴 -30.91 $ |
+| 21:17 | Achat | FRIED | -179.84 $ |  |
 | 21:09 | Vente | ARRAKEEN | +173.18 $ | 🔴 -26.63 $ |
 | 21:06 | Achat | ARRAKEEN | -199.81 $ |  |
 | 20:51 | Vente | TELEPAD | +193.05 $ | 🔴 -27.03 $ |

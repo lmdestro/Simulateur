@@ -4,7 +4,7 @@ Après chaque trade, elle compare son estimation au résultat, puis corrige ses 
 
 ## Version 3
 
-Résultat avec ces règles : 1 trades, moyenne -13.3% par trade, 0 gagnants.
+Résultat avec ces règles : 2 trades, moyenne -15.2% par trade, 0 gagnants.
 
 Son bilan : Le trade a malheureusement mal tourné car l'indice et la hausse 5 min ne sont pas suffisamment élevés pour justifier l'estimation. La mise est correcte, mais le stop-loss a été activé trop tôt, entraînant une perte. Les règles fonctionnent bien, mais une légère correction est nécessaire pour éviter 
 
