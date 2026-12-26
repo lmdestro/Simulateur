@@ -9,6 +9,12 @@ on:
       capital:
         description: "Capital fictif en dollars (premier lancement ou remise à zéro)"
         default: "100"
+      indice_min:
+        description: "Indice de satisfaction minimum pour acheter (30 à 95)"
+        default: "45"
+      perte_max:
+        description: "Arrêt si la perte atteint ce pourcentage du départ"
+        default: "50"
       remise_a_zero:
         description: "Effacer l'historique et repartir de zéro"
         type: boolean
@@ -18,7 +24,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: simulateur
+  group: simulateur-${{ github.ref }}
 
 jobs:
   simuler:
@@ -30,6 +36,8 @@ jobs:
         env:
           HEURES: ${{ inputs.heures }}
           CAPITAL: ${{ inputs.capital }}
+          INDICE_MIN: ${{ inputs.indice_min }}
+          PERTE_MAX: ${{ inputs.perte_max }}
           REMISE_A_ZERO: ${{ inputs.remise_a_zero }}
           PUBLIER: "1"
         run: |
