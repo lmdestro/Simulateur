@@ -7,10 +7,10 @@ Session en cours, 1.7 h simulées au total.
 | **Hasard** | 248.78 $ | -17.1 % | 9 | 1 | -76.54 $ |
 | **Indice** | 237.94 $ | -20.7 % | 9 | 1 | -83.86 $ |
 | **Repli** | 232.90 $ | -22.4 % | 8 | 1 | -72.14 $ |
-| **Sélective** | 217.51 $ | -27.5 % | 4 | 1 | -20.38 $ |
+| **Sélective** | 217.51 $ | -27.5 % | 5 | 1 | -79.90 $ |
 | **IA** | 168.89 $ | -43.7 % | 8 | 2 | -182.42 $ |
 
-**Trop tôt pour conclure : 4 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
+**Trop tôt pour conclure : 5 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
 ## Que deviennent les coins notés ?
 
@@ -42,12 +42,9 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 59.71 $ | -99.2 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| FRIED | -59.52 $ | -99.7 | stop-loss | 53 min |
 | ARRAKEEN | -4.57 $ | -7.6 | recul de 41 % depuis le plus haut | 14 min |
 | TELEPAD | -18.26 $ | -31.0 | stop-loss | 3 min |
 | FRIED | -20.38 $ | -31.8 | stop-loss | 2 min |
@@ -88,7 +85,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 18, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 4 version(s).
+Appels à l'IA cette session : 19, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 4 version(s).
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -101,6 +98,6 @@ Appels à l'IA cette session : 18, dont 0 ratés. [Son carnet de leçons](carnet
 | HIGHER | +69.88 $ | +35.1 | objectif de l'IA (+40 %) | 7 min |
 | ZANT | -34.56 $ | -15.4 | stop-loss | 3 min |
 
-Relevés : 301, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
+Relevés : 307, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
