@@ -7,8 +7,8 @@ Session en cours, 0.7 h simulées au total.
 | **IA** | 113.81 $ | +13.8 % | 5 | 3 | -4.89 $ |
 | **Sélective** | 100.00 $ | +0.0 % | 0 | 0 | - |
 | **Repli** | 87.71 $ | -12.3 % | 4 | 0 | -4.45 $ |
-| **Hasard** | 87.36 $ | -12.6 % | 5 | 0 | -6.28 $ |
-| **Indice** | 85.33 $ | -14.7 % | 6 | 0 | -8.26 $ |
+| **Hasard** | 87.61 $ | -12.4 % | 5 | 0 | -6.28 $ |
+| **Indice** | 82.54 $ | -17.5 % | 7 | 0 | -12.53 $ |
 
 **Trop tôt pour conclure : 0 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -16,12 +16,9 @@ Session en cours, 0.7 h simulées au total.
 
 Achète les coins les mieux notés (la version d'avant, avec de plus grosses mises).
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 13.19 $ | -4.8 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| GOAT | -4.27 $ | -32.4 | stop-loss | 4 min |
 | Pyon | -2.55 $ | -17.8 | recul de 17 % depuis le plus haut | 9 min |
 | Freenet | -2.41 $ | -14.8 | recul de 17 % depuis le plus haut | 19 min |
 | SolZ | -3.30 $ | -22.4 | stop-loss | 3 min |
@@ -50,8 +47,8 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 14.36 $ | -2.5 % |
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +13.3 % |
+| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 14.36 $ | -4.5 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +17.4 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -65,7 +62,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 7, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
+Appels à l'IA cette session : 8, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -75,6 +72,6 @@ Appels à l'IA cette session : 7, dont 0 ratés. [Son carnet de leçons](carnet-
 | WLCCC | -4.57 $ | -9.1 | stop-loss | 17 min |
 | SINCO | +8.41 $ | +43.1 | objectif de l'IA (+50 %) | 5 min |
 
-Relevés : 121, erreurs réseau : 47. Refus fréquents : liquidité, âge, volume, arnaque probable, données manquantes, liquidité trop mince pour sa valeur.
+Relevés : 127, erreurs réseau : 47. Refus fréquents : liquidité, âge, volume, arnaque probable, données manquantes, presque personne ne vend.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
