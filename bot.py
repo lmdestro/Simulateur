@@ -170,6 +170,7 @@ class Simulateur:
         self.ordres = {}                       # paire -> indice, à acheter au relevé suivant
         self.histo = {}                        # derniers prix observés, par paire
         self.refus = {}
+        self.meilleurs = {}                    # meilleur indice vu, par coin
         self.releves = self.erreurs = 0
         self.e = {"version": VERSION, "depart": capital, "cash": capital, "positions": {}, "trades": [],
                   "courbe": [capital], "haut": capital, "chute": 0.0, "secondes": 0}
@@ -288,6 +289,7 @@ class Simulateur:
                 self.refus[raison] = self.refus.get(raison, 0) + 1
                 continue
             f["indice"] = indice(f, self.histo[f["paire"]])
+            self.meilleurs[f["nom"]] = max(self.meilleurs.get(f["nom"], 0), round(f["indice"]))
             if f["indice"] >= R["indice_min"]:
                 candidats.append(f)
             else:
@@ -370,6 +372,9 @@ class Simulateur:
             L.append("")
         if self.refus:
             L += ["Refus les plus fréquents : " + ", ".join(k for k, _ in sorted(self.refus.items(), key=lambda kv: -kv[1])[:4]) + ".", ""]
+        if self.meilleurs:
+            top = sorted(self.meilleurs.items(), key=lambda kv: -kv[1])[:10]
+            L += [f"Coins notés cette session : {len(self.meilleurs)}. Meilleurs indices : " + ", ".join(f"{k} {n}" for k, n in top) + ".", ""]
         L += [f"Hypothèses : {R['frais']:.0%} de frais + {R['frais_fixes']:.2f} $ par ordre, glissement selon la liquidité, exécution au relevé suivant. Indice minimum : {R['indice_min']:.0f}."]
         return "\n".join(L) + "\n"
 
