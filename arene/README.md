@@ -1,20 +1,20 @@
-# Simulation 2, solde : 96.06 $
+# Simulation 2, solde : 96.53 $
 
-**-3.94 $ (-3.9 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 17:41.
+**-3.47 $ (-3.5 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 17:43.
 
 | | |
 |---|---|
 | Argent libre | 48.64 $ |
-| Valeur des coins détenus | 47.42 $ |
-| **Solde total** | **96.06 $** |
+| Valeur des coins détenus | 47.89 $ |
+| **Solde total** | **96.53 $** |
 | Gains et pertes encaissés | -2.72 $ |
-| Gains et pertes en cours | -1.22 $ |
+| Gains et pertes en cours | -0.75 $ |
 
 ## Trades en cours
 
 | Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
 |---|---|---|---|---|---|
-| [ZCAT](https://dexscreener.com/solana/HjH7UupHZg3L7EUJQLSKnVrETfidn2FjTBko3RECWPNf) | 48.64 $ | 47.42 $ | 🔴 -1.22 $ (-3 %) | 0.00001995 $ | 0.00002022 $ |
+| [ZCAT](https://dexscreener.com/solana/HjH7UupHZg3L7EUJQLSKnVrETfidn2FjTBko3RECWPNf) | 48.64 $ | 47.89 $ | 🔴 -0.75 $ (-2 %) | 0.00001995 $ | 0.00002042 $ |
 
 ## Achats et ventes
 
