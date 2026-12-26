@@ -4,17 +4,21 @@ Session en cours, 0.1 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Indice** | 100.00 $ | +0.0 % | 0 | 0 | - |
 | **Sélective** | 100.00 $ | +0.0 % | 0 | 0 | - |
 | **Repli** | 100.00 $ | +0.0 % | 0 | 0 | - |
-| **Hasard** | 100.00 $ | +0.0 % | 0 | 0 | - |
-| **IA** | 98.13 $ | -1.9 % | 0 | 0 | - |
+| **Hasard** | 99.17 $ | -0.8 % | 0 | 0 | - |
+| **Indice** | 97.98 $ | -2.0 % | 0 | 0 | - |
+| **IA** | 97.47 $ | -2.5 % | 0 | 0 | - |
 
 **Trop tôt pour conclure : 0 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
 ## Indice
 
 Achète les coins les mieux notés (la version d'avant, avec de plus grosses mises).
+
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 15.02 $ | -7.5 % |
 
 ## Sélective
 
@@ -28,16 +32,20 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 15.02 $ | +0.6 % |
+
 ## IA
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 1, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 0 version(s).
+Appels à l'IA cette session : 2, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 0 version(s).
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [WLCCC](https://dexscreener.com/solana/7ih3vpx5AQcsFXijt9bTzqfBc1QPioHDEyscUcJepNm3) | 50.00 $ | +0.4 % |
+| [WLCCC](https://dexscreener.com/solana/7ih3vpx5AQcsFXijt9bTzqfBc1QPioHDEyscUcJepNm3) | 50.00 $ | -1.0 % |
 
-Relevés : 13, erreurs réseau : 2. Refus fréquents : âge, liquidité, volume, données manquantes, presque personne ne vend, arnaque probable.
+Relevés : 19, erreurs réseau : 6. Refus fréquents : âge, liquidité, volume, données manquantes, arnaque probable, presque personne ne vend.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
