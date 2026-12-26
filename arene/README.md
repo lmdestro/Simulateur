@@ -1,14 +1,14 @@
-# Top 50 AGRESSIF, levier x10 ou x20, solde : 9951.12 $
+# Top 50 AGRESSIF, levier x10 ou x20, solde : 9946.04 $
 
-**-48.88 $ (-0.49 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 23:24.
+**-53.96 $ (-0.54 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 23:26.
 
 | | |
 |---|---|
-| Argent libre | 9290.64 $ |
-| Valeur des coins détenus | 660.48 $ |
-| **Solde total** | **9951.12 $** |
-| Gains et pertes encaissés | -9.36 $ |
-| Gains et pertes en cours | -39.52 $ |
+| Argent libre | 9082.77 $ |
+| Valeur des coins détenus | 863.27 $ |
+| **Solde total** | **9946.04 $** |
+| Gains et pertes encaissés | -17.23 $ |
+| Gains et pertes en cours | -36.73 $ |
 
 ## Ce que coûtent les trades
 
@@ -16,50 +16,60 @@ Déjà déduit du solde.
 
 | | |
 |---|---|
-| Frais d'ordres | -15.00 $ |
-| Spread (écart achat/vente) | -8.13 $ |
+| Frais d'ordres | -17.50 $ |
+| Spread (écart achat/vente) | -10.09 $ |
 | Financement du levier | -0.07 $ |
-| **Total** | **-23.20 $** |
+| **Total** | **-27.66 $** |
 
 ## L'IA fait-elle mieux ?
 
 | | Solde |
 |---|---|
-| Garder du Bitcoin | 9992.77 $ |
-| Hasard | 9981.83 $ |
-| IA | 9951.12 $ |
+| Hasard | 9981.03 $ |
+| Garder du Bitcoin | 9978.10 $ |
+| IA | 9946.04 $ |
 
 « Hasard » ouvre et ferme en même temps que l'IA, même mise et même levier, mais coin et sens tirés au sort. « Garder du Bitcoin » est sans levier.
 
-Progression régulière : **pas encore, elle continue à se corriger** (0 heure(s) en hausse sur les 1 dernières, 4 trades fermés, -9.36 $ sur les 20 derniers).
+Progression régulière : **pas encore, elle continue à se corriger** (0 heure(s) en hausse sur les 1 dernières, 5 trades fermés, -17.23 $ sur les 20 derniers).
 
-Approche en cours : **suivi de tendance**. Dernière décision de l'IA : 23:17, short STRK, long XRP, long NEAR, long INJ, long HBAR ; prochaine décision vers 23:20.
+Approche en cours : **suivi de tendance**. Dernière décision de l'IA : 23:26, long ONDO, long JUP, long ENA, long ALGO, long XLM ; prochaine décision vers 23:29.
 
 ## Trades en cours
 
 | Coin | Sens | Graphique | Misé | Vaut | Résultat | Estimé | Prix d'entrée | Prix actuel | Stop / objectif |
 |---|---|---|---|---|---|---|---|---|---|
-| SHIB | Short x10 | -3/5 | 50.00 $ | 47.91 $ | 🔴 -2.09 $ (-4.2 %) | +1.2 % | 0.00000316 $ | 0.00000317 $ | -1 % / +1.2 % |
-| PUMP | Long x20 | +5/5 | 50.00 $ | 46.43 $ | 🔴 -3.57 $ (-7.1 %) | +1.5 % | 0.003117 $ | 0.003109 $ | -0.5 % / +1.5 % |
-| ZEC | Long x20 | -3/5 | 50.00 $ | 45.25 $ | 🔴 -4.75 $ (-9.5 %) | +1.5 % | 801.60 $ | 798.60 $ | -0.5 % / +1.5 % |
+| SHIB | Short x10 | -3/5 | 50.00 $ | 49.50 $ | 🔴 -0.50 $ (-1.0 %) | +1.2 % | 0.00000316 $ | 0.00000316 $ | -1 % / +1.2 % |
+| PUMP | Long x20 | +5/5 | 50.00 $ | 48.03 $ | 🔴 -1.97 $ (-3.9 %) | +1.5 % | 0.003117 $ | 0.003114 $ | -0.5 % / +1.5 % |
 | SUI | Long x20 | -5/5 | 50.00 $ | 48.82 $ | 🔴 -1.18 $ (-2.4 %) | +1.5 % | 0.5684 $ | 0.5683 $ | -0.5 % / +1.5 % |
-| DOGE | Short x10 | -5/5 | 50.00 $ | 49.91 $ | 🔴 -0.09 $ (-0.2 %) | +1.5 % | 0.04891 $ | 0.04887 $ | -0.5 % / +1.5 % |
-| GRAM | Short x10 | -5/5 | 50.00 $ | 48.81 $ | 🔴 -1.19 $ (-2.4 %) | +1.5 % | 0.723 $ | 0.724 $ | -0.5 % / +1.5 % |
-| WLD | Long x20 | +1/5 | 50.00 $ | 45.49 $ | 🔴 -4.51 $ (-9.0 %) | +1.5 % | 0.2568 $ | 0.2559 $ | -1 % / +1.5 % |
-| XRP | Long x20 | -3/5 | 50.00 $ | 45.64 $ | 🔴 -4.36 $ (-8.7 %) | +1.5 % | 0.8052 $ | 0.8025 $ | -1 % / +1.5 % |
-| ARB | Long x20 | -5/5 | 50.00 $ | 48.04 $ | 🔴 -1.96 $ (-3.9 %) | +1.5 % | 0.1051 $ | 0.105 $ | -1 % / +1.5 % |
-| SOL | Long x20 | -3/5 | 50.00 $ | 45.83 $ | 🔴 -4.17 $ (-8.3 %) | +1.5 % | 60.07 $ | 59.88 $ | -1 % / +1.5 % |
-| STRK | Short x10 | +3/5 | 50.00 $ | 50.07 $ | 🟢 +0.07 $ (+0.1 %) | +2 % | 0.0609 $ | 0.06083 $ | -1.2 % / +1.5 % |
-| NEAR | Long x20 | +3/5 | 50.00 $ | 45.43 $ | 🔴 -4.57 $ (-9.1 %) | +1 % | 2.242 $ | 2.234 $ | -0.6 % / +1.5 % |
-| INJ | Long x20 | +5/5 | 50.00 $ | 45.14 $ | 🔴 -4.86 $ (-9.7 %) | +1 % | 5.182 $ | 5.162 $ | -0.6 % / +1.5 % |
-| HBAR | Long x20 | +1/5 | 50.00 $ | 47.71 $ | 🔴 -2.29 $ (-4.6 %) | +1 % | 0.04667 $ | 0.04661 $ | -0.6 % / +1.5 % |
+| DOGE | Short x10 | -5/5 | 50.00 $ | 50.42 $ | 🟢 +0.42 $ (+0.8 %) | +1.5 % | 0.04891 $ | 0.04882 $ | -0.5 % / +1.5 % |
+| GRAM | Short x10 | -5/5 | 50.00 $ | 49.50 $ | 🔴 -0.50 $ (-1.0 %) | +1.5 % | 0.723 $ | 0.723 $ | -0.5 % / +1.5 % |
+| WLD | Long x20 | +1/5 | 50.00 $ | 45.88 $ | 🔴 -4.12 $ (-8.2 %) | +1.5 % | 0.2568 $ | 0.256 $ | -1 % / +1.5 % |
+| XRP | Long x20 | -3/5 | 50.00 $ | 43.90 $ | 🔴 -6.10 $ (-12.2 %) | +1.5 % | 0.8052 $ | 0.8011 $ | -1 % / +1.5 % |
+| ARB | Long x20 | -5/5 | 50.00 $ | 47.09 $ | 🔴 -2.91 $ (-5.8 %) | +1.5 % | 0.1051 $ | 0.1049 $ | -1 % / +1.5 % |
+| SOL | Long x20 | -3/5 | 50.00 $ | 44.83 $ | 🔴 -5.17 $ (-10.3 %) | +1.5 % | 60.07 $ | 59.82 $ | -1 % / +1.5 % |
+| STRK | Short x10 | +3/5 | 50.00 $ | 51.06 $ | 🟢 +1.06 $ (+2.1 %) | +2 % | 0.0609 $ | 0.06071 $ | -1.2 % / +1.5 % |
+| NEAR | Long x20 | +3/5 | 50.00 $ | 44.54 $ | 🔴 -5.46 $ (-10.9 %) | +1 % | 2.242 $ | 2.232 $ | -0.6 % / +1.5 % |
+| INJ | Long x20 | +5/5 | 50.00 $ | 44.56 $ | 🔴 -5.44 $ (-10.9 %) | +1 % | 5.182 $ | 5.159 $ | -0.6 % / +1.5 % |
+| HBAR | Long x20 | +1/5 | 50.00 $ | 47.07 $ | 🔴 -2.93 $ (-5.9 %) | +1 % | 0.04667 $ | 0.04658 $ | -0.6 % / +1.5 % |
+| ONDO | Long x10 | -1/5 | 50.00 $ | 49.83 $ | 🔴 -0.17 $ (-0.3 %) | +1.2 % | 0.1531 $ | 0.1532 $ | -0.5 % / +1.5 % |
+| JUP | Long x10 | +3/5 | 50.00 $ | 49.75 $ | 🔴 -0.25 $ (-0.5 %) | +0.8 % | 0.1968 $ | 0.1969 $ | -0.5 % / +1.5 % |
+| ENA | Long x10 | +3/5 | 50.00 $ | 49.50 $ | 🔴 -0.50 $ (-1.0 %) | +0.9 % | 0.1289 $ | 0.1289 $ | -0.5 % / +1.5 % |
+| ALGO | Long x10 | -1/5 | 50.00 $ | 49.50 $ | 🔴 -0.50 $ (-1.0 %) | +0.7 % | 0.107 $ | 0.107 $ | -0.5 % / +1.5 % |
+| XLM | Long x10 | -3/5 | 50.00 $ | 49.50 $ | 🔴 -0.50 $ (-1.0 %) | +0.5 % | 0.1152 $ | 0.1152 $ | -0.5 % / +1.5 % |
 
-14 trades ouverts, 4 fermés dont 1 gagnants. Mise fixe : 50 $ par trade, avant levier. Il faut 50 $ libres pour en ouvrir un.
+18 trades ouverts, 5 fermés dont 1 gagnants. Mise fixe : 50 $ par trade, avant levier. Il faut 50 $ libres pour en ouvrir un.
 
 ## Achats et ventes
 
 | Quand | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 26/12 23:26 | Long x10 | XLM | -50.00 $ |  |
+| 26/12 23:26 | Long x10 | ALGO | -50.00 $ |  |
+| 26/12 23:26 | Long x10 | ENA | -50.00 $ |  |
+| 26/12 23:26 | Long x10 | JUP | -50.00 $ |  |
+| 26/12 23:26 | Long x10 | ONDO | -50.00 $ |  |
+| 26/12 23:26 | Fermé | ZEC | +42.13 $ | 🔴 -7.87 $ |
 | 26/12 23:17 | Long x20 | HBAR | -50.00 $ |  |
 | 26/12 23:17 | Long x20 | INJ | -50.00 $ |  |
 | 26/12 23:17 | Long x20 | NEAR | -50.00 $ |  |
@@ -89,4 +99,4 @@ Long = pari sur la hausse, short = pari sur la baisse. Frais (0.05% de la positi
 
 Actualité lue : Cointelegraph, Decrypt (66 titres). Dernier : US crypto regulation: The year in review and what s at stake in 2027
 
-Technique : 6 appels à l'IA, 0 ratés ; 123 relevés, 5 erreurs ; 0.8 h simulées au total.
+Technique : 6 appels à l'IA, 0 ratés ; 129 relevés, 5 erreurs ; 0.8 h simulées au total.
