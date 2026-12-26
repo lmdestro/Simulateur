@@ -241,12 +241,13 @@ class Marche:
         return d
 
     def interdit(self, jeton):
-        """Coins comme NEXAi (-56,91 $) : toute alerte que les trades gagnants n'avaient pas.
+        """Coins comme NEXAi (-56,91 $) : un seul portefeuille détient une trop grosse part.
 
-        Les gagnants n'avaient que « Large Amount of LP Unlocked ». Sans contrôle réussi : interdit aussi.
+        Les autres alertes restent permises, les trades gagnants en avaient. Tant que le contrôle
+        n'a pas répondu, on attend : impossible de savoir si le coin ressemble à NEXAi.
         """
         graves = self.alertes.get(jeton)
-        return graves is None or any(g != "Large Amount of LP Unlocked" for g in graves)
+        return graves is None or any("single holder" in g.lower() for g in graves)
 
     def candidats(self):
         """Une paire par coin (la plus liquide) qui passe les filtres, avec son indice."""
