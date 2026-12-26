@@ -1,14 +1,14 @@
-# Top 50 AGRESSIF, levier x10 ou x20, solde : 9989.84 $
+# Top 50 AGRESSIF, levier x10 ou x20, solde : 9988.56 $
 
-**-10.16 $ (-0.10 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 22:32.
+**-11.44 $ (-0.11 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 22:34.
 
 | | |
 |---|---|
 | Argent libre | 9888.67 $ |
-| Valeur des coins détenus | 101.18 $ |
-| **Solde total** | **9989.84 $** |
+| Valeur des coins détenus | 99.90 $ |
+| **Solde total** | **9988.56 $** |
 | Gains et pertes encaissés | -11.33 $ |
-| Gains et pertes en cours | +1.18 $ |
+| Gains et pertes en cours | -0.10 $ |
 
 ## Ce que coûtent les trades
 
@@ -25,9 +25,9 @@ Déjà déduit du solde.
 
 | | Solde |
 |---|---|
-| Hasard | 9994.78 $ |
-| IA | 9989.84 $ |
-| Garder du Bitcoin | 9960.25 $ |
+| Hasard | 9993.30 $ |
+| IA | 9988.56 $ |
+| Garder du Bitcoin | 9969.66 $ |
 
 « Hasard » ouvre et ferme en même temps que l'IA, même mise et même levier, mais coin et sens tirés au sort. « Garder du Bitcoin » est sans levier.
 
@@ -37,8 +37,8 @@ Dernière décision de l'IA : 22:28, long TAO, short NEAR, long STRK, short ICP 
 
 | Coin | Sens | Misé | Vaut | Résultat | Estimé | Prix d'entrée | Prix actuel | Stop / objectif |
 |---|---|---|---|---|---|---|---|---|
-| NEAR | Short x10 | 50.00 $ | 50.62 $ | 🟢 +0.62 $ (+1.2 %) | +1.2 % | 2.228 $ | 2.223 $ | -0.5 % / +1 % |
-| ICP | Short x10 | 50.00 $ | 50.55 $ | 🟢 +0.55 $ (+1.1 %) | +0.8 % | 1.422 $ | 1.419 $ | -0.4 % / +0.7 % |
+| NEAR | Short x10 | 50.00 $ | 50.40 $ | 🟢 +0.40 $ (+0.8 %) | +1.2 % | 2.228 $ | 2.224 $ | -0.5 % / +1 % |
+| ICP | Short x10 | 50.00 $ | 49.50 $ | 🔴 -0.50 $ (-1.0 %) | +0.8 % | 1.422 $ | 1.422 $ | -0.4 % / +0.7 % |
 
 2 trades ouverts, 2 fermés dont 0 gagnants. Mise fixe : 50 $ par trade, avant levier. Il faut 50 $ libres pour en ouvrir un.
 
@@ -59,4 +59,4 @@ Long = pari sur la hausse, short = pari sur la baisse. Frais (0.05% de la positi
 
 Actualité lue : Cointelegraph, Decrypt (66 titres). Dernier : US crypto regulation: The year in review and what s at stake in 2027
 
-Technique : 2 appels à l'IA, 0 ratés ; 25 relevés, 1 erreurs ; 0.1 h simulées au total.
+Technique : 3 appels à l'IA, 0 ratés ; 31 relevés, 2 erreurs ; 0.2 h simulées au total.
