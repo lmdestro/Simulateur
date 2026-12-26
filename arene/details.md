@@ -1,14 +1,14 @@
 # Arène memecoins (argent fictif)
 
-Session terminée, 0.3 h simulées au total.
+Session en cours, 0.3 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
 | **IA** | 113.56 $ | +13.6 % | 1 | 1 | - |
 | **Sélective** | 99.61 $ | -0.4 % | 1 | 0 | - |
-| **Indice** | 96.36 $ | -3.6 % | 3 | 0 | - |
-| **Hasard** | 96.34 $ | -3.7 % | 3 | 0 | - |
 | **Repli** | 95.94 $ | -4.1 % | 6 | 1 | -3.29 $ |
+| **Hasard** | 95.31 $ | -4.7 % | 3 | 0 | - |
+| **Indice** | 94.98 $ | -5.0 % | 3 | 0 | - |
 
 **Trop tôt pour conclure : 1 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -25,6 +25,10 @@ Session terminée, 0.3 h simulées au total.
 ## Indice
 
 Achète les coins les mieux notés (la version d'avant, avec de plus grosses mises).
+
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 15.79 $ | -2.9 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -57,6 +61,10 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 15.79 $ | -0.7 % |
+
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
 | Scanny | -1.09 $ | -6.5 | fin de session | 3 min |
@@ -67,12 +75,12 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 3, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
+Appels à l'IA cette session : 1, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
 | DOG | +13.56 $ | +54.2 | objectif de l'IA (+40 %) | 1 min |
 
-Relevés : 54, erreurs réseau : 0. Refus fréquents : âge, liquidité, données manquantes, volume, arnaque probable.
+Relevés : 7, erreurs réseau : 0. Refus fréquents : âge, liquidité, volume, données manquantes.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
