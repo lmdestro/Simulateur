@@ -4,7 +4,7 @@ Après chaque trade, elle compare son estimation au résultat, puis corrige ses 
 
 ## Version 1
 
-Résultat avec ces règles : aucun trade.
+Résultat avec ces règles : 1 trades, moyenne -15.4% par trade, 0 gagnants.
 
 Son bilan : Règles reprises de la session n° 12, de 100 $ à 171,78 $.
 
