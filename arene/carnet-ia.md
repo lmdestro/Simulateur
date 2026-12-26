@@ -68,6 +68,19 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 
 ## Analyse de chaque trade
 
+**27/12 00:15, GRAM : estimé +1.5 %, obtenu -6.5 % (-3.27 $)**
+
+- Bilan : 1 gagnant, 9 perdants, -46.04$ sur 10 trades
+- Ce qui marche : STRK long x20 : Entrée collée à une résistance, stop -1% objectif +1.2% : Entrée collée à un obstacle et stop correctement ajusté.
+- Enquête GRAM : volume pendant le trade : x1.0 la normale (x2.5 à l'entrée) ; part des achats pendant le trade : 61% ; Bitcoin a fait +0.16% pendant le trade : le marché entier est allé contre toi ; support à 0.14% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; stop de 0.5% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : JUP short x10 : Volume x2.1, stop -0.5% objectif +1.5% : Volume élevé mais stop trop serré (le prix a reparti dans mon sens après la sortie).
+- Cause selon l'IA : ZRO short x10 : Volume x1.0, stop -1% objectif +1.5% : Volume insuffisant et stop trop serré (le prix a reparti dans mon sens après la sortie).
+- Cause selon l'IA : TAO long x20 : Volume x1.1, stop -1% objectif +1.5% : Volume insuffisant et stop trop serré (le prix a reparti dans mon sens après la sortie).
+- Cause selon l'IA : ZEC long x20 : Volume x1.5, stop -0.5% objectif +1.5% : Volume élevé mais stop trop serré (le prix a reparti dans mon sens après la sortie).
+- Cause selon l'IA : NEAR long x20 : Volume x0.6, stop -0.6% objectif +1.5% : Volume insuffisant et stop trop serré (le prix a reparti dans mon sens après la sortie).
+- Cause selon l'IA : ALGO long x10 : Volume x0.5, stop -0.5% objectif +1.5% : Volume insuffisant et stop trop serré (le prix a reparti dans mon sens après la sortie).
+- Décision : règles gardées
+
 **26/12 23:58, TAO : estimé +2.5 %, obtenu -13.5 % (-6.76 $)**
 
 - Bilan : 9 trades, 1 gagnant, moyenne -9.50% par trade, total -42.76$
