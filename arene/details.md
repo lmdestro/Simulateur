@@ -4,11 +4,11 @@ Session en cours, 1.2 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **IA** | 110.19 $ | +10.2 % | 2 | 1 | - |
+| **IA** | 107.65 $ | +7.7 % | 2 | 1 | - |
 | **Sélective** | 96.82 $ | -3.2 % | 2 | 0 | - |
-| **Hasard** | 89.76 $ | -10.2 % | 8 | 1 | -9.97 $ |
+| **Hasard** | 90.58 $ | -9.4 % | 8 | 1 | -9.97 $ |
 | **Indice** | 80.27 $ | -19.7 % | 9 | 0 | -16.96 $ |
-| **Repli** | 78.37 $ | -21.6 % | 11 | 1 | -20.28 $ |
+| **Repli** | 79.41 $ | -20.6 % | 11 | 1 | -20.28 $ |
 
 **Trop tôt pour conclure : 2 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -53,8 +53,8 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.12 $ | +10.6 % |
-| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 14.30 $ | -2.0 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.12 $ | +16.2 % |
+| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 14.30 $ | -0.4 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.00 $ | +12.1 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.00 $ | +17.9 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -96,13 +96,13 @@ Appels à l'IA cette session : 9, dont 0 ratés. [Son carnet de leçons](carnet-
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [OWL](https://dexscreener.com/solana/9jmm1W2WYsTT3Qv9PoKG1pe9PABe1ewtWfewDQvWB1VC) | 26.84 $ | +15.5 % |
+| [OWL](https://dexscreener.com/solana/9jmm1W2WYsTT3Qv9PoKG1pe9PABe1ewtWfewDQvWB1VC) | 26.84 $ | +5.7 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
 | ARRAKEEN | -6.19 $ | -21.8 | stop-loss | 4 min |
 | DOG | +13.56 $ | +54.2 | objectif de l'IA (+40 %) | 1 min |
 
-Relevés : 163, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
+Relevés : 169, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
