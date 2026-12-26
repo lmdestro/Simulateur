@@ -4,11 +4,11 @@ Session en cours, 0.3 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Repli** | 102.13 $ | +2.1 % | 1 | 1 | - |
-| **Indice** | 100.77 $ | +0.8 % | 2 | 1 | - |
+| **Repli** | 102.12 $ | +2.1 % | 1 | 1 | - |
+| **Indice** | 101.44 $ | +1.4 % | 2 | 1 | - |
 | **Sélective** | 97.38 $ | -2.6 % | 1 | 0 | - |
-| **IA** | 97.28 $ | -2.7 % | 1 | 0 | - |
-| **Hasard** | 92.84 $ | -7.2 % | 2 | 0 | - |
+| **IA** | 94.57 $ | -5.4 % | 1 | 0 | - |
+| **Hasard** | 92.73 $ | -7.3 % | 3 | 0 | - |
 
 **Trop tôt pour conclure : 1 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -18,7 +18,7 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 17.43 $ | +6.0 % |
+| [ARRAKEEN](https://dexscreener.com/solana/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah) | 17.43 $ | +10.0 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -52,11 +52,11 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 | En portefeuille | Mise | Variation |
 |---|---|---|
 | [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 15.01 $ | -5.8 % |
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.68 $ | +0.3 % |
-| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 16.97 $ | -6.8 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.68 $ | +0.2 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| Scanny | -2.18 $ | -12.8 | essoufflement (santé 20) | 5 min |
 | ARRAKEEN | -1.35 $ | -8.7 | recul de 31 % depuis le plus haut | 6 min |
 | Freenet | -1.07 $ | -6.7 | recul de 6 % depuis le plus haut | 6 min |
 
@@ -66,10 +66,14 @@ Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règ
 
 Appels à l'IA cette session : 3, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 0 version(s).
 
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [ZCAT](https://dexscreener.com/solana/HjH7UupHZg3L7EUJQLSKnVrETfidn2FjTBko3RECWPNf) | 48.64 $ | -1.8 % |
+
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
 | FlyTrader | -2.72 $ | -5.4 | IA : P1 a atteint son sommet et présente une variation négative récente, ce qui pourrait être une bonne occasion de prendre盈利 | 13 min |
 
-Relevés : 43, erreurs réseau : 1. Refus fréquents : âge, liquidité, volume, arnaque probable, données manquantes, presque personne ne vend.
+Relevés : 49, erreurs réseau : 1. Refus fréquents : âge, liquidité, volume, arnaque probable, données manquantes, presque personne ne vend.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
