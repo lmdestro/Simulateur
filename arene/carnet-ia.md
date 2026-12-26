@@ -2,6 +2,19 @@
 
 Après chaque trade, elle compare son estimation au résultat, puis corrige ses règles si besoin.
 
+## Version 5
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : Le trade a mal commencé avec une estimation positive, mais la performance réelle a été très mauvaise. Le coin a connu une forte baisse, ce qui a entraîné un écart important. Le stop-loss a été activé trop tôt, ce qui a limité les pertes, mais a également été un facteur négatif pour la performance gl
+
+- Respecter l'indice d'au moins 70 et une hausse 5 min d'au moins +20%
+- Miser 60 à 80% du capital par coin
+- Objectif de +25% et stop de -10%
+- Acheter des coins jeunes (8 à 25 min)
+- Garder un coin 15 minutes au maximum
+- Mise : 150$
+
 ## Version 4
 
 Résultat avec ces règles : 2 trades, moyenne -12.2% par trade, 1 gagnants.
@@ -55,6 +68,13 @@ Son bilan : Règles reprises de la session n° 12, de 100 $ à 171,78 $.
 - Garder un coin 15 minutes au maximum
 
 ## Analyse de chaque trade
+
+**22:01, ZANT : estimé -5 %, obtenu +5.1 % (+8.06 $) ; TELEPAD : estimé +25 %, obtenu -29.5 % (-48.04 $)**
+
+- Pourquoi : Le trade a mal commencé avec une estimation positive, mais la performance réelle a été très mauvaise. Le coin a connu une forte baisse, ce qui a entraîné un écart important. Le stop-loss a été activé trop tôt, ce qui a limité les pertes, mais a également été un facteur négatif pour la performance globale. Les règles actuelles semblent être trop restrictives, ce qui a conduit à des entrées tardives
+- Ce qui marche : Stop-loss
+- Ce qui rate : Estimation positive, entrée tardive, règles trop restrictives
+- Décision : règles corrigées
 
 **21:24, FRIED : estimé -5 %, obtenu -17.2 % (-30.91 $)**
 

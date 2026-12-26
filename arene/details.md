@@ -1,11 +1,11 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 1.7 h simulées au total.
+Session en cours, 1.8 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Hasard** | 248.78 $ | -17.1 % | 9 | 1 | -76.54 $ |
-| **Indice** | 237.94 $ | -20.7 % | 9 | 1 | -83.86 $ |
+| **Hasard** | 247.56 $ | -17.5 % | 9 | 1 | -76.54 $ |
+| **Indice** | 236.75 $ | -21.1 % | 9 | 1 | -83.86 $ |
 | **Repli** | 232.90 $ | -22.4 % | 8 | 1 | -72.14 $ |
 | **Sélective** | 217.51 $ | -27.5 % | 5 | 1 | -79.90 $ |
 | **IA** | 168.89 $ | -43.7 % | 8 | 2 | -182.42 $ |
@@ -14,17 +14,21 @@ Session en cours, 1.7 h simulées au total.
 
 ## Que deviennent les coins notés ?
 
-19 observations suivies au moins 30 minutes, achetées ou non. Avant frais.
+21 observations suivies au moins 30 minutes, achetées ou non. Avant frais.
 
 | Groupe | Coins | Variation médiane à 30 min | En hausse |
 |---|---|---|---|
-| Indice 45 et plus | 5 | -8.3 % | 20% |
+| Indice 45 et plus | 7 | -8.3 % | 29% |
 | Indice sous 45 | 8 | -9.7 % | 25% |
 | Refusés par l'anti-arnaque | 6 | -100.0 % | 17% |
 
 ## Indice
 
 Achète les coins les mieux notés (la version d'avant, avec de plus grosses mises).
+
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [BEEBRAIN](https://dexscreener.com/solana/BGABAfNxsGsRBZ64ynMU7Dc7g1Tf9HmmMTnwZAA23f5a) | 36.38 $ | +1.1 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -69,6 +73,10 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [BEEBRAIN](https://dexscreener.com/solana/BGABAfNxsGsRBZ64ynMU7Dc7g1Tf9HmmMTnwZAA23f5a) | 38.04 $ | +1.1 % |
+
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
 | Pyon | -0.27 $ | -0.7 | recul de 11 % depuis le plus haut | 20 min |
@@ -85,7 +93,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 19, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 4 version(s).
+Appels à l'IA cette session : 20, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 5 version(s).
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -98,6 +106,6 @@ Appels à l'IA cette session : 19, dont 0 ratés. [Son carnet de leçons](carnet
 | HIGHER | +69.88 $ | +35.1 | objectif de l'IA (+40 %) | 7 min |
 | ZANT | -34.56 $ | -15.4 | stop-loss | 3 min |
 
-Relevés : 313, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
+Relevés : 319, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
