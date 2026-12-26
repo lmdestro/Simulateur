@@ -4,7 +4,7 @@ Règles qu'elle a écrites elle-même, de la plus récente à la plus ancienne.
 
 ## Version 2
 
-Résultat avec ces règles : 4 trades, moyenne +9.5% par trade, 3 gagnants.
+Résultat avec ces règles : 5 trades, moyenne +15.1% par trade, 4 gagnants.
 
 Son bilan : 5 trades, moyenne +0.3% par trade, 2 gagnants.
 

@@ -1,25 +1,27 @@
-# Solde : 158.55 $
+# Solde : 166.46 $
 
-**+58.55 $ (+58.6 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:14.
+**+66.46 $ (+66.5 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:16.
 
 | | |
 |---|---|
-| Argent libre | 64.90 $ |
-| Valeur des coins détenus | 93.66 $ |
-| **Solde total** | **158.55 $** |
-| Gains et pertes encaissés | +33.43 $ |
-| Gains et pertes en cours | +25.14 $ |
+| Argent libre | 47.77 $ |
+| Valeur des coins détenus | 118.68 $ |
+| **Solde total** | **166.46 $** |
+| Gains et pertes encaissés | +59.25 $ |
+| Gains et pertes en cours | +7.22 $ |
 
 ## Trades en cours
 
 | Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
 |---|---|---|---|---|---|
-| [ZCAT](https://dexscreener.com/solana/HzBXkSN7xGMhzWqVwcLzfH3KfMgXcRp1v4JsPcdR3TVQ) | 68.52 $ | 93.66 $ | 🟢 +25.14 $ (+37 %) | 0.00001640 $ | 0.00002329 $ |
+| [didi](https://dexscreener.com/solana/AmgDxuLzeKijupt2eVXZ6MeottxWxYYoaYAv28FEQd7y) | 111.47 $ | 118.68 $ | 🟢 +7.22 $ (+6 %) | 0.00009789 $ | 0.0001092 $ |
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 19:15 | Achat | didi | -111.47 $ |  |
+| 19:15 | Vente | ZCAT | +94.34 $ | 🟢 +25.82 $ |
 | 19:12 | Vente | GOT | +56.94 $ | 🟢 +18.17 $ |
 | 19:06 | Vente | ARRAKEEN | +7.96 $ | 🔴 -1.84 $ |
 | 19:04 | Achat | ZCAT | -68.52 $ |  |
