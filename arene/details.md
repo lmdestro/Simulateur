@@ -1,12 +1,12 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 0.7 h simulées au total.
+Session en cours, 0.8 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
 | **IA** | 113.81 $ | +13.8 % | 5 | 3 | -4.89 $ |
-| **Sélective** | 100.00 $ | +0.0 % | 0 | 0 | - |
-| **Hasard** | 87.91 $ | -12.1 % | 6 | 0 | -8.98 $ |
+| **Sélective** | 98.95 $ | -1.1 % | 0 | 0 | - |
+| **Hasard** | 90.41 $ | -9.6 % | 6 | 0 | -8.98 $ |
 | **Repli** | 87.71 $ | -12.3 % | 4 | 0 | -4.45 $ |
 | **Indice** | 82.54 $ | -17.5 % | 7 | 0 | -12.53 $ |
 
@@ -30,6 +30,10 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 20.00 $ | +0.0 % |
+
 ## Repli
 
 Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
@@ -47,7 +51,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +25.2 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +44.9 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -72,6 +76,6 @@ Appels à l'IA cette session : 8, dont 0 ratés. [Son carnet de leçons](carnet-
 | WLCCC | -4.57 $ | -9.1 | stop-loss | 17 min |
 | SINCO | +8.41 $ | +43.1 | objectif de l'IA (+50 %) | 5 min |
 
-Relevés : 133, erreurs réseau : 47. Refus fréquents : liquidité, âge, volume, arnaque probable, données manquantes, presque personne ne vend.
+Relevés : 139, erreurs réseau : 47. Refus fréquents : liquidité, âge, arnaque probable, volume, données manquantes, presque personne ne vend.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
