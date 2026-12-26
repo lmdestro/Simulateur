@@ -6,9 +6,9 @@ Session en cours, 0.8 h simulées au total.
 |---|---|---|---|---|---|
 | **IA** | 107.37 $ | +7.4 % | 2 | 1 | - |
 | **Sélective** | 96.82 $ | -3.2 % | 2 | 0 | - |
-| **Hasard** | 91.60 $ | -8.4 % | 4 | 1 | -1.51 $ |
-| **Indice** | 84.63 $ | -15.4 % | 6 | 0 | -10.30 $ |
-| **Repli** | 84.57 $ | -15.4 % | 8 | 1 | -11.64 $ |
+| **Hasard** | 91.48 $ | -8.5 % | 4 | 1 | -1.51 $ |
+| **Indice** | 83.35 $ | -16.7 % | 6 | 0 | -10.30 $ |
+| **Repli** | 81.70 $ | -18.3 % | 8 | 1 | -11.64 $ |
 
 **Trop tôt pour conclure : 2 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -28,9 +28,9 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 14.37 $ | +4.3 % |
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.17 $ | -1.7 % |
-| [DEX](https://dexscreener.com/solana/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH) | 12.92 $ | +0.0 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 14.37 $ | +3.1 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.17 $ | -6.8 % |
+| [DEX](https://dexscreener.com/solana/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH) | 12.92 $ | -3.8 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -56,9 +56,10 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 17.43 $ | -1.5 % |
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 16.62 $ | -0.2 % |
-| [DEX](https://dexscreener.com/solana/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH) | 15.18 $ | +1.0 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 17.43 $ | -6.6 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 16.62 $ | -1.4 % |
+| [DEX](https://dexscreener.com/solana/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH) | 15.18 $ | -2.8 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.12 $ | -2.3 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -77,11 +78,11 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 16.13 $ | -1.9 % |
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 15.04 $ | +4.3 % |
-| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.00 $ | -9.0 % |
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 14.35 $ | -1.7 % |
-| [DEX](https://dexscreener.com/solana/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH) | 13.98 $ | +0.0 % |
+| [TAPP](https://dexscreener.com/solana/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN) | 16.13 $ | -1.1 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 15.04 $ | +3.1 % |
+| [Freenet](https://dexscreener.com/solana/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx) | 15.00 $ | -0.9 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 14.35 $ | -6.8 % |
+| [DEX](https://dexscreener.com/solana/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH) | 13.98 $ | -3.8 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -101,6 +102,6 @@ Appels à l'IA cette session : 6, dont 0 ratés. [Son carnet de leçons](carnet-
 | ARRAKEEN | -6.19 $ | -21.8 | stop-loss | 4 min |
 | DOG | +13.56 $ | +54.2 | objectif de l'IA (+40 %) | 1 min |
 
-Relevés : 91, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
+Relevés : 97, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
