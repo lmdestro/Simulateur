@@ -4,9 +4,9 @@ Session en cours, 1.3 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Sélective** | 289.46 $ | -3.5 % | 4 | 1 | -20.38 $ |
-| **Hasard** | 248.17 $ | -17.3 % | 8 | 1 | -69.41 $ |
-| **Indice** | 237.36 $ | -20.9 % | 8 | 1 | -77.15 $ |
+| **Sélective** | 301.24 $ | +0.4 % | 4 | 1 | -20.38 $ |
+| **Hasard** | 246.15 $ | -18.0 % | 8 | 1 | -69.41 $ |
+| **Indice** | 235.42 $ | -21.5 % | 8 | 1 | -77.15 $ |
 | **Repli** | 232.90 $ | -22.4 % | 8 | 1 | -72.14 $ |
 | **IA** | 208.88 $ | -30.4 % | 6 | 1 | -107.35 $ |
 
@@ -28,7 +28,7 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 36.10 $ | +2.0 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 36.10 $ | -3.6 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -47,7 +47,7 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 59.71 $ | +25.5 % |
+| [FRIED](https://dexscreener.com/solana/6zA4pyq81scr9jh2dpXxk5NFgci8uaUg1hK6wrz6gy6x) | 59.71 $ | +46.0 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -77,7 +77,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 37.74 $ | +2.0 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 37.74 $ | -3.6 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -105,6 +105,6 @@ Appels à l'IA cette session : 15, dont 0 ratés. [Son carnet de leçons](carnet
 | HIGHER | +69.88 $ | +35.1 | objectif de l'IA (+40 %) | 7 min |
 | ZANT | -34.56 $ | -15.4 | stop-loss | 3 min |
 
-Relevés : 229, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
+Relevés : 235, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
