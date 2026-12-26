@@ -4,21 +4,21 @@ Session en cours, 2.7 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **Sélective** | 94.97 $ | -5.0 % | 6 | 2 | -15.90 $ |
+| **Sélective** | 93.31 $ | -6.7 % | 6 | 2 | -15.90 $ |
 | **Hasard** | 85.37 $ | -14.6 % | 15 | 3 | -26.85 $ |
-| **Indice** | 78.74 $ | -21.3 % | 14 | 2 | -30.48 $ |
-| **Repli** | 70.92 $ | -29.1 % | 18 | 3 | -37.49 $ |
+| **Indice** | 77.98 $ | -22.0 % | 14 | 2 | -30.48 $ |
+| **Repli** | 69.58 $ | -30.4 % | 18 | 3 | -37.49 $ |
 | **IA** | 30.29 $ | -69.7 % | 15 | 6 | -133.78 $ |
 
 **Trop tôt pour conclure : 6 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
 ## Que deviennent les coins notés ?
 
-28 observations suivies au moins 30 minutes, achetées ou non. Avant frais.
+29 observations suivies au moins 30 minutes, achetées ou non. Avant frais.
 
 | Groupe | Coins | Variation médiane à 30 min | En hausse |
 |---|---|---|---|
-| Indice 45 et plus | 7 | -11.5 % | 14% |
+| Indice 45 et plus | 8 | -10.4 % | 25% |
 | Indice sous 45 | 13 | -6.6 % | 46% |
 | Refusés par l'anti-arnaque | 8 | -100.0 % | 25% |
 
@@ -28,8 +28,8 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.49 $ | +20.4 % |
-| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 11.61 $ | -11.0 % |
+| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.49 $ | +9.4 % |
+| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 11.61 $ | -6.1 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -50,7 +50,7 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 19.25 $ | -1.4 % |
+| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 19.25 $ | -10.3 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -67,7 +67,7 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.83 $ | +20.4 % |
+| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.83 $ | +9.4 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -103,7 +103,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 24, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 3 version(s).
+Appels à l'IA cette session : 25, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 3 version(s).
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -118,6 +118,6 @@ Appels à l'IA cette session : 24, dont 0 ratés. [Son carnet de leçons](carnet
 | BLASTED | +11.54 $ | +16.8 | IA : Objectif de +50% atteint | 6 min |
 | ATTENTION | +0.99 $ | +4.0 | IA : Objectif de +45% atteint | 26 min |
 
-Relevés : 427, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
+Relevés : 433, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
