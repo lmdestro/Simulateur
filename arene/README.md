@@ -1,21 +1,21 @@
-# Solde : 128.57 $
+# Solde : 138.81 $
 
-**+28.57 $ (+28.6 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:06.
+**+38.81 $ (+38.8 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:08.
 
 | | |
 |---|---|
 | Argent libre | 7.96 $ |
-| Valeur des coins détenus | 120.61 $ |
-| **Solde total** | **128.57 $** |
+| Valeur des coins détenus | 130.85 $ |
+| **Solde total** | **138.81 $** |
 | Gains et pertes encaissés | +15.26 $ |
-| Gains et pertes en cours | +13.32 $ |
+| Gains et pertes en cours | +23.56 $ |
 
 ## Trades en cours
 
 | Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
 |---|---|---|---|---|---|
-| [GOT](https://dexscreener.com/solana/BXL34Vohauq71Jra3oUT9fL7TmefrBpxHQ2SU4Z6Ajf4) | 38.77 $ | 41.76 $ | 🟢 +2.99 $ (+8 %) | 0.0001090 $ | 0.0001225 $ |
-| [ZCAT](https://dexscreener.com/solana/HzBXkSN7xGMhzWqVwcLzfH3KfMgXcRp1v4JsPcdR3TVQ) | 68.52 $ | 78.85 $ | 🟢 +10.33 $ (+15 %) | 0.00001640 $ | 0.00001961 $ |
+| [GOT](https://dexscreener.com/solana/BXL34Vohauq71Jra3oUT9fL7TmefrBpxHQ2SU4Z6Ajf4) | 38.77 $ | 49.95 $ | 🟢 +11.18 $ (+29 %) | 0.0001090 $ | 0.0001464 $ |
+| [ZCAT](https://dexscreener.com/solana/HzBXkSN7xGMhzWqVwcLzfH3KfMgXcRp1v4JsPcdR3TVQ) | 68.52 $ | 80.90 $ | 🟢 +12.38 $ (+18 %) | 0.00001640 $ | 0.00002012 $ |
 
 ## Achats et ventes
 
