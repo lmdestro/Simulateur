@@ -1,6 +1,6 @@
 # Solde : 100.00 $
 
-**+0.00 $ (+0.0 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 17:00.
+**+0.00 $ (+0.0 %)** depuis le départ à 100.00 $ fictifs. Session terminée.
 
 | | |
 |---|---|
