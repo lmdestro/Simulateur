@@ -1,6 +1,6 @@
 # Solde : 107.37 $
 
-**+7.37 $ (+7.4 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:02.
+**+7.37 $ (+7.4 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 18:04.
 
 | | |
 |---|---|
