@@ -1,13 +1,13 @@
 # Arène memecoins (argent fictif)
 
-Session en cours, 2.4 h simulées au total.
+Session en cours, 2.5 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
 | **Sélective** | 96.26 $ | -3.7 % | 6 | 2 | -15.90 $ |
-| **Hasard** | 89.51 $ | -10.5 % | 14 | 3 | -21.80 $ |
-| **Indice** | 78.38 $ | -21.6 % | 14 | 2 | -30.48 $ |
-| **Repli** | 70.42 $ | -29.6 % | 17 | 3 | -32.49 $ |
+| **Hasard** | 85.37 $ | -14.6 % | 15 | 3 | -26.85 $ |
+| **Indice** | 78.39 $ | -21.6 % | 14 | 2 | -30.48 $ |
+| **Repli** | 68.43 $ | -31.6 % | 18 | 3 | -37.49 $ |
 | **IA** | 37.95 $ | -62.0 % | 13 | 6 | -126.11 $ |
 
 **Trop tôt pour conclure : 6 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
@@ -28,7 +28,7 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.49 $ | +0.0 % |
+| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.49 $ | +0.1 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -62,11 +62,11 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 14.77 $ | -14.7 % |
-| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.83 $ | +0.0 % |
+| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.83 $ | +0.1 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| FlyTrader | -5.00 $ | -33.8 | stop-loss | 18 min |
 | GOT | +1.57 $ | +11.5 | recul de 42 % depuis le plus haut | 31 min |
 | BLASTED | +5.15 $ | +39.8 | recul de 22 % depuis le plus haut | 34 min |
 | WIN | -4.36 $ | -32.6 | stop-loss | 7 min |
@@ -76,18 +76,14 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 | GOAT | -2.67 $ | -16.1 | recul de 15 % depuis le plus haut | 18 min |
 | DEX | -3.43 $ | -22.6 | recul de 18 % depuis le plus haut | 8 min |
 | Pyon | -2.54 $ | -14.5 | essoufflement (santé 20) | 15 min |
-| Hinode | -6.98 $ | -41.5 | stop-loss | 1 min |
 
 ## Hasard
 
 Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
-| En portefeuille | Mise | Variation |
-|---|---|---|
-| [WIN](https://dexscreener.com/solana/GJxAfVi3KwyGuKPMHGx7aLKCnFLvQBPbUDyFDQvtCk1S) | 14.25 $ | +0.0 % |
-
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| WIN | -5.05 $ | -35.5 | stop-loss | 2 min |
 | GOT | +1.89 $ | +12.1 | recul de 42 % depuis le plus haut | 31 min |
 | BLASTED | +9.27 $ | +72.3 | recul de 21 % depuis le plus haut | 38 min |
 | Scanny | -2.17 $ | -13.9 | recul de 11 % depuis le plus haut | 13 min |
@@ -97,13 +93,12 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 | TAPP | -1.41 $ | -8.8 | recul de 7 % depuis le plus haut | 37 min |
 | GOAT | -1.89 $ | -12.6 | recul de 15 % depuis le plus haut | 22 min |
 | DEX | -2.95 $ | -21.1 | recul de 15 % depuis le plus haut | 6 min |
-| Pyon | -2.21 $ | -15.4 | essoufflement (santé 20) | 6 min |
 
 ## IA
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 21, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 2 version(s).
+Appels à l'IA cette session : 22, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 2 version(s).
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -118,6 +113,6 @@ Appels à l'IA cette session : 21, dont 0 ratés. [Son carnet de leçons](carnet
 | FlyTrader | -0.28 $ | -1.1 | IA : Dernière variation négative, risque de perte importante | 12 min |
 | 量子猫 | +0.50 $ | +2.0 | IA : Gains déjà pris et risque de perte importante. | 6 min |
 
-Relevés : 385, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
+Relevés : 391, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
