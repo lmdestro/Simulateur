@@ -4,9 +4,9 @@ Session en cours, 0.9 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **IA** | 113.81 $ | +13.8 % | 5 | 3 | -4.89 $ |
-| **Sélective** | 101.20 $ | +1.2 % | 0 | 0 | - |
-| **Hasard** | 90.07 $ | -9.9 % | 6 | 0 | -8.98 $ |
+| **IA** | 111.69 $ | +11.7 % | 5 | 3 | -4.89 $ |
+| **Sélective** | 100.19 $ | +0.2 % | 0 | 0 | - |
+| **Hasard** | 92.10 $ | -7.9 % | 6 | 0 | -8.98 $ |
 | **Repli** | 87.71 $ | -12.3 % | 4 | 0 | -4.45 $ |
 | **Indice** | 82.54 $ | -17.5 % | 7 | 0 | -12.53 $ |
 
@@ -32,7 +32,7 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 20.00 $ | +11.7 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 20.00 $ | +6.5 % |
 
 ## Repli
 
@@ -51,7 +51,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +42.2 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +58.2 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -66,7 +66,11 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règles, elle décide de tout.
 
-Appels à l'IA cette session : 9, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
+Appels à l'IA cette session : 10, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
+
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [NEXAi](https://dexscreener.com/solana/3bC2ftMmrv1Mny2RLhxYiEnTa1p8M3UjLJDPTym7pvZ3) | 56.91 $ | +0.0 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -76,6 +80,6 @@ Appels à l'IA cette session : 9, dont 0 ratés. [Son carnet de leçons](carnet-
 | WLCCC | -4.57 $ | -9.1 | stop-loss | 17 min |
 | SINCO | +8.41 $ | +43.1 | objectif de l'IA (+50 %) | 5 min |
 
-Relevés : 157, erreurs réseau : 47. Refus fréquents : liquidité, âge, arnaque probable, données manquantes, volume, presque personne ne vend.
+Relevés : 163, erreurs réseau : 47. Refus fréquents : liquidité, âge, arnaque probable, données manquantes, volume, presque personne ne vend.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
