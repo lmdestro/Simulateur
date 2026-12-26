@@ -1,23 +1,26 @@
-# Solde : 37.95 $
+# Solde : 35.62 $
 
-**-62.05 $ (-62.0 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:34.
+**-64.38 $ (-64.4 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:36.
 
 | | |
 |---|---|
-| Argent libre | 37.95 $ |
-| Valeur des coins détenus | 0.00 $ |
-| **Solde total** | **37.95 $** |
+| Argent libre | 11.39 $ |
+| Valeur des coins détenus | 24.23 $ |
+| **Solde total** | **35.62 $** |
 | Gains et pertes encaissés | -62.04 $ |
-| Gains et pertes en cours | +0.00 $ |
+| Gains et pertes en cours | -2.34 $ |
 
 ## Trades en cours
 
-Aucun.
+| Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
+|---|---|---|---|---|---|
+| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 26.57 $ | 24.23 $ | 🔴 -2.34 $ (-9 %) | 0.0002072 $ | 0.0001981 $ |
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 19:35 | Achat | BLASTED | -26.57 $ |  |
 | 19:29 | Vente | Bagcrab | +0.00 $ | 🔴 -88.56 $ |
 | 19:27 | Achat | Bagcrab | -88.56 $ |  |
 | 19:24 | Vente | WIN | +84.06 $ | 🔴 -14.99 $ |

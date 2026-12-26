@@ -6,9 +6,9 @@ Session en cours, 2.5 h simulées au total.
 |---|---|---|---|---|---|
 | **Sélective** | 96.26 $ | -3.7 % | 6 | 2 | -15.90 $ |
 | **Hasard** | 85.37 $ | -14.6 % | 15 | 3 | -26.85 $ |
-| **Indice** | 76.28 $ | -23.7 % | 14 | 2 | -30.48 $ |
-| **Repli** | 67.14 $ | -32.9 % | 18 | 3 | -37.49 $ |
-| **IA** | 37.95 $ | -62.0 % | 13 | 6 | -126.11 $ |
+| **Indice** | 77.51 $ | -22.5 % | 14 | 2 | -30.48 $ |
+| **Repli** | 68.40 $ | -31.6 % | 18 | 3 | -37.49 $ |
+| **IA** | 35.62 $ | -64.4 % | 13 | 6 | -126.11 $ |
 
 **Trop tôt pour conclure : 6 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -28,7 +28,7 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.49 $ | -10.5 % |
+| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.49 $ | -0.2 % |
 | [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 11.61 $ | +0.0 % |
 
 | Vendu | Gain | % | Raison | Durée |
@@ -63,7 +63,7 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.83 $ | -10.5 % |
+| [FRIED](https://dexscreener.com/solana/8XZX8XDwxURpbo8ZyGL2KURbsFbrR77WVM9jLyp6CWya) | 12.83 $ | -0.2 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -101,6 +101,10 @@ Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règ
 
 Appels à l'IA cette session : 23, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 3 version(s).
 
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 26.57 $ | -4.4 % |
+
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
 | Bagcrab | -88.56 $ | -100.0 | liquidité retirée | 2 min |
@@ -114,6 +118,6 @@ Appels à l'IA cette session : 23, dont 0 ratés. [Son carnet de leçons](carnet
 | FlyTrader | -0.28 $ | -1.1 | IA : Dernière variation négative, risque de perte importante | 12 min |
 | 量子猫 | +0.50 $ | +2.0 | IA : Gains déjà pris et risque de perte importante. | 6 min |
 
-Relevés : 397, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
+Relevés : 403, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, données manquantes, volume, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
