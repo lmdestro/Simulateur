@@ -4,11 +4,11 @@ Session en cours, 2.1 h simulées au total.
 
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
-| **IA** | 138.81 $ | +38.8 % | 8 | 4 | -17.35 $ |
-| **Sélective** | 104.21 $ | +4.2 % | 3 | 0 | - |
-| **Hasard** | 93.41 $ | -6.6 % | 10 | 1 | -17.34 $ |
-| **Indice** | 80.13 $ | -19.9 % | 12 | 0 | -28.28 $ |
-| **Repli** | 75.73 $ | -24.3 % | 15 | 1 | -32.02 $ |
+| **IA** | 137.08 $ | +37.1 % | 8 | 4 | -17.35 $ |
+| **Sélective** | 111.74 $ | +11.7 % | 3 | 0 | - |
+| **Hasard** | 97.44 $ | -2.6 % | 11 | 1 | -18.53 $ |
+| **Indice** | 85.34 $ | -14.7 % | 12 | 0 | -28.28 $ |
+| **Repli** | 80.43 $ | -19.6 % | 15 | 1 | -32.02 $ |
 
 **Trop tôt pour conclure : 3 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
 
@@ -28,8 +28,8 @@ Achète les coins les mieux notés (la version d'avant, avec de plus grosses mis
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 11.84 $ | +63.2 % |
-| [GOT](https://dexscreener.com/solana/BXL34Vohauq71Jra3oUT9fL7TmefrBpxHQ2SU4Z6Ajf4) | 14.06 $ | +42.1 % |
+| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 11.84 $ | +118.7 % |
+| [GOT](https://dexscreener.com/solana/BXL34Vohauq71Jra3oUT9fL7TmefrBpxHQ2SU4Z6Ajf4) | 14.06 $ | +34.4 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -50,8 +50,8 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 19.36 $ | +42.9 % |
-| [GOT](https://dexscreener.com/solana/BXL34Vohauq71Jra3oUT9fL7TmefrBpxHQ2SU4Z6Ajf4) | 20.15 $ | +40.8 % |
+| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 19.36 $ | +91.5 % |
+| [GOT](https://dexscreener.com/solana/BXL34Vohauq71Jra3oUT9fL7TmefrBpxHQ2SU4Z6Ajf4) | 20.15 $ | +33.1 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -65,8 +65,8 @@ Attend une baisse de 8 à 25 % après un sommet, puis achète au rebond.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 12.95 $ | +36.0 % |
-| [GOT](https://dexscreener.com/solana/BXL34Vohauq71Jra3oUT9fL7TmefrBpxHQ2SU4Z6Ajf4) | 13.60 $ | +42.1 % |
+| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 12.95 $ | +82.2 % |
+| [GOT](https://dexscreener.com/solana/BXL34Vohauq71Jra3oUT9fL7TmefrBpxHQ2SU4Z6Ajf4) | 13.60 $ | +34.4 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -87,13 +87,13 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [FlyTrader](https://dexscreener.com/solana/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz) | 13.12 $ | +10.4 % |
-| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 12.81 $ | +63.2 % |
-| [GOT](https://dexscreener.com/solana/BXL34Vohauq71Jra3oUT9fL7TmefrBpxHQ2SU4Z6Ajf4) | 15.60 $ | +42.1 % |
-| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 15.60 $ | -5.8 % |
+| [BLASTED](https://dexscreener.com/solana/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ) | 12.81 $ | +118.7 % |
+| [GOT](https://dexscreener.com/solana/BXL34Vohauq71Jra3oUT9fL7TmefrBpxHQ2SU4Z6Ajf4) | 15.60 $ | +34.4 % |
+| [Scanny](https://dexscreener.com/solana/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq) | 15.60 $ | -5.7 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
+| FlyTrader | -1.19 $ | -9.0 | recul de 12 % depuis le plus haut | 23 min |
 | didi | -6.28 $ | -39.6 | stop-loss | 2 min |
 | Freenet | -0.04 $ | -0.3 | recul de 10 % depuis le plus haut | 40 min |
 | TAPP | -1.41 $ | -8.8 | recul de 7 % depuis le plus haut | 37 min |
@@ -103,7 +103,6 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 | ARRAKEEN | +1.07 $ | +6.7 | recul de 32 % depuis le plus haut | 21 min |
 | Scanny | -1.09 $ | -6.5 | fin de session | 3 min |
 | FlyTrader | -1.51 $ | -9.9 | fin de session | 3 min |
-| Freenet | -1.06 $ | -6.9 | fin de session | 3 min |
 
 ## IA
 
@@ -113,8 +112,8 @@ Appels à l'IA cette session : 18, dont 0 ratés. [Son carnet de leçons](carnet
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [GOT](https://dexscreener.com/solana/BXL34Vohauq71Jra3oUT9fL7TmefrBpxHQ2SU4Z6Ajf4) | 77.53 $ | +34.3 % |
-| [ZCAT](https://dexscreener.com/solana/HzBXkSN7xGMhzWqVwcLzfH3KfMgXcRp1v4JsPcdR3TVQ) | 68.52 $ | +22.7 % |
+| [GOT](https://dexscreener.com/solana/BXL34Vohauq71Jra3oUT9fL7TmefrBpxHQ2SU4Z6Ajf4) | 77.53 $ | +27.0 % |
+| [ZCAT](https://dexscreener.com/solana/HzBXkSN7xGMhzWqVwcLzfH3KfMgXcRp1v4JsPcdR3TVQ) | 68.52 $ | +24.2 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -127,6 +126,6 @@ Appels à l'IA cette session : 18, dont 0 ratés. [Son carnet de leçons](carnet
 | ARRAKEEN | -6.19 $ | -21.8 | stop-loss | 4 min |
 | DOG | +13.56 $ | +54.2 | objectif de l'IA (+40 %) | 1 min |
 
-Relevés : 319, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
+Relevés : 325, erreurs réseau : 0. Refus fréquents : liquidité, âge, presque personne ne vend, volume, données manquantes, arnaque probable.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
