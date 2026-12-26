@@ -68,6 +68,20 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 
 ## Analyse de chaque trade
 
+**26/12 23:35, ZEC : estimé +1.5 %, obtenu -15.7 % (-7.87 $) ; NEAR : estimé +1 %, obtenu -14.5 % (-7.25 $) ; ALGO : estimé +0.7 %, obtenu -7.5 % (-3.77 $) ; INJ : estimé +1 %, obtenu -15.5 % (-7.76 $)**
+
+- Bilan : 5 trades, 1 gagnant, moyenne -6.89% par trade, total -17.23$
+- Ce qui marche : STRK long x20: Bonne entrée, objectif atteint. Le trade a été bien géré.
+- Enquête ZEC : volume pendant le trade : x0.7 la normale (x1.5 à l'entrée) ; part des achats pendant le trade : 42% ; Bitcoin a fait -0.35% pendant le trade : le marché entier est allé contre toi ; résistance à 0.62% du prix d'entrée, avant ton objectif de 1.5% ; stop de 0.5% plus petit que l'agitation normale sur 1h (0.6%) ; graphique à l'entrée : score -3/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
+- Enquête NEAR : volume pendant le trade : x1.2 la normale (x0.6 à l'entrée) ; part des achats pendant le trade : 28% ; Bitcoin a fait -0.50% pendant le trade : le marché entier est allé contre toi ; résistance à 0.13% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; stop de 0.6% plus petit que l'agitation normale sur 1h (0.6%) ; graphique à l'entrée : score +3/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête ALGO : volume pendant le trade : x1.0 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 50% ; Bitcoin a fait -0.26% pendant le trade : le marché entier est allé contre toi ; résistance à 0.28% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; stop de 0.5% plus petit que l'agitation normale sur 1h (0.7%) ; graphique à l'entrée : score -1/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
+- Enquête INJ : volume pendant le trade : x0.3 la normale (x0.2 à l'entrée) ; part des achats pendant le trade : 37% ; Bitcoin a fait -0.47% pendant le trade : le marché entier est allé contre toi ; résistance à 0.21% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : JUP short x10: Entrée trop tardive, stop trop serré. Le prix a reparti dans le sens du trade après la sortie.
+- Cause selon l'IA : ZRO short x10: Mauvais sens par rapport à la tendance, stop trop serré. Le prix a reparti dans le sens du trade après la sortie.
+- Cause selon l'IA : TAO long x20: Mauvais sens par rapport à la tendance, stop trop serré. Le prix a reparti dans le sens du trade après la sortie.
+- Cause selon l'IA : ZEC long x20: Mauvais sens par rapport à la tendance, stop trop serré. Le prix a reparti dans le sens du trade après la sortie.
+- Décision : règles gardées
+
 **26/12 23:11, JUP : estimé +1.5 %, obtenu -6.1 % (-3.05 $) ; ZRO : estimé +1.5 %, obtenu -12.3 % (-6.17 $) ; TAO : estimé +1.5 %, obtenu -22.5 % (-11.26 $) ; STRK : estimé +1.2 %, obtenu +22.3 % (+11.13 $)**
 
 - Bilan : 3 trades, 0 gagnants, moyenne -13.66% par trade, total -20.49$
