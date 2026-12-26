@@ -2,20 +2,20 @@
 
 **73.29 $** pour 100 $ de départ, soit **-26.71 $ (-26.7 %)**
 
-`█▇▅▄▄▂▂▂▁▁`
+`█▇▅▄▄▂▂▂▁▁▁`
 
 **Trop tôt pour conclure : 6 trades sur 200 minimum.**
 
 | | |
 |---|---|
 | État | en cours |
-| Durée totale simulée | 4.0 h |
+| Durée totale simulée | 4.5 h |
 | Trades clôturés | 6 |
 | Gagnants / perdants | 0 / 6 |
 | Pire chute | -26.7 % |
 | Résultat sans les 3 meilleurs trades | -18.88 $ |
 | Coins tombés à zéro | 0 |
-| Relevés reçus / erreurs (cette session) | 721 / 0 |
+| Relevés reçus / erreurs (cette session) | 811 / 0 |
 
 ## 30 derniers trades
 
