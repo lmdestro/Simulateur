@@ -1,6 +1,6 @@
 # Top 50 crypto avec levier, solde : 100.00 $
 
-**+0.00 $ (+0.00 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:17.
+**+0.00 $ (+0.00 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:19.
 
 | | |
 |---|---|
@@ -25,7 +25,7 @@ Déjà déduit du solde.
 
 | | Solde |
 |---|---|
-| Garder du Bitcoin | 100.21 $ |
+| Garder du Bitcoin | 100.19 $ |
 | IA | 100.00 $ |
 | Hasard | 100.00 $ |
 
@@ -44,4 +44,4 @@ Long = pari sur la hausse, short = pari sur la baisse. Frais (0.05% de la positi
 
 50 cryptos suivies, choisies par capitalisation : BTC, ETH, BNB, XRP, SOL, TRX, HYPE, ZEC, DOGE, LINK, ADA, XLM, BCH, LTC, NEAR, UNI, AVAX, SUI, GRAM, TAO, HBAR, SHIB, U, ENA, QNT, PEPE, AAVE, JST, MORPHO, PUMP, SKY, ASTER, WLD, ALGO, DOT, ICP, ETC, ARB, ONDO, JUP, NIGHT, POL, RENDER, CAKE, ATOM, NEXO, INJ, STRK, ZRO, DASH.
 
-Technique : 2 appels à l'IA, 0 ratés ; 42 relevés, 0 erreurs ; 0.2 h simulées au total.
+Technique : 3 appels à l'IA, 0 ratés ; 48 relevés, 0 erreurs ; 0.3 h simulées au total.
