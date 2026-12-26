@@ -45,6 +45,7 @@ class IA(Strategie):
     part_max, positions_max, voit_dangers, arret_auto = 1.0, 99, True, False
     demander = staticmethod(demander)
     pause_s = 90
+    peut_changer = False
     bavard = True
     en_fil = True             # False dans les tests
 
@@ -94,7 +95,8 @@ class IA(Strategie):
             return
         self.prochaine = t + self.pause_s
         neufs = len(self.e["trades"]) - self.e["lecon_a"]
-        if neufs >= LECON_TOUS_LES or self.bilan_demande and neufs >= 2:
+        # Simulation 2 : même logique que la session montée à 113,81 $, jamais modifiée.
+        if self.peut_changer and (neufs >= LECON_TOUS_LES or self.bilan_demande and neufs >= 2):
             self.bilan_demande = False
             self._lancer("carnet", self._question_bilan(), CARNET)
         elif candidats or self.e["positions"]:
@@ -198,4 +200,4 @@ class IA(Strategie):
             fin = C[i + 1]["a"] if i + 1 < len(C) else len(tr)
             L += [f"## Version {C[i]['numero']}", "", f"Résultat avec ces règles : {self._resultat(tr[C[i]['a']:fin])}.", "",
                   f"Son bilan : {C[i]['bilan']}", ""] + [f"- {x}" for x in C[i]["lecons"]] + [""]
-        return "\n".join(L if C else L + [f"Rien encore : premier bilan après {LECON_TOUS_LES} trades."]) + "\n"
+        return "\n".join(L if C else L + ["Simulation 2 : elle garde sa logique d'origine et ne réécrit jamais ses règles."]) + "\n"

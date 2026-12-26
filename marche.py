@@ -182,7 +182,8 @@ class Marche:
             return self.lire(url)
         except Exception as err:
             self.erreurs += 1
-            print(f"{quoi} indisponible : {err}", flush=True)
+            if quoi != "GeckoTerminal":
+                print(f"{quoi} indisponible : {err}", flush=True)
 
     def decouvrir(self):
         t, jetons = self.horloge(), []

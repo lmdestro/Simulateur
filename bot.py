@@ -116,7 +116,7 @@ class Arene:
         s = self.s[4]
         e, b, t = s.e, s.bilan(), self.m.horloge()
         diff = b["total"] - e["depart"]
-        L = [f"# Solde : {b['total']:.2f} $", "",
+        L = [f"# Simulation 2, solde : {b['total']:.2f} $", "",
              f"**{diff:+.2f} $ ({diff / e['depart'] * 100:+.1f} %)** depuis le départ à {e['depart']:.2f} $ fictifs. "
              f"{'Mis à jour à ' + heure(t)[:5] if en_cours else 'Session terminée'}.", "",
              "| | |", "|---|---|",
