@@ -5,12 +5,22 @@ Session en cours, 1.0 h simulées au total.
 | Stratégie | Capital | Résultat | Trades | Gagnants | Sans les 3 meilleurs |
 |---|---|---|---|---|---|
 | **Repli** | 87.71 $ | -12.3 % | 4 | 0 | -4.45 $ |
-| **Hasard** | 79.85 $ | -20.2 % | 7 | 0 | -24.30 $ |
-| **Sélective** | 79.46 $ | -20.5 % | 1 | 0 | - |
+| **Hasard** | 80.14 $ | -19.9 % | 7 | 0 | -24.30 $ |
+| **Sélective** | 78.83 $ | -21.2 % | 1 | 0 | - |
 | **Indice** | 68.93 $ | -31.1 % | 8 | 0 | -26.14 $ |
-| **IA** | 56.91 $ | -43.1 % | 6 | 3 | -61.80 $ |
+| **IA** | 55.77 $ | -44.2 % | 6 | 3 | -61.80 $ |
 
 **Trop tôt pour conclure : 1 trades pour la stratégie la moins active, 200 minimum.** Une stratégie qui ne bat ni 0 % ni « Hasard » ne vaut rien.
+
+## Que deviennent les coins notés ?
+
+6 observations suivies au moins 30 minutes, achetées ou non. Avant frais.
+
+| Groupe | Coins | Variation médiane à 30 min | En hausse |
+|---|---|---|---|
+| Indice 45 et plus | 0 | - | - |
+| Indice sous 45 | 6 | -3.8 % | 50% |
+| Refusés par l'anti-arnaque | 0 | - | - |
 
 ## Indice
 
@@ -33,7 +43,7 @@ Exige un indice de 60 tenu pendant 3 relevés d'affilée, puis mise le maximum.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 20.00 $ | +4.5 % |
+| [GOAT](https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP) | 20.00 $ | +1.2 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -56,7 +66,7 @@ Témoin : quand « Indice » achète, tire au sort un coin sûr et mise autant.
 
 | En portefeuille | Mise | Variation |
 |---|---|---|
-| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +82.4 % |
+| [Pyon](https://dexscreener.com/solana/Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m) | 13.29 $ | +84.7 % |
 
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
@@ -74,6 +84,10 @@ Une IA (qwen2.5:7b) avec carte blanche : mises, stops, objectifs, rythme et règ
 
 Appels à l'IA cette session : 11, dont 0 ratés. [Son carnet de leçons](carnet-ia.md) : 1 version(s).
 
+| En portefeuille | Mise | Variation |
+|---|---|---|
+| [FCR](https://dexscreener.com/solana/CgjGtBXwYiBqpGF5bccg2d88aZVL3HzUXp2BRMjSpqUN) | 28.45 $ | +0.3 % |
+
 | Vendu | Gain | % | Raison | Durée |
 |---|---|---|---|---|
 | NEXAi | -56.91 $ | -100.0 | liquidité retirée | 2 min |
@@ -83,6 +97,6 @@ Appels à l'IA cette session : 11, dont 0 ratés. [Son carnet de leçons](carnet
 | WLCCC | -4.57 $ | -9.1 | stop-loss | 17 min |
 | SINCO | +8.41 $ | +43.1 | objectif de l'IA (+50 %) | 5 min |
 
-Relevés : 181, erreurs réseau : 47. Refus fréquents : liquidité, âge, arnaque probable, données manquantes, volume, presque personne ne vend.
+Relevés : 187, erreurs réseau : 47. Refus fréquents : liquidité, âge, arnaque probable, données manquantes, volume, presque personne ne vend.
 
 Hypothèses : 1% de frais + 0.30 $ par ordre, glissement selon la liquidité, exécution au relevé suivant.
