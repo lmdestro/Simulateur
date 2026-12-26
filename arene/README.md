@@ -1,25 +1,24 @@
-# Solde : 281.48 $
+# Solde : 266.41 $
 
-**-18.52 $ (-6.2 %)** depuis le départ à 300.00 $ fictifs. Mis à jour à 20:50.
+**-33.59 $ (-11.2 %)** depuis le départ à 300.00 $ fictifs. Mis à jour à 20:52.
 
 | | |
 |---|---|
-| Argent libre | 73.36 $ |
-| Valeur des coins détenus | 208.12 $ |
-| **Solde total** | **281.48 $** |
-| Gains et pertes encaissés | -6.56 $ |
-| Gains et pertes en cours | -11.96 $ |
+| Argent libre | 266.41 $ |
+| Valeur des coins détenus | 0.00 $ |
+| **Solde total** | **266.41 $** |
+| Gains et pertes encaissés | -33.59 $ |
+| Gains et pertes en cours | +0.00 $ |
 
 ## Trades en cours
 
-| Coin | Payé | Vaut | Résultat | Gain estimé | Prix d'achat | Prix actuel |
-|---|---|---|---|---|---|---|
-| [TELEPAD](https://dexscreener.com/solana/dFvCoh4wVhFn4srKEkwSatfzMCnffyypTVPWP26pqio) | 220.08 $ | 208.12 $ | 🔴 -11.96 $ (-5 %) | +20 % | 0.0001620 $ | 0.0001620 $ |
+Aucun.
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 20:51 | Vente | TELEPAD | +193.05 $ | 🔴 -27.03 $ |
 | 20:50 | Achat | TELEPAD | -220.08 $ |  |
 | 20:44 | Vente | TELEPAD | +209.61 $ | 🔴 -41.88 $ |
 | 20:41 | Achat | TELEPAD | -251.49 $ |  |
