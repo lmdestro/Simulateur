@@ -4,7 +4,7 @@ Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché
 
 ## Version 1 (au départ), approche : suivi de tendance
 
-Résultat avec ces règles : aucun trade.
+Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$.
 
 Son bilan : Bases souples et très agressives données au départ. Mise fixe de 50 $. Levier, stop et objectif : à elle de juger.
 
@@ -19,12 +19,21 @@ Son bilan : Bases souples et très agressives données au départ. Mise fixe de 
 
 | Approche | Trades | Gagnants | Moyenne par trade | Total |
 |---|---|---|---|---|
+| suivi de tendance (en cours) | 1 | 0 | -6.10 % | -3.05 $ |
 
 Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 
 ## Ce qui gagne et ce qui perd
 
-- aucun trade
+- short : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
+- contre 1h ou 4h : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
+- levier 10 : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
+- contre la MA200 1h : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
+- score graphique 3 à 5 dans le sens du trade : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
+- volume fort à l'entrée (x1,5 et plus) : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
+- entrée collée à une résistance (long) ou un support (short) : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
+- moins de 15 min : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
+- sortie au stop : 1 trades, 0 gagnants, moyenne -6.10% par trade, total -3.05$
 
 ## Analyse de chaque trade
 
