@@ -1,25 +1,24 @@
-# Solde : 167.78 $
+# Solde : 141.50 $
 
-**+67.78 $ (+67.8 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:18.
+**+41.50 $ (+41.5 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:20.
 
 | | |
 |---|---|
-| Argent libre | 47.77 $ |
-| Valeur des coins détenus | 120.01 $ |
-| **Solde total** | **167.78 $** |
-| Gains et pertes encaissés | +59.25 $ |
-| Gains et pertes en cours | +8.55 $ |
+| Argent libre | 141.50 $ |
+| Valeur des coins détenus | 0.00 $ |
+| **Solde total** | **141.50 $** |
+| Gains et pertes encaissés | +41.51 $ |
+| Gains et pertes en cours | +0.00 $ |
 
 ## Trades en cours
 
-| Coin | Payé | Vaut | Résultat | Prix d'achat | Prix actuel |
-|---|---|---|---|---|---|
-| [didi](https://dexscreener.com/solana/AmgDxuLzeKijupt2eVXZ6MeottxWxYYoaYAv28FEQd7y) | 111.47 $ | 120.01 $ | 🟢 +8.55 $ (+8 %) | 0.00009789 $ | 0.0001104 $ |
+Aucun.
 
 ## Achats et ventes
 
 | Heure | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 19:20 | Vente | didi | +93.73 $ | 🔴 -17.74 $ |
 | 19:15 | Achat | didi | -111.47 $ |  |
 | 19:15 | Vente | ZCAT | +94.34 $ | 🟢 +25.82 $ |
 | 19:12 | Vente | GOT | +56.94 $ | 🟢 +18.17 $ |
