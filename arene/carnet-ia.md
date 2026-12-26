@@ -68,6 +68,18 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 
 ## Analyse de chaque trade
 
+**27/12 00:53, ENA : estimé +0.9 %, obtenu +14.5 % (+7.25 $)**
+
+- Bilan : 11 trades, 2 gagnants, moyenne -7.05% par trade, total -38.79$
+- Ce qui marche : Sortir à l'objectif : 2 trades, 2 gagnants, moyenne +18.38% par trade, total +18.38$
+- Cause selon l'IA : JUP short x10 : Le sens du trade était mauvais (short), le prix a rebondi après la sortie. Entrée trop tardive, stop trop serré.
+- Cause selon l'IA : ZRO short x10 : Le sens du trade était mauvais (short), le prix a rebondi après la sortie. Entrée trop tardive, stop trop serré.
+- Cause selon l'IA : TAO long x20 : Le levier était trop important (20), ce qui a amplifié la perte. Le stop était trop serré.
+- Cause selon l'IA : ZEC long x20 : Le levier était trop important (20), ce qui a amplifié la perte. Le stop était trop serré.
+- Cause selon l'IA : NEAR long x20 : Le levier était trop important (20), ce qui a amplifié la perte. Le stop était trop serré.
+- Cause selon l'IA : ALGO long x10 : Le levier était trop important (10), ce qui a amplifié la perte. Le stop était trop serré. Entrée trop tardive, stop trop serré.
+- Décision : règles gardées
+
 **27/12 00:15, GRAM : estimé +1.5 %, obtenu -6.5 % (-3.27 $)**
 
 - Bilan : 1 gagnant, 9 perdants, -46.04$ sur 10 trades
