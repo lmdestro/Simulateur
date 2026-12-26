@@ -1,14 +1,14 @@
-# Top 50 crypto avec levier, solde : 99.62 $
+# Top 50 crypto avec levier, solde : 99.77 $
 
-**-0.38 $ (-0.38 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:44.
+**-0.23 $ (-0.23 %)** depuis le départ à 100.00 $ fictifs. Mis à jour à 19:46.
 
 | | |
 |---|---|
 | Argent libre | 85.00 $ |
-| Valeur des coins détenus | 14.62 $ |
-| **Solde total** | **99.62 $** |
+| Valeur des coins détenus | 14.77 $ |
+| **Solde total** | **99.77 $** |
 | Gains et pertes encaissés | +0.00 $ |
-| Gains et pertes en cours | -0.38 $ |
+| Gains et pertes en cours | -0.23 $ |
 
 ## Ce que coûtent les trades
 
@@ -25,20 +25,20 @@ Déjà déduit du solde.
 
 | | Solde |
 |---|---|
-| Garder du Bitcoin | 100.00 $ |
-| Hasard | 99.78 $ |
-| IA | 99.62 $ |
+| Garder du Bitcoin | 99.97 $ |
+| Hasard | 99.79 $ |
+| IA | 99.77 $ |
 
 « Hasard » ouvre et ferme en même temps que l'IA, même mise et même levier, mais coin et sens tirés au sort. « Garder du Bitcoin » est sans levier.
 
-Dernière décision de l'IA : 19:35, long TAO ; prochaine décision vers 19:40.
+Dernière décision de l'IA : 19:44, long UNI, short TAO ; prochaine décision vers 19:49.
 
 ## Trades en cours
 
 | Coin | Sens | Misé | Vaut | Résultat | Prix d'entrée | Prix actuel | Stop / objectif |
 |---|---|---|---|---|---|---|---|
-| UNI | Long x10 | 5.00 $ | 4.94 $ | 🔴 -0.06 $ (-1.2 %) | 4.498 $ | 4.497 $ | -2 % / +5 % |
-| TAO | Long x10 | 10.00 $ | 9.68 $ | 🔴 -0.32 $ (-3.2 %) | 181.80 $ | 181.40 $ | -2 % / +5 % |
+| UNI | Long x10 | 5.00 $ | 4.87 $ | 🔴 -0.13 $ (-2.6 %) | 4.498 $ | 4.491 $ | -2 % / +5 % |
+| TAO | Long x10 | 10.00 $ | 9.90 $ | 🔴 -0.10 $ (-1.0 %) | 181.80 $ | 181.80 $ | -2 % / +5 % |
 
 ## Achats et ventes
 
@@ -51,4 +51,4 @@ Long = pari sur la hausse, short = pari sur la baisse. Frais (0.05% de la positi
 
 50 cryptos suivies, choisies par capitalisation : BTC, ETH, BNB, XRP, SOL, TRX, HYPE, ZEC, DOGE, LINK, ADA, XLM, BCH, LTC, NEAR, UNI, AVAX, SUI, GRAM, TAO, HBAR, SHIB, ENA, QNT, PEPE, AAVE, JST, MORPHO, PUMP, SKY, ASTER, ALGO, WLD, DOT, ICP, ETC, ARB, ONDO, JUP, NIGHT, POL, RENDER, CAKE, ATOM, INJ, NEXO, STRK, ZRO, DASH, FIL.
 
-Technique : 3 appels à l'IA, 0 ratés ; 62 relevés, 0 erreurs ; 0.4 h simulées au total.
+Technique : 3 appels à l'IA, 0 ratés ; 68 relevés, 0 erreurs ; 0.4 h simulées au total.
