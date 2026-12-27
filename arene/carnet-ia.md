@@ -296,6 +296,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 17:51, PUMP : estimé +2.2 %, obtenu -6.4 % (-3.20 $)**
+
+- Bilan : 61 trades, 27 gagnants, moyenne -0.85% par trade, total -25.91$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Problème : Entrée trop tardive : dans plusieurs trades perdus, l'entrée a été trop tardive par rapport à la tendance confirmée.
+- Problème : Stop trop serré : le prix a souvent repris dans le sens du trade après la sortie, ce qui a entraîné des pertes.
+- Problème : Gain laissé filer : dans certains trades, le gain a été laissé filer au lieu d'être pris.
+- Problème : Levier trop gros : le levier a souvent été trop important, multipliant les pertes potentielles.
+- Décision : règles gardées
+
 **27/12 17:17, PUMP : estimé +2.1 %, obtenu +15.8 % (+7.92 $)**
 
 - Bilan : 27 gagnants, moyenne -0.76% par trade, total -22.71$
