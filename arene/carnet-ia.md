@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 12 (27/12 16:12), retour à la moyenne, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 26 gagnants, 33 perdants, moyenne -1.04% par trade, total -30.63$
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive dans certaines tendances
+- Stop trop serré, le prix repart parfois dans le sens du trade après la sortie
+- Gain laissé filer dans certains trades
+- Levier trop gros dans certains trades, amplifiant les pertes
+
+Ses nouvelles règles :
+
+- Approche retour à la moyenne : jouer contre un excès : RSI au-dessus de 75 ou sous 25, ou place24 extrême
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Réduire le levier à 3 pour limiter les pertes potentielles
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+
 ## Version 11 (27/12 11:07), suivi d'élan, levier x3
 
 Résultat avec ces règles : 34 trades, 16 gagnants, moyenne -0.33% par trade, total -5.58$.
@@ -250,6 +272,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 35 trades, 15 gagnants, moyenne -1.65% par trade, total -28.90$
 
 ## Analyse de chaque trade
+
+**27/12 16:12, STRK : estimé +2.5 %, obtenu -6.3 % (-3.17 $)**
+
+- Bilan : 26 gagnants, 33 perdants, moyenne -1.04% par trade, total -30.63$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale, fixer le stop à -2.5% et l'objectif à +4%, garder plusieurs positions ouvertes sur des coins différents, ne pas attendre trop longtemps d'
+- Problème : Entrée trop tardive dans certaines tendances
+- Problème : Stop trop serré, le prix repart parfois dans le sens du trade après la sortie
+- Problème : Gain laissé filer dans certains trades
+- Problème : Levier trop gros dans certains trades, amplifiant les pertes
+- Décision : règles corrigées
 
 **27/12 15:36, STRK : estimé +2 %, obtenu -4.0 % (-2.00 $) ; UNI : estimé +5 %, obtenu -3.8 % (-1.89 $) ; ALGO : estimé +10 %, obtenu +1.7 % (+0.85 $)**
 
