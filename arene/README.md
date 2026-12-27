@@ -1,6 +1,6 @@
-# Solde : 117.02 $
+# Solde : 117.54 $
 
-Argent libre : **106.27 $**. Remis à 100 $ : **0 fois**. Mis à jour à 16:40.
+Argent libre : **106.27 $**. Remis à 100 $ : **0 fois**. Mis à jour à 16:42.
 
 ✅ Trades gagnants : **10** &nbsp; ❌ Trades perdants : **7**
 
@@ -8,7 +8,7 @@ Argent libre : **106.27 $**. Remis à 100 $ : **0 fois**. Mis à jour à 16:40.
 
 | Trade | Entrée → actuel | Misé | PNL |
 |---|---|---|---|
-| **BTC** Short x240 | 49 917.51 $ → 49 894.38 $ | 10 $ | 🟢 **+0.75 $** (+8 %) |
+| **BTC** Short x240 | 49 917.51 $ → 49 883.54 $ | 10 $ | 🟢 **+1.27 $** (+13 %) |
 
 ## Derniers trades fermés
 
