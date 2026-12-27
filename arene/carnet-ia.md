@@ -1,6 +1,6 @@
 # Journal du labo
 
-11112 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 3, dont 0 retenues.
+13171 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 6, dont 1 retenues.
 
 Note à battre : **15.50**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -19,23 +19,26 @@ Note à battre : **15.50**. C'est la meilleure note obtenue par pure chance sur 
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 45.2 et btc1h < -0.406 et ma200 < -1.5 et rsi < 0.987 ; long seulement ; stop 3.16 %, objectif 5.9 %, 480 min max | 3.70 | +0.74 % | 60 % | +0.27 % |
 | acheteurs < 45.2 et btc1h < -0.406 et ma200 < -1.5 et rsi < 0.987 ; long seulement ; stop 3.27 %, objectif 5.9 %, 480 min max | 3.68 | +0.73 % | 60 % | +0.27 % |
 | acheteurs < 45.2 et btc1h < -0.406 et ma200 < -1.5 et rsi < 0.987 ; long seulement ; stop 3.16 %, objectif 6.66 %, 480 min max | 3.65 | +0.78 % | 60 % | +0.27 % |
-| force < 0.103 et ma200 < -2.21 et ma50 < 0.101 et rsi < 0.963 ; long seulement ; stop 3.5 %, objectif 5.99 %, 475 min max | 3.44 | +0.61 % | 53 % | +1.22 % |
 | btc15 < 0.179 et h4 < 0.322 et ma200 < -1.72 et meche < -10.5 ; long seulement ; stop 2.69 %, objectif 6 %, 480 min max | 3.32 | +0.33 % | 50 % | +0.60 % |
 | ma200 < -1.72 et meche < -10 et serie > 1 ; long seulement ; stop 2.69 %, objectif 6 %, 480 min max | 3.28 | +0.39 % | 52 % | +1.14 % |
 | ma200 < -1.72 et meche < -10 et serie > 1.28 ; long seulement ; stop 2.69 %, objectif 6 %, 480 min max | 3.28 | +0.39 % | 52 % | +1.14 % |
 | bollinger < 1080 et ma200 < -1.72 et meche < -9.86 ; long seulement ; stop 2.69 %, objectif 6 %, 480 min max | 3.25 | +0.38 % | 51 % | +0.65 % |
 | ma200 < -1.72 et meche < -10 et serie > 1 ; long seulement ; stop 2.69 %, objectif 8 %, 480 min max | 3.25 | +0.41 % | 51 % | +1.18 % |
 | btc15 < 0.219 et btc1h < -0.31 et force < 0.324 et ma200 < -1.03 ; long seulement ; stop 2 %, objectif 8 %, 480 min max | 3.23 | +0.48 % | 52 % | +0.17 % |
+| btc15 < 0.222 et btc1h < -0.31 et force < 0.324 et ma200 < -1.03 ; long seulement ; stop 2 %, objectif 8 %, 480 min max | 3.23 | +0.48 % | 52 % | +0.17 % |
+| btc15 < 0.207 et btc1h < -0.31 et force < 0.324 et ma200 < -1.03 ; long seulement ; stop 2 %, objectif 8 %, 480 min max | 3.23 | +0.48 % | 52 % | +0.17 % |
 
 ## Ce que l'IA retient
 
-Les pertes récentes montrent des caractéristiques communes, notamment des volumes élevés pendant les trades, des entrées collées à des obstacles support ou résistance, et des conditions où le marché est globalement en désaccord avec la position prise. Les conditions de forte pression acheteure et le comportement du BTC sont souvent absents, ce qui pourrait expliquer certaines pertes.
+Les pertes et les abandons suggèrent que l'entrée à contre-courant, notamment contre la MA200 et le graphique, est une mauvaise idée. De plus, le volume et la part des achats pendant le trade sont souvent en désaccord avec la position prises, ce qui indique une pression du marché contre les trades. Les titres d'actualité suggèrent une instabilité réglementaire et un impact potentiel des AI tools,
 
 ## Journal
 
+- 27/12 08:46 : Idée de l'IA « Stratégie Bollinger et RSI » : retenue par le labo (+0.12 % par trade). bollinger < -2.5 et h4 < -2.36 et rsi > 0.435 ; long seulement ; stop 3 %, objectif 7 %, 420 min max
+- 27/12 08:46 : Idée de l'IA « Stratégie RSI et Volume » : rejetée par le labo. rsi < 0.5 et volume1h > 10 ; long seulement ; stop 2 %, objectif 6 %, 180 min max
+- 27/12 08:46 : Idée de l'IA « Stratégie Foule et Compression avant Exp » : rejetée par le labo. compression < 0.3 et foule > 50 ; long seulement ; stop 3 %, objectif 5 %, 300 min max
 - 27/12 08:41 : S8 entre en direct (à l'essai) : acheteurs < 41.8 et btc15 < 0.101 et ma200 < -2.27 et serie > -1 ; long seulement ; stop 2 %, objectif 6 %, 480 min max
 - 27/12 08:41 : S7 entre en direct (à l'essai) : fond < 1.04 et ma200 < -1.72 et ma200 > -2.42 ; long seulement ; stop 3.45 %, objectif 5.35 %, 480 min max
 - 27/12 08:41 : S6 entre en direct (à l'essai) : acheteurs < 45.2 et btc1h < -0.406 et ma200 < -1.5 et rsi < 0.987 ; long seulement ; stop 3.16 %, objectif 5.9 %, 480 min max
