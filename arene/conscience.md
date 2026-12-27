@@ -1,6 +1,6 @@
 # Conscience du bot
 
-8 trades vécus, 2 échecs expliqués, 0 règles en vigueur.
+9 trades vécus, 2 échecs expliqués, 0 règles en vigueur.
 
 C'est sa mémoire : il note pourquoi il perd, en tire des règles, puis vérifie qu'elles étaient justes.
 
@@ -27,4 +27,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | moyennes à contre-pied contre la tendance | 4 | -0.043 % |
 | moyennes à contre-pied entre 20 h et 24 h | 4 | -0.043 % |
 | short contre la tendance | 4 | -0.043 % |
-| long contre la tendance | 3 | +0.155 % |
+| long contre la tendance | 4 | +0.133 % |
+| pente de régression à contre-pied avec volume fort | 3 | +0.151 % |
+| pente de régression à contre-pied contre la tendance | 3 | +0.151 % |
+| pente de régression à contre-pied en marché agité | 3 | +0.151 % |
+| pente de régression à contre-pied entre 0 h et 4 h | 3 | +0.151 % |
