@@ -2,6 +2,7 @@
 #include <math.h>
 int rejouer(int n, const double *o, const double *h, const double *l, const double *c,
             const float *f, double seuil, int sens, const float *tend, double tmin, const float *vol, double vmin,
+            const float *conf, double cmin, const float *sortie, double smin,
             double st, double ob, double su, double act, int dur, double cout, double liq,
             int debut, int retard, int maxi, int *quand, double *gain, double *mieux, int *raison)
 {
@@ -11,7 +12,7 @@ int rejouer(int n, const double *o, const double *h, const double *l, const doub
         int cote = x >= seuil ? 1 : (x <= -seuil ? -1 : 0);
         if (!cote) { t++; continue; }
         cote *= sens;
-        if ((tend && !(tend[t] * cote >= tmin)) || (vol && !(vol[t] >= vmin))) { t++; continue; }
+        if ((tend && !(tend[t] * cote >= tmin)) || (vol && !(vol[t] >= vmin)) || (conf && !(conf[t] * cote >= cmin))) { t++; continue; }
         int e = t + retard, i, fin = e + dur < n ? e + dur : n - 1, r = 3;
         double p = o[e], som = 0, g = 0;
         for (i = e; i < fin; i++) {
@@ -23,8 +24,9 @@ int rejouer(int n, const double *o, const double *h, const double *l, const doub
             if (haut >= ob) { g = ob; r = 2; break; }               /* objectif */
             if (haut > som) som = haut;
             r = 3;
+            if (sortie && i > e && i + 2 < n && sortie[i] * cote <= -smin) { r = 5; i += 2; break; }   /* le marché se retourne */
         }
-        if (r == 3) g = (o[i] / p - 1) * cote;                     /* durée */
+        if (r == 3 || r == 5) g = (o[i] / p - 1) * cote;                     /* durée */
         g -= cout;
         if (g <= -liq) { g = -liq; r = 4; }
         quand[k] = e; gain[k] = g; mieux[k] = som; raison[k] = r; k++;
