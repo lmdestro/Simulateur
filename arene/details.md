@@ -8,7 +8,7 @@ Résultat cumulé, toutes remises comprises : **+9.14 $** en 6 trades, dont 4 ga
 - **B2** : jouer contre les acheteurs ou vendeurs agressifs sur 120 s (force 1.99), volume ≥ 0.7 fois la normale ; stop 0.05 %, objectif 1 %, suiveur 0.2 %, 360 s maximum. Depuis son dernier réglage : 3 trades, -1.03 $. Corrections : 0. Attendu : -0.004 % du prix par trade. Note -0.24.
 - **B3** : jouer le retour après un élan sur 600 s (force 2.44) ; stop 0.08 %, objectif 0.35 %, suiveur 0.07 %, 90 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : -0.010 % du prix par trade. Note -0.48.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 247343 stratégies testées sur 24 h de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 272539 stratégies testées sur 24 h de vrais prix, seconde par seconde.
 
 ## Meilleures au labo
 
@@ -50,5 +50,5 @@ Résultat cumulé, toutes remises comprises : **+9.14 $** en 6 trades, dont 4 ga
 
 Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0315 %, XRP 0.0274 %, BNB 0.0363 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 1084 relevés, 0 erreurs. Labo : 247343 essais réels, 247339 sur faux marché. 
+Technique : 1204 relevés, 0 erreurs. Labo : 272539 essais réels, 272536 sur faux marché. 
 
