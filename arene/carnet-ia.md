@@ -1,10 +1,10 @@
 # Journal du labo
 
-62694 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 21, dont 0 retenues.
+64245 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 24, dont 0 retenues.
 
 Note à battre : **5.21**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.7, bollinger 53.0, acheteurs 50.3, place24 38.2 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.7, bollinger 53.0, acheteurs 50.3, place24 38.5 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -21,14 +21,18 @@ Contrôle des mesures, valeur médiane : rsi 50.7, bollinger 53.0, acheteurs 50.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| btc1h < -0.308 et ma20 < -0.697 et ma200 < -2.36 et ma50 < 0.41 ; long seulement ; stop 1.19 %, objectif 3.29 %, suiveur 1.83 %, 355 min max | 1.91 | +0.29 % | 47 % | +0.22 % |
+| h4 < -1.53 et ma200 < -2.21 et macd < 0.0774 ; long seulement ; stop 1.19 %, objectif 3.29 %, suiveur 1.83 %, 355 min max | 1.98 | +0.04 % | 42 % | +0.38 % |
+| acheteurs < 41.6 et btc1h < -0.304 et ma200 < -2.11 et rsi < 38.4 ; long seulement ; stop 0.93 %, objectif 2.69 %, suiveur 2.81 %, 435 min max | 1.77 | +0.26 % | 42 % | +0.77 % |
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons ont révélé que des conditions trop rares ou trop spécifiques peuvent entraîner des trades inactifs. Il est donc important de se concentrer sur des combinaisons qui ont une probabilité plus élevée d'apparaître dans le cours normal des choses.
+Les pertes et les abandons suggèrent des entrées mal positionnées, une interaction défavorable de Bitcoin et des volumes trop importants pendant le trade. Il est nécessaire de créer des stratégies qui évitent ces points forts.
 
 ## Journal
 
+- 27/12 13:45 : Idée de l'IA « Stratégie du rebond majeur » : rejetée par le labo. btc1h < -0.1 et ma200 < -2 et meche > 60 et place24 > 50 ; long seulement ; stop 0.6 %, objectif 6 %, suiveur 1.3 %, 180 min max
+- 27/12 13:45 : Idée de l'IA « Stratégie de volume mitigé et de tendanc » : rejetée par le labo. btc1h < -0.15 et ma200 < -2 et ma50 > 0 et volume1h > 1.5 ; long seulement ; stop 0.3 %, objectif 4 %, suiveur 1.3 %, 240 min max
+- 27/12 13:45 : Idée de l'IA « Stratégie du miroitement de Bitcoin » : rejetée par le labo. btc1h < -0.25 et ma200 < -3 ; long seulement ; stop 0.5 %, objectif 5 %, suiveur 1.3 %, 120 min max
 - 27/12 13:35 : Idée de l'IA « Combinaison BTC1h et Compression » : rejetée par le labo. btc1h < -2 et compression < 0.5 ; long seulement ; stop 1 %, objectif 6 %, suiveur 1.3 %, 240 min max
 - 27/12 13:35 : Idée de l'IA « Combinaison Meche et Acheteurs » : rejetée par le labo. acheteurs < 25 et meche > 80 ; long seulement ; stop 0.5 %, objectif 7 %, suiveur 1.3 %, 180 min max
 - 27/12 13:35 : Idée de l'IA « Combinaison Foule et Ma200 » : rejetée par le labo. foule > 75 et ma200 < -2.5 ; long seulement ; stop 1.5 %, objectif 5.5 %, suiveur 1.3 %, 240 min max
@@ -126,9 +130,6 @@ Les pertes et les abandons ont révélé que des conditions trop rares ou trop s
 - 27/12 09:21 : Idée de l'IA « Stratégie de volume et de pression des a » : rejetée par le labo. acheteurs > 50 et btc1h < -0.25 et foule < 10 et volume > 0.5 ; long seulement ; stop 3 %, objectif 8 %, 480 min max
 - 27/12 09:21 : Idée de l'IA « Stratégie de volatilité et de réaction à » : rejetée par le labo. btc1h > 0.35 et compression < 0.6 et ma200 > 0.02 et place24 < 30 ; long seulement ; stop 2.5 %, objectif 6 %, 360 min max
 - 27/12 09:21 : Idée de l'IA « Stratégie du mélange de pression et de m » : rejetée par le labo. fond < -2.25 et foule > 20 et h24 < -2.54 et meche > 60 ; long seulement ; stop 3.5 %, objectif 8 %, 420 min max
-- 27/12 09:15 : S16 entre en direct (à l'essai) : btc1h > 0.415 et fond < -1.96 et ma50 < 0.0222 ; long seulement ; stop 3.5 %, objectif 3.35 %, 480 min max
-- 27/12 09:11 : Idée de l'IA « Stratégie des bougies haussières avec éx » : rejetée par le labo. btc1h < -0.416 et ma200 < -0.84 et serie > 3 ; long seulement ; stop 0.8 %, objectif 2 %, 360 min max
-- 27/12 09:11 : Idée de l'IA « Stratégie du volume et de la foule » : rejetée par le labo. acheteurs > 60 et btc1h > 0.416 et foule > 75 et volume > 1.2 ; long seulement ; stop 1 %, objectif 2.5 %, 240 min max
 
 ## Enquêtes sur les dernières pertes
 
