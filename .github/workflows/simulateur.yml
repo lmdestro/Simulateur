@@ -37,14 +37,6 @@ jobs:
       - uses: actions/checkout@v4
       - name: Installer numpy
         run: python3 -c 'import numpy' 2>/dev/null || pip install --quiet --break-system-packages numpy==2.2.6
-      - name: Installer l'IA
-        continue-on-error: true
-        timeout-minutes: 12
-        run: |
-          curl -fsSL https://ollama.com/install.sh | sh
-          sleep 3
-          curl -sf http://127.0.0.1:11434/api/version || (nohup ollama serve >/tmp/ollama.log 2>&1 & sleep 5)
-          ollama pull "$MODELE_IA" 2>&1 | tail -1
       - name: Simuler
         env:
           HEURES: ${{ inputs.heures }}
@@ -56,13 +48,3 @@ jobs:
           git config user.name "simulateur"
           git config user.email "simulateur@users.noreply.github.com"
           exec python3 bot.py
-      - name: Enchaîner la session suivante
-        if: success() && inputs.relances != '0' && inputs.relances != ''
-        env:
-          GH_TOKEN: ${{ github.token }}
-          RESTE: ${{ inputs.relances }}
-          HEURES: ${{ inputs.heures }}
-          CAPITAL: ${{ inputs.capital }}
-        run: |
-          case "$RESTE" in [1-4]) ;; *) echo "Nombre de relances non valide, arrêt."; exit 0;; esac
-          gh workflow run simulateur.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f heures="$HEURES" -f capital="$CAPITAL" -f relances="$((RESTE - 1))" -f remise_a_zero=false
