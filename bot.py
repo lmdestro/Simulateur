@@ -42,6 +42,14 @@ def prix(x):
     return f"{x:,.2f} $".replace(",", " ") if x >= 100 else f"{x:.4g} $" if x >= 0.001 else f"{x:.8f} $"
 
 
+ACTIVATION = 0.002            # le suiveur ne s'active que s'il protège au moins +0,2 % du prix : frais couverts
+
+
+def suiveur(p):
+    """Recul accepté depuis le sommet. Fixé par la stratégie, sinon la moitié de l'objectif (0,6 % au moins)."""
+    return p.get("suiveur") or max(0.006, (p["objectif"] or 0.03) / 2)
+
+
 class Compte:
     def __init__(self, nom, marche, capital, etat=None, bavard=False):
         self.nom, self.m, self.bavard, self.approche = nom, marche, bavard, ""
@@ -121,6 +129,8 @@ class Compte:
                 continue
             elif p["stop"] and var <= -p["stop"]:
                 self.fermer(c, f"stop à -{p['stop'] * 100:g} %")
+            elif p["mieux"] >= suiveur(p) + ACTIVATION and var <= p["mieux"] - suiveur(p):
+                self.fermer(c, f"suiveur : sorti à {var * 100:+.2f} % après un sommet à {p['mieux'] * 100:+.2f} %")
             elif p["objectif"] and var >= p["objectif"]:
                 self.fermer(c, f"objectif à +{p['objectif'] * 100:g} %")
 
@@ -158,7 +168,8 @@ def ecran(a):
     L = ["", "━" * 30, f"{heure(a.m.horloge())}   SOLDE  {s.total():.2f} $", f"        libre  {s.e['libre']:.2f} $", "━" * 30]
     for c in sorted(P, key=lambda c: -pnl(s, c)[0]):
         p, (g, pc) = P[c], pnl(s, c)
-        L += [f"{'🟢' if g >= 0 else '🔴'} {c}  {'LONG' if p['sens'] > 0 else 'SHORT'} x{p['levier']:g}   PNL {g:+.2f} $ ({pc:+.0f} %)",
+        verrou = "  🔒" if p["mieux"] >= suiveur(p) + ACTIVATION else ""
+        L += [f"{'🟢' if g >= 0 else '🔴'} {c}  {'LONG' if p['sens'] > 0 else 'SHORT'} x{p['levier']:g}   PNL {g:+.2f} $ ({pc:+.0f} %){verrou}",
               f"   {prix(p['entree'])} → {prix(s.sortie(c, p))}   misé {p['mise']:.0f} $"]
     print("\n".join(L if P else L + ["Aucun trade ouvert."]), flush=True)
 
@@ -172,8 +183,10 @@ def page_simple(a, en_cours):
         L += ["| Trade | Entrée → actuel | Misé | PNL |", "|---|---|---|---|"]
         for c in sorted(P, key=lambda c: -pnl(s, c)[0]):
             p, (g, pc) = P[c], pnl(s, c)
+            verrou = " 🔒" if p["mieux"] >= suiveur(p) + ACTIVATION else ""
             L.append(f"| **{c}** {'Long' if p['sens'] > 0 else 'Short'} x{p['levier']:g} | {prix(p['entree'])} → {prix(s.sortie(c, p))} | {p['mise']:.0f} $ | "
-                     f"{'🟢' if g >= 0 else '🔴'} **{g:+.2f} $** ({pc:+.1f} %) |")
+                     f"{'🟢' if g >= 0 else '🔴'} **{g:+.2f} $** ({pc:+.1f} %){verrou} |")
+        L += ["", "🔒 = stop suiveur actif : une partie du gain est protégée."]
     else:
         L.append("Aucun trade ouvert.")
     return "\n".join(L + ["", "[Détails : historique, stratégies, frais, comparaisons](details.md)"]) + "\n"
@@ -190,6 +203,9 @@ class Arene:
         self.equipe, self.cimetiere, self.journal = etat.get("equipe", []), etat.get("cimetiere", []), etat.get("journal", [])
         if etat.get("labo_version") != 6:                      # avant, les mesures étaient fausses sur la machine GitHub : on repart propre
             self.equipe, self.cimetiere, etat = [], [], {**etat, "labo": None, "idees_ia": [0, 0]}
+        if etat.get("labo_version") == 6 and "suiveur" not in (self.equipe[0]["recette"] if self.equipe else {"suiveur": 0}):
+            for z in self.equipe:                              # stratégies d'avant le stop suiveur : distance réglée au premier recrutement
+                z["recette"] = {**z["recette"], "suiveur": 0}
         self.vus, self.compteur = etat.get("vus", len(self.ia.e["trades"])), etat.get("compteur", 0)
         self.debut_labo = etat.get("debut_labo") or {"t": marche.horloge(), "solde": None, "a": len(self.ia.e["trades"])}
         self.labo = L.Labo(etat.get("labo"))
@@ -239,6 +255,11 @@ class Arene:
 
     # --- L'équipe en direct
     def recruter(self):
+        for z in self.equipe:
+            if not z["recette"].get("suiveur"):
+                essais = [(j["note"], r) for r in ({**z["recette"], "suiveur": d} for d in (0.4, 0.6, 0.9, 1.3, 2, 3)) for j in [L.evaluer(r, self.labo.D)] if j]
+                z["recette"] = max(essais, key=lambda x: x[0])[1] if essais else {**z["recette"], "suiveur": 1.3}
+                self.noter(f"{z['id']} reçoit un stop suiveur à {z['recette']['suiveur']:g} %")
         while len(self.equipe) < EQUIPE and self.labo.testees >= 300:
             x = self.labo.choisir([z["recette"] for z in self.equipe])
             if not x:
@@ -262,7 +283,7 @@ class Arene:
                     self.ia.approche = z["id"]
                     if self.ia.ouvrir(c, MISE, sens, levier, r["stop"] / 100, r["objectif"] / 100, L.decrire(r)):
                         k = self.histoire.brutes.get(c) or []
-                        self.ia.e["positions"][c].update(duree_s=r["duree"] * 300, contexte={**indicateurs(k), **graphique(k, [])} if len(k) >= 60 else {})
+                        self.ia.e["positions"][c].update(duree_s=r["duree"] * 300, suiveur=r["suiveur"] / 100, contexte={**indicateurs(k), **graphique(k, [])} if len(k) >= 60 else {})
                         ouverts += 1
                         libres = [x for x in self.m.coins if x in self.m.cote and x not in self.hasard.e["positions"]]
                         j = random.choice(libres) if libres else c

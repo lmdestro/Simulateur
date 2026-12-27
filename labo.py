@@ -153,7 +153,7 @@ def faux_marche(D, brut, graine):
 
 def tester(r, D):
     """Rejoue la recette bougie par bougie. Entrée à l'ouverture suivante ; stop et objectif dans la même bougie : on compte le stop."""
-    T, st, ob, n = D.c.shape[1], r["stop"] / 100, r["objectif"] / 100, r["duree"]
+    T, st, ob, su, n = D.c.shape[1], r["stop"] / 100, r["objectif"] / 100, r["suiveur"] / 100, r["duree"]
     quand, gains = [], []
     libre = np.zeros(len(D.coins), int)
     for sens in ((1, -1) if r["sens"] == "deux" else (1,) if r["sens"] == "long" else (-1,)):
@@ -172,8 +172,17 @@ def tester(r, D):
                     continue
                 H, B = D.h[c, e:e + n], D.b[c, e:e + n]
                 perdu, gagne = (B <= p * (1 - st), H >= p * (1 + ob)) if sens > 0 else (H >= p * (1 + st), B <= p * (1 - ob))
+                # Stop suiveur : sommet connu jusqu'à la bougie d'avant, jamais celui de la bougie en cours.
+                cote = (H / p - 1) if sens > 0 else (1 - B / p)
+                creux = (B / p - 1) if sens > 0 else (1 - H / p)
+                sommet = np.concatenate([[0.0], np.maximum.accumulate(cote)[:-1]])
+                touche = (sommet >= su + 0.002) & (creux <= sommet - su)
+                ks = int(touche.argmax()) if touche.any() else n
                 kp, kg = (int(perdu.argmax()) if perdu.any() else n), (int(gagne.argmax()) if gagne.any() else n)
-                if kp <= kg and kp < n:
+                if ks <= kp and ks <= kg and ks < n:
+                    depart = (D.o[c, e + ks] / p - 1) * sens       # ouverture déjà sous le niveau : on sort à l'ouverture
+                    g, k = min(sommet[ks] - su, depart) * 100, ks
+                elif kp <= kg and kp < n:
                     g, k = -r["stop"], kp
                 elif kg < n:
                     g, k = r["objectif"], kg
@@ -227,13 +236,14 @@ def propre(r):
         borne = lambda k, a, b: min(b, max(a, float(r[k])))
         return {"nom": " ".join("".join(x for x in str(r.get("nom", "")) if x.isalnum() or x in " '-+").split())[:40] or "sans nom",
                 "conditions": [[n, o, v] for (n, o), v in sorted(C.items())], "sens": r.get("sens") if r.get("sens") in ("deux", "long", "short") else "deux",
-                "stop": round(borne("stop", 0.3, 3.5), 2), "objectif": round(borne("objectif", 0.4, 8), 2), "duree": int(borne("duree", 3, 96)), "origine": r.get("origine", "labo")}
+                "stop": round(borne("stop", 0.3, 3.5), 2), "objectif": round(borne("objectif", 0.4, 8), 2), "duree": int(borne("duree", 3, 96)),
+                "suiveur": round(min(4, max(0.3, float(r.get("suiveur") or 1.3))), 2), "origine": r.get("origine", "labo")}
     except (KeyError, TypeError, ValueError):
         return None
 
 
 def signature(r):
-    return json.dumps([r["conditions"], r["sens"], r["stop"], r["objectif"], r["duree"]])
+    return json.dumps([r["conditions"], r["sens"], r["stop"], r["objectif"], r["duree"], r["suiveur"]])
 
 
 def famille(r):
@@ -242,13 +252,13 @@ def famille(r):
 
 def decrire(r):
     C = " et ".join(f"{n} {o} {v:g}" for n, o, v in r["conditions"])
-    return f"{C} ; {'long et short en miroir' if r['sens'] == 'deux' else r['sens'] + ' seulement'} ; stop {r['stop']:g} %, objectif {r['objectif']:g} %, {r['duree'] * 5} min max"
+    return f"{C} ; {'long et short en miroir' if r['sens'] == 'deux' else r['sens'] + ' seulement'} ; stop {r['stop']:g} %, objectif {r['objectif']:g} %, suiveur {r['suiveur']:g} %, {r['duree'] * 5} min max"
 
 
 class Labo:
     def __init__(self, etat=None):
         self.D, self.verrou, self.idees = None, threading.Lock(), []
-        self.archive = {signature(r): (r, None) for r in (etat or {}).get("recettes", []) if propre(r)}
+        self.archive = {signature(r): (r, None) for r in map(propre, (etat or {}).get("recettes", [])) if r}
         self.testees, self.record = (etat or {}).get("testees", 0), (etat or {}).get("record", 0.0)
         self.actif, self.fil, self.interdites = True, None, set()
         self.bornes = (None, {})
@@ -271,7 +281,7 @@ class Labo:
         ob = random.choice((0.6, 0.8, 1, 1.5, 2, 3, 4, 6))
         return propre({"nom": "trouvaille", "conditions": [self.condition() for _ in range(random.choice((2, 3, 3, 4)))],
                        "sens": random.choice(("deux", "deux", "deux", "long", "short")), "stop": random.choice((0.5, 0.8, 1, 1.5, 2, 3)), "objectif": ob,
-                       "duree": random.choice((6, 12, 24, 36, 48, 72, 96))})
+                       "suiveur": random.choice((0.4, 0.6, 0.9, 1.3, 2, 3)), "duree": random.choice((6, 12, 24, 36, 48, 72, 96))})
 
     def muter(self, r, force=1):
         n = json.loads(json.dumps(r))
@@ -288,7 +298,9 @@ class Labo:
                 C[random.randrange(len(C))] = self.condition()
             elif quoi < 0.8:
                 n["stop"] *= random.uniform(0.6, 1.7)
-            elif quoi < 0.92:
+            elif quoi < 0.86:
+                n["suiveur"] *= random.uniform(0.6, 1.7)
+            elif quoi < 0.94:
                 n["objectif"] *= random.uniform(0.6, 1.7)
             else:
                 n["duree"] = n["duree"] * random.uniform(0.5, 2)
