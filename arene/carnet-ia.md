@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 21 (27/12 21:40), force relative, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 7 trades, 3 gagnants, moyenne -0.22% par trade, total -0.77$
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive : certains trades ont été ouverts après que le prix ait déjà commencé à rebondir, ce qui a limité les gains potentiels.
+- Stop trop serré : dans certains cas, le stop a été fixé trop près du prix d'entrée, ce qui a entraîné des pertes même si le prix a fini par se redresser.
+- Gain laissé filer : dans certains trades, le prix a atteint un niveau positif mais a été vendu trop tôt, laissant filer une partie des gains potentiels.
+- Trop de trades : la gestion de plusieurs trades simultanément a parfois conduit à des pertes, en raison de la surcharge de travail et de la gestion des risques.
+
+Ses nouvelles règles :
+
+- Sélectionner les coins qui montent quand les autres baissent (long) et les coins qui baissent quand les autres montent (short) avec un volume supérieur à la moy
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 20 (27/12 21:06), force relative, levier x3
 
 Résultat avec ces règles : 2 trades, 1 gagnants, moyenne -0.74% par trade, total -0.74$.
@@ -444,6 +465,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 57 trades, 22 gagnants, moyenne -1.23% par trade, total -35.17$
 
 ## Analyse de chaque trade
+
+**27/12 21:40, ZEC : estimé +2.2 %, obtenu -5.3 % (-2.65 $)**
+
+- Bilan : 7 trades, 3 gagnants, moyenne -0.22% par trade, total -0.77$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Ne pas attendre trop longtemps avant d'œ
+- Problème : Entrée trop tardive : certains trades ont été ouverts après que le prix ait déjà commencé à rebondir, ce qui a limité les gains potentiels.
+- Problème : Stop trop serré : dans certains cas, le stop a été fixé trop près du prix d'entrée, ce qui a entraîné des pertes même si le prix a fini par se redresser.
+- Problème : Gain laissé filer : dans certains trades, le prix a atteint un niveau positif mais a été vendu trop tôt, laissant filer une partie des gains potentiels.
+- Problème : Trop de trades : la gestion de plusieurs trades simultanément a parfois conduit à des pertes, en raison de la surcharge de travail et de la gestion des risques.
+- Décision : règles corrigées
 
 **27/12 21:24, PUMP : estimé -0.5 %, obtenu +3.8 % (+1.91 $)**
 
