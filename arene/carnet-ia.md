@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 9 (27/12 06:18), approche : suivi de tendance
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 65 trades, 14 gagnants, moyenne -6.68% par trade, total -217.23$
+
+Causes des pertes, selon elle :
+
+- DOGE: Entrée collée à une résistance, stop trop serré (0.5%), objectif manqué (1.5%)
+- LINK: Entrée trop tardive (score graphique négatif), stop trop serré (1.0%), objectif manqué (1.5%)
+- TAO: Entrée trop tardive (score graphique négatif), stop trop serré (1.5%), objectif manqué (2.5%)
+- SOL: Entrée collée à une résistance, stop trop serré (1.0%), objectif manqué (1.5%)
+
+Ses nouvelles règles :
+
+- Sens du trade: Préférer les shorts en dessous de la MA200 1h et les longs au-dessus
+- Entrée: Utiliser des signaux de graphique (score graphique, croisement MACD, rebond sur moyenne mobile) avec un volume suffisant (x1.5 minimum)
+- Levier: 10 si le score est de 3 à 5, 20 si le score est de 4 ou 5
+- Stop: 0.5 à 1.2 % du prix, ajusté en fonction de l'agitation du marché (stop de 1% plus petit que l'agitation normale sur 1h)
+- Objectif: 0.8 à 2 % du prix, ajusté en fonction des conditions du marché
+- Mise: 50$
+
 ## Version 8 (27/12 05:57), approche : suivi de tendance
 
 Résultat avec ces règles : 7 trades, 2 gagnants, moyenne -4.52% par trade, total -15.82$.
@@ -201,6 +223,23 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 - sortie décidée par toi : 25 trades, 6 gagnants, moyenne -5.16% par trade, total -64.51$
 
 ## Analyse de chaque trade
+
+**27/12 06:18, PUMP : estimé +2.5 %, obtenu +11.7 % (+5.87 $) ; SOL : estimé +1.5 %, obtenu -7.8 % (-3.92 $) ; XLM : estimé +0.5 %, obtenu -4.6 % (-2.28 $) ; AAVE : estimé +1.5 %, obtenu -9.7 % (-4.87 $) ; ETH : estimé +1.5 %, obtenu -1.1 % (-0.55 $) ; JST : estimé +1.5 %, obtenu +1.9 % (+0.94 $) ; POL : estimé +1.5 %, obtenu -22.0 % (-11.01 $)**
+
+- Bilan : 65 trades, 14 gagnants, moyenne -6.68% par trade, total -217.23$
+- Ce qui marche : Sortie à l'objectif
+- Enquête SOL : volume pendant le trade : x0.6 la normale (x0.9 à l'entrée) ; part des achats pendant le trade : 49% ; Bitcoin a fait -0.26% pendant le trade : le marché entier est allé contre toi ; résistance à 0.05% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score -3/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
+- Enquête XLM : volume pendant le trade : x0.3 la normale (x2.5 à l'entrée) ; part des achats pendant le trade : 48% ; Bitcoin a fait +0.14% pendant le trade ; résistance à 0.09% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score -3/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête AAVE : volume pendant le trade : x0.3 la normale (x0.3 à l'entrée) ; part des achats pendant le trade : 40% ; Bitcoin a fait -0.12% pendant le trade ; résistance à 0.31% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +3/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête ETH : volume pendant le trade : x0.5 la normale (x0.4 à l'entrée) ; part des achats pendant le trade : 44% ; Bitcoin a fait -0.20% pendant le trade : le marché entier est allé contre toi ; résistance à 0.13% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +3/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête POL : volume pendant le trade : x0.4 la normale (x0.3 à l'entrée) ; part des achats pendant le trade : 45% ; Bitcoin a fait -0.19% pendant le trade : le marché entier est allé contre toi ; résistance à 0.07% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +3/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : DOGE: Entrée collée à une résistance, stop trop serré (0.5%), objectif manqué (1.5%)
+- Cause selon l'IA : LINK: Entrée trop tardive (score graphique négatif), stop trop serré (1.0%), objectif manqué (1.5%)
+- Cause selon l'IA : TAO: Entrée trop tardive (score graphique négatif), stop trop serré (1.5%), objectif manqué (2.5%)
+- Cause selon l'IA : SOL: Entrée collée à une résistance, stop trop serré (1.0%), objectif manqué (1.5%)
+- Cause selon l'IA : XLM: Entrée trop tardive (score graphique négatif), stop trop serré (0.5%), objectif manqué (1.5%)
+- Cause selon l'IA : AAVE: Entrée trop tardive (score graphique négatif), stop trop serré (1.2%), objectif manqué (1.5%)
+- Décision : règles corrigées
 
 **27/12 05:57, INJ : estimé +1.4 %, obtenu +11.6 % (+5.81 $) ; ALGO : estimé +1 %, obtenu -4.8 % (-2.38 $) ; TAO : estimé +2 %, obtenu -21.8 % (-10.88 $)**
 
