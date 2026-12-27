@@ -1,16 +1,20 @@
-# Solde : 998.99 $
+# Solde : 1001.10 $
 
-Argent libre : **950.00 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 22:23.
+Argent libre : **1001.10 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 22:25.
 
-✅ Trades gagnants : **0** &nbsp; ❌ Trades perdants : **0**
+✅ Trades gagnants : **1** &nbsp; ❌ Trades perdants : **0**
 
-Gain ou perte depuis le début, remises comprises : **+0.00 $**
+Gain ou perte depuis le début, remises comprises : **+1.10 $**
 
 ## Trades ouverts
 
-| Trade | Entrée → actuel | Misé | PNL |
-|---|---|---|---|
-| **ETH** Short x50 | 1 583.93 $ → 1 584.32 $ | 50 $ | 🔴 **-1.01 $** (-2 %) |
+Aucun trade ouvert.
+
+## Derniers trades fermés
+
+| Heure | Trade | PNL |
+|---|---|---|
+| 22:24 | **ETH** Short x50 | 🟢 **+1.10 $** (+2 %) |
 
 🧠 [Sa conscience](conscience.md) : 0 échecs expliqués, 0 règles apprises.
 
