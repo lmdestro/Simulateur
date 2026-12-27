@@ -486,6 +486,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 22:16, ZEC : estimé -2.5 %, obtenu +4.1 % (+2.04 $)**
+
+- Bilan : +28.30$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Ne pas attendre trop longtemps avant d'进
+- Problème : Mauvais sens par rapport à la tendance : ARB short x3, STRK long x3, ALGO long x3, PUMP long x3, ZEC long x3
+- Problème : Entrée trop tardive : PUMP long x3, ZEC long x3
+- Problème : Stop trop serré : ARB short x3, ZEC long x3
+- Problème : Gain laissé filer : PUMP long x3, ZEC long x3, ALGO long x3
+- Décision : règles gardées
+
 **27/12 21:58, PUMP : estimé +1.5 %, obtenu +3.4 % (+1.72 $)**
 
 - Bilan : 36 gagnants, 51 perdants, moyenne -0.84% par trade, total -36.55$
