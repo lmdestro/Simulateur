@@ -1,24 +1,52 @@
 # Journal du labo
 
-1503 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 0, dont 0 retenues.
+3936 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 3, dont 0 retenues.
 
-Note à battre : **1.96**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **2.79**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.9, bollinger 53.6, acheteurs 50.3, place24 35.4 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.9, bollinger 53.5, acheteurs 50.3, place24 35.6 (attendu : vers 50).
 
 ## Stratégies en direct
 
+- **S23** (labo, « croisement ») : ma200 < -1.73 et volume1h < 2.46 ; long seulement ; stop 0.66 %, objectif 6.38 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.08 % du prix par trade.
+- **S24** (labo, « croisement ») : ma200 < -1.7 et meche < 0 ; long seulement ; stop 0.66 %, objectif 6.38 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.05 % du prix par trade.
+- **S25** (labo, « croisement ») : bollinger < 12.8 et ma200 < -2.64 et place24 < 33.3 ; long seulement ; stop 0.5 %, objectif 6.38 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.02 % du prix par trade.
+- **S26** (labo, « croisement ») : h4 < -1.28 et m15 < -0.159 et ma200 < -2.64 ; long seulement ; stop 0.48 %, objectif 7.92 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.02 % du prix par trade.
+- **S27** (labo, « croisement ») : ma200 < -2.64 et rsi < 34 ; long seulement ; stop 0.48 %, objectif 6.38 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.01 % du prix par trade.
+- **S28** (labo, « croisement ») : acheteurs < 34.2 et bollinger < 13.2 et btc1h < -0.135 ; long seulement ; stop 0.84 %, objectif 8 %, 200 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.04 % du prix par trade.
+- **S29** (labo, « croisement ») : ma20 < -0.159 et ma200 < -1.8 et rsi < 34.9 et volume1h < 2.7 ; long seulement ; stop 0.48 %, objectif 6.38 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.03 % du prix par trade.
 
 ## Meilleures au labo
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| btc1h < -0.252 et ma200 < -0.797 et place24 < 25.7 ; long seulement ; stop 0.8 %, objectif 6.29 %, 290 min max | 1.13 | +0.05 % | 32 % | +0.09 % |
-| acheteurs > 49.8 et compression < 1.22 et h24 > 1.29 et ma20 < -0.147 ; long seulement ; stop 1.33 %, objectif 8 %, 360 min max | 0.81 | +0.02 % | 41 % | +0.22 % |
-| acheteurs > 51.7 et ma200 < -1.54 et ma50 < 1.2 et rsi > 51.7 ; long et short en miroir ; stop 1 %, objectif 5.81 %, 240 min max | 0.26 | +0.11 % | 36 % | +0.45 % |
+| ma200 < -1.73 et volume1h < 2.46 ; long seulement ; stop 0.66 %, objectif 6.38 %, 320 min max | 2.06 | +0.07 % | 27 % | +0.15 % |
+| acheteurs < 41.6 et ma200 < -2.38 et ma50 < -0.511 et rsi < 61.5 ; long seulement ; stop 0.68 %, objectif 6.98 %, 320 min max | 2.05 | +0.14 % | 29 % | +0.42 % |
+| ma200 < -2.38 et ma50 < -0.802 et rsi < 61.5 ; long seulement ; stop 0.68 %, objectif 6.98 %, 320 min max | 2.05 | +0.01 % | 23 % | +0.24 % |
+| acheteurs > 29.4 et ma20 < -0.159 et ma200 < -1.73 et volume1h < 0.93 ; long seulement ; stop 0.48 %, objectif 7.61 %, 320 min max | 2.04 | +0.01 % | 18 % | +0.15 % |
+| ma200 < -0.518 et macd > 0.000785 et rsi < 34.9 et volume > 0.4 ; long seulement ; stop 0.81 %, objectif 5.14 %, 290 min max | 1.96 | +0.14 % | 34 % | +0.27 % |
+| bollinger < 12.8 et ma200 < -2.64 et place24 < 33.3 ; long seulement ; stop 0.63 %, objectif 6.38 %, 320 min max | 1.89 | +0.07 % | 24 % | +0.40 % |
+| ma200 < -1.7 et meche < 0 ; long seulement ; stop 0.66 %, objectif 6.38 %, 320 min max | 1.86 | +0.05 % | 25 % | +0.18 % |
+| h24 < 5.36 et ma200 < -2.61 ; long seulement ; stop 0.66 %, objectif 6.62 %, 320 min max | 1.83 | +0.03 % | 23 % | +0.32 % |
+| btc1h < -0.22 et ma200 < -2.64 et place24 < 33.3 ; long seulement ; stop 0.81 %, objectif 6.05 %, 200 min max | 1.82 | +0.01 % | 34 % | +0.22 % |
+| btc1h < -0.22 et compression > 0.459 et ma200 < -2.64 et place24 < 33.3 ; long seulement ; stop 0.81 %, objectif 6.05 %, 200 min max | 1.79 | +0.04 % | 34 % | +0.24 % |
+
+## Ce que l'IA retient
+
+Les pertes et les abandons suggèrent que des entrées trop précoces ou trop tardives, ainsi que des conditions de marché peu favorables, peuvent causer des pertes significatives. Les entrées collées à des obstacles ou à des niveaux de support/résistance sans contrôle approprié peuvent être dévastatrices. Il est essentiel de respecter les conditions de marché et d'éviter les entrées précoces ou tard
 
 ## Journal
 
+- 27/12 12:25 : S29 entre en direct (à l'essai) : ma20 < -0.159 et ma200 < -1.8 et rsi < 34.9 et volume1h < 2.7 ; long seulement ; stop 0.48 %, objectif 6.38 %, 320 min max
+- 27/12 12:25 : S28 entre en direct (à l'essai) : acheteurs < 34.2 et bollinger < 13.2 et btc1h < -0.135 ; long seulement ; stop 0.84 %, objectif 8 %, 200 min max
+- 27/12 12:25 : S27 entre en direct (à l'essai) : ma200 < -2.64 et rsi < 34 ; long seulement ; stop 0.48 %, objectif 6.38 %, 320 min max
+- 27/12 12:25 : S26 entre en direct (à l'essai) : h4 < -1.28 et m15 < -0.159 et ma200 < -2.64 ; long seulement ; stop 0.48 %, objectif 7.92 %, 320 min max
+- 27/12 12:25 : S25 entre en direct (à l'essai) : bollinger < 12.8 et ma200 < -2.64 et place24 < 33.3 ; long seulement ; stop 0.5 %, objectif 6.38 %, 320 min max
+- 27/12 12:25 : S24 entre en direct (à l'essai) : ma200 < -1.7 et meche < 0 ; long seulement ; stop 0.66 %, objectif 6.38 %, 320 min max
+- 27/12 12:25 : S23 entre en direct (à l'essai) : ma200 < -1.73 et volume1h < 2.46 ; long seulement ; stop 0.66 %, objectif 6.38 %, 320 min max
+- 27/12 12:24 : Idée de l'IA « Stratégie de croisement de bandes de B » : rejetée par le labo. bollinger > 0.75 et btc15 < -0.1 et meche < -50 ; long seulement ; stop 2 %, objectif 4 %, 240 min max
+- 27/12 12:24 : Idée de l'IA « Stratégie basée sur la force relative et » : rejetée par le labo. force > 0.85 et ma50 > 1.5 et place24 < 35 ; long seulement ; stop 2 %, objectif 5 %, 360 min max
+- 27/12 12:24 : Idée de l'IA « Stratégie de compression avant explosion » : rejetée par le labo. btc15 > -0.15 et compression < 1.5 et ma20 > -2.5 ; long seulement ; stop 2.5 %, objectif 5 %, 180 min max
 - 27/12 12:08 : Idée de l'IA « Stratégie du miroir du volume » : rejetée par le labo. fond > -3 et ma50 < 0.05 et place24 < 10 et volume1h < 0.8 ; long seulement ; stop 2 %, objectif 4 %, 240 min max
 - 27/12 12:08 : Idée de l'IA « Stratégie du volume et des rejets » : rejetée par le labo. h1 > 0.5 et meche > 50 et place24 > 25 et volume > 1.5 ; long seulement ; stop 3 %, objectif 6 %, 240 min max
 - 27/12 12:08 : Idée de l'IA « Stratégie de la force relative et du mou » : rejetée par le labo. btc15 > -0.25 et compression < 0.8 et force > 0.45 ; long seulement ; stop 2 %, objectif 5 %, 360 min max
