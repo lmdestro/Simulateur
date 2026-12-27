@@ -1,14 +1,14 @@
 # Journal du labo
 
-382651 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 159, dont 7 retenues.
+384211 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 159, dont 7 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.8, acheteurs 49.7, place24 53.0 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.7, acheteurs 49.7, place24 53.3 (attendu : vers 50).
 
 ## Stratégies en direct
 
-- **S23** (labo, « croisement ») : ma200 < -1.73 et volume1h < 2.46 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 3 trades, -6.19 $. Attendu au labo : +0.08 % du prix par trade.
+- **S23** (labo, « croisement ») : ma200 < -1.73 et volume1h < 2.46 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 4 trades, -10.57 $. Attendu au labo : +0.08 % du prix par trade.
 - **S24** (labo, « croisement ») : ma200 < -1.7 et meche < 0 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 2 %, 320 min max. En direct : 2 trades, +21.54 $. Attendu au labo : +0.05 % du prix par trade.
 - **S25** (labo, « croisement ») : bollinger < 12.8 et ma200 < -2.64 et place24 < 33.3 ; long seulement ; stop 0.5 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.02 % du prix par trade.
 - **S26** (labo, « croisement ») : h4 < -1.28 et m15 < -0.159 et ma200 < -2.64 ; long seulement ; stop 0.48 %, objectif 7.92 %, suiveur 3 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.02 % du prix par trade.
@@ -21,6 +21,7 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.8, acheteurs 49.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
+| acheteurs < 44.8 et btc1h < -0.335 et foule < 30.5 et ma200 < -2.13 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.64 %, 445 min max | 1.91 | +0.27 % | 34 % | +0.28 % |
 
 ## Ce que l'IA retient
 
