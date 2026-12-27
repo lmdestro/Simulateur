@@ -1,14 +1,14 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+9.67 $** en 29 trades, dont 13 gagnants. 2.9 h simulées.
+Résultat cumulé, toutes remises comprises : **+8.11 $** en 30 trades, dont 13 gagnants. 2.9 h simulées.
 
 ## Stratégies en jeu
 
 - **B1** : jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.28 %, suiveur 0.959 %, 599 s maximum. Depuis son dernier réglage : 10 trades, +6.36 $. Corrections : 0. Attendu : +0.038 % du prix par trade. Note 0.39.
-- **B2** : jouer contre les acheteurs ou vendeurs agressifs sur 120 s (force 1.99), volume ≥ 0.7 fois la normale ; stop 0.05 %, objectif 1 %, suiveur 0.2 %, 360 s maximum. Depuis son dernier réglage : 18 trades, +2.18 $. Corrections : 0. Attendu : -0.007 % du prix par trade. Note -0.41.
+- **B2** : jouer contre les acheteurs ou vendeurs agressifs sur 120 s (force 1.99), volume ≥ 0.7 fois la normale ; stop 0.05 %, objectif 1 %, suiveur 0.2 %, 360 s maximum. Depuis son dernier réglage : 19 trades, +0.62 $. Corrections : 0. Attendu : -0.007 % du prix par trade. Note -0.41.
 - **B3** : jouer le retour après un élan sur 600 s (force 2.44) ; stop 0.08 %, objectif 0.35 %, suiveur 0.07 %, 90 s maximum. Depuis son dernier réglage : 1 trades, +1.13 $. Corrections : 0. Attendu : -0.019 % du prix par trade. Note -0.18.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 2206572 stratégies testées sur 24 h de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 2231511 stratégies testées sur 24 h de vrais prix, seconde par seconde.
 
 ## Meilleures au labo
 
@@ -28,7 +28,7 @@ Résultat cumulé, toutes remises comprises : **+9.67 $** en 29 trades, dont 13 
 | Sortie | Nombre | Résultat |
 |---|---|---|
 | objectif | 3 | +10.17 $ |
-| stop | 11 | -13.80 $ |
+| stop | 12 | -15.36 $ |
 | durée | 15 | +13.31 $ |
 
 ## Journal
@@ -41,6 +41,7 @@ Résultat cumulé, toutes remises comprises : **+9.67 $** en 29 trades, dont 13 
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat |
 |---|---|---|---|---|---|
+| 18:32:37 | BTC Long x240 (B2) | 87 s | stop | -0.17 $ | 🔴 -1.56 $ |
 | 18:17:28 | ETH Short x170 (B1) | 601 s | durée | +0.79 $ | 🟢 +1.24 $ |
 | 18:04:17 | BTC Short x100 (B2) | 362 s | durée | -0.06 $ | 🟢 +0.59 $ |
 | 18:00:53 | ETH Long x100 (B2) | 291 s | stop | -0.06 $ | 🔴 -0.77 $ |
@@ -73,5 +74,5 @@ Résultat cumulé, toutes remises comprises : **+9.67 $** en 29 trades, dont 13 
 
 Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0315 %, XRP 0.0275 %, BNB 0.0363 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 10324 relevés, 0 erreurs. Labo : 2206572 essais réels, 2206539 sur faux marché. 
+Technique : 10444 relevés, 0 erreurs. Labo : 2231511 essais réels, 2231478 sur faux marché. 
 
