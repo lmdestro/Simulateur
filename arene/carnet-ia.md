@@ -1,10 +1,10 @@
 # Journal du labo
 
-253871 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 105, dont 4 retenues.
+255384 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 105, dont 4 retenues.
 
-Note à battre : **6.27**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **6.33**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.2, acheteurs 49.8, place24 46.7 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.2, acheteurs 49.8, place24 46.8 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -15,6 +15,7 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.2, acheteurs 49.
 - **S27** (labo, « croisement ») : ma200 < -2.64 et rsi < 34 ; long seulement ; stop 0.48 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.01 % du prix par trade.
 - **S29** (labo, « croisement ») : ma20 < -0.159 et ma200 < -1.8 et rsi < 34.9 et volume1h < 2.7 ; long seulement ; stop 0.48 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.03 % du prix par trade.
 - **S30** (labo, « croisement ») : acheteurs < 41.6 et btc15 < 0.24 et ma200 < -2.38 et rsi < 85.7 ; long seulement ; stop 0.86 %, objectif 8 %, suiveur 2 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.26 % du prix par trade.
+- **S31** (labo, « croisement ») : acheteurs < 44.8 et btc1h < -0.318 et ma200 < -2.17 ; long seulement ; stop 0.62 %, objectif 6.65 %, suiveur 1.64 %, 415 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.27 % du prix par trade.
 
 ## Meilleures au labo
 
@@ -27,6 +28,7 @@ Les pertes et les abandons suggèrent des entrées trop précoces et des conditi
 
 ## Journal
 
+- 27/12 18:35 : S31 entre en direct (à l'essai) : acheteurs < 44.8 et btc1h < -0.318 et ma200 < -2.17 ; long seulement ; stop 0.62 %, objectif 6.65 %, suiveur 1.64 %, 415 min max
 - 27/12 18:29 : Idée de l'IA « Long sur convergence et forte pression v » : rejetée par le labo. ma20 > 1.2 et ma200 < -2.5 et ma50 > 0.5 et volume1h > 2 ; long seulement ; stop 0.65 %, objectif 7 %, suiveur 1.3 %, 180 min max
 - 27/12 18:29 : Idée de l'IA « Long sur rejet et forte activité » : rejetée par le labo. btc1h < -0.3 et foule > 60 et meche > 80 et volume1h > 2.5 ; long seulement ; stop 0.8 %, objectif 6 %, suiveur 1.3 %, 360 min max
 - 27/12 18:29 : Idée de l'IA « Long sur compression avant explosion » : rejetée par le labo. btc15 < -0.5 et btc1h < -0.3 et compression < 0.25 et volume1h > 1.5 ; long seulement ; stop 0.75 %, objectif 7 %, suiveur 1.3 %, 240 min max
@@ -126,7 +128,6 @@ Les pertes et les abandons suggèrent des entrées trop précoces et des conditi
 - 27/12 13:06 : Idée de l'IA « Stratégie du marché à suivre » : rejetée par le labo. btc1h > 0.125 et force > 0 et foule > 60 et volume1h > 2 ; long seulement ; stop 0.5 %, objectif 3.5 %, suiveur 1.3 %, 240 min max
 - 27/12 13:06 : S30 reçoit un stop suiveur à 2 %
 - 27/12 13:06 : S29 reçoit un stop suiveur à 3 %
-- 27/12 13:06 : S28 reçoit un stop suiveur à 2 %
 
 ## Abandonnées
 
