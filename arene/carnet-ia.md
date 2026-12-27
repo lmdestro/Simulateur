@@ -1,6 +1,6 @@
 # Journal du labo
 
-221865 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 90, dont 4 retenues.
+223044 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 93, dont 4 retenues.
 
 Note à battre : **5.21**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -24,10 +24,13 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.1, acheteurs 49.
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons révèlent quelques tendances importantes. Premièrement, les conditions qui impliquent une forte participation des acheteurs (plus de 44.8%) ou un volume de trade important sont fréquemment associées à des pertes. Deuxièmement, entrer en concurrence avec les mouvements du marché (Bitcoin) n'est pas recommandé. Troisièmement, être trop près d'un obstacle ou d'un support/rés
+Les pertes et les abandons suggèrent qu'une entrée en position trop tôt dans la tendance peut être problématique. Des conditions trop restrictives ou trop rares peuvent également être un facteur de décrochage. La volatilité du marché, la pression du volume et la performance de Bitcoin sont des facteurs cruciaux à considérer. La position de la foule et l'impact de Bitcoin sur les autres cryptomonna
 
 ## Journal
 
+- 27/12 17:43 : Idée de l'IA « Stratégie de bougie avec comportement de » : rejetée par le labo. foule > 50 et macd > 0.1 et volume1h > 3 ; long seulement ; stop 0.4 %, objectif 5 %, suiveur 1.3 %, 180 min max
+- 27/12 17:43 : Idée de l'IA « Stratégie basée sur la force relative » : rejetée par le labo. force > 0.75 et ma200 < -2.5 et rsi < 30 ; long seulement ; stop 0.6 %, objectif 7 %, suiveur 1.3 %, 240 min max
+- 27/12 17:43 : Idée de l'IA « Stratégie de compression et mèche » : rejetée par le labo. btc1h < -0.3 et compression < 1 et meche > 50 et place24 > 50 ; long seulement ; stop 0.5 %, objectif 6 %, suiveur 1.3 %, 320 min max
 - 27/12 17:33 : Idée de l'IA « Combinaison de volume MACD et mèche » : rejetée par le labo. btc1h < -0.25 et macd < -0.15 et meche > 50 et volume1h > 3 ; long seulement ; stop 0.5 %, objectif 6.5 %, suiveur 1.3 %, 360 min max
 - 27/12 17:33 : Idée de l'IA « Combinaison de compression et de force » : rejetée par le labo. btc1h < -0.35 et compression < 0.75 et force > 5 et ma200 < -3 ; long seulement ; stop 0.6 %, objectif 7 %, suiveur 1.3 %, 240 min max
 - 27/12 17:33 : Idée de l'IA « Combinaison de pression acheteurs mèche » : rejetée par le labo. acheteurs < 45 et btc1h < -0.1 et ma200 < -2.5 et meche > 50 ; long seulement ; stop 0.5 %, objectif 6 %, suiveur 1.3 %, 180 min max
@@ -125,9 +128,6 @@ Les pertes et les abandons révèlent quelques tendances importantes. Premièrem
 - 27/12 12:35 : Idée de l'IA « Stratégie de pression sur la foule et le » : rejetée par le labo. acheteurs > 50 et btc1h > 0.3 et ma200 < -2.5 ; long seulement ; stop 0.65 %, objectif 2.5 %, 240 min max
 - 27/12 12:30 : S30 entre en direct (à l'essai) : acheteurs < 41.6 et btc15 < 0.24 et ma200 < -2.38 et rsi < 85.7 ; long seulement ; stop 0.86 %, objectif 8 %, 320 min max
 - 27/12 12:25 : S29 entre en direct (à l'essai) : ma20 < -0.159 et ma200 < -1.8 et rsi < 34.9 et volume1h < 2.7 ; long seulement ; stop 0.48 %, objectif 6.38 %, 320 min max
-- 27/12 12:25 : S28 entre en direct (à l'essai) : acheteurs < 34.2 et bollinger < 13.2 et btc1h < -0.135 ; long seulement ; stop 0.84 %, objectif 8 %, 200 min max
-- 27/12 12:25 : S27 entre en direct (à l'essai) : ma200 < -2.64 et rsi < 34 ; long seulement ; stop 0.48 %, objectif 6.38 %, 320 min max
-- 27/12 12:25 : S26 entre en direct (à l'essai) : h4 < -1.28 et m15 < -0.159 et ma200 < -2.64 ; long seulement ; stop 0.48 %, objectif 7.92 %, 320 min max
 
 ## Enquêtes sur les dernières pertes
 
