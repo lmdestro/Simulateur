@@ -1,8 +1,8 @@
 # Journal du labo
 
-119556 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 39, dont 2 retenues.
+121600 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 42, dont 3 retenues.
 
-Note à battre : **265.52**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **325.77**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
 ## Stratégies en direct
 
@@ -19,18 +19,18 @@ Note à battre : **265.52**. C'est la meilleure note obtenue par pure chance sur
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| fond < -1.82 et h24 > -0.382 et h4 < 1.8 et place24 < 38.2 ; long seulement ; stop 3.5 %, objectif 0.66 %, 480 min max | 23.05 | +0.40 % | 96 % | +0.17 % |
-| fond < -2.05 et foule < 118 et h24 > -0.602 et place24 < 43.2 ; long seulement ; stop 3.06 %, objectif 0.78 %, 480 min max | 15.13 | +0.45 % | 95 % | +0.26 % |
-| fond < -2.11 et h24 > -0.632 et place24 < 42.7 ; long seulement ; stop 3.09 %, objectif 0.78 %, 480 min max | 15.03 | +0.43 % | 95 % | +0.24 % |
-| fond < -2.24 et h1 > -0.569 ; long seulement ; stop 3.5 %, objectif 1.1 %, 480 min max | -0.20 | +0.14 % | 75 % | +0.11 % |
-| force < 0.138 et h24 > -0.678 et ma200 < 0.311 et place24 < 49.7 ; long seulement ; stop 3.5 %, objectif 0.78 %, 480 min max | -0.89 | +0.04 % | 77 % | +0.00 % |
+| fond < -1.82 et h24 > -0.382 et h4 < 1.8 et place24 < 38.2 ; long seulement ; stop 3.5 %, objectif 0.68 %, 480 min max | 23.73 | +0.42 % | 95 % | +0.19 % |
+| fond < -2.11 et h24 > -0.405 et place24 < 42.7 ; long seulement ; stop 2.84 %, objectif 0.78 %, 480 min max | 16.09 | +0.46 % | 95 % | +0.14 % |
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons suggèrent que des conditions trop spécifiques ou en désaccord avec le marché peuvent conduire à des trades qui se déclenchent trop tard ou qui sont contre la tendance. Des conditions trop réduites en fréquence peuvent également causer des manques d'entrées de trade. Il est important de trouver un équilibre entre la spécificité des conditions et leur fréquence, tout en ve
+Les pertes et les abandons suggèrent que les conditions qui collent trop à la résistance ou à la tendance de fond, et qui sont trop influencées par le volume d'achats, peuvent conduire à des pertes. De plus, les conditions trop rares ne permettent pas d'obtenir suffisamment de trades pour une analyse significative.
 
 ## Journal
 
+- 27/12 11:03 : Idée de l'IA « Strategy Gamma » : rejetée par le labo. compression < 0.6 et rsi > 0.985 ; long seulement ; stop 3 %, objectif 5.5 %, 120 min max
+- 27/12 11:03 : Idée de l'IA « Strategy Beta » : rejetée par le labo. acheteurs > 60 et meche > 60 et volume1h < 0.7 ; long seulement ; stop 2.5 %, objectif 8 %, 360 min max
+- 27/12 11:03 : Idée de l'IA « Strategy Alpha » : retenue par le labo (+0.11 % par trade). ma200 < -1.21 et place24 < 21.7 ; long seulement ; stop 3.5 %, objectif 6 %, 240 min max
 - 27/12 10:53 : Idée de l'IA « Stratégie Compression et Mèches de Rejet » : rejetée par le labo. btc1h > 0.1 et compression < 0.5 et meche > 80 ; long seulement ; stop 3 %, objectif 8 %, 180 min max
 - 27/12 10:53 : Idée de l'IA « Stratégie Épuisement du Volume et Moulin » : rejetée par le labo. btc1h > 0.2 et force > 0.5 et volume1h < 0.8 ; long seulement ; stop 2 %, objectif 6 %, 360 min max
 - 27/12 10:53 : Idée de l'IA « Stratégie Mélange de Pression et de Vol » : rejetée par le labo. acheteurs > 95 et btc1h > 0.3 et volume > 0.25 ; long seulement ; stop 3.5 %, objectif 4 %, 240 min max

@@ -1,22 +1,22 @@
-# Labo de stratégies, solde : 9583.58 $
+# Labo de stratégies, solde : 9580.90 $
 
-**-416.42 $ (-4.16 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 11:01.
+**-419.10 $ (-4.19 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 11:03.
 
-Depuis le passage au labo (27/12 08:28) : **-43.86 $**, 22 trades fermés.
+Depuis le passage au labo (27/12 08:28) : **-46.54 $**, 22 trades fermés.
 
 | | |
 |---|---|
 | Argent libre | 8409.51 $ |
-| Valeur des coins détenus | 1174.06 $ |
-| **Solde total** | **9583.58 $** |
+| Valeur des coins détenus | 1171.38 $ |
+| **Solde total** | **9580.90 $** |
 | Gains et pertes encaissés | -440.49 $ |
-| Frais, spread et financement (déjà déduits) | -152.12 $ |
+| Frais, spread et financement (déjà déduits) | -152.84 $ |
 
 | Comparaison | Solde |
 |---|---|
-| Garder du Bitcoin | 10107.11 $ |
-| Hasard | 9980.21 $ |
-| IA | 9583.58 $ |
+| Garder du Bitcoin | 10100.32 $ |
+| Hasard | 9979.67 $ |
+| IA | 9580.90 $ |
 
 Progression régulière : **pas encore** (1 heure(s) en hausse sur les 6 dernières).
 
@@ -33,35 +33,35 @@ Progression régulière : **pas encore** (1 heure(s) en hausse sur les 6 derniè
 | S15 | labo | 0 | - | 0/3 | à l'essai |
 | S16 | labo | 0 | - | 0/3 | à l'essai |
 
-[Leurs règles et le journal du labo](carnet-ia.md). 119556 stratégies testées, 0 abandonnées en direct.
+[Leurs règles et le journal du labo](carnet-ia.md). 121600 stratégies testées, 0 abandonnées en direct.
 
 ## Trades en cours
 
 | Coin | Stratégie | Sens | Résultat | Prix d'entrée | Prix actuel | Stop / objectif |
 |---|---|---|---|---|---|---|
 | GRAM | ancienne | Short x10 | 🔴 -0.56 $ (-1.1 %) | 0.726 $ | 0.726 $ | -0.6 % / +1.2 % |
-| QNT | ancienne | Short x10 | 🔴 -0.55 $ (-1.1 %) | 118.38 $ | 118.38 $ | -1.2 % / +1.2 % |
+| QNT | ancienne | Short x10 | 🟢 +0.21 $ (+0.4 %) | 118.38 $ | 118.20 $ | -1.2 % / +1.2 % |
 | ATOM | ancienne | Long x20 | 🟢 +3.17 $ (+6.3 %) | 0.936 $ | 0.94 $ | -1.2 % / +1.5 % |
-| MORPHO | ancienne | Short x10 | 🟢 +1.05 $ (+2.1 %) | 1.566 $ | 1.561 $ | -0.8 % / +1.2 % |
+| MORPHO | ancienne | Short x10 | 🟢 +1.37 $ (+2.7 %) | 1.566 $ | 1.56 $ | -0.8 % / +1.2 % |
 | PEPE | ancienne | Long x20 | 🟢 +9.55 $ (+19.1 %) | 0.00000376 $ | 0.00000380 $ | -1.5 % / +2.5 % |
-| NIGHT | ancienne | Long x20 | 🔴 -0.31 $ (-0.6 %) | 0.03919 $ | 0.03922 $ | -1.2 % / +1.5 % |
-| BNB | ancienne | Long x20 | 🟢 +3.41 $ (+6.8 %) | 467.60 $ | 469.70 $ | -1.2 % / +1.5 % |
-| HYPE | ancienne | Long x10 | 🔴 -3.56 $ (-7.1 %) | 69.39 $ | 68.97 $ | -1.2 % / +1.5 % |
-| BTC | ancienne | Long x20 | 🟢 +6.88 $ (+13.8 %) | 49 352.74 $ | 49 744.97 $ | -0.8 % / +1.5 % |
-| DOGE | ancienne | Long x10 | 🟢 +2.35 $ (+4.7 %) | 0.04855 $ | 0.04883 $ | -0.6 % / +1.5 % |
-| SOL | ancienne | Short x10 | 🔴 -4.54 $ (-9.1 %) | 59.9 $ | 60.38 $ | -1.2 % / +1.5 % |
-| JST | ancienne | Short x10 | 🟢 +0.97 $ (+1.9 %) | 0.1704 $ | 0.1699 $ | -1.2 % / +1.5 % |
-| ADA | ancienne | Long x10 | 🟢 +1.05 $ (+2.1 %) | 0.1267 $ | 0.1271 $ | -0.6 % / +1.5 % |
-| AVAX | ancienne | Short x10 | 🔴 -2.78 $ (-5.6 %) | 5.753 $ | 5.779 $ | -1 % / +1 % |
-| SUI | ancienne | Long x10 | 🟢 +5.09 $ (+10.2 %) | 0.5704 $ | 0.5768 $ | -1 % / +1.5 % |
-| ZRO | ancienne | Long x10 | 🟢 +1.91 $ (+3.8 %) | 0.617 $ | 0.62 $ | -1 % / +1.5 % |
+| NIGHT | ancienne | Long x20 | 🔴 -1.08 $ (-2.2 %) | 0.03919 $ | 0.03919 $ | -1.2 % / +1.5 % |
+| BNB | ancienne | Long x20 | 🟢 +2.56 $ (+5.1 %) | 467.60 $ | 469.30 $ | -1.2 % / +1.5 % |
+| HYPE | ancienne | Long x10 | 🔴 -3.92 $ (-7.8 %) | 69.39 $ | 68.92 $ | -1.2 % / +1.5 % |
+| BTC | ancienne | Long x20 | 🟢 +6.20 $ (+12.4 %) | 49 352.74 $ | 49 711.61 $ | -0.8 % / +1.5 % |
+| DOGE | ancienne | Long x10 | 🟢 +2.14 $ (+4.3 %) | 0.04855 $ | 0.04881 $ | -0.6 % / +1.5 % |
+| SOL | ancienne | Short x10 | 🔴 -4.12 $ (-8.2 %) | 59.9 $ | 60.33 $ | -1.2 % / +1.5 % |
+| JST | ancienne | Short x10 | 🟢 +0.85 $ (+1.7 %) | 0.1704 $ | 0.17 $ | -1.2 % / +1.5 % |
+| ADA | ancienne | Long x10 | 🟢 +0.26 $ (+0.5 %) | 0.1267 $ | 0.1269 $ | -0.6 % / +1.5 % |
+| AVAX | ancienne | Short x10 | 🔴 -2.26 $ (-4.5 %) | 5.753 $ | 5.773 $ | -1 % / +1 % |
+| SUI | ancienne | Long x10 | 🟢 +4.56 $ (+9.1 %) | 0.5704 $ | 0.5762 $ | -1 % / +1.5 % |
+| ZRO | ancienne | Long x10 | 🟢 +1.10 $ (+2.2 %) | 0.617 $ | 0.619 $ | -1 % / +1.5 % |
 | DASH | ancienne | Long x10 | 🟢 +3.14 $ (+6.3 %) | 30.05 $ | 30.27 $ | -1 % / +1.5 % |
-| INJ | ancienne | Long x10 | 🔴 -0.52 $ (-1.0 %) | 5.193 $ | 5.193 $ | -1 % / +1.5 % |
-| ICP | ancienne | Long x20 | 🟢 +3.85 $ (+7.7 %) | 1.432 $ | 1.439 $ | -1.2 % / +1.5 % |
-| POL | ancienne | Short x10 | 🔴 -1.31 $ (-2.6 %) | 0.05657 $ | 0.05666 $ | -1.2 % / +1.2 % |
+| INJ | ancienne | Long x10 | 🔴 -1.00 $ (-2.0 %) | 5.193 $ | 5.188 $ | -1 % / +1.5 % |
+| ICP | ancienne | Long x20 | 🟢 +3.15 $ (+6.3 %) | 1.432 $ | 1.438 $ | -1.2 % / +1.5 % |
+| POL | ancienne | Short x10 | 🔴 -0.70 $ (-1.4 %) | 0.05657 $ | 0.05659 $ | -1.2 % / +1.2 % |
 | DOT | S11 | Long x10 | 🔴 -4.17 $ (-8.3 %) | 0.547 $ | 0.543 $ | -1.52 % / +6 % |
-| CAKE | S15 | Short x10 | 🟢 +0.15 $ (+0.3 %) | 1.527 $ | 1.525 $ | -3 % / +8 % |
-| ONDO | S11 | Long x10 | 🔴 -0.18 $ (-0.4 %) | 0.1549 $ | 0.155 $ | -1.52 % / +6 % |
+| CAKE | S15 | Short x10 | 🟢 +0.47 $ (+0.9 %) | 1.527 $ | 1.524 $ | -3 % / +8 % |
+| ONDO | S11 | Long x10 | 🟢 +0.46 $ (+0.9 %) | 0.1549 $ | 0.1552 $ | -1.52 % / +6 % |
 
 23 trades ouverts, 109 fermés dont 22 gagnants. Mise fixe : 50 $ par trade, avant levier.
 
@@ -222,4 +222,4 @@ Progression régulière : **pas encore** (1 heure(s) en hausse sur les 6 derniè
 
 Labo : 46 cryptos. Écartées, prix douteux ou figés : TRX, SHIB, PEPE, ETC.
 
-Technique : 12 appels à l'IA, 0 ratés ; 362 relevés, 12 erreurs ; 11.9 h simulées au total. Actualité : Cointelegraph, Decrypt.
+Technique : 12 appels à l'IA, 0 ratés ; 368 relevés, 12 erreurs ; 12.0 h simulées au total. Actualité : Cointelegraph, Decrypt.
