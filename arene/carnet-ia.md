@@ -136,6 +136,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 08:02, STRK : estimé +4.1 %, obtenu +86.2 % (+43.11 $)**
+
+- Bilan : 1 à 6 règles courtes et chiffrées qui corrigent ces causes (sens, entrée, levier 3 à 10, stop, objectif ; la mise est fixe à 50$). Explique aussi l'écart entre estimé et obtenu.
+- Ce qui marche : STRK long x10 : Gagné 86.22% de la mise (+43.11$), sortie à l'objectif
+- Problème : PERDU GRAM long x10 : Entrée trop tardive, stop trop serré (le prix est reparti dans ton sens après la sortie)
+- Problème : PERDU ZRO short x10 : Stop trop serré (le prix est reparti dans ton sens après la sortie)
+- Problème : PERDU UNI short x10 : Stop trop serré (le prix est reparti dans ton sens après la sortie)
+- Problème : PERDU STRK short x10 : Stop trop serré (le prix est reparti dans ton sens après la sortie), Gain laissé filer (au mieux positif, fini perdant), Levier trop gros
+- Décision : règles gardées
+
 **27/12 02:06, STRK : estimé -6.6 %, obtenu -4.1 % (-2.06 $) ; SHIB : estimé +1.9 %, obtenu -4.2 % (-2.09 $)**
 
 - Bilan : Les règles doivent être ajustées pour mieux gérer les sorties prématurées et les entrées tardives.
