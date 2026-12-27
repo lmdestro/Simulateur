@@ -1,24 +1,24 @@
-# Labo de stratégies, solde : 9558.25 $
+# Labo de stratégies, solde : 9559.00 $
 
-**-441.75 $ (-4.42 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 13:40.
+**-441.00 $ (-4.41 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 13:42.
 
-Depuis le passage au labo (27/12 08:28) : **-69.19 $**, 34 trades fermés.
+Depuis le passage au labo (27/12 08:28) : **-68.44 $**, 34 trades fermés.
 
 | | |
 |---|---|
 | Argent libre | 8951.24 $ |
-| Valeur des coins détenus | 607.00 $ |
-| **Solde total** | **9558.25 $** |
+| Valeur des coins détenus | 607.76 $ |
+| **Solde total** | **9559.00 $** |
 | Gains et pertes encaissés | -448.76 $ |
-| Frais, spread et financement (déjà déduits) | -155.45 $ |
+| Frais, spread et financement (déjà déduits) | -155.38 $ |
 
 | Comparaison | Solde |
 |---|---|
-| Garder du Bitcoin | 10116.67 $ |
-| Hasard | 9972.01 $ |
-| IA | 9558.25 $ |
+| Garder du Bitcoin | 10125.53 $ |
+| Hasard | 9972.37 $ |
+| IA | 9559.00 $ |
 
-Progression régulière : **pas encore** (1 heure(s) en hausse sur les 6 dernières).
+Progression régulière : **pas encore** (2 heure(s) en hausse sur les 6 dernières).
 
 ## Stratégies en direct
 
@@ -33,7 +33,7 @@ Progression régulière : **pas encore** (1 heure(s) en hausse sur les 6 derniè
 | S29 | labo | 0 | - | 0/3 | à l'essai |
 | S30 | labo | 0 | - | 0/3 | à l'essai |
 
-[Leurs règles et le journal du labo](carnet-ia.md). 60288 stratégies testées, 0 abandonnées en direct.
+[Leurs règles et le journal du labo](carnet-ia.md). 61615 stratégies testées, 0 abandonnées en direct.
 
 ## Trades en cours
 
@@ -41,13 +41,13 @@ Progression régulière : **pas encore** (1 heure(s) en hausse sur les 6 derniè
 |---|---|---|---|---|---|---|
 | ATOM | ancienne | Long x20 | 🟢 +4.20 $ (+8.4 %) | 0.936 $ | 0.941 $ | -1.2 % / +1.5 % |
 | PEPE | ancienne | Long x20 | 🟢 +9.52 $ (+19.0 %) | 0.00000376 $ | 0.00000380 $ | -1.5 % / +2.5 % |
-| BNB | ancienne | Long x20 | 🟢 +2.52 $ (+5.0 %) | 467.60 $ | 469.30 $ | -1.2 % / +1.5 % |
-| HYPE | ancienne | Long x10 | 🔴 -3.80 $ (-7.6 %) | 69.39 $ | 68.94 $ | -1.2 % / +1.5 % |
-| DOGE | ancienne | Long x10 | 🟢 +2.13 $ (+4.3 %) | 0.04855 $ | 0.04881 $ | -0.6 % / +1.5 % |
-| JST | ancienne | Short x10 | 🟢 +0.33 $ (+0.7 %) | 0.1704 $ | 0.1701 $ | -1.2 % / +1.5 % |
-| AVAX | ancienne | Short x10 | 🔴 -2.71 $ (-5.4 %) | 5.753 $ | 5.778 $ | -1 % / +1 % |
-| DASH | ancienne | Long x10 | 🟢 +1.63 $ (+3.3 %) | 30.05 $ | 30.18 $ | -1 % / +1.5 % |
-| POL | ancienne | Short x10 | 🔴 -3.10 $ (-6.2 %) | 0.05657 $ | 0.05686 $ | -1.2 % / +1.2 % |
+| BNB | ancienne | Long x20 | 🟢 +2.74 $ (+5.5 %) | 467.60 $ | 469.40 $ | -1.2 % / +1.5 % |
+| HYPE | ancienne | Long x10 | 🔴 -3.65 $ (-7.3 %) | 69.39 $ | 68.96 $ | -1.2 % / +1.5 % |
+| DOGE | ancienne | Long x10 | 🟢 +2.23 $ (+4.5 %) | 0.04855 $ | 0.04882 $ | -0.6 % / +1.5 % |
+| JST | ancienne | Short x10 | 🟢 +0.57 $ (+1.1 %) | 0.1704 $ | 0.1701 $ | -1.2 % / +1.5 % |
+| AVAX | ancienne | Short x10 | 🔴 -2.88 $ (-5.8 %) | 5.753 $ | 5.78 $ | -1 % / +1 % |
+| DASH | ancienne | Long x10 | 🟢 +2.13 $ (+4.3 %) | 30.05 $ | 30.21 $ | -1 % / +1.5 % |
+| POL | ancienne | Short x10 | 🔴 -3.36 $ (-6.7 %) | 0.05657 $ | 0.05689 $ | -1.2 % / +1.2 % |
 | CAKE | S15 | Short x10 | 🔴 -1.18 $ (-2.4 %) | 1.527 $ | 1.529 $ | -3 % / +8 % |
 | ONDO | S11 | Long x10 | 🔴 -1.17 $ (-2.3 %) | 0.1549 $ | 0.1547 $ | -1.52 % / +6 % |
 | XLM | S28 | Long x10 | 🔴 -1.37 $ (-2.7 %) | 0.1159 $ | 0.1157 $ | -0.84 % / +8 % |
@@ -211,10 +211,11 @@ Progression régulière : **pas encore** (1 heure(s) en hausse sur les 6 derniè
 
 Labo : 46 cryptos. Écartées, prix douteux ou figés : TRX, SHIB, PEPE, ETC.
 
-Technique : 4 appels à l'IA, 0 ratés ; 125 relevés, 4 erreurs ; 14.0 h simulées au total. Actualité : Cointelegraph, Decrypt.
+Technique : 5 appels à l'IA, 0 ratés ; 131 relevés, 5 erreurs ; 14.1 h simulées au total. Actualité : Cointelegraph, Decrypt.
 
 ## Messages techniques (heure UTC)
 
+- 12:41 Actualité CoinDesk indisponible : HTTP Error 429: Too Many Requests
 - 12:35 13:35  Idée de l'IA « Combinaison BTC1h et Compression » : rejetée par le labo. btc1h < -2 et compression < 0.5 ; long seulement ; stop 1 %, objectif 6 %, suiveur 1.3 %, 240 min max
 - 12:35 13:35  Idée de l'IA « Combinaison Meche et Acheteurs » : rejetée par le labo. acheteurs < 25 et meche > 80 ; long seulement ; stop 0.5 %, objectif 7 %, suiveur 1.3 %, 180 min max
 - 12:35 13:35  Idée de l'IA « Combinaison Foule et Ma200 » : rejetée par le labo. foule > 75 et ma200 < -2.5 ; long seulement ; stop 1.5 %, objectif 5.5 %, suiveur 1.3 %, 240 min max
