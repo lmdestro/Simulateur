@@ -296,6 +296,13 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 18:52, PUMP : estimé +2.5 %, obtenu +6.6 % (+3.29 $)**
+
+- Bilan : Le suivi d'élan a montré des résultats mitigés, mais il y a des signaux intéressants à exploiter. Il est important de réduire le levier et d'être plus vigilant sur les entrées.
+- Ce qui marche : Le trade gagnant ZRO short suggère que jouer contre les excès (RSI au-dessus de 75 ou sous 25) peut être rentable.
+- Problème : Mauvais sens par rapport à la tendance : les trades perdants comme ENA, NEAR, DOGE et STRK ont été ouverts dans le mauvais sens par rapport à la tendance 1h et
+- Décision : règles gardées
+
 **27/12 18:09, PUMP : estimé -2.5 %, obtenu -1.5 % (-0.75 $) ; STRK : estimé -2.5 %, obtenu -1.7 % (-0.87 $) ; ALGO : estimé -2.5 %, obtenu -0.0 % (-0.01 $)**
 
 - Bilan : 27 gagnants, 37 trades, moyenne +1.19% par trade, total +22.04$
