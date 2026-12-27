@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+11.46 $** en 22 trades, dont 11 gagnants. 1.5 h simulées.
+Résultat cumulé, toutes remises comprises : **+11.46 $** en 22 trades, dont 11 gagnants. 1.6 h simulées.
 
 ## Stratégies en jeu
 
@@ -8,20 +8,20 @@ Résultat cumulé, toutes remises comprises : **+11.46 $** en 22 trades, dont 11
 - **B2** : jouer contre les acheteurs ou vendeurs agressifs sur 120 s (force 1.99), volume ≥ 0.7 fois la normale ; stop 0.05 %, objectif 1 %, suiveur 0.2 %, 360 s maximum. Depuis son dernier réglage : 13 trades, +4.74 $. Corrections : 0. Attendu : -0.005 % du prix par trade. Note -0.52.
 - **B3** : jouer le retour après un élan sur 600 s (force 2.44) ; stop 0.08 %, objectif 0.35 %, suiveur 0.07 %, 90 s maximum. Depuis son dernier réglage : 1 trades, +1.13 $. Corrections : 0. Attendu : -0.015 % du prix par trade. Note -0.01.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 1181617 stratégies testées sur 24 h de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 1207951 stratégies testées sur 24 h de vrais prix, seconde par seconde.
 
 ## Meilleures au labo
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.416 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
-| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.533 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
-| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.453 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
-| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.296 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
-| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.486 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
-| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.43 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
-| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.607 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
-| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.824 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.292 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.29 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.671 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.645 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.341 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.577 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.851 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.285 %, suiveur 0.536 %, 557 s maximum | 2.34 | +0.058 % | +0.060 % | 105 |
 
 ## Pourquoi les trades se ferment
 
@@ -66,5 +66,5 @@ Résultat cumulé, toutes remises comprises : **+11.46 $** en 22 trades, dont 11
 
 Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0314 %, XRP 0.0274 %, BNB 0.0363 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 5524 relevés, 0 erreurs. Labo : 1181617 essais réels, 1181599 sur faux marché. 
+Technique : 5644 relevés, 0 erreurs. Labo : 1207951 essais réels, 1207932 sur faux marché. 
 
