@@ -6,7 +6,7 @@ Résultat cumulé, toutes remises comprises : **+1.10 $** en 1 trades, dont 1 ga
 
 - **B4** : jouer contre le croisement des moyennes sur 60 s (force 3.31), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.696 %, objectif 0.095 %, suiveur 0.268 %, 491 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.018 % du prix par trade. Note 0.79. Sur prix inédits : 3 trades, -0.132 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 5179093 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 5199835 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
 
 ## Banc d'essai
 
@@ -58,5 +58,5 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte.
 
 Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0316 %, XRP 0.0275 %, BNB 0.0364 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 2164 relevés, 0 erreurs. Labo : 385503 essais réels, 385430 sur faux marché. 
+Technique : 2284 relevés, 0 erreurs. Labo : 406245 essais réels, 406173 sur faux marché. 
 
