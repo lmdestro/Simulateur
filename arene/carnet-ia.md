@@ -1,10 +1,10 @@
 # Journal du labo
 
-42473 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 12, dont 0 retenues.
+44118 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 15, dont 0 retenues.
 
 Note à battre : **5.21**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 51.0, bollinger 53.4, acheteurs 50.3, place24 36.9 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.9, bollinger 53.4, acheteurs 50.3, place24 37.1 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -22,17 +22,20 @@ Contrôle des mesures, valeur médiane : rsi 51.0, bollinger 53.4, acheteurs 50.
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
 | btc1h < -0.31 et compression < 3.28 et ma200 < -3.17 et ma50 < 0.578 ; long seulement ; stop 0.58 %, objectif 3 %, suiveur 1.79 %, 320 min max | 3.20 | +0.16 % | 33 % | +0.06 % |
-| btc1h < -0.31 et ma200 < -3.17 et ma50 < 0.578 ; long seulement ; stop 0.58 %, objectif 3 %, suiveur 1.79 %, 320 min max | 2.94 | +0.11 % | 32 % | +0.06 % |
+| btc1h < -0.33 et force < 0.741 et h4 < -0.699 et ma200 < -3.19 ; long seulement ; stop 0.58 %, objectif 2.91 %, suiveur 1.92 %, 350 min max | 2.89 | +0.15 % | 32 % | +0.03 % |
 | ma200 < -3.31 et rsi < 47.6 et volume1h < 1.63 ; long seulement ; stop 0.58 %, objectif 5.81 %, suiveur 1.61 %, 435 min max | 2.72 | +0.07 % | 30 % | +0.25 % |
 | btc1h < -0.33 et h1 < 0.202 et ma20 < 1.13 et ma200 < -2.89 ; long seulement ; stop 0.59 %, objectif 2.91 %, suiveur 2.03 %, 355 min max | 2.66 | +0.13 % | 31 % | +0.29 % |
-| btc1h < -0.335 et ma200 < -2.14 et rsi < 52.1 ; long seulement ; stop 0.58 %, objectif 2.98 %, suiveur 2.06 %, 320 min max | 1.13 | +0.00 % | 28 % | +0.13 % |
+| btc1h < -0.308 et ma200 < -3.31 et place24 < 42.7 ; long seulement ; stop 0.4 %, objectif 3.29 %, suiveur 2.11 %, 320 min max | 2.36 | +0.06 % | 21 % | +0.16 % |
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons montrent que les conditions d'entrée trop restrictives ou les entrées trop proches de résistances ou supports peuvent conduire à des pertes. Les conditions d'entrée trop courtes ou trop spécifiques peuvent manquer de signaux d'entrée. C'est pourquoi les stratégies inventées doivent avoir un bon équilibre entre spécificité et fréquence des signaux d'entrée.
+Les analyses précédentes suggèrent que des conditions de surachat (RSI) et des conditions de faible volume peuvent être pertinentes. De plus, le fait que le marché global (Bitcoin) aille contre la position peut être un signal important à ignorer. Les conditions de mèche longue peuvent également être pertinentes, car elles peuvent indiquer une résistance à la vente. Les conditions de la foule et la
 
 ## Journal
 
+- 27/12 13:16 : Idée de l'IA « Stratégie de la force relative » : rejetée par le labo. btc15 < -0.3 et force < -0.5 et ma200 < -2.5 et place24 < 70 ; long seulement ; stop 0.4 %, objectif 6 %, suiveur 1.3 %, 360 min max
+- 27/12 13:15 : Idée de l'IA « Stratégie de la mèche de rejet » : rejetée par le labo. btc1h < -0.5 et ma200 < -2 et meche > 50 et place24 < 65 ; long seulement ; stop 0.7 %, objectif 4 %, suiveur 1.3 %, 180 min max
+- 27/12 13:15 : Idée de l'IA « Stratégie de pression de volume » : rejetée par le labo. btc1h < -0.2 et ma200 < -2.6 et serie < 1.5 et volume1h > 2.5 ; long seulement ; stop 0.5 %, objectif 5 %, suiveur 1.3 %, 240 min max
 - 27/12 13:06 : Idée de l'IA « Stratégie du miroir du marché » : rejetée par le labo. btc1h < -0.35 et force < 0 et foule < 40 et ma200 > -2.5 ; long seulement ; stop 0.8 %, objectif 4.5 %, suiveur 1.3 %, 300 min max
 - 27/12 13:06 : Idée de l'IA « Stratégie de compression avant explosion » : rejetée par le labo. btc1h < -0.1 et compression < 1.5 et meche > 40 et volume1h > 3 ; long seulement ; stop 1 %, objectif 5 %, suiveur 1.3 %, 180 min max
 - 27/12 13:06 : Idée de l'IA « Stratégie du marché à suivre » : rejetée par le labo. btc1h > 0.125 et force > 0 et foule > 60 et volume1h > 2 ; long seulement ; stop 0.5 %, objectif 3.5 %, suiveur 1.3 %, 240 min max
@@ -130,9 +133,6 @@ Les pertes et les abandons montrent que les conditions d'entrée trop restrictiv
 - 27/12 09:10 : S13 entre en direct (à l'essai) : h24 < -2.82 et ma50 < 0.0292 ; long seulement ; stop 2.94 %, objectif 8 %, 480 min max
 - 27/12 09:10 : S12 entre en direct (à l'essai) : fond < -1.87 et h24 < -1.41 ; long seulement ; stop 2.94 %, objectif 4.92 %, 480 min max
 - 27/12 09:10 : S11 entre en direct (à l'essai) : btc1h > 0.415 et fond < -2.55 et m15 > -0.313 ; long seulement ; stop 1.52 %, objectif 6 %, 415 min max
-- 27/12 09:10 : S10 entre en direct (à l'essai) : btc1h > 0.273 et h24 < -3.52 ; long seulement ; stop 2.94 %, objectif 8 %, 480 min max
-- 27/12 09:10 : S9 entre en direct (à l'essai) : btc1h > 0.415 et fond < -2.13 et rsi < 0.995 et serie > -4.13 ; long seulement ; stop 3.5 %, objectif 6.41 %, 325 min max
-- 27/12 08:46 : Idée de l'IA « Stratégie Bollinger et RSI » : retenue par le labo (+0.12 % par trade). bollinger < -2.5 et h4 < -2.36 et rsi > 0.435 ; long seulement ; stop 3 %, objectif 7 %, 420 min max
 
 ## Enquêtes sur les dernières pertes
 
