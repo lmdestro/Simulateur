@@ -1,10 +1,10 @@
 # Journal du labo
 
-277215 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 114, dont 4 retenues.
+278556 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 117, dont 4 retenues.
 
 Note à battre : **7.41**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.5, bollinger 53.1, acheteurs 49.8, place24 47.7 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.7, bollinger 53.3, acheteurs 49.9, place24 47.8 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -24,10 +24,13 @@ Contrôle des mesures, valeur médiane : rsi 50.5, bollinger 53.1, acheteurs 49.
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons montrent des signaux importants. Les conditions trop restrictives ou peu probables produisent de mauvais résultats. Le volume de trading, la part des achats et la performance de Bitcoin sont des indicateurs importants. Les entrées contraires au graphique ou collées à des obstacles sont source de pertes. L'actualité n'a pas de rapport direct avec les performances, sauf àś
+Les pertes notables suggèrent que les conditions de volume, de part des achats et de Bitcoin sont des facteurs importants. Il semble également que les entrées collées à des obstacles ou dans des graphiques en déclivité puissent être problématiques. Des stratégies plus souples et mieux adaptées aux variations de volume et de part des achats pourraient être plus efficaces.
 
 ## Journal
 
+- 27/12 19:10 : Idée de l'IA « Stratégie de la force relative » : rejetée par le labo. btc1h < -0.3 et force > 6 et ma200 < -2.5 et place24 > 75 ; long seulement ; stop 0.55 %, objectif 6.8 %, suiveur 1.3 %, 300 min max
+- 27/12 19:10 : Idée de l'IA « Stratégie de la pression de vente » : rejetée par le labo. acheteurs > 45 et btc15 < -0.28 et btc1h < -0.15 et compression < 0.7 ; long seulement ; stop 0.6 %, objectif 7 %, suiveur 1.3 %, 360 min max
+- 27/12 19:10 : Idée de l'IA « Stratégie de l'acheteur prudent » : rejetée par le labo. acheteurs > 44.8 et btc15 < -0.35 et macd < -2 et volume1h > 1.2 ; long seulement ; stop 0.62 %, objectif 6.65 %, suiveur 1.3 %, 240 min max
 - 27/12 18:59 : Idée de l'IA « Résistance de Bitcoin et pression vendeu » : rejetée par le labo. acheteurs < 42 et btc15 > 0.15 et btc1h > 0.3 et volume1h < 2.2 ; long seulement ; stop 0.8 %, objectif 7.5 %, suiveur 1.3 %, 360 min max
 - 27/12 18:59 : Idée de l'IA « Mèches de rejet et pression vendeuse » : rejetée par le labo. btc1h < -0.25 et meche > 30 et volume1h < 2.5 ; long seulement ; stop 0.6 %, objectif 5.8 %, suiveur 1.3 %, 300 min max
 - 27/12 18:59 : Idée de l'IA « CompressioN avant éclatement » : rejetée par le labo. compression < 0.5 et place24 > 50 ; long seulement ; stop 0.75 %, objectif 6.5 %, suiveur 1.3 %, 240 min max
@@ -125,9 +128,6 @@ Les pertes et les abandons montrent des signaux importants. Les conditions trop 
 - 27/12 13:45 : Idée de l'IA « Stratégie du miroitement de Bitcoin » : rejetée par le labo. btc1h < -0.25 et ma200 < -3 ; long seulement ; stop 0.5 %, objectif 5 %, suiveur 1.3 %, 120 min max
 - 27/12 13:35 : Idée de l'IA « Combinaison BTC1h et Compression » : rejetée par le labo. btc1h < -2 et compression < 0.5 ; long seulement ; stop 1 %, objectif 6 %, suiveur 1.3 %, 240 min max
 - 27/12 13:35 : Idée de l'IA « Combinaison Meche et Acheteurs » : rejetée par le labo. acheteurs < 25 et meche > 80 ; long seulement ; stop 0.5 %, objectif 7 %, suiveur 1.3 %, 180 min max
-- 27/12 13:35 : Idée de l'IA « Combinaison Foule et Ma200 » : rejetée par le labo. foule > 75 et ma200 < -2.5 ; long seulement ; stop 1.5 %, objectif 5.5 %, suiveur 1.3 %, 240 min max
-- 27/12 13:25 : Idée de l'IA « Croisement de Volume et de Part des Achè » : rejetée par le labo. acheteurs > 60 et volume1h < 0.5 ; long seulement ; stop 0.3 %, objectif 6 %, suiveur 1.3 %, 180 min max
-- 27/12 13:25 : Idée de l'IA « Réaction à la Balle de Bollinger » : rejetée par le labo. bollinger > 18 et compression < 1 ; long seulement ; stop 0.5 %, objectif 5 %, suiveur 1.3 %, 240 min max
 
 ## Abandonnées
 
