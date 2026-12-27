@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 6 (27/12 01:48)
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 1 à 6 règles courtes et chiffrées qui corrigent ces causes (sens, entrée, levier 3 à 10, stop, objectif ; la mise est fixe à 50$). Explique aussi l'écart entre estimé et obtenu.
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance
+- Entrée trop tardive
+- Stop trop serré (le prix est reparti dans ton sens après la sortie)
+- Gain laissé filer (au mieux positif, fini perdant)
+
+Ses nouvelles règles :
+
+- Suivre l'élan : long si 1h et 4h montent, short si 1h et 4h baissent, avec un volume supérieur à la normale (levier 3 à 10).
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Réduire le levier à 3 ou 4 pour limiter les pertes potentielles.
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances.
+- S'assurer d'entrer dans les tendances avant qu'elles ne se confirment.
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains.
+
 ## Version 5 (27/12 01:27)
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -17.71% par trade, total -8.86$.
@@ -112,6 +134,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 13 trades, 7 gagnants, moyenne -1.94% par trade, total -12.64$
 
 ## Analyse de chaque trade
+
+**27/12 01:48, ICP : estimé +2 %, obtenu -17.7 % (-8.86 $)**
+
+- Bilan : 1 à 6 règles courtes et chiffrées qui corrigent ces causes (sens, entrée, levier 3 à 10, stop, objectif ; la mise est fixe à 50$). Explique aussi l'écart entre estimé et obtenu.
+- Ce qui marche : Suivre l'élan : long si 1h et 4h montent, short si 1h et 4h baissent, avec un volume supérieur à la normale (levier 3 à 10).
+- Problème : Mauvais sens par rapport à la tendance
+- Problème : Entrée trop tardive
+- Problème : Stop trop serré (le prix est reparti dans ton sens après la sortie)
+- Problème : Gain laissé filer (au mieux positif, fini perdant)
+- Décision : règles corrigées
 
 **27/12 01:27, TAO : estimé +2.2 %, obtenu -6.4 % (-3.18 $)**
 
