@@ -2,9 +2,31 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 14 (27/12 19:05), retour à la moyenne, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 68 trades, 28 gagnants, moyenne -0.90% par trade, total -30.62$
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive : plusieurs trades ont été perdants car le prix a repris la direction opposée après la sortie, comme pour STRK short x3 et ZEC short x3.
+- Stop trop serré : le stop a été atteint trop rapidement, comme pour ALGO short x3 et STRK short x3.
+- Gain laissé filer : le prix a repris la direction du trade gagnant, mais la sortie a été prématurée, comme pour PUMP long x3 et PUMP long x3.
+- Levier trop gros : certains trades ont été perdants car le levier a amplifié la perte, comme pour STRK long x3 et STRK short x3.
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3).
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Réduire le levier à 3 pour limiter les pertes potentielles.
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment.
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains.
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens.
+
 ## Version 13 (27/12 17:17), retour à la moyenne, levier x3
 
-Résultat avec ces règles : 8 trades, 1 gagnants, moyenne -1.98% par trade, total -7.91$.
+Résultat avec ces règles : 9 trades, 1 gagnants, moyenne -2.69% par trade, total -12.09$.
 
 Son bilan : 27 gagnants, moyenne -0.76% par trade, total -22.71$
 
@@ -276,25 +298,35 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Approches essayées
 
-- suivi d'élan : 24 trades, 10 gagnants, moyenne +0.23% par trade, total +2.78$
+- suivi d'élan : 25 trades, 10 gagnants, moyenne -0.11% par trade, total -1.41$
 - retour à la moyenne : 6 trades, 1 gagnants, moyenne -1.27% par trade, total -3.82$
 
 ## Ce qui gagne et ce qui perd
 
 - long : 38 trades, 18 gagnants, moyenne +1.33% par trade, total +25.33$
-- short : 30 trades, 10 gagnants, moyenne -3.73% par trade, total -55.95$
+- short : 31 trades, 10 gagnants, moyenne -3.88% par trade, total -60.14$
 - dans le sens de 1h et 4h : 29 trades, 12 gagnants, moyenne +2.06% par trade, total +29.80$
-- contre 1h ou 4h : 39 trades, 16 gagnants, moyenne -3.10% par trade, total -60.42$
-- levier 3 à 5 : 31 trades, 11 gagnants, moyenne -0.07% par trade, total -1.07$
+- contre 1h ou 4h : 40 trades, 16 gagnants, moyenne -3.23% par trade, total -64.61$
+- levier 3 à 5 : 32 trades, 11 gagnants, moyenne -0.33% par trade, total -5.26$
 - levier 6 à 10 : 37 trades, 17 gagnants, moyenne -1.60% par trade, total -29.55$
 - moins de 15 min : 2 trades, 1 gagnants, moyenne -9.05% par trade, total -9.05$
-- 15 min et plus : 66 trades, 27 gagnants, moyenne -0.65% par trade, total -21.58$
+- 15 min et plus : 67 trades, 27 gagnants, moyenne -0.77% par trade, total -25.76$
 - sortie au stop suiveur : 1 trades, 1 gagnants, moyenne +0.18% par trade, total +0.09$
-- sortie au stop : 8 trades, 0 gagnants, moyenne -13.78% par trade, total -55.12$
+- sortie au stop : 9 trades, 0 gagnants, moyenne -13.18% par trade, total -59.31$
 - sortie à l'objectif : 3 trades, 3 gagnants, moyenne +38.36% par trade, total +57.54$
 - sortie décidée par toi : 41 trades, 16 gagnants, moyenne -1.44% par trade, total -29.54$
 
 ## Analyse de chaque trade
+
+**27/12 19:05, ZEC : estimé +2 %, obtenu -8.2 % (-4.08 $) ; STRK : estimé -2 %, obtenu -2.3 % (-1.15 $) ; ALGO : estimé -2.5 %, obtenu -2.3 % (-1.14 $) ; NEAR : estimé -2.5 %, obtenu -8.4 % (-4.19 $)**
+
+- Bilan : 68 trades, 28 gagnants, moyenne -0.90% par trade, total -30.62$
+- Ce qui marche : Les trades gagnants, comme PUMP long x3, montrent que l'approche de suivi d'élan 1h et 4h avec un volume supérieur à la normale peut être efficace.
+- Problème : Entrée trop tardive : plusieurs trades ont été perdants car le prix a repris la direction opposée après la sortie, comme pour STRK short x3 et ZEC short x3.
+- Problème : Stop trop serré : le stop a été atteint trop rapidement, comme pour ALGO short x3 et STRK short x3.
+- Problème : Gain laissé filer : le prix a repris la direction du trade gagnant, mais la sortie a été prématurée, comme pour PUMP long x3 et PUMP long x3.
+- Problème : Levier trop gros : certains trades ont été perdants car le levier a amplifié la perte, comme pour STRK long x3 et STRK short x3.
+- Décision : règles corrigées
 
 **27/12 18:52, PUMP : estimé +2.5 %, obtenu +6.6 % (+3.29 $)**
 
