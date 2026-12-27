@@ -1,12 +1,12 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+2.01 $** en 44 trades, dont 16 gagnants. 6.0 h simulées.
+Résultat cumulé, toutes remises comprises : **-0.49 $** en 46 trades, dont 16 gagnants. 6.0 h simulées.
 
 ## Stratégies en jeu
 
-- **B4** : jouer contre le croisement des moyennes sur 60 s (force 3.31), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.696 %, objectif 0.095 %, suiveur 0.268 %, 491 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.025 % du prix par trade. Note 1.16. Sur prix inédits : 0 trades, +0.000 % en moyenne.
+- **B4** : jouer contre le croisement des moyennes sur 60 s (force 3.31), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.696 %, objectif 0.095 %, suiveur 0.268 %, 491 s maximum. Depuis son dernier réglage : 2 trades, -2.51 $. Corrections : 0. Attendu : +0.025 % du prix par trade. Note 1.16. Sur prix inédits : 0 trades, +0.000 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 4670854 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 4686292 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
 
 ## Banc d'essai
 
@@ -19,14 +19,14 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte.
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1, sort si flux 30 s se retourne de 2.2 ; stop 0.504 %, objectif 0.081 %, suiveur 0.063 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
-| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.504 %, objectif 0.081 %, suiveur 0.137 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
-| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.504 %, objectif 0.081 %, suiveur 0.595 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
-| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.504 %, objectif 0.081 %, suiveur 0.553 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
-| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.504 %, objectif 0.081 %, suiveur 0.877 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
-| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.504 %, objectif 0.081 %, suiveur 0.38 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
-| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.504 %, objectif 0.081 %, suiveur 0.343 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
-| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.504 %, objectif 0.081 %, suiveur 0.574 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
+| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.504 %, objectif 0.081 %, suiveur 0.146 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
+| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.504 %, objectif 0.081 %, suiveur 0.643 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
+| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.504 %, objectif 0.081 %, suiveur 0.978 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
+| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1, sort si flux 30 s se retourne de 2.2 ; stop 0.504 %, objectif 0.081 %, suiveur 0.519 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
+| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.504 %, objectif 0.081 %, suiveur 0.206 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
+| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.504 %, objectif 0.081 %, suiveur 0.581 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
+| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.504 %, objectif 0.081 %, suiveur 0.127 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
+| jouer contre le croisement des moyennes sur 60 s (force 4.25), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.504 %, objectif 0.081 %, suiveur 0.585 %, 557 s maximum | 5.09 | +0.041 % | +0.042 % | 44 |
 
 ## Pourquoi les trades se ferment
 
@@ -34,7 +34,7 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte.
 |---|---|---|
 | objectif | 3 | +10.17 $ |
 | stop | 14 | -19.01 $ |
-| durée | 22 | +14.49 $ |
+| durée | 24 | +11.99 $ |
 | fin de session | 5 | -3.64 $ |
 
 ## Journal
@@ -52,6 +52,8 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte.
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
+| 21:51:29 | SOL Long x100 (B4) | 494 s | durée | +0.13 $ | 🔴 -1.02 $ |  |
+| 21:51:26 | ETH Long x100 (B4) | 494 s | durée | +0.13 $ | 🔴 -1.49 $ |  |
 | 21:05:22 | BNB Long x170 (B1) | 290 s | fin de session | +0.92 $ | 🔴 -1.34 $ |  |
 | 21:05:22 | XRP Long x170 (B1) | 295 s | fin de session | +0.92 $ | 🔴 -0.04 $ |  |
 | 21:05:22 | SOL Long x170 (B1) | 296 s | fin de session | +0.92 $ | 🔴 -1.09 $ |  |
@@ -99,5 +101,5 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte.
 
 Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0315 %, XRP 0.0275 %, BNB 0.0363 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 2284 relevés, 0 erreurs. Labo : 316971 essais réels, 316902 sur faux marché. 
+Technique : 2404 relevés, 0 erreurs. Labo : 332409 essais réels, 332340 sur faux marché. 
 
