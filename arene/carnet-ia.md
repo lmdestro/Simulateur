@@ -1,15 +1,15 @@
 # Journal du labo
 
-315811 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 132, dont 5 retenues.
+317565 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 132, dont 5 retenues.
 
 Note à battre : **7.60**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 51.4, bollinger 54.3, acheteurs 50.0, place24 49.7 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 51.5, bollinger 54.2, acheteurs 50.0, place24 50.0 (attendu : vers 50).
 
 ## Stratégies en direct
 
 - **S23** (labo, « croisement ») : ma200 < -1.73 et volume1h < 2.46 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 1 trades, -4.27 $. Attendu au labo : +0.08 % du prix par trade.
-- **S24** (labo, « croisement ») : ma200 < -1.7 et meche < 0 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 2 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.05 % du prix par trade.
+- **S24** (labo, « croisement ») : ma200 < -1.7 et meche < 0 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 2 %, 320 min max. En direct : 2 trades, +21.54 $. Attendu au labo : +0.05 % du prix par trade.
 - **S25** (labo, « croisement ») : bollinger < 12.8 et ma200 < -2.64 et place24 < 33.3 ; long seulement ; stop 0.5 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.02 % du prix par trade.
 - **S26** (labo, « croisement ») : h4 < -1.28 et m15 < -0.159 et ma200 < -2.64 ; long seulement ; stop 0.48 %, objectif 7.92 %, suiveur 3 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.02 % du prix par trade.
 - **S27** (labo, « croisement ») : ma200 < -2.64 et rsi < 34 ; long seulement ; stop 0.48 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.01 % du prix par trade.
@@ -21,7 +21,6 @@ Contrôle des mesures, valeur médiane : rsi 51.4, bollinger 54.3, acheteurs 50.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| btc1h < -0.308 et compression < 2.66 et m15 < 0.135 et ma200 < -2.3 ; long seulement ; stop 1 %, objectif 3.32 %, suiveur 1.91 %, 480 min max | 0.95 | +0.15 % | 41 % | +0.26 % |
 
 ## Ce que l'IA retient
 
