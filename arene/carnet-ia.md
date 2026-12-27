@@ -1,6 +1,6 @@
 # Journal du labo
 
-162116 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 54, dont 5 retenues.
+163471 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 54, dont 5 retenues.
 
 Note à battre : **11.74**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -20,15 +20,15 @@ Note à battre : **11.74**. C'est la meilleure note obtenue par pure chance sur 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
 | acheteurs < 37 et fond < -2.33 et h4 < -0.367 et macd < 0.0629 ; long seulement ; stop 1.29 %, objectif 3.63 %, 435 min max | 3.60 | +0.88 % | 60 % | +0.28 % |
-| acheteurs < 37 et fond < -2.33 et h4 < -0.367 ; long seulement ; stop 1.29 %, objectif 3.63 %, 435 min max | 3.43 | +0.81 % | 59 % | +0.32 % |
-| acheteurs < 37 et fond < -2.2 et force < 0.073 et macd < 0.104 ; long seulement ; stop 1.29 %, objectif 3.62 %, 435 min max | 3.42 | +0.81 % | 57 % | +0.14 % |
+| acheteurs < 36.6 et fond < -2.21 et h4 < -0.367 ; long seulement ; stop 1.29 %, objectif 3.62 %, 435 min max | 3.46 | +0.81 % | 59 % | +0.34 % |
+| acheteurs < 36.9 et fond < -2.2 et force < 0.073 et macd < 0.104 ; long seulement ; stop 1.29 %, objectif 3.62 %, 435 min max | 3.44 | +0.82 % | 57 % | +0.14 % |
+| acheteurs < 37 et fond < -2.33 et h4 < -0.367 et rsi < 1.21 ; long seulement ; stop 1.29 %, objectif 3.62 %, 435 min max | 3.43 | +0.81 % | 59 % | +0.32 % |
 | acheteurs < 37 et fond < -2.33 et h4 < -0.341 et serie > -1.19 ; long seulement ; stop 1.29 %, objectif 3.62 %, 435 min max | 3.41 | +0.83 % | 59 % | +0.25 % |
+| acheteurs < 37 et btc1h < 0.539 et fond < -2.21 et h4 < 0.0248 ; long seulement ; stop 1.29 %, objectif 3.69 %, 435 min max | 3.41 | +0.89 % | 58 % | +0.28 % |
+| acheteurs < 37 et fond < -2.35 et force < 0.0686 ; long seulement ; stop 1.29 %, objectif 3.62 %, 435 min max | 3.41 | +0.85 % | 58 % | +0.08 % |
 | acheteurs < 36.6 et fond < -2.18 et force < 0.0671 et rsi < 1.21 ; long seulement ; stop 1.29 %, objectif 3.62 %, 435 min max | 3.40 | +0.83 % | 58 % | +0.16 % |
-| acheteurs < 36.6 et fond < -2.18 et force < 0.0671 ; long seulement ; stop 1.29 %, objectif 3.62 %, 435 min max | 3.40 | +0.83 % | 58 % | +0.16 % |
+| acheteurs < 37 et fond < -2.21 et h24 < 1.16 ; long seulement ; stop 1.29 %, objectif 3.47 %, 435 min max | 3.38 | +0.69 % | 54 % | +0.12 % |
 | acheteurs < 36.6 et fond < -2.21 et force < 0.0671 et h1 < 1.21 ; long seulement ; stop 1.29 %, objectif 3.62 %, 435 min max | 3.37 | +0.83 % | 58 % | +0.13 % |
-| acheteurs < 37.4 et fond < -2.35 et place24 < 17 ; long seulement ; stop 1.09 %, objectif 3.62 %, 435 min max | 3.35 | +0.60 % | 45 % | +0.28 % |
-| acheteurs < 37 et fond < -2.23 et force < 0.0686 et foule < 83.9 ; long seulement ; stop 1.29 %, objectif 3.62 %, 435 min max | 3.33 | +0.81 % | 57 % | +0.14 % |
-| acheteurs < 37.4 et fond < -2.35 et macd > -0.0801 et place24 < 17 ; long seulement ; stop 1.09 %, objectif 3.62 %, 435 min max | 3.32 | +0.63 % | 48 % | +0.46 % |
 
 ## Ce que l'IA retient
 
