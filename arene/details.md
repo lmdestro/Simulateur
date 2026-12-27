@@ -1,0 +1,234 @@
+# Labo de stratégies, solde : 9569.98 $
+
+**-430.02 $ (-4.30 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 12:06.
+
+Depuis le passage au labo (27/12 08:28) : **-57.46 $**, 22 trades fermés.
+
+| | |
+|---|---|
+| Argent libre | 8409.51 $ |
+| Valeur des coins détenus | 1160.47 $ |
+| **Solde total** | **9569.98 $** |
+| Gains et pertes encaissés | -440.49 $ |
+| Frais, spread et financement (déjà déduits) | -153.05 $ |
+
+| Comparaison | Solde |
+|---|---|
+| Garder du Bitcoin | 10134.61 $ |
+| Hasard | 9986.92 $ |
+| IA | 9569.98 $ |
+
+Progression régulière : **pas encore** (0 heure(s) en hausse sur les 6 dernières).
+
+## Stratégies en direct
+
+| | Origine | Trades | Résultat | Ajustée | Solide au labo |
+|---|---|---|---|---|---|
+| S11 | labo | 0 | - | 0/3 | à l'essai |
+| S15 | labo | 0 | - | 0/3 | à l'essai |
+| S17 | labo | 0 | - | 0/3 | à l'essai |
+| S18 | labo | 0 | - | 0/3 | à l'essai |
+| S19 | labo | 0 | - | 0/3 | à l'essai |
+| S20 | labo | 0 | - | 0/3 | à l'essai |
+| S21 | labo | 0 | - | 0/3 | à l'essai |
+| S22 | labo | 0 | - | 0/3 | à l'essai |
+
+[Leurs règles et le journal du labo](carnet-ia.md). 164626 stratégies testées, 0 abandonnées en direct.
+
+## Trades en cours
+
+| Coin | Stratégie | Sens | Résultat | Prix d'entrée | Prix actuel | Stop / objectif |
+|---|---|---|---|---|---|---|
+| GRAM | ancienne | Short x10 | 🔴 -1.26 $ (-2.5 %) | 0.726 $ | 0.727 $ | -0.6 % / +1.2 % |
+| QNT | ancienne | Short x10 | 🟢 +0.33 $ (+0.7 %) | 118.38 $ | 118.17 $ | -1.2 % / +1.2 % |
+| ATOM | ancienne | Long x20 | 🟢 +3.15 $ (+6.3 %) | 0.936 $ | 0.94 $ | -1.2 % / +1.5 % |
+| MORPHO | ancienne | Short x10 | 🔴 -1.19 $ (-2.4 %) | 1.566 $ | 1.568 $ | -0.8 % / +1.2 % |
+| PEPE | ancienne | Long x20 | 🟢 +9.54 $ (+19.1 %) | 0.00000376 $ | 0.00000380 $ | -1.5 % / +2.5 % |
+| NIGHT | ancienne | Long x20 | 🔴 -5.43 $ (-10.9 %) | 0.03919 $ | 0.03902 $ | -1.2 % / +1.5 % |
+| BNB | ancienne | Long x20 | 🟢 +4.47 $ (+8.9 %) | 467.60 $ | 470.20 $ | -1.2 % / +1.5 % |
+| HYPE | ancienne | Long x10 | 🔴 -1.41 $ (-2.8 %) | 69.39 $ | 69.27 $ | -1.2 % / +1.5 % |
+| BTC | ancienne | Long x20 | 🟢 +9.60 $ (+19.2 %) | 49 352.74 $ | 49 880.20 $ | -0.8 % / +1.5 % |
+| DOGE | ancienne | Long x10 | 🟢 +2.24 $ (+4.5 %) | 0.04855 $ | 0.04882 $ | -0.6 % / +1.5 % |
+| SOL | ancienne | Short x10 | 🔴 -5.04 $ (-10.1 %) | 59.9 $ | 60.44 $ | -1.2 % / +1.5 % |
+| JST | ancienne | Short x10 | 🔴 -0.92 $ (-1.8 %) | 0.1704 $ | 0.1706 $ | -1.2 % / +1.5 % |
+| ADA | ancienne | Long x10 | 🟢 +1.05 $ (+2.1 %) | 0.1267 $ | 0.1271 $ | -0.6 % / +1.5 % |
+| AVAX | ancienne | Short x10 | 🔴 -2.18 $ (-4.4 %) | 5.753 $ | 5.772 $ | -1 % / +1 % |
+| SUI | ancienne | Long x10 | 🟢 +5.26 $ (+10.5 %) | 0.5704 $ | 0.577 $ | -1 % / +1.5 % |
+| ZRO | ancienne | Long x10 | 🟢 +0.28 $ (+0.6 %) | 0.617 $ | 0.618 $ | -1 % / +1.5 % |
+| DASH | ancienne | Long x10 | 🟢 +1.30 $ (+2.6 %) | 30.05 $ | 30.16 $ | -1 % / +1.5 % |
+| INJ | ancienne | Long x10 | 🔴 -1.10 $ (-2.2 %) | 5.193 $ | 5.187 $ | -1 % / +1.5 % |
+| ICP | ancienne | Long x20 | 🟢 +1.05 $ (+2.1 %) | 1.432 $ | 1.435 $ | -1.2 % / +1.5 % |
+| POL | ancienne | Short x10 | 🔴 -0.35 $ (-0.7 %) | 0.05657 $ | 0.05655 $ | -1.2 % / +1.2 % |
+| DOT | S11 | Long x10 | 🔴 -6.91 $ (-13.8 %) | 0.547 $ | 0.54 $ | -1.52 % / +6 % |
+| CAKE | S15 | Short x10 | 🔴 -0.19 $ (-0.4 %) | 1.527 $ | 1.526 $ | -3 % / +8 % |
+| ONDO | S11 | Long x10 | 🔴 -1.81 $ (-3.6 %) | 0.1549 $ | 0.1545 $ | -1.52 % / +6 % |
+
+23 trades ouverts, 109 fermés dont 22 gagnants. Mise fixe : 50 $ par trade, avant levier.
+
+## Achats et ventes
+
+| Quand | | Coin | Montant | Résultat |
+|---|---|---|---|---|
+| 27/12 10:58 | Fermé | LTC | +57.00 $ | 🟢 +7.00 $ |
+| 27/12 10:25 | Fermé | HBAR | +43.42 $ | 🔴 -6.58 $ |
+| 27/12 10:25 | Fermé | SHIB | +43.10 $ | 🔴 -6.90 $ |
+| 27/12 09:50 | Long x10 | ONDO | -50.00 $ |  |
+| 27/12 09:45 | Short x10 | CAKE | -50.00 $ |  |
+| 27/12 09:38 | Fermé | ONDO | +35.22 $ | 🔴 -14.78 $ |
+| 27/12 09:36 | Fermé | WLD | +33.88 $ | 🔴 -16.12 $ |
+| 27/12 09:36 | Fermé | NEAR | +46.33 $ | 🔴 -3.67 $ |
+| 27/12 09:33 | Fermé | NEXO | +42.64 $ | 🔴 -7.36 $ |
+| 27/12 09:30 | Long x10 | DOT | -50.00 $ |  |
+| 27/12 09:28 | Fermé | DOT | +42.97 $ | 🔴 -7.03 $ |
+| 27/12 09:26 | Fermé | ETH | +43.32 $ | 🔴 -6.68 $ |
+| 27/12 09:26 | Fermé | UNI | +57.45 $ | 🟢 +7.45 $ |
+| 27/12 09:26 | Fermé | ARB | +43.22 $ | 🔴 -6.78 $ |
+| 27/12 09:18 | Fermé | ENA | +43.17 $ | 🔴 -6.83 $ |
+| 27/12 09:07 | Fermé | FIL | +43.27 $ | 🔴 -6.73 $ |
+| 27/12 09:06 | Fermé | TAO | +32.92 $ | 🔴 -17.08 $ |
+| 27/12 08:44 | Fermé | SKY | +56.97 $ | 🟢 +6.97 $ |
+| 27/12 08:43 | Fermé | XLM | +43.39 $ | 🔴 -6.61 $ |
+| 27/12 08:41 | Fermé | BCH | +57.05 $ | 🟢 +7.05 $ |
+| 27/12 08:41 | Fermé | LINK | +46.01 $ | 🔴 -3.99 $ |
+| 27/12 08:41 | Fermé | ETC | +43.30 $ | 🔴 -6.70 $ |
+| 27/12 08:41 | Fermé | CAKE | +46.16 $ | 🔴 -3.84 $ |
+| 27/12 08:41 | Fermé | ZEC | +42.73 $ | 🔴 -7.27 $ |
+| 27/12 08:33 | Fermé | ALGO | +42.16 $ | 🔴 -7.84 $ |
+| 27/12 08:14 | Fermé | XRP | +46.35 $ | 🔴 -3.65 $ |
+| 27/12 08:13 | Fermé | STRK | +33.78 $ | 🔴 -16.22 $ |
+| 27/12 08:06 | Long x20 | STRK | -50.00 $ |  |
+| 27/12 08:06 | Fermé | STRK | +52.12 $ | 🟢 +2.12 $ |
+| 27/12 08:06 | Short x10 | POL | -50.00 $ |  |
+| 27/12 08:06 | Long x20 | ICP | -50.00 $ |  |
+| 27/12 08:06 | Short x10 | NEXO | -50.00 $ |  |
+| 27/12 08:06 | Fermé | JUP | +43.31 $ | 🔴 -6.69 $ |
+| 27/12 08:04 | Fermé | RENDER | +43.04 $ | 🔴 -6.96 $ |
+| 27/12 08:02 | Fermé | AAVE | +43.40 $ | 🔴 -6.60 $ |
+| 27/12 07:46 | Long x10 | INJ | -50.00 $ |  |
+| 27/12 07:46 | Long x10 | ALGO | -50.00 $ |  |
+| 27/12 07:46 | Long x10 | DASH | -50.00 $ |  |
+| 27/12 07:46 | Long x10 | ZRO | -50.00 $ |  |
+| 27/12 07:46 | Long x10 | SUI | -50.00 $ |  |
+| 27/12 07:46 | Long x10 | UNI | -50.00 $ |  |
+| 27/12 07:46 | Short x10 | AVAX | -50.00 $ |  |
+| 27/12 07:46 | Short x20 | STRK | -50.00 $ |  |
+| 27/12 07:45 | Fermé | POL | +43.48 $ | 🔴 -6.52 $ |
+| 27/12 07:38 | Fermé | ICP | +43.44 $ | 🔴 -6.56 $ |
+| 27/12 07:36 | Fermé | DASH | +42.91 $ | 🔴 -7.09 $ |
+| 27/12 07:35 | Fermé | ALGO | +42.92 $ | 🔴 -7.08 $ |
+| 27/12 07:35 | Fermé | INJ | +43.17 $ | 🔴 -6.83 $ |
+| 27/12 07:35 | Fermé | ZRO | +46.23 $ | 🔴 -3.77 $ |
+| 27/12 07:35 | Fermé | SUI | +43.17 $ | 🔴 -6.83 $ |
+| 27/12 07:32 | Fermé | UNI | +57.02 $ | 🟢 +7.02 $ |
+| 27/12 07:31 | Fermé | STRK | +32.21 $ | 🔴 -17.79 $ |
+| 27/12 07:23 | Fermé | AVAX | +46.42 $ | 🔴 -3.58 $ |
+| 27/12 07:20 | Fermé | NEXO | +42.64 $ | 🔴 -7.36 $ |
+| 27/12 07:09 | Long x10 | LTC | -50.00 $ |  |
+| 27/12 07:09 | Fermé | LTC | +51.26 $ | 🟢 +1.26 $ |
+| 27/12 07:09 | Short x20 | STRK | -50.00 $ |  |
+| 27/12 07:00 | Fermé | STRK | +64.34 $ | 🟢 +14.34 $ |
+| 27/12 06:48 | Long x10 | ADA | -50.00 $ |  |
+| 27/12 06:48 | Fermé | ADA | +49.47 $ | 🔴 -0.53 $ |
+| 27/12 06:48 | Short x20 | STRK | -50.00 $ |  |
+| 27/12 06:48 | Fermé | ASTER | +46.82 $ | 🔴 -3.18 $ |
+| 27/12 06:31 | Fermé | STRK | +33.58 $ | 🔴 -16.42 $ |
+| 27/12 06:07 | Short x10 | POL | -50.00 $ |  |
+| 27/12 06:07 | Fermé | POL | +38.99 $ | 🔴 -11.01 $ |
+| 27/12 06:07 | Short x10 | JST | -50.00 $ |  |
+| 27/12 06:07 | Fermé | JST | +50.94 $ | 🟢 +0.94 $ |
+| 27/12 06:07 | Short x10 | ETH | -50.00 $ |  |
+| 27/12 06:07 | Fermé | ETH | +49.45 $ | 🔴 -0.55 $ |
+| 27/12 06:07 | Short x10 | AAVE | -50.00 $ |  |
+| 27/12 06:07 | Fermé | AAVE | +45.13 $ | 🔴 -4.87 $ |
+| 27/12 06:07 | Short x10 | XLM | -50.00 $ |  |
+| 27/12 06:07 | Fermé | XLM | +47.72 $ | 🔴 -2.28 $ |
+| 27/12 06:07 | Short x10 | SOL | -50.00 $ |  |
+| 27/12 06:07 | Fermé | SOL | +46.08 $ | 🔴 -3.92 $ |
+| 27/12 06:07 | Short x20 | ONDO | -50.00 $ |  |
+| 27/12 06:02 | Fermé | PUMP | +55.87 $ | 🟢 +5.87 $ |
+| 27/12 05:46 | Short x20 | TAO | -50.00 $ |  |
+| 27/12 05:46 | Fermé | TAO | +39.12 $ | 🔴 -10.88 $ |
+| 27/12 05:46 | Short x10 | ALGO | -50.00 $ |  |
+| 27/12 05:46 | Fermé | ALGO | +47.62 $ | 🔴 -2.38 $ |
+| 27/12 05:46 | Short x10 | INJ | -50.00 $ |  |
+| 27/12 05:46 | Fermé | INJ | +55.81 $ | 🟢 +5.81 $ |
+| 27/12 05:15 | Short x10 | LINK | -50.00 $ |  |
+| 27/12 05:15 | Fermé | LINK | +47.30 $ | 🔴 -2.70 $ |
+| 27/12 05:15 | Long x10 | DOGE | -50.00 $ |  |
+| 27/12 05:15 | Fermé | DOGE | +53.14 $ | 🟢 +3.14 $ |
+| 27/12 05:15 | Long x20 | BTC | -50.00 $ |  |
+| 27/12 05:15 | Fermé | BTC | +48.51 $ | 🔴 -1.49 $ |
+| 27/12 05:08 | Fermé | ONDO | +45.23 $ | 🔴 -4.77 $ |
+| 27/12 04:57 | Short x10 | ARB | -50.00 $ |  |
+| 27/12 04:57 | Fermé | ARB | +43.23 $ | 🔴 -6.77 $ |
+| 27/12 04:57 | Short x10 | RENDER | -50.00 $ |  |
+| 27/12 04:57 | Fermé | RENDER | +42.06 $ | 🔴 -7.94 $ |
+| 27/12 04:57 | Long x10 | HYPE | -50.00 $ |  |
+| 27/12 04:57 | Fermé | HYPE | +50.41 $ | 🟢 +0.41 $ |
+| 27/12 04:57 | Short x10 | ETC | -50.00 $ |  |
+| 27/12 04:57 | Short x10 | PUMP | -50.00 $ |  |
+| 27/12 04:57 | Long x10 | UNI | -50.00 $ |  |
+| 27/12 04:38 | Short x20 | STRK | -50.00 $ |  |
+| 27/12 04:38 | Fermé | STRK | +59.47 $ | 🟢 +9.47 $ |
+| 27/12 04:38 | Long x20 | BNB | -50.00 $ |  |
+| 27/12 04:38 | Short x10 | AVAX | -50.00 $ |  |
+| 27/12 04:38 | Short x10 | ZRO | -50.00 $ |  |
+| 27/12 04:38 | Long x20 | NIGHT | -50.00 $ |  |
+| 27/12 04:36 | Fermé | ETC | +46.40 $ | 🔴 -3.60 $ |
+| 27/12 04:35 | Fermé | UNI | +43.46 $ | 🔴 -6.54 $ |
+| 27/12 04:22 | Fermé | NIGHT | +64.09 $ | 🟢 +14.09 $ |
+| 27/12 04:17 | Short x20 | WLD | -50.00 $ |  |
+| 27/12 04:11 | Fermé | ZRO | +45.41 $ | 🔴 -4.59 $ |
+| 27/12 04:00 | Fermé | AVAX | +43.93 $ | 🔴 -6.07 $ |
+| 27/12 04:00 | Fermé | PUMP | +43.80 $ | 🔴 -6.20 $ |
+| 27/12 04:00 | Fermé | WLD | +43.38 $ | 🔴 -6.62 $ |
+| 27/12 03:58 | Short x10 | DASH | -50.00 $ |  |
+| 27/12 03:58 | Fermé | DASH | +40.94 $ | 🔴 -9.06 $ |
+| 27/12 03:58 | Long x20 | PEPE | -50.00 $ |  |
+| 27/12 03:58 | Fermé | PEPE | +48.17 $ | 🔴 -1.83 $ |
+| 27/12 03:44 | Long x20 | TAO | -50.00 $ |  |
+| 27/12 03:44 | Short x10 | ONDO | -50.00 $ |  |
+| 27/12 03:44 | Long x10 | ALGO | -50.00 $ |  |
+| 27/12 03:44 | Short x10 | ZRO | -50.00 $ |  |
+| 27/12 03:44 | Short x10 | MORPHO | -50.00 $ |  |
+| 27/12 03:44 | Short x10 | PEPE | -50.00 $ |  |
+| 27/12 03:44 | Long x20 | STRK | -50.00 $ |  |
+| 27/12 03:32 | Fermé | STRK | +44.14 $ | 🔴 -5.86 $ |
+| 27/12 03:20 | Fermé | ZRO | +55.94 $ | 🟢 +5.94 $ |
+| 27/12 03:17 | Short x10 | ASTER | -50.00 $ |  |
+| 27/12 03:17 | Long x10 | BCH | -50.00 $ |  |
+| 27/12 03:17 | Short x10 | ETC | -50.00 $ |  |
+| 27/12 03:17 | Long x10 | SKY | -50.00 $ |  |
+| 27/12 03:17 | Short x10 | STRK | -50.00 $ |  |
+| 27/12 03:17 | Long x20 | NIGHT | -50.00 $ |  |
+| 27/12 03:11 | Fermé | ONDO | +46.54 $ | 🔴 -3.46 $ |
+| 27/12 03:10 | Fermé | ALGO | +42.42 $ | 🔴 -7.58 $ |
+| 27/12 03:10 | Fermé | TAO | +36.49 $ | 🔴 -13.51 $ |
+| 27/12 03:10 | Fermé | PEPE | +61.17 $ | 🟢 +11.17 $ |
+| 27/12 02:55 | Fermé | STRK | +35.09 $ | 🔴 -14.91 $ |
+| 27/12 02:49 | Fermé | NIGHT | +65.16 $ | 🟢 +15.16 $ |
+| 27/12 02:46 | Short x10 | BTC | -50.00 $ |  |
+| 27/12 02:46 | Fermé | BTC | +48.85 $ | 🔴 -1.15 $ |
+| 27/12 02:46 | Long x20 | ALGO | -50.00 $ |  |
+| 27/12 02:46 | Fermé | ALGO | +49.02 $ | 🔴 -0.98 $ |
+| 27/12 02:46 | Short x10 | NEAR | -50.00 $ |  |
+| 27/12 02:46 | Fermé | NEAR | +50.30 $ | 🟢 +0.30 $ |
+| 27/12 02:46 | Short x10 | XRP | -50.00 $ |  |
+| 27/12 02:46 | Fermé | XRP | +44.48 $ | 🔴 -5.52 $ |
+| 27/12 02:46 | Short x10 | LTC | -50.00 $ |  |
+| 27/12 02:46 | Long x20 | STRK | -50.00 $ |  |
+| 27/12 02:34 | Long x20 | ATOM | -50.00 $ |  |
+| 27/12 02:34 | Short x10 | FIL | -50.00 $ |  |
+
+Labo : 46 cryptos. Écartées, prix douteux ou figés : TRX, SHIB, PEPE, ETC.
+
+Technique : 1 appels à l'IA, 0 ratés ; 10 relevés, 1 erreurs ; 12.7 h simulées au total. Actualité : Cointelegraph, Decrypt.
+
+## Messages techniques (heure UTC)
+
+- 11:05 12:05  S22 entre en direct (à l'essai) : btc1h > -0.401 et ma200 < -2.08 et volume > 0.588 et volume1h < 1.66 ; long seulement ; stop 3 %, objectif 2.57 %, 355 min max
+- 11:05 12:05  S13 retirée avant tout trade : ne passe plus le nouveau barème
+- 11:03 Actualité CoinDesk indisponible : HTTP Error 429: Too Many Requests
+- 11:03 Écartés du labo, prix douteux ou figés : TRX SHIB PEPE ETC
+- 11:00 Chargement de 17 jours de bougies...
+- 11:00 50 cryptos par capitalisation : BTC ETH BNB XRP SOL TRX HYPE ZEC DOGE LINK ADA XLM BCH LTC NEAR UNI AVAX SUI TAO GRAM HBAR SHIB ENA QNT PEPE AAVE JST MORPHO PUMP SKY ASTER ALGO WLD DOT ICP ETC ARB OND
