@@ -1,10 +1,10 @@
 # Journal du labo
 
-284466 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 117, dont 4 retenues.
+286019 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 120, dont 4 retenues.
 
 Note à battre : **7.41**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.8, bollinger 53.4, acheteurs 49.9, place24 48.0 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.9, bollinger 53.5, acheteurs 49.9, place24 48.1 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -21,14 +21,16 @@ Contrôle des mesures, valeur médiane : rsi 50.8, bollinger 53.4, acheteurs 49.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| compression < 2.66 et h24 > -3.41 et m15 < 0.136 et ma200 < -2.1 ; long seulement ; stop 1 %, objectif 3.32 %, suiveur 1.99 %, 480 min max | -0.10 | +0.11 % | 42 % | +0.14 % |
 
 ## Ce que l'IA retient
 
-Les pertes notables suggèrent que les conditions de volume, de part des achats et de Bitcoin sont des facteurs importants. Il semble également que les entrées collées à des obstacles ou dans des graphiques en déclivité puissent être problématiques. Des stratégies plus souples et mieux adaptées aux variations de volume et de part des achats pourraient être plus efficaces.
+Les pertes et les abandons montrent que l'interaction entre le volume, la part des achats au marché et la performance de Bitcoin sont cruciales. Le volume et la part des achats au marché pendant le trade peuvent avoir un impact significatif sur le résultat, indépendamment du signal initial. Les conditions qui incluent des variables externes comme Bitcoin ou le volume ne devraient pas être trop rét
 
 ## Journal
 
+- 27/12 19:20 : Idée de l'IA « Combinaison RSI MACD » : rejetée par le labo. macd > 1 et rsi > 70 ; long seulement ; stop 0.6 %, objectif 7 %, suiveur 1.3 %, 240 min max
+- 27/12 19:20 : Idée de l'IA « Combinaison Compression Foule » : rejetée par le labo. compression > 4 et foule < 45 ; long seulement ; stop 1 %, objectif 3.5 %, suiveur 1.3 %, 240 min max
+- 27/12 19:20 : Idée de l'IA « Combinaison Volume Part des Achats » : rejetée par le labo. acheteurs > 50 et btc1h < -0.3 et volume1h < 2.5 ; long seulement ; stop 0.8 %, objectif 6.5 %, suiveur 1.3 %, 360 min max
 - 27/12 19:10 : Idée de l'IA « Stratégie de la force relative » : rejetée par le labo. btc1h < -0.3 et force > 6 et ma200 < -2.5 et place24 > 75 ; long seulement ; stop 0.55 %, objectif 6.8 %, suiveur 1.3 %, 300 min max
 - 27/12 19:10 : Idée de l'IA « Stratégie de la pression de vente » : rejetée par le labo. acheteurs > 45 et btc15 < -0.28 et btc1h < -0.15 et compression < 0.7 ; long seulement ; stop 0.6 %, objectif 7 %, suiveur 1.3 %, 360 min max
 - 27/12 19:10 : Idée de l'IA « Stratégie de l'acheteur prudent » : rejetée par le labo. acheteurs > 44.8 et btc15 < -0.35 et macd < -2 et volume1h > 1.2 ; long seulement ; stop 0.62 %, objectif 6.65 %, suiveur 1.3 %, 240 min max
@@ -126,9 +128,6 @@ Les pertes notables suggèrent que les conditions de volume, de part des achats 
 - 27/12 13:56 : Idée de l'IA « Stratégie du Rejet Haussier » : rejetée par le labo. btc1h < -0.2 et force < -0.6 et h1 < -1.5 et meche > 80 ; long seulement ; stop 0.3 %, objectif 3 %, suiveur 1.3 %, 240 min max
 - 27/12 13:45 : Idée de l'IA « Stratégie du rebond majeur » : rejetée par le labo. btc1h < -0.1 et ma200 < -2 et meche > 60 et place24 > 50 ; long seulement ; stop 0.6 %, objectif 6 %, suiveur 1.3 %, 180 min max
 - 27/12 13:45 : Idée de l'IA « Stratégie de volume mitigé et de tendanc » : rejetée par le labo. btc1h < -0.15 et ma200 < -2 et ma50 > 0 et volume1h > 1.5 ; long seulement ; stop 0.3 %, objectif 4 %, suiveur 1.3 %, 240 min max
-- 27/12 13:45 : Idée de l'IA « Stratégie du miroitement de Bitcoin » : rejetée par le labo. btc1h < -0.25 et ma200 < -3 ; long seulement ; stop 0.5 %, objectif 5 %, suiveur 1.3 %, 120 min max
-- 27/12 13:35 : Idée de l'IA « Combinaison BTC1h et Compression » : rejetée par le labo. btc1h < -2 et compression < 0.5 ; long seulement ; stop 1 %, objectif 6 %, suiveur 1.3 %, 240 min max
-- 27/12 13:35 : Idée de l'IA « Combinaison Meche et Acheteurs » : rejetée par le labo. acheteurs < 25 et meche > 80 ; long seulement ; stop 0.5 %, objectif 7 %, suiveur 1.3 %, 180 min max
 
 ## Abandonnées
 
