@@ -486,6 +486,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 23:54, ZRO : estimé +1.5 %, obtenu -6.2 % (-3.08 $) ; LINK : estimé +0.5 %, obtenu -6.5 % (-3.27 $) ; DOGE : estimé +3.5 %, obtenu -6.5 % (-3.24 $) ; TAO : estimé +2 %, obtenu -8.1 % (-4.03 $)**
+
+- Bilan : 14.69$ de gains pour les trades longs et 61.94$ de gains pour les trades avec objectif, ce qui montre que ces approches peuvent être rentables.
+- Ce qui marche : La sélection des coins qui montent quand les autres baissent (long) et les coins qui baissent quand les autres montent (short) avec un volume supérieur à la moyenne a montré des résultats positifs.
+- Problème : Entrée trop tardive : plusieurs trades ont été entrés après que la tendance a commencé à se confirmer, ce qui a conduit à des pertes.
+- Problème : Stop trop serré : le stop a été mis trop près de la position d'entrée, ce qui a entraîné des sorties prématurées et des pertes.
+- Problème : Gain laissé filer : dans certains trades, le gain a été laissé filer et le stop a été déclenché, entraînant une perte.
+- Problème : Mauvais sens par rapport à la tendance : certains trades ont été faits dans le mauvais sens par rapport à la tendance à court terme.
+- Décision : règles gardées
+
 **27/12 23:07, SHIB : estimé -2.5 %, obtenu +6.2 % (+3.09 $)**
 
 - Bilan : 2.52$
