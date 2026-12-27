@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 5 (27/12 04:29), approche : suivi de tendance
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 44 trades, 7 gagnants, moyenne -8.51% par trade, total -187.25$
+
+Causes des pertes, selon elle :
+
+- ZRO short x10 : volume pendant le trade : x0.7 la normale (x1.1 à l'entrée) ; stop de 0.8% plus petit que l'agitation normale sur 1h (1.0%) ;
+- STRK short x10 : stop de 1% plus petit que l'agitation normale sur 1h (1.2%) ;
+- PEPE short x10 : stop de 1% plus petit que l'agitation normale sur 1h (1.2%) ;
+- DASH long x20 : stop de 1% plus petit que l'agitation normale sur 1h (1.2%) ;
+
+Ses nouvelles règles :
+
+- Sens du trade: Préférer les shorts au-dessus de la MA200 1h et les longs en dessous /
+- Entrée: Utiliser des signaux de graphique (score graphique, croisement MACD, rebond sur moyenne mobile) avec un volume suffisant (x1,5 minimum) /
+- Levier: 10 si le score est de 3 à 5, 20 si le score est de 4 ou 5 /
+- Stop: 0,5 à 1,2 % du prix, ajusté en fonction de l'agitation du marché (stop de 1% plus petit que l'agitation normale sur 1h) /
+- Objectif: 0,8 à 2 % du prix, ajusté en fonction des conditions du marché /
+- Mise: 50$ /
+
 ## Version 4 (27/12 02:59), approche : suivi de tendance
 
 Résultat avec ces règles : 13 trades, 3 gagnants, moyenne -5.17% par trade, total -33.59$.
@@ -112,6 +134,19 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 - sortie décidée par toi : 9 trades, 1 gagnants, moyenne -6.55% par trade, total -29.48$
 
 ## Analyse de chaque trade
+
+**27/12 04:29, ZRO : estimé +1 %, obtenu -9.2 % (-4.59 $) ; NIGHT : estimé +2 %, obtenu +28.2 % (+14.09 $)**
+
+- Bilan : 44 trades, 7 gagnants, moyenne -8.51% par trade, total -187.25$
+- Ce qui marche : GAGNÉ ZRO short x10 : stop -1.2% objectif +1.2% ; GAGNÉ PEPE short x10 : stop -1.2% objectif +1.2% ;
+- Enquête ZRO : volume pendant le trade : x0.7 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 72% ; Bitcoin a fait +0.04% pendant le trade ; support à 0.33% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; stop de 0.8% plus petit que l'agitation normale sur 1h (1.0%) ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : ZRO short x10 : volume pendant le trade : x0.7 la normale (x1.1 à l'entrée) ; stop de 0.8% plus petit que l'agitation normale sur 1h (1.0%) ;
+- Cause selon l'IA : STRK short x10 : stop de 1% plus petit que l'agitation normale sur 1h (1.2%) ;
+- Cause selon l'IA : PEPE short x10 : stop de 1% plus petit que l'agitation normale sur 1h (1.2%) ;
+- Cause selon l'IA : DASH long x20 : stop de 1% plus petit que l'agitation normale sur 1h (1.2%) ;
+- Cause selon l'IA : WLD long x10 : stop de 1% plus petit que l'agitation normale sur 1h (1.2%) ;
+- Cause selon l'IA : PUMP long x20 : stop de 1% plus petit que l'agitation normale sur 1h (1.2%) ;
+- Décision : règles corrigées
 
 **27/12 04:10, PEPE : estimé +2 %, obtenu -3.7 % (-1.83 $) ; DASH : estimé +1.5 %, obtenu -18.1 % (-9.06 $) ; WLD : estimé +0.5 %, obtenu -13.2 % (-6.62 $) ; PUMP : estimé +1.5 %, obtenu -12.4 % (-6.20 $) ; AVAX : estimé +1.5 %, obtenu -12.1 % (-6.07 $)**
 
