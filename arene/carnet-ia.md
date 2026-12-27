@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 23 (28/12 00:44), force relative, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 102 trades, 43 gagnants, moyenne -0.86% par trade, total -43.73$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance
+- Entrée trop tardive
+- Stop trop serré (le prix est reparti dans ton sens après la sortie)
+- Gain laissé filer (au mieux positif, fini perdant)
+
+Ses nouvelles règles :
+
+- Sélectionner les coins qui montent quand les autres baissent (long) et les coins qui baissent quand les autres montent (short) avec un volume supérieur à la moy
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 22 (27/12 21:58), force relative, levier x3
 
 Résultat avec ces règles : 15 trades, 7 gagnants, moyenne -0.96% par trade, total -7.18$.
@@ -485,6 +506,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 66 trades, 29 gagnants, moyenne -0.82% par trade, total -27.12$
 
 ## Analyse de chaque trade
+
+**28/12 00:44, POL : estimé +2.5 %, obtenu -6.8 % (-3.42 $) ; HBAR : estimé +2.5 %, obtenu -6.4 % (-3.20 $) ; ARB : estimé -0.5 %, obtenu +9.2 % (+4.62 $) ; NEAR : estimé +2.5 %, obtenu -6.4 % (-3.20 $) ; NIGHT : estimé +10.2 %, obtenu +0.5 % (+0.27 $) ; ZRO : estimé -3.2 %, obtenu +4.2 % (+2.09 $)**
+
+- Bilan : 102 trades, 43 gagnants, moyenne -0.86% par trade, total -43.73$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Ne pas attendre trop longtemps avant d'œ
+- Problème : Mauvais sens par rapport à la tendance
+- Problème : Entrée trop tardive
+- Problème : Stop trop serré (le prix est reparti dans ton sens après la sortie)
+- Problème : Gain laissé filer (au mieux positif, fini perdant)
+- Décision : règles corrigées
 
 **28/12 00:15, SHIB : estimé +2.5 %, obtenu -1.3 % (-0.63 $) ; ZEC : estimé +2 %, obtenu +0.8 % (+0.39 $)**
 
