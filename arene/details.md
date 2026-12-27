@@ -1,12 +1,12 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+1.10 $** en 1 trades, dont 1 gagnants. 1.0 h simulées.
+Résultat cumulé, toutes remises comprises : **-7.15 $** en 3 trades, dont 1 gagnants. 1.1 h simulées.
 
 ## Stratégies en jeu
 
-- **B4** : jouer contre le croisement des moyennes sur 60 s (force 3.31), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.696 %, objectif 0.095 %, suiveur 0.268 %, 491 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.013 % du prix par trade. Note 0.62. Sur prix inédits : 6 trades, -0.121 % en moyenne.
+- **B4** : jouer contre le croisement des moyennes sur 60 s (force 3.31), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.696 %, objectif 0.095 %, suiveur 0.268 %, 491 s maximum. Depuis son dernier réglage : 2 trades, -8.25 $. Corrections : 0. Attendu : +0.013 % du prix par trade. Note 0.62. Sur prix inédits : 6 trades, -0.121 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 5447380 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 5466794 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
 
 ## Banc d'essai
 
@@ -35,6 +35,7 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte.
 | Sortie | Nombre | Résultat |
 |---|---|---|
 | stop suiveur | 1 | +1.10 $ |
+| durée | 2 | -8.25 $ |
 
 ## Journal
 
@@ -54,9 +55,11 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte.
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
+| 23:14:54 | XRP Short x50 (B4) | 493 s | durée | +0.45 $ | 🔴 -3.66 $ |  |
+| 23:14:45 | BTC Short x50 (B4) | 493 s | durée | +0.45 $ | 🔴 -4.60 $ |  |
 | 22:24:41 | ETH Short x50 (B5) | 90 s | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
 Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0315 %, XRP 0.0275 %, BNB 0.0363 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 3724 relevés, 0 erreurs. Labo : 653790 essais réels, 653712 sur faux marché. 
+Technique : 3844 relevés, 0 erreurs. Labo : 673204 essais réels, 673125 sur faux marché. 
 
