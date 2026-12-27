@@ -1,10 +1,10 @@
 # Journal du labo
 
-52702 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 18, dont 0 retenues.
+54273 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 18, dont 0 retenues.
 
 Note à battre : **5.21**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.8, bollinger 53.3, acheteurs 50.3, place24 37.5 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.8, bollinger 53.2, acheteurs 50.3, place24 37.7 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -22,8 +22,8 @@ Contrôle des mesures, valeur médiane : rsi 50.8, bollinger 53.3, acheteurs 50.
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
 | btc1h < -0.33 et force < 0.741 et h4 < -0.699 et ma200 < -3.19 ; long seulement ; stop 0.58 %, objectif 2.91 %, suiveur 1.92 %, 350 min max | 2.89 | +0.15 % | 32 % | +0.03 % |
-| btc1h < -0.308 et ma20 < -0.705 et ma200 < -2.37 et rsi < 40.6 ; long seulement ; stop 1.19 %, objectif 3.29 %, suiveur 1.83 %, 355 min max | 1.68 | +0.29 % | 47 % | +0.34 % |
-| btc1h < -0.335 et h1 < -0.819 et h4 < -1.11 et ma200 < -2.18 ; long seulement ; stop 0.58 %, objectif 2.98 %, suiveur 1.79 %, 320 min max | 1.40 | +0.08 % | 31 % | +0.05 % |
+| btc1h < -0.226 et h4 < -1.53 et m15 < 0.0856 et ma200 < -1 ; long seulement ; stop 1.19 %, objectif 3.31 %, suiveur 1.83 %, 355 min max | 1.69 | +0.21 % | 49 % | +0.03 % |
+| acheteurs < 41.6 et btc1h < -0.19 et ma200 < -2.41 et place24 < 68.8 ; long seulement ; stop 0.59 %, objectif 6.23 %, suiveur 1.64 %, 400 min max | 1.32 | +0.15 % | 31 % | +0.52 % |
 
 ## Ce que l'IA retient
 
