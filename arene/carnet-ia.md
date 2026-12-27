@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 10 (27/12 06:41), approche : suivi de tendance
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 66 trades, 14 gagnants, moyenne -7.08% par trade, total -233.64$
+
+Causes des pertes, selon elle :
+
+- LINK: Stop trop serré, le prix a reparti dans ton sens après la sortie.
+- ALGO: Gain laissé filer, au mieux positif, fini perdant.
+- TAO: Levier trop gros, le trade a été très négatif.
+- SOL: Stop trop serré, le prix a reparti dans ton sens après la sortie.
+
+Ses nouvelles règles :
+
+- Sens du trade: Préférer les shorts en dessous de la MA200 1h et les longs au-dessus.
+- Entrée: Utiliser des signaux de graphique (score graphique, croisement MACD, rebond sur moyenne mobile) avec un volume suffisant (x1,5 minimum).
+- Levier: 10 si le score est de 3 à 5, 20 si le score est de 4 ou 5.
+- Stop: 0,5 à 1,2 % du prix, ajusté en fonction de l'agitation du marché (stop de 1% plus petit que l'agitation normale sur 1h).
+- Objectif: 0,8 à 2 % du prix, ajusté en fonction des conditions du marché.
+- Mise: 50$
+
 ## Version 9 (27/12 06:18), approche : suivi de tendance
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -32.83% par trade, total -16.42$.
@@ -223,6 +245,19 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 - sortie décidée par toi : 25 trades, 6 gagnants, moyenne -5.16% par trade, total -64.51$
 
 ## Analyse de chaque trade
+
+**27/12 06:41, STRK : estimé +1.5 %, obtenu -32.8 % (-16.42 $)**
+
+- Bilan : 66 trades, 14 gagnants, moyenne -7.08% par trade, total -233.64$
+- Ce qui marche : Sortie à l'objectif
+- Enquête STRK : volume pendant le trade : x0.8 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 54% ; Bitcoin a fait -0.08% pendant le trade ; support à 1.21% du prix d'entrée, avant ton objectif de 2.5% ; graphique à l'entrée : score -3/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : LINK: Stop trop serré, le prix a reparti dans ton sens après la sortie.
+- Cause selon l'IA : ALGO: Gain laissé filer, au mieux positif, fini perdant.
+- Cause selon l'IA : TAO: Levier trop gros, le trade a été très négatif.
+- Cause selon l'IA : SOL: Stop trop serré, le prix a reparti dans ton sens après la sortie.
+- Cause selon l'IA : XLM: Gain laissé filer, au mieux positif, fini perdant.
+- Cause selon l'IA : AAVE: Gain laissé filer, au mieux positif, fini perdant.
+- Décision : règles corrigées
 
 **27/12 06:18, PUMP : estimé +2.5 %, obtenu +11.7 % (+5.87 $) ; SOL : estimé +1.5 %, obtenu -7.8 % (-3.92 $) ; XLM : estimé +0.5 %, obtenu -4.6 % (-2.28 $) ; AAVE : estimé +1.5 %, obtenu -9.7 % (-4.87 $) ; ETH : estimé +1.5 %, obtenu -1.1 % (-0.55 $) ; JST : estimé +1.5 %, obtenu +1.9 % (+0.94 $) ; POL : estimé +1.5 %, obtenu -22.0 % (-11.01 $)**
 
