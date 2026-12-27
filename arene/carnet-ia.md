@@ -1,8 +1,8 @@
 # Journal du labo
 
-17298 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 12, dont 1 retenues.
+19696 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 12, dont 1 retenues.
 
-Note à battre : **14.36**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **15.37**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
 ## Stratégies en direct
 
@@ -19,14 +19,10 @@ Note à battre : **14.36**. C'est la meilleure note obtenue par pure chance sur 
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| fond < -2.23 et h24 > -1.31 et place24 < 67.3 et volume > 0.388 ; long seulement ; stop 3.5 %, objectif 4.98 %, 480 min max | 5.88 | +1.64 % | 76 % | +0.04 % |
-| acheteurs < 58.1 et fond < -2.23 et h24 > -1.67 et m15 < 0.685 ; long seulement ; stop 3.5 %, objectif 4.92 %, 480 min max | 5.54 | +1.52 % | 75 % | +0.30 % |
 | fond < -2.23 et h24 > -1.54 et meche > 0 et place24 < 70.1 ; long seulement ; stop 3.5 %, objectif 3.84 %, 480 min max | 5.36 | +1.42 % | 77 % | +0.23 % |
 | fond < -2.23 et force < 0.261 et h24 > -1.8 ; long seulement ; stop 3.5 %, objectif 6.43 %, 480 min max | 5.26 | +1.68 % | 76 % | +0.23 % |
 | fond < -2.23 et force < 0.233 et h24 > -1.8 et serie < 1.04 ; long seulement ; stop 3.49 %, objectif 6.43 %, 480 min max | 5.25 | +1.65 % | 75 % | +0.27 % |
-| btc1h > 0.415 et fond < -1.96 et ma50 < 0.0372 et serie > -2.24 ; long seulement ; stop 3.5 %, objectif 3.41 %, 480 min max | 4.37 | +1.00 % | 69 % | +0.42 % |
-| fond < -2.24 et foule < 94.6 et serie > 1 ; long seulement ; stop 3.5 %, objectif 4.87 %, 480 min max | 1.76 | +0.52 % | 59 % | +0.07 % |
-| fond < -2.24 et foule < 94.6 et ma20 > 1.86e+11 et serie > 1 ; long seulement ; stop 3.5 %, objectif 4.87 %, 480 min max | 0.88 | +0.22 % | 51 % | +0.04 % |
+| acheteurs < 43.8 et fond < -1.88 et h24 > -1.8 et volume1h < 1.71 ; long seulement ; stop 3.5 %, objectif 3.09 %, 480 min max | 4.30 | +1.05 % | 75 % | +0.11 % |
 
 ## Ce que l'IA retient
 
@@ -65,6 +61,8 @@ Les pertes et les abandons ont montré que des conditions telles que le volume �
 
 ## Enquêtes sur les dernières pertes
 
+- ETH (suivi de tendance, -6.68 $) : volume pendant le trade : x1.2 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 54% ; Bitcoin a fait +1.09% pendant le trade : le marché entier est allé contre toi ; support à 0.09% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score -1/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- ARB (suivi de tendance, -6.78 $) : volume pendant le trade : x1.1 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 59% ; Bitcoin a fait +1.03% pendant le trade : le marché entier est allé contre toi ; support à 0.10% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +3/5 dans ton sens ; actualité sur ce coin : aucune trouvée
 - ENA (suivi de tendance, -6.83 $) : volume pendant le trade : x0.9 la normale (x0.8 à l'entrée) ; part des achats pendant le trade : 48% ; Bitcoin a fait +0.91% pendant le trade : le marché entier est allé contre toi ; support à 0.08% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +1/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
 - FIL (suivi de tendance, -6.73 $) : volume pendant le trade : x0.7 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 46% ; Bitcoin a fait +0.68% pendant le trade : le marché entier est allé contre toi ; support à 0.21% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
 - TAO (suivi de tendance, -17.08 $) : volume pendant le trade : x0.7 la normale (x0.4 à l'entrée) ; part des achats pendant le trade : 53% ; Bitcoin a fait +0.73% pendant le trade : le marché entier est allé contre toi ; support à 0.39% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 2.5% ; graphique à l'entrée : score +1/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
@@ -78,5 +76,3 @@ Les pertes et les abandons ont montré que des conditions telles que le volume �
 - STRK (cassure, -16.22 $) : volume pendant le trade : x2.9 la normale (x5.7 à l'entrée) ; part des achats pendant le trade : 49% ; Bitcoin a fait +0.24% pendant le trade ; résistance à 0.98% du prix d'entrée, avant ton objectif de 1.5% ; stop de 1.2% plus petit que l'agitation normale sur 1h (2.2%) ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
 - JUP (suivi de tendance, -6.69 $) : volume pendant le trade : x0.5 la normale (x3.1 à l'entrée) ; part des achats pendant le trade : 54% ; Bitcoin a fait +0.41% pendant le trade : le marché entier est allé contre toi ; support à 0.15% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +5/5 dans ton sens ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
 - RENDER (suivi de tendance, -6.96 $) : volume pendant le trade : x0.3 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 46% ; Bitcoin a fait +0.32% pendant le trade : le marché entier est allé contre toi ; support à 0.10% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +1/5 dans ton sens ; actualité sur ce coin : aucune trouvée
-- AAVE (suivi de tendance, -6.60 $) : volume pendant le trade : x0.8 la normale (x0.2 à l'entrée) ; part des achats pendant le trade : 41% ; Bitcoin a fait +0.35% pendant le trade : le marché entier est allé contre toi ; support à 0.12% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +1/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
-- POL (suivi de tendance, -6.52 $) : volume pendant le trade : x0.5 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 57% ; Bitcoin a fait +0.25% pendant le trade : le marché entier est allé contre toi ; support à 0.05% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +3/5 dans ton sens ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
