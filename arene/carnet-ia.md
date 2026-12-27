@@ -1,8 +1,8 @@
 # Journal du labo
 
-142363 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 48, dont 4 retenues.
+145024 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 48, dont 4 retenues.
 
-Note à battre : **11.03**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **11.05**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
 ## Stratégies en direct
 
@@ -19,16 +19,16 @@ Note à battre : **11.03**. C'est la meilleure note obtenue par pure chance sur 
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| btc15 < 0.437 et fond < -2.09 et force < -0.299 et ma50 < -0.612 ; long seulement ; stop 1.49 %, objectif 3.35 %, 315 min max | 3.23 | +0.27 % | 48 % | +0.13 % |
-| acheteurs < 37 et fond < -2.21 et force < 0.0835 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.11 | +0.79 % | 58 % | +0.10 % |
-| compression < 1.13 et fond < -1.79 et macd < 0.135 et place24 < 30 ; long seulement ; stop 1.14 %, objectif 3.42 %, 435 min max | 3.10 | +0.32 % | 45 % | +0.05 % |
-| btc1h < -0.14 et ma200 < -1.64 et place24 < 22.4 ; long seulement ; stop 1.27 %, objectif 3.64 %, 435 min max | 3.05 | +0.22 % | 43 % | +0.39 % |
+| btc15 < 0.355 et fond < -2.09 et force < -0.299 et ma50 < -0.553 ; long seulement ; stop 1.49 %, objectif 3.35 %, 315 min max | 3.28 | +0.30 % | 49 % | +0.15 % |
+| fond < -2.09 et force < -0.396 et ma50 < -0.612 et serie > -2 ; long seulement ; stop 1.49 %, objectif 3.35 %, 315 min max | 3.27 | +0.22 % | 47 % | +0.09 % |
+| fond < -2.09 et force < -0.396 et ma50 < -0.612 ; long seulement ; stop 1.49 %, objectif 3.35 %, 315 min max | 3.27 | +0.22 % | 47 % | +0.08 % |
+| fond < -2.09 et force < 0.0363 et ma50 < -0.517 et meche > -101 ; long seulement ; stop 1.49 %, objectif 3.64 %, 315 min max | 3.24 | +0.31 % | 48 % | +0.07 % |
+| acheteurs < 37 et fond < -2.21 et force < 0.0686 et macd < 0.137 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.21 | +0.82 % | 59 % | +0.10 % |
+| acheteurs < 37 et fond < -2.21 et force < 0.069 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.14 | +0.80 % | 59 % | +0.10 % |
+| acheteurs < 37 et fond < -2.21 et force < 0.069 et rsi < 0.996 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.11 | +0.78 % | 58 % | +0.09 % |
+| btc1h < -0.15 et ma200 < -1.64 et place24 < 22.4 ; long seulement ; stop 1.27 %, objectif 3.64 %, 435 min max | 3.11 | +0.23 % | 43 % | +0.41 % |
+| compression < 1.13 et fond < -1.79 et macd < 0.118 et place24 < 30 ; long seulement ; stop 1.14 %, objectif 3.42 %, 435 min max | 3.10 | +0.31 % | 45 % | +0.05 % |
 | acheteurs < 60.4 et btc1h < -0.166 et ma200 < -1.62 et place24 < 20.4 ; long seulement ; stop 1.27 %, objectif 3.64 %, 435 min max | 3.05 | +0.22 % | 42 % | +0.41 % |
-| btc1h < -0.166 et ma200 < -1.62 et place24 < 22.8 et volume > 0.348 ; long seulement ; stop 1.27 %, objectif 3.44 %, 435 min max | 3.03 | +0.22 % | 43 % | +0.46 % |
-| force < 0.0835 et ma200 < -1.53 et meche > -72.7 et volume > 2.41 ; long seulement ; stop 1.38 %, objectif 3.64 %, 435 min max | 3.02 | +0.19 % | 45 % | +0.30 % |
-| acheteurs < 37 et btc15 < 0.11 et fond < 1.45 et ma200 < -1.62 ; long seulement ; stop 1.28 %, objectif 3.26 %, 435 min max | 2.98 | +0.47 % | 49 % | +0.72 % |
-| acheteurs < 56.9 et h24 < 0.918 et ma200 < -1.62 et place24 < 20.2 ; long seulement ; stop 1.27 %, objectif 3.64 %, 435 min max | 2.93 | +0.16 % | 42 % | +0.42 % |
-| acheteurs < 43.9 et fond < 2.07 et ma200 < -1.62 ; long seulement ; stop 1.28 %, objectif 3.26 %, 435 min max | 2.90 | +0.31 % | 47 % | +0.49 % |
 
 ## Ce que l'IA retient
 
