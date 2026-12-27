@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 11 (27/12 06:59), approche : suivi de tendance
+
+Résultat avec ces règles : 1 trades, 1 gagnants, moyenne +28.69% par trade, total +14.34$.
+
+Son bilan : 68 trades, 14 gagnants, moyenne -6.98% par trade, total -237.35$
+
+Causes des pertes, selon elle :
+
+- POL: Entrée collée à l'obstacle, stop trop serré (1.2% du prix) et levier trop gros (20x).
+- STRK: Stop trop serré (1.5% du prix) et levier trop gros (20x).
+- ASTER: Volume pendant le trade trop faible (x0.5) et levier trop gros (10x).
+- ADA: Volume pendant le trade trop faible (x0.5) et levier trop gros (10x).
+
+Ses nouvelles règles :
+
+- Sens du trade: Préférer les shorts en dessous de la MA200 1h et les longs au-dessus.
+- Entrée: Utiliser des signaux de graphique (score graphique, croisement MACD, rebond sur moyenne mobile) avec un volume suffisant (x1.5 minimum).
+- Levier: 10 si le score est de 3 à 5, 20 si le score est de 4 ou 5.
+- Stop: 0.5 à 1.2 % du prix, ajusté en fonction de l'agitation du marché (stop de 1% plus petit que l'agitation normale sur 1h).
+- Objectif: 0.8 à 2 % du prix, ajusté en fonction des conditions du marché.
+- Mise: 50$
+
 ## Version 10 (27/12 06:41), approche : suivi de tendance
 
 Résultat avec ces règles : 2 trades, 0 gagnants, moyenne -3.71% par trade, total -3.71$.
@@ -217,34 +239,46 @@ Son bilan : Bases souples et très agressives données au départ. Mise fixe de 
 
 | Approche | Trades | Gagnants | Moyenne par trade | Total |
 |---|---|---|---|---|
-| suivi de tendance (en cours) | 68 | 14 | -6.98 % | -237.35 $ |
+| suivi de tendance (en cours) | 69 | 15 | -6.46 % | -223.01 $ |
 
 Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 
 ## Ce qui gagne et ce qui perd
 
 - long : 46 trades, 8 gagnants, moyenne -8.53% par trade, total -196.14$
-- short : 22 trades, 6 gagnants, moyenne -3.75% par trade, total -41.22$
+- short : 23 trades, 7 gagnants, moyenne -2.34% par trade, total -26.87$
 - dans le sens de 1h et 4h : 28 trades, 4 gagnants, moyenne -7.77% par trade, total -108.79$
-- contre 1h ou 4h : 40 trades, 10 gagnants, moyenne -6.43% par trade, total -128.57$
+- contre 1h ou 4h : 41 trades, 11 gagnants, moyenne -5.57% par trade, total -114.22$
 - levier 10 : 35 trades, 7 gagnants, moyenne -3.86% par trade, total -67.58$
-- levier 20 : 33 trades, 7 gagnants, moyenne -10.29% par trade, total -169.77$
+- levier 20 : 34 trades, 8 gagnants, moyenne -9.14% par trade, total -155.43$
 - avec la MA200 1h : 40 trades, 10 gagnants, moyenne -5.17% par trade, total -103.30$
-- contre la MA200 1h : 28 trades, 4 gagnants, moyenne -9.58% par trade, total -134.05$
+- contre la MA200 1h : 29 trades, 5 gagnants, moyenne -8.26% par trade, total -119.71$
 - score graphique 3 à 5 dans le sens du trade : 28 trades, 5 gagnants, moyenne -5.90% par trade, total -82.55$
-- score graphique négatif dans le sens du trade : 27 trades, 7 gagnants, moyenne -7.58% par trade, total -102.39$
+- score graphique négatif dans le sens du trade : 28 trades, 8 gagnants, moyenne -6.29% par trade, total -88.05$
 - MACD qui vient de croiser dans le bon sens : 7 trades, 1 gagnants, moyenne -5.21% par trade, total -18.24$
-- volume fort à l'entrée (x1,5 et plus) : 12 trades, 3 gagnants, moyenne -3.10% par trade, total -18.59$
+- volume fort à l'entrée (x1,5 et plus) : 13 trades, 4 gagnants, moyenne -0.65% par trade, total -4.25$
 - volume faible (moins de x0,8) : 30 trades, 5 gagnants, moyenne -7.53% par trade, total -113.00$
 - entrée collée à une résistance (long) ou un support (short) : 54 trades, 12 gagnants, moyenne -5.47% par trade, total -147.64$
 - RSI déjà extrême dans le sens du trade : 1 trades, 0 gagnants, moyenne -7.20% par trade, total -3.60$
-- moins de 15 min : 7 trades, 0 gagnants, moyenne -12.95% par trade, total -45.33$
+- moins de 15 min : 8 trades, 1 gagnants, moyenne -7.75% par trade, total -30.98$
 - 15 min et plus : 61 trades, 14 gagnants, moyenne -6.30% par trade, total -192.03$
 - sortie au stop : 34 trades, 0 gagnants, moyenne -14.78% par trade, total -251.22$
-- sortie à l'objectif : 8 trades, 8 gagnants, moyenne +19.73% par trade, total +78.91$
+- sortie à l'objectif : 9 trades, 9 gagnants, moyenne +20.72% par trade, total +93.26$
 - sortie décidée par toi : 26 trades, 6 gagnants, moyenne -5.00% par trade, total -65.05$
 
 ## Analyse de chaque trade
+
+**27/12 06:59, ASTER : estimé +2 %, obtenu -6.4 % (-3.18 $) ; ADA : estimé +1.5 %, obtenu -1.1 % (-0.53 $)**
+
+- Bilan : 68 trades, 14 gagnants, moyenne -6.98% par trade, total -237.35$
+- Ce qui marche : Sortie à l'objectif : 8 trades, 8 gagnants, moyenne +19.73% par trade, total +78.91$
+- Enquête ASTER : volume pendant le trade : x1.0 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 39% ; Bitcoin a fait +0.10% pendant le trade ; support à 0.46% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +3/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête ADA : volume pendant le trade : x0.5 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 48% ; Bitcoin a fait -0.21% pendant le trade ; support à 0.24% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : POL: Entrée collée à l'obstacle, stop trop serré (1.2% du prix) et levier trop gros (20x).
+- Cause selon l'IA : STRK: Stop trop serré (1.5% du prix) et levier trop gros (20x).
+- Cause selon l'IA : ASTER: Volume pendant le trade trop faible (x0.5) et levier trop gros (10x).
+- Cause selon l'IA : ADA: Volume pendant le trade trop faible (x0.5) et levier trop gros (10x).
+- Décision : règles corrigées
 
 **27/12 06:41, STRK : estimé +1.5 %, obtenu -32.8 % (-16.42 $)**
 
