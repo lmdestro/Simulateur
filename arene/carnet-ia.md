@@ -1,6 +1,6 @@
 # Journal du labo
 
-475850 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 207, dont 9 retenues.
+476990 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 207, dont 9 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -8,7 +8,7 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 49.9, acheteurs 49.
 
 ## Stratégies en direct
 
-- **S25** (labo, « croisement ») : bollinger < 12.8 et ma200 < -2.64 et place24 < 33.3 ; long seulement ; stop 0.5 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 6 trades, -20.93 $. Attendu au labo : +0.02 % du prix par trade.
+- **S25** (labo, « croisement ») : bollinger < 12.8 et ma200 < -2.64 et place24 < 33.3 ; long seulement ; stop 0.5 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 7 trades, -24.66 $. Attendu au labo : +0.02 % du prix par trade.
 - **S26** (labo, « croisement ») : h4 < -1.28 et m15 < -0.159 et ma200 < -2.64 ; long seulement ; stop 0.48 %, objectif 7.92 %, suiveur 3 %, 320 min max. En direct : 1 trades, -3.00 $. Attendu au labo : +0.02 % du prix par trade.
 - **S27** (labo, « croisement ») : ma200 < -2.64 et rsi < 34 ; long seulement ; stop 0.48 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.01 % du prix par trade.
 - **S29** (labo, « croisement ») : ma20 < -0.159 et ma200 < -1.8 et rsi < 34.9 et volume1h < 2.7 ; long seulement ; stop 0.48 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 6 trades, -21.58 $. Attendu au labo : +0.03 % du prix par trade.
@@ -20,7 +20,6 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 49.9, acheteurs 49.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 44.8 et bollinger < 9.53 et ma200 < -2.26 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.89 %, 320 min max | 2.19 | +0.29 % | 36 % | +0.44 % |
 
 ## Ce que l'IA retient
 
