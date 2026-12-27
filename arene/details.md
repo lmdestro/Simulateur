@@ -1,35 +1,35 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+5.22 $** en 11 trades, dont 6 gagnants. 0.8 h simulées.
+Résultat cumulé, toutes remises comprises : **+14.52 $** en 14 trades, dont 8 gagnants. 0.8 h simulées.
 
 ## Stratégies en jeu
 
 - **B1** : jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.28 %, suiveur 0.959 %, 599 s maximum. Depuis son dernier réglage : 6 trades, +3.72 $. Corrections : 0. Attendu : +0.064 % du prix par trade. Note 0.75.
-- **B2** : jouer contre les acheteurs ou vendeurs agressifs sur 120 s (force 1.99), volume ≥ 0.7 fois la normale ; stop 0.05 %, objectif 1 %, suiveur 0.2 %, 360 s maximum. Depuis son dernier réglage : 5 trades, +1.51 $. Corrections : 0. Attendu : +0.002 % du prix par trade. Note -0.11.
+- **B2** : jouer contre les acheteurs ou vendeurs agressifs sur 120 s (force 1.99), volume ≥ 0.7 fois la normale ; stop 0.05 %, objectif 1 %, suiveur 0.2 %, 360 s maximum. Depuis son dernier réglage : 8 trades, +10.80 $. Corrections : 0. Attendu : +0.002 % du prix par trade. Note -0.11.
 - **B3** : jouer le retour après un élan sur 600 s (force 2.44) ; stop 0.08 %, objectif 0.35 %, suiveur 0.07 %, 90 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : -0.010 % du prix par trade. Note -0.51.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 597609 stratégies testées sur 24 h de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 622515 stratégies testées sur 24 h de vrais prix, seconde par seconde.
 
 ## Meilleures au labo
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| jouer contre le croisement des moyennes sur 120 s (force 2.51), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.274 %, suiveur 0.789 %, 552 s maximum | 2.09 | +0.046 % | +0.068 % | 103 |
-| jouer contre le croisement des moyennes sur 120 s (force 2.51), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.274 %, suiveur 0.806 %, 552 s maximum | 2.09 | +0.046 % | +0.068 % | 103 |
-| jouer contre le croisement des moyennes sur 120 s (force 2.51), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.274 %, suiveur 1 %, 552 s maximum | 2.09 | +0.046 % | +0.068 % | 103 |
-| jouer contre le croisement des moyennes sur 120 s (force 2.51), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.274 %, suiveur 0.695 %, 552 s maximum | 2.09 | +0.046 % | +0.068 % | 103 |
-| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.391 %, objectif 0.274 %, suiveur 0.921 %, 552 s maximum | 2.08 | +0.046 % | +0.069 % | 102 |
-| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.391 %, objectif 0.274 %, suiveur 1 %, 552 s maximum | 2.08 | +0.046 % | +0.069 % | 102 |
-| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.391 %, objectif 0.274 %, suiveur 0.675 %, 552 s maximum | 2.08 | +0.046 % | +0.069 % | 102 |
-| jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.391 %, objectif 0.274 %, suiveur 0.893 %, 552 s maximum | 2.08 | +0.046 % | +0.069 % | 102 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.53), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.28 %, suiveur 0.691 %, 552 s maximum | 2.11 | +0.047 % | +0.070 % | 103 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.53), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.28 %, suiveur 0.462 %, 552 s maximum | 2.11 | +0.047 % | +0.070 % | 103 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.53), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.28 %, suiveur 0.669 %, 552 s maximum | 2.11 | +0.047 % | +0.070 % | 103 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.53), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.28 %, suiveur 0.593 %, 552 s maximum | 2.11 | +0.047 % | +0.070 % | 103 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.53), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.28 %, suiveur 0.555 %, 552 s maximum | 2.11 | +0.047 % | +0.070 % | 103 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.53), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.28 %, suiveur 0.755 %, 552 s maximum | 2.11 | +0.047 % | +0.070 % | 103 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.53), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.28 %, suiveur 0.633 %, 552 s maximum | 2.11 | +0.047 % | +0.070 % | 103 |
+| jouer contre le croisement des moyennes sur 120 s (force 2.53), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.28 %, suiveur 0.611 %, 552 s maximum | 2.11 | +0.047 % | +0.070 % | 103 |
 
 ## Pourquoi les trades se ferment
 
 | Sortie | Nombre | Résultat |
 |---|---|---|
 | objectif | 3 | +10.17 $ |
-| stop | 2 | -2.53 $ |
-| durée | 6 | -2.41 $ |
+| stop | 3 | -4.11 $ |
+| durée | 8 | +8.46 $ |
 
 ## Journal
 
@@ -41,6 +41,9 @@ Résultat cumulé, toutes remises comprises : **+5.22 $** en 11 trades, dont 6 g
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat |
 |---|---|---|---|---|---|
+| 16:27:55 | BTC Long x240 (B2) | 363 s | durée | -0.18 $ | 🟢 +5.08 $ |
+| 16:27:32 | SOL Long x240 (B2) | 363 s | durée | -0.18 $ | 🟢 +5.79 $ |
+| 16:26:31 | ETH Short x240 (B2) | 193 s | stop | -0.18 $ | 🔴 -1.58 $ |
 | 16:22:44 | ETH Long x100 (B2) | 362 s | durée | -0.07 $ | 🟢 +0.47 $ |
 | 16:19:07 | BTC Long x100 (B2) | 362 s | durée | -0.07 $ | 🟢 +2.06 $ |
 | 16:06:53 | ETH Long x170 (B1) | 601 s | durée | +1.33 $ | 🔴 -1.64 $ |
@@ -55,5 +58,5 @@ Résultat cumulé, toutes remises comprises : **+5.22 $** en 11 trades, dont 6 g
 
 Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0315 %, XRP 0.0274 %, BNB 0.0363 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 2764 relevés, 0 erreurs. Labo : 597609 essais réels, 597600 sur faux marché. 
+Technique : 2884 relevés, 0 erreurs. Labo : 622515 essais réels, 622506 sur faux marché. 
 
