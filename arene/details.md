@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **-11.98 $** en 8 trades, dont 4 gagnants. 1.9 h simulées.
+Résultat cumulé, toutes remises comprises : **-11.98 $** en 8 trades, dont 4 gagnants. 2.0 h simulées.
 
 ## Stratégies en jeu
 
@@ -9,7 +9,7 @@ Résultat cumulé, toutes remises comprises : **-11.98 $** en 8 trades, dont 4 g
 - **B4** : jouer contre le croisement des moyennes sur 60 s (force 3.31), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.696 %, objectif 0.095 %, suiveur 0.268 %, 491 s maximum. Depuis son dernier réglage : 7 trades, -13.08 $. Corrections : 0. Attendu : +0.007 % du prix par trade. Note 0.32. Sur prix inédits : 10 trades, -0.111 % en moyenne.
 - **B6** : jouer contre pente de régression 30 s (force 3.49), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 0.7 ; stop 0.378 %, objectif 0.27 %, suiveur 0.42 %, 177 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.019 % du prix par trade. Note 0.38. Sur prix inédits : 0 trades, +0.000 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 5789046 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 5797600 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
 
 ## Banc d'essai
 
@@ -62,7 +62,7 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
-| 00:09:12 | ETH Long x50 (B4) | 8 s | objectif | +0.18 $ | 🟢 +1.98 $ |  |
+| 00:09:12 | ETH Long x50 (B4) | 8 s | objectif | +0.18 $ | 🟢 +1.98 $ | bonne sortie, ça a encore baissé contre lui |
 | 23:30:37 | BTC Long x50 (B4) | 402 s | fin de session | +0.32 $ | 🔴 -5.41 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu, à contre-tendance |
 | 23:30:37 | XRP Long x50 (B4) | 404 s | fin de session | +0.32 $ | 🔴 -5.38 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu, à contre-tendance |
 | 23:22:28 | ETH Short x50 (B4) | 372 s | objectif | +0.32 $ | 🟢 +1.98 $ | sorti trop tôt |
@@ -71,7 +71,7 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 | 23:14:45 | BTC Short x50 (B4) | 493 s | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 90 s | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.0151 %, ETH 0.0156 %, SOL 0.0317 %, XRP 0.0276 %, BNB 0.0366 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
+Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0317 %, XRP 0.0276 %, BNB 0.0365 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 2164 relevés, 0 erreurs. Labo : 179908 essais réels, 179829 sur faux marché. 
+Technique : 2284 relevés, 0 erreurs. Labo : 188462 essais réels, 188383 sur faux marché. 
 
