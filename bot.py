@@ -159,6 +159,7 @@ class Arene:
             k.setdefault("approche", "suivi d'élan")
             k.setdefault("levier", 4)                        # « levier à 3 ou 4 », écrit par l'IA dans ses règles du 27/12
         self.ia.approche = self.carnets[-1]["approche"]
+        self.menage = etat.get("menage", not etat)          # fermer une fois les trades d'avant les règles du 27/12
         self.secondes, self.bilan_a = etat.get("secondes", 0), etat.get("bilan_a", 0)
         self.fil = self.reponse = None
         self.prochaine, self.dernier_achat = 0, marche.horloge()
@@ -167,7 +168,7 @@ class Arene:
 
     def etat(self):
         return {"ia": self.ia.e, "hasard": self.hasard.e, "btc": self.btc.e, "jumeaux": self.jumeaux,
-                "carnets": self.carnets, "analyses": self.analyses[-200:], "secondes": self.secondes, "bilan_a": self.bilan_a}
+                "carnets": self.carnets, "analyses": self.analyses[-200:], "menage": self.menage, "secondes": self.secondes, "bilan_a": self.bilan_a}
 
     # --- Un relevé, toutes les 20 s
     def releve(self):
@@ -176,6 +177,11 @@ class Arene:
         if not self.btc.e["operations"]:
             self.btc.ouvrir("BTC", self.btc.e["libre"])
         self.ia.surveiller()
+        if not self.menage:
+            self.menage = True
+            for c in [c for c, p in self.ia.e["positions"].items() if not p.get("approche") and c in self.m.cote]:
+                self.ia.fermer(c, "ménage : trade d'avant les nouvelles règles")
+            self.bilan_a = len(self.ia.e["trades"])            # pas une leçon : ce n'est pas l'IA qui a fermé
         self.ia.suivre_apres()
         self.hasard.surveiller(liquidation_seule=True)
         self._penser()
