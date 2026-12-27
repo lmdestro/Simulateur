@@ -1,10 +1,10 @@
-# Solde : 986.04 $
+# Solde : 988.02 $
 
-Argent libre : **986.04 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 00:08.
+Argent libre : **988.02 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 00:10.
 
-✅ Trades gagnants : **3** &nbsp; ❌ Trades perdants : **4**
+✅ Trades gagnants : **4** &nbsp; ❌ Trades perdants : **4**
 
-Gain ou perte depuis le début, remises comprises : **-13.96 $**
+Gain ou perte depuis le début, remises comprises : **-11.98 $**
 
 ## Trades ouverts
 
@@ -14,6 +14,7 @@ Aucun trade ouvert.
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 00:09 | **ETH** Long x50 | 🟢 **+1.98 $** (+4 %) |
 | 23:30 | **BTC** Long x50 | 🔴 **-5.41 $** (-11 %) |
 | 23:30 | **XRP** Long x50 | 🔴 **-5.38 $** (-11 %) |
 | 23:22 | **ETH** Short x50 | 🟢 **+1.98 $** (+4 %) |
