@@ -4,7 +4,7 @@ Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché
 
 ## Version 2 (26/12 23:11), approche : suivi de tendance
 
-Résultat avec ces règles : 18 trades, 2 gagnants, moyenne -10.25% par trade, total -92.23$.
+Résultat avec ces règles : 19 trades, 2 gagnants, moyenne -10.29% par trade, total -97.74$.
 
 Son bilan : 3 trades, 0 gagnants, moyenne -13.66% par trade, total -20.49$
 
@@ -41,33 +41,56 @@ Son bilan : Bases souples et très agressives données au départ. Mise fixe de 
 
 | Approche | Trades | Gagnants | Moyenne par trade | Total |
 |---|---|---|---|---|
-| suivi de tendance (en cours) | 22 | 3 | -9.24 % | -101.59 $ |
+| suivi de tendance (en cours) | 23 | 3 | -9.31 % | -107.10 $ |
 
 Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 
 ## Ce qui gagne et ce qui perd
 
-- long : 17 trades, 2 gagnants, moyenne -10.66% par trade, total -90.64$
+- long : 18 trades, 2 gagnants, moyenne -10.68% par trade, total -96.15$
 - short : 5 trades, 1 gagnants, moyenne -4.38% par trade, total -10.95$
-- dans le sens de 1h et 4h : 9 trades, 0 gagnants, moyenne -15.77% par trade, total -70.97$
+- dans le sens de 1h et 4h : 10 trades, 0 gagnants, moyenne -15.30% par trade, total -76.48$
 - contre 1h ou 4h : 13 trades, 3 gagnants, moyenne -4.71% par trade, total -30.62$
-- levier 10 : 9 trades, 2 gagnants, moyenne -3.59% par trade, total -16.14$
+- levier 10 : 10 trades, 2 gagnants, moyenne -4.33% par trade, total -21.66$
 - levier 20 : 13 trades, 1 gagnants, moyenne -13.15% par trade, total -85.44$
 - avec la MA200 1h : 13 trades, 2 gagnants, moyenne -10.50% par trade, total -68.25$
-- contre la MA200 1h : 9 trades, 1 gagnants, moyenne -7.41% par trade, total -33.34$
+- contre la MA200 1h : 10 trades, 1 gagnants, moyenne -7.77% par trade, total -38.86$
 - score graphique 3 à 5 dans le sens du trade : 10 trades, 1 gagnants, moyenne -11.12% par trade, total -55.61$
 - score graphique négatif dans le sens du trade : 7 trades, 2 gagnants, moyenne -1.88% par trade, total -6.57$
 - MACD qui vient de croiser dans le bon sens : 2 trades, 0 gagnants, moyenne -15.00% par trade, total -15.00$
 - volume fort à l'entrée (x1,5 et plus) : 5 trades, 1 gagnants, moyenne -7.24% par trade, total -18.09$
 - volume faible (moins de x0,8) : 7 trades, 0 gagnants, moyenne -10.61% par trade, total -37.13$
-- entrée collée à une résistance (long) ou un support (short) : 18 trades, 2 gagnants, moyenne -9.33% par trade, total -84.00$
+- entrée collée à une résistance (long) ou un support (short) : 19 trades, 2 gagnants, moyenne -9.42% par trade, total -89.52$
 - moins de 15 min : 5 trades, 0 gagnants, moyenne -11.43% par trade, total -28.58$
-- 15 min et plus : 17 trades, 3 gagnants, moyenne -8.59% par trade, total -73.00$
-- sortie au stop : 16 trades, 0 gagnants, moyenne -14.63% par trade, total -117.03$
+- 15 min et plus : 18 trades, 3 gagnants, moyenne -8.72% par trade, total -78.52$
+- sortie au stop : 17 trades, 0 gagnants, moyenne -14.42% par trade, total -122.55$
 - sortie à l'objectif : 3 trades, 3 gagnants, moyenne +17.79% par trade, total +26.68$
 - sortie décidée par toi : 3 trades, 0 gagnants, moyenne -7.49% par trade, total -11.24$
 
 ## Analyse de chaque trade
+
+**27/12 02:06, HBAR : estimé +1 %, obtenu -11.0 % (-5.52 $) ; ZRO : estimé +1 %, obtenu -2.0 % (-1.02 $) ; DOT : estimé +1.5 %, obtenu -9.4 % (-4.70 $) ; WLD : estimé +1.5 %, obtenu -22.3 % (-11.16 $) ; INJ : estimé +1.5 %, obtenu -11.2 % (-5.62 $) ; JUP : estimé +0.8 %, obtenu -6.1 % (-3.06 $) ; ENA : estimé +2.5 %, obtenu -26.6 % (-13.32 $) ; SUI : estimé +1.5 %, obtenu -14.0 % (-7.02 $) ; ATOM : estimé +1.5 %, obtenu -12.7 % (-6.33 $) ; TAO : estimé +10 %, obtenu +16.6 % (+8.31 $) ; UNI : estimé +1.5 %, obtenu -26.7 % (-13.37 $) ; FIL : estimé +1.5 %, obtenu -11.0 % (-5.52 $)**
+
+- Bilan : 16 trades, 2 gagnants, moyenne -8.35% par trade, total -66.80$
+- Ce qui marche : Sortie à l'objectif
+- Enquête HBAR : volume pendant le trade : x0.5 la normale (x1.0 à l'entrée) ; part des achats pendant le trade : 39% ; Bitcoin a fait +0.26% pendant le trade ; résistance à 0.11% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +1/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête ZRO : volume pendant le trade : x0.4 la normale (x0.8 à l'entrée) ; part des achats pendant le trade : 49% ; Bitcoin a fait +0.32% pendant le trade ; résistance à 0.32% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score -5/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête DOT : volume pendant le trade : x0.4 la normale (x0.8 à l'entrée) ; part des achats pendant le trade : 50% ; Bitcoin a fait +0.26% pendant le trade ; résistance à 0.18% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +1/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête WLD : volume pendant le trade : x0.5 la normale (x1.4 à l'entrée) ; part des achats pendant le trade : 54% ; Bitcoin a fait +0.11% pendant le trade ; résistance à 0.19% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +1/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête INJ : volume pendant le trade : x0.1 la normale (x0.1 à l'entrée) ; part des achats pendant le trade : 55% ; Bitcoin a fait -0.02% pendant le trade ; résistance à 0.06% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête JUP : volume pendant le trade : x0.4 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 46% ; Bitcoin a fait +0.28% pendant le trade ; résistance à 0.05% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; stop de 0.5% plus petit que l'agitation normale sur 1h (0.5%) ; graphique à l'entrée : score +3/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête ENA : volume pendant le trade : x1.1 la normale (x3.1 à l'entrée) ; part des achats pendant le trade : 33% ; Bitcoin a fait -0.05% pendant le trade ; résistance à 0.08% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +3/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête SUI : volume pendant le trade : x0.3 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 48% ; Bitcoin a fait -0.00% pendant le trade ; résistance à 0.44% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score -5/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête ATOM : volume pendant le trade : x1.0 la normale (x1.3 à l'entrée) ; part des achats pendant le trade : 29% ; Bitcoin a fait -0.29% pendant le trade : le marché entier est allé contre toi ; résistance à 0.21% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score -3/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête UNI : volume pendant le trade : x1.5 la normale (x1.2 à l'entrée) ; part des achats pendant le trade : 55% ; Bitcoin a fait -0.05% pendant le trade ; résistance à 0.38% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête FIL : volume pendant le trade : x0.4 la normale (x0.9 à l'entrée) ; part des achats pendant le trade : 40% ; Bitcoin a fait -0.22% pendant le trade : le marché entier est allé contre toi ; résistance à 0.39% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +1/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : ZEC: Entrée trop tardive, stop trop serré (le prix est reparti dans ton sens après la sortie). Levier trop gros.
+- Cause selon l'IA : NEAR: Entrée trop tardive, stop trop serré (le prix est reparti dans ton sens après la sortie). Levier trop gros.
+- Cause selon l'IA : ALGO: Entrée trop tardive, stop trop serré (le prix est reparti dans ton sens après la sortie). Levier trop gros.
+- Cause selon l'IA : INJ: Entrée trop tardive, stop trop serré (le prix est reparti dans ton sens après la sortie). Levier trop gros.
+- Cause selon l'IA : TAO: Entrée trop tardive, stop trop serré (le prix est reparti dans ton sens après la sortie). Levier trop gros.
+- Cause selon l'IA : GRAM: Entrée trop tardive, stop trop serré (le prix est reparti dans ton sens après la sortie). Levier trop gros. Volume insuffisant pendant le trade, entrée co
+- Décision : règles gardées
 
 **27/12 00:53, ENA : estimé +0.9 %, obtenu +14.5 % (+7.25 $)**
 
