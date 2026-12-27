@@ -1,12 +1,14 @@
-# Solde : 114.52 $
+# Solde : 114.27 $
 
-Argent libre : **114.52 $**. Remis à 100 $ : **0 fois**. Mis à jour à 16:28.
+Argent libre : **104.52 $**. Remis à 100 $ : **0 fois**. Mis à jour à 16:30.
 
 ✅ Trades gagnants : **8** &nbsp; ❌ Trades perdants : **6**
 
 ## Trades ouverts
 
-Aucun trade ouvert.
+| Trade | Entrée → actuel | Misé | PNL |
+|---|---|---|---|
+| **XRP** Short x170 | 0.80535 $ → 0.80525 $ | 10 $ | 🔴 **-0.26 $** (-3 %) |
 
 ## Derniers trades fermés
 
