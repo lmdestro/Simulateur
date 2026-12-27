@@ -1,19 +1,18 @@
-# Solde : 105.68 $
+# Solde : 104.65 $
 
-Argent libre : **95.75 $**. Remis à 100 $ : **0 fois**. Mis à jour à 19:10.
+Argent libre : **104.65 $**. Remis à 100 $ : **0 fois**. Mis à jour à 19:12.
 
-✅ Trades gagnants : **14** &nbsp; ❌ Trades perdants : **20**
+✅ Trades gagnants : **14** &nbsp; ❌ Trades perdants : **21**
 
 ## Trades ouverts
 
-| Trade | Entrée → actuel | Misé | PNL |
-|---|---|---|---|
-| **BTC** Short x170 | 50 183.62 $ → 50 178.35 $ | 10 $ | 🔴 **-0.08 $** (-1 %) |
+Aucun trade ouvert.
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 19:10 | **BTC** Short x170 | 🔴 **-1.11 $** (-11 %) |
 | 18:58 | **BTC** Short x100 | 🔴 **-0.10 $** (-1 %) |
 | 18:58 | **SOL** Short x100 | 🟢 **+0.59 $** (+6 %) |
 | 18:58 | **ETH** Short x100 | 🔴 **-0.31 $** (-3 %) |
@@ -23,6 +22,5 @@ Argent libre : **95.75 $**. Remis à 100 $ : **0 fois**. Mis à jour à 19:10.
 | 18:04 | **BTC** Short x100 | 🟢 **+0.59 $** (+6 %) |
 | 18:00 | **ETH** Long x100 | 🔴 **-0.77 $** (-8 %) |
 | 17:30 | **BTC** Long x100 | 🔴 **-0.47 $** (-5 %) |
-| 17:29 | **ETH** Long x100 | 🔴 **-0.67 $** (-7 %) |
 
 [Détails : historique, stratégies, corrections](details.md)
