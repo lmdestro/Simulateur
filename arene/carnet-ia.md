@@ -251,6 +251,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 15:15, DOGE : estimé +1.2 %, obtenu -2.3 % (-1.17 $) ; JUP : estimé +1.5 %, obtenu -1.2 % (-0.61 $) ; ZRO : estimé -2.5 %, obtenu +0.2 % (+0.09 $)**
+
+- Bilan : 24 gagnants, 30 pertes, moyenne -0.91% par trade, total -24.51$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
+- Problème : Entrée trop tardive dans les tendances : plusieurs trades ont été ouverts après que la tendance a commencé à se confirmer, ce qui a limité les gains potentiels.
+- Problème : Stop trop serré : le stop a été déclenché trop rapidement dans certains trades, entraînant des pertes inutiles.
+- Problème : Gain laissé filer : dans plusieurs trades, le prix a rebondi après la sortie, ce qui aurait permis de réaliser un gain plus important.
+- Problème : Levier trop gros : certains trades ont été ouverts avec un levier trop élevé, amplifiant les pertes.
+- Décision : règles gardées
+
 **27/12 14:44, ENA : estimé +3.2 %, obtenu -6.5 % (-3.26 $) ; NEAR : estimé +2.5 %, obtenu -6.5 % (-3.26 $)**
 
 - Bilan : 2.33$
