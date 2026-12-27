@@ -1,8 +1,8 @@
 # Journal du labo
 
-12887 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 9, dont 1 retenues.
+15052 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 12, dont 1 retenues.
 
-Note à battre : **13.71**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **14.08**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
 ## Stratégies en direct
 
@@ -19,16 +19,22 @@ Note à battre : **13.71**. C'est la meilleure note obtenue par pure chance sur 
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| fond < -2.23 et force < 0.233 et h24 > -1.8 ; long seulement ; stop 3.5 %, objectif 7.15 %, 480 min max | 4.89 | +1.70 % | 75 % | +0.25 % |
+| acheteurs < 58.1 et fond < -2.23 et h24 > -1.67 et m15 < 0.685 ; long seulement ; stop 3.5 %, objectif 4.92 %, 480 min max | 5.54 | +1.52 % | 75 % | +0.30 % |
+| fond < -2.23 et force < 0.261 et h24 > -1.8 ; long seulement ; stop 3.5 %, objectif 6.43 %, 480 min max | 5.26 | +1.68 % | 76 % | +0.23 % |
+| fond < -2.23 et force < 0.233 et h24 > -1.8 et serie < 1.04 ; long seulement ; stop 3.5 %, objectif 6.43 %, 480 min max | 5.25 | +1.65 % | 75 % | +0.27 % |
+| fond < -2.23 et force < 0.412 et h24 > -1.61 et volume > 0.509 ; long seulement ; stop 3.5 %, objectif 5.94 %, 480 min max | 4.95 | +1.67 % | 76 % | +0.28 % |
 | btc1h > 0.415 et fond < -1.96 et ma50 < 0.0372 et serie > -2.24 ; long seulement ; stop 3.5 %, objectif 3.41 %, 480 min max | 4.37 | +1.00 % | 69 % | +0.42 % |
 | btc1h > 0.415 et fond < -1.96 et ma50 < 0.0186 ; long seulement ; stop 3.5 %, objectif 3.35 %, 480 min max | 4.24 | +1.00 % | 69 % | +0.43 % |
 
 ## Ce que l'IA retient
 
-En analysant les pertes et les abandons des stratégies passées, il est clair que le marché peut être contre le trader, ce qui est fréquent. La présence de volumes élevés pendant le trade, des part des achats élevées, et une forte progression de Bitcoin pendant le trade indiquent des marchés adverses. De plus, les entrées collées à des obstacles ou situées dans des graphiques défavorables ont tendu
+Les pertes et les abandons ont montré que des conditions telles que le volume élevé, la part des achats au marché et la réaction de Bitcoin étaient souvent des indicateurs de trades perdants. Il est donc important d'éviter ces signaux potentiellement négatifs.
 
 ## Journal
 
+- 27/12 09:21 : Idée de l'IA « Stratégie de volume et de pression des a » : rejetée par le labo. acheteurs > 50 et btc1h < -0.25 et foule < 10 et volume > 0.5 ; long seulement ; stop 3 %, objectif 8 %, 480 min max
+- 27/12 09:21 : Idée de l'IA « Stratégie de volatilité et de réaction à » : rejetée par le labo. btc1h > 0.35 et compression < 0.6 et ma200 > 0.02 et place24 < 30 ; long seulement ; stop 2.5 %, objectif 6 %, 360 min max
+- 27/12 09:21 : Idée de l'IA « Stratégie du mélange de pression et de m » : rejetée par le labo. fond < -2.25 et foule > 20 et h24 < -2.54 et meche > 60 ; long seulement ; stop 3.5 %, objectif 8 %, 420 min max
 - 27/12 09:15 : S16 entre en direct (à l'essai) : btc1h > 0.415 et fond < -1.96 et ma50 < 0.0222 ; long seulement ; stop 3.5 %, objectif 3.35 %, 480 min max
 - 27/12 09:11 : Idée de l'IA « Stratégie des bougies haussières avec éx » : rejetée par le labo. btc1h < -0.416 et ma200 < -0.84 et serie > 3 ; long seulement ; stop 0.8 %, objectif 2 %, 360 min max
 - 27/12 09:11 : Idée de l'IA « Stratégie du volume et de la foule » : rejetée par le labo. acheteurs > 60 et btc1h > 0.416 et foule > 75 et volume > 1.2 ; long seulement ; stop 1 %, objectif 2.5 %, 240 min max
