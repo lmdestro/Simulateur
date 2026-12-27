@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 4 (27/12 02:59), approche : suivi de tendance
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : Après 31 trades, l'approche actuelle (suivi de tendance) a perdu. Il est nécessaire de changer d'approche.
+
+Causes des pertes, selon elle :
+
+- ATOM long x20: Entrée collée à une résistance, stop trop serré, levier trop gros, volume faible, graphique contre la tendance.
+- UNI long x20: Entrée collée à une résistance, stop trop serré, levier trop gros, volume faible, graphique contre la tendance.
+- FIL long x10: Entrée trop tardive, stop trop serré, levier trop gros, volume faible, graphique contre la tendance.
+- ICP long x10: Entrée trop tardive, stop trop serré, levier trop gros, volume faible, graphique contre la tendance.
+
+Ses nouvelles règles :
+
+- Sens du trade: Préférer les longs en dessous de la MA200 1h et les shorts au-dessus
+- Entrée: Utiliser des signaux de graphique (score graphique, croisement MACD, rebond sur moyenne mobile) avec un volume suffisant (x1,5 minimum)
+- Levier: 10 si le score est de 3 à 5, 20 si le score est de 4 ou 5
+- Stop: 0,5 à 1,2 % du prix, ajusté en fonction de l'agitation du marché (stop de 1% plus petit que l'agitation normale sur 1h)
+- Objectif: 0,8 à 2 % du prix, ajusté en fonction des conditions du marché
+- Mise: 50$
+
 ## Version 3 (27/12 02:27), approche : suivi de tendance
 
 Résultat avec ces règles : 6 trades, 2 gagnants, moyenne -2.37% par trade, total -7.10$.
@@ -90,6 +112,22 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 - sortie décidée par toi : 7 trades, 1 gagnants, moyenne -5.31% par trade, total -18.59$
 
 ## Analyse de chaque trade
+
+**27/12 02:59, XRP : estimé +1.5 %, obtenu -11.0 % (-5.52 $) ; NEAR : estimé +2 %, obtenu +0.6 % (+0.30 $) ; ALGO : estimé +2.5 %, obtenu -2.0 % (-0.98 $) ; BTC : estimé +1.5 %, obtenu -2.3 % (-1.15 $) ; NIGHT : estimé +1.5 %, obtenu +30.3 % (+15.16 $) ; STRK : estimé +1.5 %, obtenu -29.8 % (-14.91 $)**
+
+- Bilan : Après 31 trades, l'approche actuelle (suivi de tendance) a perdu. Il est nécessaire de changer d'approche.
+- Ce qui marche : Shorts bien gérés (TAO, NEAR, NIGHT)
+- Enquête XRP : volume pendant le trade : x0.4 la normale (x0.8 à l'entrée) ; part des achats pendant le trade : 39% ; Bitcoin a fait +0.01% pendant le trade ; résistance à 0.17% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score -3/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
+- Enquête ALGO : volume pendant le trade : x0.6 la normale (x1.5 à l'entrée) ; part des achats pendant le trade : 31% ; Bitcoin a fait -0.11% pendant le trade ; support à 0.47% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; stop de 0.6% plus petit que l'agitation normale sur 1h (0.7%) ; graphique à l'entrée : score +3/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête BTC : volume pendant le trade : x0.4 la normale (x0.6 à l'entrée) ; part des achats pendant le trade : 54% ; résistance à 0.09% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +1/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête STRK : volume pendant le trade : x1.6 la normale (x0.8 à l'entrée) ; part des achats pendant le trade : 35% ; Bitcoin a fait +0.04% pendant le trade ; résistance à 0.18% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +3/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : ATOM long x20: Entrée collée à une résistance, stop trop serré, levier trop gros, volume faible, graphique contre la tendance.
+- Cause selon l'IA : UNI long x20: Entrée collée à une résistance, stop trop serré, levier trop gros, volume faible, graphique contre la tendance.
+- Cause selon l'IA : FIL long x10: Entrée trop tardive, stop trop serré, levier trop gros, volume faible, graphique contre la tendance.
+- Cause selon l'IA : ICP long x10: Entrée trop tardive, stop trop serré, levier trop gros, volume faible, graphique contre la tendance.
+- Cause selon l'IA : ARB long x20: Entrée collée à une résistance, stop trop serré, levier trop gros, volume faible, graphique contre la tendance.
+- Cause selon l'IA : XRP long x20: Entrée collée à une résistance, stop trop serré, levier trop gros, volume faible, graphique contre la tendance, volume pendant le trade faible, pa
+- Décision : règles corrigées
 
 **27/12 02:27, ICP : estimé +1.5 %, obtenu -13.7 % (-6.86 $) ; ARB : estimé +1.5 %, obtenu -23.0 % (-11.51 $) ; STRK : estimé +2 %, obtenu -14.0 % (-7.00 $)**
 
