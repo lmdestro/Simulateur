@@ -1,27 +1,32 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+2.01 $** en 44 trades, dont 16 gagnants. 5.3 h simulées.
+Résultat cumulé, toutes remises comprises : **+2.01 $** en 44 trades, dont 16 gagnants. 5.4 h simulées.
 
 ## Stratégies en jeu
 
-- **B1** : jouer contre le croisement des moyennes sur 120 s (force 2.52), volume ≥ 3 fois la normale ; stop 0.387 %, objectif 0.28 %, suiveur 0.959 %, 599 s maximum. Depuis son dernier réglage : 20 trades, +3.87 $. Corrections : 0. Attendu : +0.054 % du prix par trade. Note 0.36.
-- **B2** : jouer contre les acheteurs ou vendeurs agressifs sur 120 s (force 1.99), tendance 2 min ≥ 0, volume ≥ 0.7 fois la normale ; stop 0.05 %, objectif 1 %, suiveur 0.2 %, 360 s maximum. Depuis son dernier réglage : 1 trades, -1.11 $. Corrections : 1. Attendu : -0.015 % du prix par trade. Note -0.84.
-- **B3** : jouer le retour après un élan sur 600 s (force 2.44) ; stop 0.08 %, objectif 0.35 %, suiveur 0.07 %, 90 s maximum. Depuis son dernier réglage : 3 trades, +1.17 $. Corrections : 0. Attendu : -0.008 % du prix par trade. Note -0.01.
+- **B4** : jouer contre le croisement des moyennes sur 60 s (force 3.31), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.696 %, objectif 0.095 %, suiveur 0.268 %, 491 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.030 % du prix par trade. Note 1.60. Sur prix inédits : 0 trades, +0.000 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 4353883 stratégies testées sur 24 h de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 4391576 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+
+## Banc d'essai
+
+Stratégies suivies sans argent, sur des prix arrivés après leur découverte.
+
+| Règles | Note | Prix inédits |
+|---|---|---|
 
 ## Meilleures au labo
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| jouer contre le croisement des moyennes sur 120 s (force 3.13), volume ≥ 3 fois la normale ; stop 0.368 %, objectif 0.1 %, suiveur 0.628 %, 541 s maximum | 3.43 | +0.049 % | +0.008 % | 80 |
-| jouer contre le croisement des moyennes sur 120 s (force 3.13), volume ≥ 3 fois la normale ; stop 0.368 %, objectif 0.1 %, suiveur 0.22 %, 541 s maximum | 3.43 | +0.049 % | +0.008 % | 80 |
-| jouer contre le croisement des moyennes sur 120 s (force 3.13), volume ≥ 3 fois la normale ; stop 0.368 %, objectif 0.1 %, suiveur 0.99 %, 541 s maximum | 3.43 | +0.049 % | +0.008 % | 80 |
-| jouer contre le croisement des moyennes sur 120 s (force 3.13), volume ≥ 3 fois la normale ; stop 0.368 %, objectif 0.1 %, suiveur 0.651 %, 541 s maximum | 3.43 | +0.049 % | +0.008 % | 80 |
-| jouer contre le croisement des moyennes sur 120 s (force 3.13), volume ≥ 3 fois la normale ; stop 0.368 %, objectif 0.1 %, suiveur 0.793 %, 541 s maximum | 3.43 | +0.049 % | +0.008 % | 80 |
-| jouer contre le croisement des moyennes sur 120 s (force 3.13), volume ≥ 3 fois la normale ; stop 0.368 %, objectif 0.1 %, suiveur 0.154 %, 541 s maximum | 3.43 | +0.049 % | +0.008 % | 80 |
-| jouer contre le croisement des moyennes sur 120 s (force 3.13), volume ≥ 3 fois la normale ; stop 0.368 %, objectif 0.1 %, suiveur 0.763 %, 541 s maximum | 3.43 | +0.049 % | +0.008 % | 80 |
-| jouer contre le croisement des moyennes sur 120 s (force 3.13), volume ≥ 3 fois la normale ; stop 0.368 %, objectif 0.1 %, suiveur 1 %, 541 s maximum | 3.43 | +0.049 % | +0.008 % | 80 |
+| jouer contre le croisement des moyennes sur 120 s (force 3.29), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 1.5, sort si flux 60 s se retourne de 2.2 ; stop 0.519 %, objectif 0.096 %, suiveur 0.264 %, 490 s maximum | 4.32 | +0.048 % | +0.038 % | 42 |
+| jouer contre le croisement des moyennes sur 120 s (force 3.29), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 1.5 ; stop 0.519 %, objectif 0.096 %, suiveur 0.411 %, 490 s maximum | 4.32 | +0.048 % | +0.038 % | 42 |
+| jouer contre le croisement des moyennes sur 120 s (force 3.29), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 1.5, sort si flux 60 s se retourne de 2.2 ; stop 0.519 %, objectif 0.096 %, suiveur 0.256 %, 490 s maximum | 4.32 | +0.048 % | +0.038 % | 42 |
+| jouer contre le croisement des moyennes sur 120 s (force 3.29), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 1.5 ; stop 0.519 %, objectif 0.096 %, suiveur 0.627 %, 490 s maximum | 4.32 | +0.048 % | +0.038 % | 42 |
+| jouer contre le croisement des moyennes sur 120 s (force 3.29), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 1.5 ; stop 0.519 %, objectif 0.096 %, suiveur 0.165 %, 490 s maximum | 4.32 | +0.048 % | +0.038 % | 42 |
+| jouer contre le croisement des moyennes sur 120 s (force 3.29), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 1.5 ; stop 0.519 %, objectif 0.096 %, suiveur 0.111 %, 490 s maximum | 4.32 | +0.048 % | +0.038 % | 42 |
+| jouer contre le croisement des moyennes sur 120 s (force 3.29), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 1.5, sort si flux 120 s se retourne de 2.2 ; stop 0.519 %, objectif 0.096 %, suiveur 0.298 %, 490 s maximum | 4.32 | +0.048 % | +0.037 % | 42 |
+| jouer contre le croisement des moyennes sur 120 s (force 3.29), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 1.5 ; stop 0.519 %, objectif 0.096 %, suiveur 0.58 %, 490 s maximum | 4.32 | +0.048 % | +0.038 % | 42 |
 
 ## Pourquoi les trades se ferment
 
@@ -34,6 +39,10 @@ Résultat cumulé, toutes remises comprises : **+2.01 $** en 44 trades, dont 16 
 
 ## Journal
 
+- 21:11 : B4 entre en jeu : jouer contre le croisement des moyennes sur 60 s (force 3.31), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.696 %, objectif 0.095 %, suiveur 0.268 %, 491 s maximum. Labo : +0.008 % puis +0.030 % par trade au contrôle, frais déduits. Sur prix inédits : 0 trades, +0.000 %.
+- 21:11 : B3 sort du jeu, +1.17 $ au total : le labo ne la trouve plus rentable avec les prix récents.
+- 21:11 : B2 sort du jeu, -3.03 $ au total : le labo ne la trouve plus rentable avec les prix récents.
+- 21:11 : B1 sort du jeu, +3.87 $ au total : le labo ne la trouve plus rentable avec les prix récents.
 - 18:38 : B2 perd 1.92 $ en 20 trades (il prévoyait -0.66 $). Diagnostic : mauvaise direction dès l'entrée : signal plus exigeant, tendance ou sens inverse. Correction 1 sur 3 : jouer contre les acheteurs ou vendeurs agressifs sur 120 s (force 1.99), tendance 2 min ≥ 0, volume ≥ 0.7 fois la normale ; stop 0.05 %, objectif 1 %, suiveur 0.2 %, 360 s maximum.
 - 15:40 : B3 entre en jeu : jouer le retour après un élan sur 600 s (force 2.44) ; stop 0.08 %, objectif 0.35 %, suiveur 0.07 %, 90 s maximum. Labo : -0.005 % puis -0.008 % par trade au contrôle, frais déduits.
 - 15:40 : B2 entre en jeu : jouer contre les acheteurs ou vendeurs agressifs sur 120 s (force 1.99), volume ≥ 0.7 fois la normale ; stop 0.05 %, objectif 1 %, suiveur 0.2 %, 360 s maximum. Labo : -0.008 % puis +0.000 % par trade au contrôle, frais déduits.
@@ -41,54 +50,54 @@ Résultat cumulé, toutes remises comprises : **+2.01 $** en 44 trades, dont 16 
 
 ## Derniers trades
 
-| Heure | Trade | Tenu | Sortie | Prévu | Résultat |
-|---|---|---|---|---|---|
-| 21:05:22 | BNB Long x170 (B1) | 290 s | fin de session | +0.92 $ | 🔴 -1.34 $ |
-| 21:05:22 | XRP Long x170 (B1) | 295 s | fin de session | +0.92 $ | 🔴 -0.04 $ |
-| 21:05:22 | SOL Long x170 (B1) | 296 s | fin de session | +0.92 $ | 🔴 -1.09 $ |
-| 21:05:22 | BTC Long x170 (B1) | 296 s | fin de session | +0.92 $ | 🔴 -1.09 $ |
-| 21:05:22 | ETH Long x170 (B1) | 298 s | fin de session | +0.92 $ | 🔴 -0.07 $ |
-| 20:25:10 | XRP Short x170 (B3) | 92 s | durée | -0.32 $ | 🔴 -0.36 $ |
-| 20:24:55 | BTC Short x170 (B3) | 92 s | durée | -0.32 $ | 🟢 +0.40 $ |
-| 20:01:27 | XRP Short x100 (B1) | 601 s | durée | +0.53 $ | 🟢 +1.03 $ |
-| 20:01:19 | ETH Short x100 (B1) | 601 s | durée | +0.53 $ | 🔴 -0.06 $ |
-| 19:10:37 | BTC Short x170 (B2) | 329 s | stop | +0.05 $ | 🔴 -1.11 $ |
-| 18:58:51 | BTC Short x100 (B1) | 602 s | durée | +0.38 $ | 🔴 -0.10 $ |
-| 18:58:43 | SOL Short x100 (B1) | 602 s | durée | +0.38 $ | 🟢 +0.59 $ |
-| 18:58:43 | ETH Short x100 (B1) | 602 s | durée | +0.38 $ | 🔴 -0.31 $ |
-| 18:38:04 | SOL Long x240 (B2) | 27 s | stop | -0.17 $ | 🔴 -2.54 $ |
-| 18:32:37 | BTC Long x240 (B2) | 87 s | stop | -0.17 $ | 🔴 -1.56 $ |
-| 18:17:28 | ETH Short x170 (B1) | 601 s | durée | +0.79 $ | 🟢 +1.24 $ |
-| 18:04:17 | BTC Short x100 (B2) | 362 s | durée | -0.06 $ | 🟢 +0.59 $ |
-| 18:00:53 | ETH Long x100 (B2) | 291 s | stop | -0.06 $ | 🔴 -0.77 $ |
-| 17:30:08 | BTC Long x100 (B1) | 602 s | durée | +0.52 $ | 🔴 -0.47 $ |
-| 17:29:33 | ETH Long x100 (B2) | 21 s | stop | -0.08 $ | 🔴 -0.67 $ |
-| 17:24:10 | SOL Long x100 (B2) | 239 s | stop | -0.05 $ | 🔴 -0.89 $ |
-| 17:18:57 | SOL Long x100 (B2) | 112 s | stop | -0.05 $ | 🔴 -0.81 $ |
-| 17:02:51 | ETH Short x100 (B1) | 601 s | durée | +0.52 $ | 🔴 -0.30 $ |
-| 17:01:09 | BNB Short x100 (B2) | 339 s | stop | -0.05 $ | 🔴 -0.90 $ |
-| 16:52:42 | SOL Short x240 (B2) | 59 s | stop | -0.04 $ | 🔴 -1.96 $ |
-| 16:51:23 | SOL Short x240 (B2) | 23 s | stop | -0.04 $ | 🔴 -2.14 $ |
-| 16:44:14 | BTC Short x240 (B2) | 363 s | durée | +0.06 $ | 🟢 +0.48 $ |
-| 16:38:47 | XRP Short x170 (B1) | 602 s | durée | +1.10 $ | 🟢 +2.17 $ |
-| 16:36:28 | BTC Long x240 (B2) | 221 s | stop | +0.06 $ | 🔴 -1.56 $ |
-| 16:33:02 | ETH Short x170 (B3) | 93 s | durée | -0.17 $ | 🟢 +1.13 $ |
-| 16:27:55 | BTC Long x240 (B2) | 363 s | durée | -0.18 $ | 🟢 +5.08 $ |
-| 16:27:32 | SOL Long x240 (B2) | 363 s | durée | -0.18 $ | 🟢 +5.79 $ |
-| 16:26:31 | ETH Short x240 (B2) | 193 s | stop | -0.18 $ | 🔴 -1.58 $ |
-| 16:22:44 | ETH Long x100 (B2) | 362 s | durée | -0.07 $ | 🟢 +0.47 $ |
-| 16:19:07 | BTC Long x100 (B2) | 362 s | durée | -0.07 $ | 🟢 +2.06 $ |
-| 16:06:53 | ETH Long x170 (B1) | 601 s | durée | +1.33 $ | 🔴 -1.64 $ |
-| 16:06:42 | XRP Long x170 (B1) | 601 s | durée | +1.33 $ | 🔴 -3.75 $ |
-| 16:06:26 | BTC Long x170 (B1) | 601 s | durée | +1.33 $ | 🔴 -1.07 $ |
-| 15:56:03 | ETH Long x170 (B2) | 76 s | stop | +0.01 $ | 🔴 -1.12 $ |
-| 15:51:08 | ETH Long x170 (B2) | 363 s | durée | +0.01 $ | 🟢 +1.51 $ |
-| 15:46:49 | XRP Short x170 (B2) | 19 s | stop | +0.01 $ | 🔴 -1.42 $ |
-| 15:42:50 | XRP Short x130 (B1) | 143 s | objectif | +0.95 $ | 🟢 +3.36 $ |
-| 15:42:11 | SOL Short x130 (B1) | 109 s | objectif | +0.95 $ | 🟢 +3.38 $ |
-| 15:41:16 | BTC Short x130 (B1) | 54 s | objectif | +0.95 $ | 🟢 +3.42 $ |
+| Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
+|---|---|---|---|---|---|---|
+| 21:05:22 | BNB Long x170 (B1) | 290 s | fin de session | +0.92 $ | 🔴 -1.34 $ |  |
+| 21:05:22 | XRP Long x170 (B1) | 295 s | fin de session | +0.92 $ | 🔴 -0.04 $ |  |
+| 21:05:22 | SOL Long x170 (B1) | 296 s | fin de session | +0.92 $ | 🔴 -1.09 $ |  |
+| 21:05:22 | BTC Long x170 (B1) | 296 s | fin de session | +0.92 $ | 🔴 -1.09 $ |  |
+| 21:05:22 | ETH Long x170 (B1) | 298 s | fin de session | +0.92 $ | 🔴 -0.07 $ |  |
+| 20:25:10 | XRP Short x170 (B3) | 92 s | durée | -0.32 $ | 🔴 -0.36 $ |  |
+| 20:24:55 | BTC Short x170 (B3) | 92 s | durée | -0.32 $ | 🟢 +0.40 $ |  |
+| 20:01:27 | XRP Short x100 (B1) | 601 s | durée | +0.53 $ | 🟢 +1.03 $ |  |
+| 20:01:19 | ETH Short x100 (B1) | 601 s | durée | +0.53 $ | 🔴 -0.06 $ |  |
+| 19:10:37 | BTC Short x170 (B2) | 329 s | stop | +0.05 $ | 🔴 -1.11 $ |  |
+| 18:58:51 | BTC Short x100 (B1) | 602 s | durée | +0.38 $ | 🔴 -0.10 $ |  |
+| 18:58:43 | SOL Short x100 (B1) | 602 s | durée | +0.38 $ | 🟢 +0.59 $ |  |
+| 18:58:43 | ETH Short x100 (B1) | 602 s | durée | +0.38 $ | 🔴 -0.31 $ |  |
+| 18:38:04 | SOL Long x240 (B2) | 27 s | stop | -0.17 $ | 🔴 -2.54 $ |  |
+| 18:32:37 | BTC Long x240 (B2) | 87 s | stop | -0.17 $ | 🔴 -1.56 $ |  |
+| 18:17:28 | ETH Short x170 (B1) | 601 s | durée | +0.79 $ | 🟢 +1.24 $ |  |
+| 18:04:17 | BTC Short x100 (B2) | 362 s | durée | -0.06 $ | 🟢 +0.59 $ |  |
+| 18:00:53 | ETH Long x100 (B2) | 291 s | stop | -0.06 $ | 🔴 -0.77 $ |  |
+| 17:30:08 | BTC Long x100 (B1) | 602 s | durée | +0.52 $ | 🔴 -0.47 $ |  |
+| 17:29:33 | ETH Long x100 (B2) | 21 s | stop | -0.08 $ | 🔴 -0.67 $ |  |
+| 17:24:10 | SOL Long x100 (B2) | 239 s | stop | -0.05 $ | 🔴 -0.89 $ |  |
+| 17:18:57 | SOL Long x100 (B2) | 112 s | stop | -0.05 $ | 🔴 -0.81 $ |  |
+| 17:02:51 | ETH Short x100 (B1) | 601 s | durée | +0.52 $ | 🔴 -0.30 $ |  |
+| 17:01:09 | BNB Short x100 (B2) | 339 s | stop | -0.05 $ | 🔴 -0.90 $ |  |
+| 16:52:42 | SOL Short x240 (B2) | 59 s | stop | -0.04 $ | 🔴 -1.96 $ |  |
+| 16:51:23 | SOL Short x240 (B2) | 23 s | stop | -0.04 $ | 🔴 -2.14 $ |  |
+| 16:44:14 | BTC Short x240 (B2) | 363 s | durée | +0.06 $ | 🟢 +0.48 $ |  |
+| 16:38:47 | XRP Short x170 (B1) | 602 s | durée | +1.10 $ | 🟢 +2.17 $ |  |
+| 16:36:28 | BTC Long x240 (B2) | 221 s | stop | +0.06 $ | 🔴 -1.56 $ |  |
+| 16:33:02 | ETH Short x170 (B3) | 93 s | durée | -0.17 $ | 🟢 +1.13 $ |  |
+| 16:27:55 | BTC Long x240 (B2) | 363 s | durée | -0.18 $ | 🟢 +5.08 $ |  |
+| 16:27:32 | SOL Long x240 (B2) | 363 s | durée | -0.18 $ | 🟢 +5.79 $ |  |
+| 16:26:31 | ETH Short x240 (B2) | 193 s | stop | -0.18 $ | 🔴 -1.58 $ |  |
+| 16:22:44 | ETH Long x100 (B2) | 362 s | durée | -0.07 $ | 🟢 +0.47 $ |  |
+| 16:19:07 | BTC Long x100 (B2) | 362 s | durée | -0.07 $ | 🟢 +2.06 $ |  |
+| 16:06:53 | ETH Long x170 (B1) | 601 s | durée | +1.33 $ | 🔴 -1.64 $ |  |
+| 16:06:42 | XRP Long x170 (B1) | 601 s | durée | +1.33 $ | 🔴 -3.75 $ |  |
+| 16:06:26 | BTC Long x170 (B1) | 601 s | durée | +1.33 $ | 🔴 -1.07 $ |  |
+| 15:56:03 | ETH Long x170 (B2) | 76 s | stop | +0.01 $ | 🔴 -1.12 $ |  |
+| 15:51:08 | ETH Long x170 (B2) | 363 s | durée | +0.01 $ | 🟢 +1.51 $ |  |
+| 15:46:49 | XRP Short x170 (B2) | 19 s | stop | +0.01 $ | 🔴 -1.42 $ |  |
+| 15:42:50 | XRP Short x130 (B1) | 143 s | objectif | +0.95 $ | 🟢 +3.36 $ |  |
+| 15:42:11 | SOL Short x130 (B1) | 109 s | objectif | +0.95 $ | 🟢 +3.38 $ |  |
+| 15:41:16 | BTC Short x130 (B1) | 54 s | objectif | +0.95 $ | 🟢 +3.42 $ |  |
 
 Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0314 %, XRP 0.0274 %, BNB 0.0362 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 2161 relevés, 0 erreurs. Labo : 689516 essais réels, 689447 sur faux marché. 
+Technique : 124 relevés, 0 erreurs. Labo : 37693 essais réels, 37625 sur faux marché. 
 
