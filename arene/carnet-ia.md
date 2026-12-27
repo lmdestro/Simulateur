@@ -250,6 +250,13 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 14:23, STRK : estimé -2 %, obtenu -0.3 % (-0.15 $) ; UNI : estimé -2 %, obtenu +2.3 % (+1.16 $) ; ALGO : estimé -2.5 %, obtenu +8.4 % (+4.18 $)**
+
+- Bilan : 24 gagnants, 26 perdants, total -16.21$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
+- Problème : Entrée trop tardive : certains trades ont été ouverts trop tard, ce qui a entraîné des pertes. Par exemple, JST long x3 et STRK short x3 ont été ouverts trop tâ
+- Décision : règles gardées
+
 **27/12 14:09, JST : estimé -2.5 %, obtenu -0.6 % (-0.30 $)**
 
 - Bilan : 22 gagnants, moyenne +0.33% par trade, total +3.66$
