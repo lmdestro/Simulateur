@@ -1,6 +1,6 @@
-# Solde : 109.50 $
+# Solde : 111.69 $
 
-Argent libre : **98.75 $**. Remis à 100 $ : **0 fois**. Mis à jour à 15:48.
+Argent libre : **98.75 $**. Remis à 100 $ : **0 fois**. Mis à jour à 15:50.
 
 ✅ Trades gagnants : **3** &nbsp; ❌ Trades perdants : **1**
 
@@ -8,7 +8,7 @@ Argent libre : **98.75 $**. Remis à 100 $ : **0 fois**. Mis à jour à 15:48.
 
 | Trade | Entrée → actuel | Misé | PNL |
 |---|---|---|---|
-| **ETH** Long x170 | 1 596.34 $ → 1 597.30 $ | 10 $ | 🟢 **+0.76 $** (+8 %) |
+| **ETH** Long x170 | 1 596.34 $ → 1 599.34 $ | 10 $ | 🟢 **+2.94 $** (+29 %) |
 
 ## Derniers trades fermés
 
