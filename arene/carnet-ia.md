@@ -1,10 +1,10 @@
 # Journal du labo
 
-187582 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 75, dont 4 retenues.
+188979 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 78, dont 4 retenues.
 
 Note à battre : **5.21**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.4, acheteurs 49.8, place24 43.9 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.5, acheteurs 49.8, place24 44.0 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -24,10 +24,13 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.4, acheteurs 49.
 
 ## Ce que l'IA retient
 
-Les analyses des dernières pertes suggèrent que des volumes élevés et une mauvaise combinaison de la part des achats pendant le trade sont des facteurs déterminants. De plus, un marché entier qui s'oppose à la tendance initiale du trader, ainsi que des conditions graphiques défavorables, peuvent entraîner des pertes significatives. Il est également noté que le marché de Bitcoin peut jouer un rôle,
+Les pertes et les abandons montrent que les volumes, les achats sur le marché et les mouvements de Bitcoin peuvent être des facteurs déclencheurs de pertes. De plus, les entrées contre le graphique, les résistances collées à l'entrée, et les graphiques avec des conditions défavorables (score de graphique faible) sont également des facteurs contributifs. Il est donc crucial de prendre en compte ces
 
 ## Journal
 
+- 27/12 16:52 : Idée de l'IA « Strategy 3 Croisement de moyennes » : rejetée par le labo. foule > 50 et ma20 > 1.5 et ma200 < -2 ; long seulement ; stop 0.5 %, objectif 4 %, suiveur 1.3 %, 240 min max
+- 27/12 16:52 : Idée de l'IA « Strategy 2 Corrélation entre la foule » : rejetée par le labo. force > 2 et foule > 50 et h24 > 0.5 ; long seulement ; stop 0.55 %, objectif 5.5 %, suiveur 1.3 %, 360 min max
+- 27/12 16:52 : Idée de l'IA « Strategy 1 Fusion du comportement de l » : rejetée par le labo. btc1h < -0.5 et compression < 0.5 et meche > 50 ; long seulement ; stop 0.65 %, objectif 6.5 %, suiveur 1.3 %, 120 min max
 - 27/12 16:42 : Idée de l'IA « Foule Haussière et RSI » : rejetée par le labo. foule > 50 et ma200 < -3.31 et rsi < 35 et volume1h > 2.84 ; long seulement ; stop 1.17 %, objectif 3.3 %, suiveur 1.3 %, 360 min max
 - 27/12 16:42 : Idée de l'IA « Même Sens et Bollinger » : rejetée par le labo. bollinger < 12.8 et ma200 < -3.31 et ma50 > 0.679 et serie > 3 ; long seulement ; stop 1 %, objectif 3.3 %, suiveur 1.3 %, 300 min max
 - 27/12 16:42 : Idée de l'IA « Bullish Force et Volume » : rejetée par le labo. btc1h < -0.3 et force > 0.7 et macd > 0 et volume1h > 3.5 ; long seulement ; stop 0.3 %, objectif 6 %, suiveur 1.3 %, 360 min max
@@ -125,9 +128,6 @@ Les analyses des dernières pertes suggèrent que des volumes élevés et une ma
 - 27/12 12:05 : S22 entre en direct (à l'essai) : btc1h > -0.401 et ma200 < -2.08 et volume > 0.588 et volume1h < 1.66 ; long seulement ; stop 3 %, objectif 2.57 %, 355 min max
 - 27/12 12:05 : S13 retirée avant tout trade : ne passe plus le nouveau barème
 - 27/12 11:51 : Idée de l'IA « Compression et force relative forte » : rejetée par le labo. btc15 > -0.1 et compression < 0.65 et force > 0.15 et foule > 25 ; long seulement ; stop 2.5 %, objectif 5.5 %, 300 min max
-- 27/12 11:51 : Idée de l'IA « Volume et mèches de rejet » : rejetée par le labo. ma50 < -0.6 et meche > 60 et place24 > 20 et volume > 1.5 ; long seulement ; stop 2 %, objectif 6 %, 360 min max
-- 27/12 11:51 : Idée de l'IA « Comportement de la foule et forte force » : rejetée par le labo. btc1h > 0.5 et foule > 20 et ma50 < -0.8 et place24 > 15 ; long seulement ; stop 2 %, objectif 5 %, 300 min max
-- 27/12 11:41 : Idée de l'IA « Stratégie de support et résistance » : retenue par le labo (+0.22 % par trade). acheteurs < 40 et ma200 < -1.4 et place24 > 18 ; long seulement ; stop 2.5 %, objectif 5 %, 320 min max
 
 ## Enquêtes sur les dernières pertes
 
