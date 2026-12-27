@@ -1,8 +1,8 @@
 # Journal du labo
 
-15052 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 12, dont 1 retenues.
+17298 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 12, dont 1 retenues.
 
-Note à battre : **14.08**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **14.36**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
 ## Stratégies en direct
 
@@ -19,12 +19,14 @@ Note à battre : **14.08**. C'est la meilleure note obtenue par pure chance sur 
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
+| fond < -2.23 et h24 > -1.31 et place24 < 67.3 et volume > 0.388 ; long seulement ; stop 3.5 %, objectif 4.98 %, 480 min max | 5.88 | +1.64 % | 76 % | +0.04 % |
 | acheteurs < 58.1 et fond < -2.23 et h24 > -1.67 et m15 < 0.685 ; long seulement ; stop 3.5 %, objectif 4.92 %, 480 min max | 5.54 | +1.52 % | 75 % | +0.30 % |
+| fond < -2.23 et h24 > -1.54 et meche > 0 et place24 < 70.1 ; long seulement ; stop 3.5 %, objectif 3.84 %, 480 min max | 5.36 | +1.42 % | 77 % | +0.23 % |
 | fond < -2.23 et force < 0.261 et h24 > -1.8 ; long seulement ; stop 3.5 %, objectif 6.43 %, 480 min max | 5.26 | +1.68 % | 76 % | +0.23 % |
-| fond < -2.23 et force < 0.233 et h24 > -1.8 et serie < 1.04 ; long seulement ; stop 3.5 %, objectif 6.43 %, 480 min max | 5.25 | +1.65 % | 75 % | +0.27 % |
-| fond < -2.23 et force < 0.412 et h24 > -1.61 et volume > 0.509 ; long seulement ; stop 3.5 %, objectif 5.94 %, 480 min max | 4.95 | +1.67 % | 76 % | +0.28 % |
+| fond < -2.23 et force < 0.233 et h24 > -1.8 et serie < 1.04 ; long seulement ; stop 3.49 %, objectif 6.43 %, 480 min max | 5.25 | +1.65 % | 75 % | +0.27 % |
 | btc1h > 0.415 et fond < -1.96 et ma50 < 0.0372 et serie > -2.24 ; long seulement ; stop 3.5 %, objectif 3.41 %, 480 min max | 4.37 | +1.00 % | 69 % | +0.42 % |
-| btc1h > 0.415 et fond < -1.96 et ma50 < 0.0186 ; long seulement ; stop 3.5 %, objectif 3.35 %, 480 min max | 4.24 | +1.00 % | 69 % | +0.43 % |
+| fond < -2.24 et foule < 94.6 et serie > 1 ; long seulement ; stop 3.5 %, objectif 4.87 %, 480 min max | 1.76 | +0.52 % | 59 % | +0.07 % |
+| fond < -2.24 et foule < 94.6 et ma20 > 1.86e+11 et serie > 1 ; long seulement ; stop 3.5 %, objectif 4.87 %, 480 min max | 0.88 | +0.22 % | 51 % | +0.04 % |
 
 ## Ce que l'IA retient
 
