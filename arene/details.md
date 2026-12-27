@@ -1,22 +1,22 @@
-# Labo de stratégies, solde : 9503.84 $
+# Labo de stratégies, solde : 9502.25 $
 
-**-496.16 $ (-4.96 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 23:39.
+**-497.75 $ (-4.98 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 23:41.
 
-Depuis le passage au labo (27/12 08:28) : **-123.60 $**, 66 trades fermés.
+Depuis le passage au labo (27/12 08:28) : **-125.19 $**, 66 trades fermés.
 
 | | |
 |---|---|
-| Argent libre | 9100.95 $ |
-| Valeur des coins détenus | 402.89 $ |
-| **Solde total** | **9503.84 $** |
+| Argent libre | 8950.95 $ |
+| Valeur des coins détenus | 551.30 $ |
+| **Solde total** | **9502.25 $** |
 | Gains et pertes encaissés | -499.05 $ |
-| Frais, spread et financement (déjà déduits) | -180.42 $ |
+| Frais, spread et financement (déjà déduits) | -183.08 $ |
 
 | Comparaison | Solde |
 |---|---|
-| Garder du Bitcoin | 10053.55 $ |
-| Hasard | 10001.56 $ |
-| IA | 9503.84 $ |
+| Garder du Bitcoin | 10051.59 $ |
+| Hasard | 9999.59 $ |
+| IA | 9502.25 $ |
 
 Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 dernières).
 
@@ -29,30 +29,37 @@ Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 derniè
 | S26 | labo | 0 | - | 0/3 | à l'essai |
 | S27 | labo | 0 | - | 0/3 | à l'essai |
 | S30 | labo | 0 | - | 0/3 | à l'essai |
+| S32 | labo | 0 | - | 0/3 | à l'essai |
 | S29 | labo | 1 | 🔴 -3.21 $ | 0/3 | à l'essai |
 | S31 | labo | 1 | 🔴 -3.81 $ | 0/3 | à l'essai |
 
-[Leurs règles et le journal du labo](carnet-ia.md). 452320 stratégies testées, 2 abandonnées en direct.
+[Leurs règles et le journal du labo](carnet-ia.md). 453118 stratégies testées, 2 abandonnées en direct.
 
 ## Trades en cours
 
 | Coin | Stratégie | Sens | Résultat | Prix d'entrée | Prix actuel | Stop / objectif |
 |---|---|---|---|---|---|---|
-| JST | ancienne | Short x10 | 🟢 +2.06 $ (+4.1 %) | 0.1704 $ | 0.1695 $ | -1.2 % / +1.5 % |
-| STRK | S23 | Long x10 | 🟢 +1.93 $ (+3.9 %) | 0.05944 $ | 0.05973 $ | -0.66 % / +6.38 % |
-| LINK | S24 | Long x10 | 🔴 -0.05 $ (-0.1 %) | 7.712 $ | 7.719 $ | -0.66 % / +6.38 % |
-| WLD | S24 | Long x10 | 🔴 -1.10 $ (-2.2 %) | 0.2489 $ | 0.2486 $ | -0.66 % / +6.38 % |
-| ALGO | S24 | Long x10 | 🟢 +0.47 $ (+0.9 %) | 0.1032 $ | 0.1034 $ | -0.66 % / +6.38 % |
-| ARB | S25 | Long x10 | 🔴 -0.01 $ (-0.0 %) | 0.1011 $ | 0.1012 $ | -0.5 % / +6.38 % |
+| JST | ancienne | Short x10 | 🟢 +1.56 $ (+3.1 %) | 0.1704 $ | 0.1697 $ | -1.2 % / +1.5 % |
+| STRK | S23 | Long x10 | 🟢 +1.26 $ (+2.5 %) | 0.05944 $ | 0.05965 $ | -0.66 % / +6.38 % |
+| LINK | S24 | Long x10 | 🟢 +0.28 $ (+0.6 %) | 7.712 $ | 7.724 $ | -0.66 % / +6.38 % |
+| WLD | S24 | Long x10 | 🟢 +0.10 $ (+0.2 %) | 0.2489 $ | 0.2492 $ | -0.66 % / +6.38 % |
+| ALGO | S24 | Long x10 | 🟢 +0.95 $ (+1.9 %) | 0.1032 $ | 0.1035 $ | -0.66 % / +6.38 % |
+| ARB | S25 | Long x10 | 🟢 +0.49 $ (+1.0 %) | 0.1011 $ | 0.1013 $ | -0.5 % / +6.38 % |
 | ZRO | S25 | Long x10 | 🔴 -0.50 $ (-1.0 %) | 0.6 $ | 0.6 $ | -0.5 % / +6.38 % |
-| FIL | S25 | Long x10 | 🟢 +0.09 $ (+0.2 %) | 0.4267 $ | 0.4272 $ | -0.5 % / +6.38 % |
+| FIL | S25 | Long x10 | 🟢 +0.44 $ (+0.9 %) | 0.4267 $ | 0.4275 $ | -0.5 % / +6.38 % |
+| ENA | S29 | Long x10 | 🔴 -0.89 $ (-1.8 %) | 0.1267 $ | 0.1266 $ | -0.48 % / +6.38 % |
+| ATOM | S29 | Long x10 | 🔴 -1.58 $ (-3.2 %) | 0.922 $ | 0.92 $ | -0.48 % / +6.38 % |
+| INJ | S29 | Long x10 | 🔴 -0.80 $ (-1.6 %) | 5.063 $ | 5.06 $ | -0.48 % / +6.38 % |
 
-8 trades ouverts, 153 fermés dont 39 gagnants. Mise fixe : 50 $ par trade, avant levier.
+11 trades ouverts, 153 fermés dont 39 gagnants. Mise fixe : 50 $ par trade, avant levier.
 
 ## Achats et ventes
 
 | Quand | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 27/12 23:40 | Long x10 | INJ | -50.00 $ |  |
+| 27/12 23:40 | Long x10 | ATOM | -50.00 $ |  |
+| 27/12 23:40 | Long x10 | ENA | -50.00 $ |  |
 | 27/12 23:38 | Fermé | ATOM | +46.79 $ | 🔴 -3.21 $ |
 | 27/12 23:36 | Fermé | POL | +55.59 $ | 🟢 +5.59 $ |
 | 27/12 23:35 | Long x10 | ATOM | -50.00 $ |  |
@@ -200,16 +207,17 @@ Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 derniè
 | 27/12 06:07 | Short x10 | XLM | -50.00 $ |  |
 | 27/12 06:07 | Fermé | XLM | +47.72 $ | 🔴 -2.28 $ |
 | 27/12 06:07 | Short x10 | SOL | -50.00 $ |  |
-| 27/12 06:07 | Fermé | SOL | +46.08 $ | 🔴 -3.92 $ |
-| 27/12 06:07 | Short x20 | ONDO | -50.00 $ |  |
-| 27/12 06:02 | Fermé | PUMP | +55.87 $ | 🟢 +5.87 $ |
 
 Labo : 46 cryptos. Écartées, prix douteux ou figés : TRX, SHIB, PEPE, ETC.
 
-Technique : 6 appels à l'IA, 0 ratés ; 163 relevés, 6 erreurs ; 23.8 h simulées au total. Actualité : Cointelegraph, Decrypt.
+Technique : 6 appels à l'IA, 0 ratés ; 170 relevés, 6 erreurs ; 23.8 h simulées au total. Actualité : Cointelegraph, Decrypt.
 
 ## Messages techniques (heure UTC)
 
+- 22:40 23:40  LONG x10  INJ         -50.00 $
+- 22:40 23:40  LONG x10  ATOM        -50.00 $
+- 22:40 23:40  LONG x10  ENA         -50.00 $
+- 22:40 23:40  S32 entre en direct (à l'essai) : acheteurs < 44.8 et ma200 < -1.96 et serie < -1.32 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.69 %, 315 min max
 - 22:39 Actualité CoinDesk indisponible : HTTP Error 429: Too Many Requests
 - 22:38 23:38  FERMÉ  ATOM        +46.79 $   résultat -3.21 $
 - 22:36 23:36  FERMÉ  POL         +55.59 $   résultat +5.59 $
@@ -246,7 +254,3 @@ Technique : 6 appels à l'IA, 0 ratés ; 163 relevés, 6 erreurs ; 23.8 h simul�
 - 21:53 22:53  Idée de l'IA « Stratégie de Mèches de Rejet et de RSI » : rejetée par le labo. btc1h < -0.15 et ma200 < -2 et meche > 70 et rsi < 50 ; long seulement ; stop 0.45 %, objectif 7 %, suiveur 1.3 %,
 - 21:53 22:53  Idée de l'IA « Stratégie de Comportement de la Foule et » : rejetée par le labo. acheteurs > 50 et btc15 > 0.1 et btc1h < -0.2 et foule < 35 ; long seulement ; stop 0.6 %, objectif 6.5 %, suive
 - 21:53 22:53  Idée de l'IA « Stratégie de Mélange de Volume et de RSI » : rejetée par le labo. btc1h < -0.25 et ma200 < -2.5 et rsi > 65 et volume1h < 2 ; long seulement ; stop 0.5 %, objectif 7 %, suiveur 1
-- 21:50 22:50  LONG x10  ALGO        -50.00 $
-- 21:48 Actualité CoinDesk indisponible : HTTP Error 429: Too Many Requests
-- 21:48 Écartés du labo, prix douteux ou figés : TRX SHIB PEPE ETC
-- 21:44 Chargement de 17 jours de bougies...
