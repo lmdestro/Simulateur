@@ -24,7 +24,9 @@ FINANCEMENT = 0.0001 / 8 / 3600   # hypothèse : 0,01 % de la position toutes le
 MAINTENANCE = 0.005           # liquidation quand il reste 0,5 % de la position
 LEVIER_MIN, LEVIER_MAX = 3, 10
 
-DEPART = {"numero": 1, "a": 0, "quand": "au départ", "causes": [], "bilan": "Bases de trader professionnel agressif données au départ. Mise fixe de 50 $. Levier, stop et objectif : à elle de juger.", "regles": [
+ESSAI_MIN = 8                 # trades perdants au total sur cette approche : changement obligatoire
+PATIENCE = 1800               # pas de fermeture ni de retournement par l'IA avant 30 min
+DEPART = {"approche": "suivi d'élan", "levier": 5, "numero": 1, "a": 0, "quand": "au départ", "causes": [], "bilan": "Bases de trader professionnel agressif données au départ. Mise fixe de 50 $. Levier, stop et objectif : à elle de juger.", "regles": [
     "Suivre l'élan : long si 1h et 4h montent, short si 1h et 4h baissent, avec un volume supérieur à la normale",
     "Prendre aussi les excès : short après une forte hausse si RSI au-dessus de 75, long après une forte chute si RSI sous 25",
     "Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens",
@@ -48,7 +50,7 @@ def prix(x):
 
 class Compte:
     def __init__(self, nom, marche, capital, etat=None, bavard=False):
-        self.nom, self.m, self.bavard = nom, marche, bavard
+        self.nom, self.m, self.bavard, self.approche = nom, marche, bavard, ""
         self.e = etat or {"depart": capital, "libre": capital, "positions": {}, "operations": [], "trades": []}
 
     def valeur(self, c):
@@ -99,7 +101,7 @@ class Compte:
             return False
         self._noter(("LONG" if sens > 0 else "SHORT") + f" x{levier:g}" if levier > 1 else "ACHAT", c, -mise)
         self.e["positions"][c] = {"mise": mise, "sens": sens, "levier": levier, "entree": self.m.cote[c][0 if sens > 0 else 1], "mieux": 0.0,
-                                  "ouvert": self.m.horloge(), "stop": stop, "objectif": objectif, "raison": raison,
+                                  "ouvert": self.m.horloge(), "stop": stop, "objectif": objectif, "raison": raison, "approche": self.approche,
                                   "contexte": self.m.mesures.get(c, {})}
         return True
 
@@ -111,7 +113,7 @@ class Compte:
         gain, t = recu - p["mise"], self.m.horloge()
         self._noter("FERMÉ", c, recu, gain)
         self.e["trades"].append({"coin": c, "sens": p["sens"], "levier": p["levier"], "pct": gain / p["mise"] * 100, "prix_pct": var * 100,
-                                 "gain": gain, "mise": p["mise"], "raison": raison, "minutes": round((t - p["ouvert"]) / 60), "estime": p.get("estime", 0), "pourquoi": p["raison"],
+                                 "gain": gain, "mise": p["mise"], "raison": raison, "minutes": round((t - p["ouvert"]) / 60), "estime": p.get("estime", 0), "pourquoi": p["raison"], "approche": p.get("approche", ""),
                                  "mieux_pct": p["mieux"] * 100, "stop": p["stop"], "objectif": p["objectif"], "contexte": p["contexte"],
                                  "couts": couts, "ferme": t, "prix_sortie": self.sortie(c, p), "apres_pct": None})
 
@@ -153,6 +155,10 @@ class Arene:
         self.btc = Compte("Garder du Bitcoin", marche, capital, etat.get("btc"))
         self.jumeaux = etat.get("jumeaux", {})            # coin de l'IA -> coin tiré au sort
         self.carnets, self.analyses = etat.get("carnets") or [dict(DEPART)], etat.get("analyses", [])
+        for k in self.carnets:
+            k.setdefault("approche", "suivi d'élan")
+            k.setdefault("levier", 4)                        # « levier à 3 ou 4 », écrit par l'IA dans ses règles du 27/12
+        self.ia.approche = self.carnets[-1]["approche"]
         self.secondes, self.bilan_a = etat.get("secondes", 0), etat.get("bilan_a", 0)
         self.fil = self.reponse = None
         self.prochaine, self.dernier_achat = 0, marche.horloge()
@@ -235,10 +241,11 @@ class Arene:
         T = [f"{x['coin']} {x['pct']:+.1f}%" for x in self.ia.e["trades"][-8:]]
         regles = "\n".join("- " + r for r in self.carnets[-1]["regles"]) if self.carnets else "Aucune pour l'instant."
         return (f"MARCHÉ (variations en %) :\n{chr(10).join(L)}\n\nTES RÈGLES, écrites par toi d'après tes résultats :\n{regles}\n\n"
+                f"TON APPROCHE DU MOMENT : {self.ia.approche}, {ia.APPROCHES[self.ia.approche]}.\n\n"
                 f"Capital {self.ia.total():.2f}$ (départ {self.ia.e['depart']:.0f}$), libre {self.ia.e['libre']:.2f}$.\n"
                 f"TES POSITIONS :\n{chr(10).join(P) or 'aucune'}\nDerniers trades : {', '.join(T) or 'aucun'}.\n\n"
                 "Actions : long ou short sur un coin du tableau, fermer une position (toujours en entier), ou regler son stop et son objectif. "
-                f"levier de {LEVIER_MIN} à {LEVIER_MAX}. La mise est fixe : {MISE}$ par trade, avant levier. "
+                f"Le levier est celui de tes règles : {self.carnets[-1]['levier']}. Tu ne peux ni fermer ni retourner un trade de moins de 30 minutes. La mise est fixe : {MISE}$ par trade, avant levier. "
                 f"Tu peux ouvrir {int((self.ia.e['libre'] + 0.005) // MISE)} position(s) de plus maintenant ; pour en ouvrir d'autres, ferme d'abord. "
                 "stop_pct et objectif_pct = mouvement du PRIX en %, "
                 "avant levier, exécutés automatiquement. 0 = aucun. Sans stop, un mouvement d'environ 100 / levier % contre toi efface toute la mise. "
@@ -255,8 +262,10 @@ class Arene:
             raison = " ".join(str(a.get("raison", "")).split())[:120].replace("|", "/")
             stop, objectif = min(abs(float(a.get("stop_pct") or 0)), 99) / 100, abs(float(a.get("objectif_pct") or 0)) / 100
             if quoi in ("long", "short") and c in self.m.coins:
-                sens, levier = (1 if quoi == "long" else -1), round(min(LEVIER_MAX, max(LEVIER_MIN, float(a.get("levier") or LEVIER_MIN))))
+                sens, levier = (1 if quoi == "long" else -1), self.carnets[-1]["levier"]     # le levier de ses règles, pas celui du moment
                 p = self.ia.e["positions"].get(c)
+                if p and p["sens"] != sens and self.m.horloge() - p["ouvert"] < PATIENCE:
+                    continue
                 if p and p["sens"] != sens:            # ordre inverse : on ferme d'abord, comme sur une vraie plateforme
                     self.ia.fermer(c, f"IA, ordre inverse : {raison}")
                     self._fermer_jumeau(c)
@@ -267,7 +276,7 @@ class Arene:
                     if self.hasard.ouvrir(j, MISE, random.choice((1, -1)), levier):
                         self.jumeaux[c] = j
             elif c in self.ia.e["positions"]:
-                if quoi == "fermer":
+                if quoi == "fermer" and self.m.horloge() - self.ia.e["positions"][c]["ouvert"] >= PATIENCE:
                     self.ia.fermer(c, "IA : " + raison)
                 elif quoi == "regler":
                     self.ia.e["positions"][c].update(stop=stop, objectif=objectif)
@@ -297,6 +306,29 @@ class Arene:
              ligne("sortie décidée par toi", [x for x in T if x["raison"].startswith("IA")])]
         return "\n".join("- " + x for x in L if x) or "- aucun trade"
 
+    def approches(self):
+        G = {a: [x for x in self.ia.e["trades"] if x.get("approche") == a] for a in ia.APPROCHES}
+        return sorted(((a, t) for a, t in G.items() if t), key=lambda z: -sum(x["pct"] for x in z[1]) / len(z[1]))
+
+    def doit_changer(self):
+        """L'approche en cours perd après assez de trades : le programme impose d'en essayer une autre."""
+        tr = [x for x in self.ia.e["trades"][self.carnets_debut():] if x.get("approche") == self.ia.approche]
+        return len(tr) >= ESSAI_MIN and sum(x["gain"] for x in tr) <= 0
+
+    def carnets_debut(self):
+        """Premier trade depuis le dernier changement d'approche."""
+        a = self.carnets[-1]["a"]
+        for k in reversed(self.carnets):
+            if k["approche"] != self.ia.approche:
+                break
+            a = k["a"]
+        return a
+
+    def prochaine_approche(self):
+        G = dict(self.approches())
+        jamais = [a for a in ia.APPROCHES if a not in G and a != self.ia.approche]
+        return jamais[0] if jamais else next(a for a, _ in self.approches() if a != self.ia.approche)
+
     def question_bilan(self):
         L = []
         for x in self.ia.e["trades"][-15:]:
@@ -308,6 +340,9 @@ class Arene:
         V = [f"Version {k['numero']} -> {self.resume(tr)}. Règles : {' / '.join(k['regles'])}" for k, tr in list(self._versions())[-4:]]
         return (f"Fais le bilan de tes trades. Cherche ce qui a marché, ce qui a raté et pourquoi, puis améliore ta façon de faire.\n\nGLOBAL : {self.resume(self.ia.e['trades'])}.\n"
                 f"CE QUI GAGNE ET CE QUI PERD, calculé sur tous tes trades :\n{self.statistiques()}\n\n"
+                f"APPROCHES ESSAYÉES, de la meilleure à la pire :\n{chr(10).join('- ' + a + ' : ' + self.resume(t) for a, t in self.approches()) or 'aucune'}\n"
+                f"APPROCHES POSSIBLES : {' ; '.join(a + ' = ' + d for a, d in ia.APPROCHES.items())}.\n"
+                + (f"CONSIGNE : {self.ia.approche} perd, change d'approche maintenant.\n\n" if self.doit_changer() else f"CONSIGNE : garde {self.ia.approche}, ajuste ses règles.\n\n") +
                 f"DERNIERS TRADES, le plus récent en bas ({len(self.ia.e['trades']) - self.bilan_a} nouveau(x)) :\n{chr(10).join(L)}\n\nTES RÈGLES PRÉCÉDENTES ET LEUR RÉSULTAT :\n{chr(10).join(V) or 'aucune'}\n\n"
                 "D'abord causes_des_pertes : compare les trades perdus aux gagnés. Mauvais sens par rapport à la tendance ? Entrée trop tardive ? "
                 "Stop trop serré (le prix est reparti dans ton sens après la sortie) ? Gain laissé filer (au mieux positif, fini perdant) ? Levier trop gros ? Trop de trades ? "
@@ -320,7 +355,15 @@ class Arene:
         if not regles:
             raise ValueError("carnet vide")
         neufs = self.ia.e["trades"][self.bilan_a:]
-        change = r.get("corriger") is True and regles != self.carnets[-1]["regles"]
+        approche, levier = self.ia.approche, self.carnets[-1]["levier"]
+        if self.doit_changer():                            # obligatoire : si l'IA n'en choisit pas une autre, le programme le fait
+            approche = r["approche"] if r.get("approche") in ia.APPROCHES and r["approche"] != approche else self.prochaine_approche()
+        try:
+            voulu = round(min(LEVIER_MAX, max(LEVIER_MIN, float(r.get("levier") or levier))))
+        except (TypeError, ValueError):
+            voulu = levier
+        nouvelle = approche != self.ia.approche
+        change = nouvelle or (r.get("corriger") is True and (regles != self.carnets[-1]["regles"] or voulu != levier))
         propre = lambda x, m: " ".join(str(x).split())[:m]
         self.analyses.append({"quand": jour(self.m.horloge()), "change": change, "bilan": propre(r.get("bilan", ""), 300), "marche": propre(r.get("ce_qui_marche", ""), 200),
                               "causes": [propre(x, 160) for x in r.get("causes_des_pertes") or []][:4],
@@ -330,7 +373,10 @@ class Arene:
             print(f"{heure(self.m.horloge())}  Bilan fait, règles gardées", flush=True)
             return
         self.bilan_a, self.dernier_achat = len(self.ia.e["trades"]), self.m.horloge()
-        self.carnets.append({"numero": len(self.carnets) + 1, "a": self.bilan_a, "quand": jour(self.m.horloge()), "regles": regles,
+        if nouvelle:
+            regles = [f"Approche {approche} : {ia.APPROCHES[approche]}"] + regles[:5]
+        self.ia.approche = approche
+        self.carnets.append({"approche": approche, "levier": voulu, "numero": len(self.carnets) + 1, "a": self.bilan_a, "quand": jour(self.m.horloge()), "regles": regles,
                              "causes": [" ".join(str(x).split())[:160] for x in r.get("causes_des_pertes") or []][:4],
                              "bilan": " ".join(str(r.get("bilan", "")).split())[:300]})
         print(f"{heure(self.m.horloge())}  NOUVELLES RÈGLES : " + " / ".join(regles), flush=True)
@@ -352,7 +398,7 @@ class Arene:
              f"| Financement du levier | -{k['financement']:.2f} $ |", f"| **Total** | **-{sum(k.values()):.2f} $** |", "",
              "## L'IA fait-elle mieux ?", "", "| | Solde |", "|---|---|"]
         L += [f"| {c.nom} | {c.total():.2f} $ |" for c in sorted((self.ia, self.hasard, self.btc), key=lambda c: -c.total())]
-        L += ["", "« Hasard » ouvre et ferme en même temps que l'IA, même mise et même levier, mais coin et sens tirés au sort. « Garder du Bitcoin » est sans levier.", "", f"Dernière décision de l'IA : {self.derniere}.", "", "## Trades en cours", ""]
+        L += ["", "« Hasard » ouvre et ferme en même temps que l'IA, même mise et même levier, mais coin et sens tirés au sort. « Garder du Bitcoin » est sans levier.", "", f"Approche en cours : **{self.ia.approche}**, levier x{self.carnets[-1]['levier']:g}. Dernière décision de l'IA : {self.derniere}.", "", "## Trades en cours", ""]
         if e["positions"]:
             L += ["| Coin | Sens | Misé | Vaut | Résultat | Estimé | Prix d'entrée | Prix actuel | Stop / objectif |", "|---|---|---|---|---|---|---|---|---|"]
             for c, p in e["positions"].items():
@@ -372,7 +418,8 @@ class Arene:
     def carnet_md(self):
         L = ["# Ce que l'IA apprend", "", "Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.", ""]
         for k, tr in reversed(list(self._versions())):
-            L += [f"## Version {k['numero']} ({k['quand']})", "", f"Résultat avec ces règles : {self.resume(tr)}.", "", f"Son bilan : {k['bilan']}", ""] + (["Causes des pertes, selon elle :", ""] + ["- " + x for x in k["causes"]] + ["", "Ses nouvelles règles :", ""] if k["causes"] else []) + ["- " + x for x in k["regles"]] + [""]
+            L += [f"## Version {k['numero']} ({k['quand']}), {k['approche']}, levier x{k['levier']:g}", "", f"Résultat avec ces règles : {self.resume(tr)}.", "", f"Son bilan : {k['bilan']}", ""] + (["Causes des pertes, selon elle :", ""] + ["- " + x for x in k["causes"]] + ["", "Ses nouvelles règles :", ""] if k["causes"] else []) + ["- " + x for x in k["regles"]] + [""]
+        L += ["## Approches essayées", ""] + ([f"- {a} : {self.resume(t)}" for a, t in self.approches()] or ["Pas encore de trade fermé."]) + [""]
         L += ["## Ce qui gagne et ce qui perd", "", self.statistiques(), "", "## Analyse de chaque trade", ""]
         for a in self.analyses[-60:][::-1]:
             L += [f"**{a['quand']}, {' ; '.join(a['trades']) or 'aucun trade'}**", "", f"- Bilan : {a['bilan']}", f"- Ce qui marche : {a['marche']}"]

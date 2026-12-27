@@ -12,9 +12,17 @@ DECISION = {"type": "object", "required": ["actions", "minutes_avant_prochaine_d
             "coin": {"type": "string", "maxLength": 12}, "action": {"type": "string", "enum": ["long", "short", "fermer", "regler"]}, "gain_estime_pct": NOMBRE, "levier": NOMBRE,
             "stop_pct": NOMBRE, "objectif_pct": NOMBRE, "raison": TEXTE}}},
     "minutes_avant_prochaine_decision": NOMBRE}}
-CARNET = {"type": "object", "required": ["causes_des_pertes", "ce_qui_marche", "bilan", "corriger", "regles"], "properties": {
+APPROCHES = {
+    "suivi d'élan": "entrer dans le sens de 1h et 4h quand le volume dépasse la normale",
+    "retour à la moyenne": "jouer contre un excès : RSI au-dessus de 75 ou sous 25, ou place24 extrême",
+    "force relative": "long sur les coins qui montent quand les autres baissent, short sur les plus faibles",
+    "réveil après calme": "entrer quand un coin peu agité voit son volume exploser, dans le sens du mouvement",
+    "épuisement": "contre un coin qui a beaucoup bougé en 24h mais dont le volume s'éteint",
+    "repli dans la tendance": "4h et 24h montent mais 15min et 1h baissent : long ; l'inverse : short",
+}
+CARNET = {"type": "object", "required": ["causes_des_pertes", "ce_qui_marche", "bilan", "corriger", "approche", "levier", "regles"], "properties": {
     "causes_des_pertes": {"type": "array", "maxItems": 4, "items": {"type": "string", "maxLength": 160}},
-    "ce_qui_marche": {"type": "string", "maxLength": 200}, "corriger": {"type": "boolean"},
+    "ce_qui_marche": {"type": "string", "maxLength": 200}, "corriger": {"type": "boolean"}, "approche": {"type": "string", "enum": list(APPROCHES)}, "levier": NOMBRE,
     "bilan": {"type": "string", "maxLength": 300},
     "regles": {"type": "array", "minItems": 1, "maxItems": 6, "items": {"type": "string", "maxLength": 160}}}}
 
