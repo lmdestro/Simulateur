@@ -1,22 +1,22 @@
-# Labo de stratégies, solde : 9535.37 $
+# Labo de stratégies, solde : 9537.63 $
 
-**-464.63 $ (-4.65 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 18:45.
+**-462.37 $ (-4.62 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 18:47.
 
-Depuis le passage au labo (27/12 08:28) : **-92.07 $**, 49 trades fermés.
+Depuis le passage au labo (27/12 08:28) : **-89.81 $**, 49 trades fermés.
 
 | | |
 |---|---|
 | Argent libre | 9117.97 $ |
-| Valeur des coins détenus | 417.40 $ |
-| **Solde total** | **9535.37 $** |
+| Valeur des coins détenus | 419.66 $ |
+| **Solde total** | **9537.63 $** |
 | Gains et pertes encaissés | -482.03 $ |
 | Frais, spread et financement (déjà déduits) | -165.61 $ |
 
 | Comparaison | Solde |
 |---|---|
-| Garder du Bitcoin | 10154.90 $ |
-| Hasard | 9989.66 $ |
-| IA | 9535.37 $ |
+| Garder du Bitcoin | 10153.94 $ |
+| Hasard | 9989.87 $ |
+| IA | 9537.63 $ |
 
 Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 dernières).
 
@@ -33,20 +33,20 @@ Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 derniè
 | S31 | labo | 0 | - | 0/3 | à l'essai |
 | S23 | labo | 1 | 🔴 -4.27 $ | 0/3 | à l'essai |
 
-[Leurs règles et le journal du labo](carnet-ia.md). 261508 stratégies testées, 1 abandonnées en direct.
+[Leurs règles et le journal du labo](carnet-ia.md). 262555 stratégies testées, 1 abandonnées en direct.
 
 ## Trades en cours
 
 | Coin | Stratégie | Sens | Résultat | Prix d'entrée | Prix actuel | Stop / objectif |
 |---|---|---|---|---|---|---|
 | ATOM | ancienne | Long x20 | 🔴 -0.13 $ (-0.3 %) | 0.936 $ | 0.937 $ | -1.2 % / +1.5 % |
-| BNB | ancienne | Long x20 | 🟢 +3.10 $ (+6.2 %) | 467.60 $ | 469.60 $ | -1.2 % / +1.5 % |
-| HYPE | ancienne | Long x10 | 🟢 +1.94 $ (+3.9 %) | 69.39 $ | 69.74 $ | -1.2 % / +1.5 % |
-| JST | ancienne | Short x10 | 🟢 +1.62 $ (+3.2 %) | 0.1704 $ | 0.1697 $ | -1.2 % / +1.5 % |
-| POL | ancienne | Short x10 | 🔴 -3.22 $ (-6.4 %) | 0.05657 $ | 0.05687 $ | -1.2 % / +1.2 % |
-| NEAR | S24 | Long x10 | 🟢 +4.74 $ (+9.5 %) | 2.184 $ | 2.207 $ | -0.66 % / +6.38 % |
-| INJ | S24 | Long x10 | 🟢 +7.16 $ (+14.3 %) | 5.076 $ | 5.154 $ | -0.66 % / +6.38 % |
-| STRK | S23 | Long x10 | 🟢 +2.20 $ (+4.4 %) | 0.06073 $ | 0.06106 $ | -0.66 % / +6.38 % |
+| BNB | ancienne | Long x20 | 🟢 +3.31 $ (+6.6 %) | 467.60 $ | 469.70 $ | -1.2 % / +1.5 % |
+| HYPE | ancienne | Long x10 | 🟢 +2.15 $ (+4.3 %) | 69.39 $ | 69.77 $ | -1.2 % / +1.5 % |
+| JST | ancienne | Short x10 | 🟢 +1.65 $ (+3.3 %) | 0.1704 $ | 0.1697 $ | -1.2 % / +1.5 % |
+| POL | ancienne | Short x10 | 🔴 -3.13 $ (-6.3 %) | 0.05657 $ | 0.05686 $ | -1.2 % / +1.2 % |
+| NEAR | S24 | Long x10 | 🟢 +5.43 $ (+10.9 %) | 2.184 $ | 2.21 $ | -0.66 % / +6.38 % |
+| INJ | S24 | Long x10 | 🟢 +7.36 $ (+14.7 %) | 5.076 $ | 5.156 $ | -0.66 % / +6.38 % |
+| STRK | S23 | Long x10 | 🟢 +3.02 $ (+6.0 %) | 0.06073 $ | 0.06116 $ | -0.66 % / +6.38 % |
 
 8 trades ouverts, 136 fermés dont 33 gagnants. Mise fixe : 50 $ par trade, avant levier.
 
@@ -207,10 +207,11 @@ Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 derniè
 
 Labo : 46 cryptos. Écartées, prix douteux ou figés : TRX, SHIB, PEPE, ETC.
 
-Technique : 5 appels à l'IA, 0 ratés ; 157 relevés, 5 erreurs ; 19.0 h simulées au total. Actualité : Cointelegraph, Decrypt.
+Technique : 6 appels à l'IA, 0 ratés ; 163 relevés, 6 erreurs ; 19.0 h simulées au total. Actualité : Cointelegraph, Decrypt.
 
 ## Messages techniques (heure UTC)
 
+- 17:46 Actualité CoinDesk indisponible : HTTP Error 429: Too Many Requests
 - 17:39 18:39  Idée de l'IA « Stratégie de foule vs Bitcoin » : rejetée par le labo. btc1h < -0.2 et foule > 65 et ma200 < -2.2 et place24 > 50 ; long seulement ; stop 0.6 %, objectif 8 %, suiveur 1.3 %, 400 
 - 17:39 18:39  Idée de l'IA « Stratégie de mèches de rejet » : rejetée par le labo. acheteurs < 42 et btc1h < -0.4 et ma200 < -2.5 et meche > 50 ; long seulement ; stop 0.65 %, objectif 7 %, suiveur 1.3 %, 30
 - 17:39 18:39  Idée de l'IA « Stratégie de compression avant explosion » : rejetée par le labo. acheteurs < 45 et btc1h < -0.3 et compression < 0.2 et h1 < -0.9 ; long seulement ; stop 0.62 %, objectif 6.5 %,
