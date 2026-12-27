@@ -1,6 +1,6 @@
 # Journal du labo
 
-154644 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 63, dont 4 retenues.
+156179 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 63, dont 4 retenues.
 
 Note à battre : **5.21**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -8,7 +8,7 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 51.7, acheteurs 49.
 
 ## Stratégies en direct
 
-- **S23** (labo, « croisement ») : ma200 < -1.73 et volume1h < 2.46 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.08 % du prix par trade.
+- **S23** (labo, « croisement ») : ma200 < -1.73 et volume1h < 2.46 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 1 trades, -4.27 $. Attendu au labo : +0.08 % du prix par trade.
 - **S24** (labo, « croisement ») : ma200 < -1.7 et meche < 0 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 2 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.05 % du prix par trade.
 - **S25** (labo, « croisement ») : bollinger < 12.8 et ma200 < -2.64 et place24 < 33.3 ; long seulement ; stop 0.5 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.02 % du prix par trade.
 - **S26** (labo, « croisement ») : h4 < -1.28 et m15 < -0.159 et ma200 < -2.64 ; long seulement ; stop 0.48 %, objectif 7.92 %, suiveur 3 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.02 % du prix par trade.
@@ -131,6 +131,7 @@ Les pertes et les abandons suggèrent que le marché peut être influencé par d
 
 ## Enquêtes sur les dernières pertes
 
+- STRK (S23, -4.27 $) : volume pendant le trade : x1.2 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 52% ; Bitcoin a fait +0.78% pendant le trade ; résistance à 0.08% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 6.38% ; stop de 0.66% plus petit que l'agitation normale sur 1h (2.0%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin s government adoption came with a hefty price tag in 2026
 - AVAX (cassure, -5.76 $) : volume pendant le trade : x1.0 la normale (x0.9 à l'entrée) ; part des achats pendant le trade : 50% ; Bitcoin a fait +1.36% pendant le trade : le marché entier est allé contre toi ; support à 0.26% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1% ; graphique à l'entrée : score -3/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin s government adoption came with a hefty price tag in 2026
 - XLM (S28, -7.42 $) : volume pendant le trade : x1.0 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 46% ; Bitcoin a fait -0.52% pendant le trade : le marché entier est allé contre toi ; résistance à 0.17% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 8% ; graphique à l'entrée : score -2/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin s government adoption came with a hefty price tag in 2026
 - DASH (cassure, -6.37 $) : volume pendant le trade : x1.7 la normale (x1.2 à l'entrée) ; part des achats pendant le trade : 41% ; Bitcoin a fait +0.28% pendant le trade ; résistance à 0.07% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +5/5 dans ton sens ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin s government adoption came with a hefty price tag in 2026
@@ -145,4 +146,3 @@ Les pertes et les abandons suggèrent que le marché peut être influencé par d
 - HBAR (suivi de tendance, -6.58 $) : volume pendant le trade : x0.8 la normale (x0.6 à l'entrée) ; part des achats pendant le trade : 52% ; Bitcoin a fait +1.03% pendant le trade : le marché entier est allé contre toi ; support à 0.15% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +3/5 dans ton sens ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
 - SHIB (suivi de tendance, -6.90 $) : volume pendant le trade : x0.5 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 53% ; Bitcoin a fait +1.45% pendant le trade : le marché entier est allé contre toi ; support à 0.32% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +3/5 dans ton sens ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
 - ONDO (suivi de tendance, -14.78 $) : volume pendant le trade : x0.6 la normale (x0.9 à l'entrée) ; part des achats pendant le trade : 47% ; Bitcoin a fait +1.03% pendant le trade : le marché entier est allé contre toi ; support à 0.20% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +3/5 dans ton sens ; actualité sur ce coin : aucune trouvée
-- WLD (suivi de tendance, -16.12 $) : volume pendant le trade : x0.5 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 54% ; Bitcoin a fait +0.94% pendant le trade : le marché entier est allé contre toi ; support à 0.67% du prix d'entrée, avant ton objectif de 1.5% ; graphique à l'entrée : score +3/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
