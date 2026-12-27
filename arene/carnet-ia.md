@@ -4,7 +4,7 @@ Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché
 
 ## Version 10 (27/12 10:11), suivi d'élan, levier x3
 
-Résultat avec ces règles : aucun trade.
+Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -17.54% par trade, total -8.77$.
 
 Son bilan : Le suivi d'élan semble être une approche prometteuse, mais il faut ajuster les règles pour éviter les pertes importantes.
 
@@ -216,16 +216,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 ## Ce qui gagne et ce qui perd
 
 - long : 13 trades, 6 gagnants, moyenne +1.68% par trade, total +10.92$
-- short : 11 trades, 4 gagnants, moyenne -4.95% par trade, total -27.20$
+- short : 12 trades, 4 gagnants, moyenne -6.00% par trade, total -35.97$
 - dans le sens de 1h et 4h : 8 trades, 4 gagnants, moyenne +7.04% par trade, total +28.16$
-- contre 1h ou 4h : 16 trades, 6 gagnants, moyenne -5.56% par trade, total -44.44$
+- contre 1h ou 4h : 17 trades, 6 gagnants, moyenne -6.26% par trade, total -53.21$
 - levier 3 à 5 : 2 trades, 1 gagnants, moyenne +0.93% par trade, total +0.93$
-- levier 6 à 10 : 22 trades, 9 gagnants, moyenne -1.57% par trade, total -17.22$
+- levier 6 à 10 : 23 trades, 9 gagnants, moyenne -2.26% par trade, total -25.99$
 - moins de 15 min : 2 trades, 1 gagnants, moyenne -9.05% par trade, total -9.05$
-- 15 min et plus : 22 trades, 9 gagnants, moyenne -0.66% par trade, total -7.24$
+- 15 min et plus : 23 trades, 9 gagnants, moyenne -1.39% par trade, total -16.01$
 - sortie au stop : 3 trades, 0 gagnants, moyenne -25.45% par trade, total -38.17$
 - sortie à l'objectif : 1 trades, 1 gagnants, moyenne +86.22% par trade, total +43.11$
-- sortie décidée par toi : 20 trades, 9 gagnants, moyenne -2.12% par trade, total -21.23$
+- sortie décidée par toi : 21 trades, 9 gagnants, moyenne -2.86% par trade, total -30.00$
 
 ## Analyse de chaque trade
 
