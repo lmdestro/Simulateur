@@ -1,12 +1,14 @@
-# Solde : 102.69 $
+# Solde : 103.33 $
 
-Argent libre : **102.69 $**. Remis à 100 $ : **0 fois**. Mis à jour à 16:12.
+Argent libre : **92.69 $**. Remis à 100 $ : **0 fois**. Mis à jour à 16:14.
 
 ✅ Trades gagnants : **4** &nbsp; ❌ Trades perdants : **5**
 
 ## Trades ouverts
 
-Aucun trade ouvert.
+| Trade | Entrée → actuel | Misé | PNL |
+|---|---|---|---|
+| **BTC** Long x100 | 49 793.94 $ → 49 833.10 $ | 10 $ | 🟢 **+0.64 $** (+6 %) |
 
 ## Derniers trades fermés
 
