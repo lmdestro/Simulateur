@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 19 (27/12 20:29), force relative, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : Total de -39.44$ sur 82 trades, avec 33 gagnants et 49 perdants.
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance : certains trades étaient entrés dans le mauvais sens, ce qui a conduit à des pertes importantes.
+- Entrée trop tardive : certains trades ont été entrés après que la tendance se soit confirmée, ce qui a limité les gains potentiels.
+- Stop trop serré : dans certains cas, le prix a rebondi après la sortie, ce qui aurait pu permettre de conserver des gains.
+- Gain laissé filer : dans certains trades, le prix a rebondi au-delà de l'objectif initial, ce qui aurait permis de réaliser des gains plus importants.
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment.
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains.
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens.
+
 ## Version 18 (27/12 20:19), force relative, levier x3
 
 Résultat avec ces règles : 2 trades, 0 gagnants, moyenne -4.39% par trade, total -4.39$.
@@ -401,6 +422,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 54 trades, 21 gagnants, moyenne -1.27% par trade, total -34.17$
 
 ## Analyse de chaque trade
+
+**27/12 20:29, PUMP : estimé +1.5 %, obtenu -4.2 % (-2.10 $) ; NIGHT : estimé -2.5 %, obtenu -4.6 % (-2.29 $)**
+
+- Bilan : Total de -39.44$ sur 82 trades, avec 33 gagnants et 49 perdants.
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Ne pas attendre trop longtemps avant d'œ
+- Problème : Mauvais sens par rapport à la tendance : certains trades étaient entrés dans le mauvais sens, ce qui a conduit à des pertes importantes.
+- Problème : Entrée trop tardive : certains trades ont été entrés après que la tendance se soit confirmée, ce qui a limité les gains potentiels.
+- Problème : Stop trop serré : dans certains cas, le prix a rebondi après la sortie, ce qui aurait pu permettre de conserver des gains.
+- Problème : Gain laissé filer : dans certains trades, le prix a rebondi au-delà de l'objectif initial, ce qui aurait permis de réaliser des gains plus importants.
+- Décision : règles corrigées
 
 **27/12 20:19, ETH : estimé +2.5 %, obtenu +2.4 % (+1.18 $) ; LINK : estimé +2.5 %, obtenu +2.2 % (+1.12 $) ; ARB : estimé -2.5 %, obtenu -2.9 % (-1.46 $) ; UNI : estimé +2.8 %, obtenu -2.5 % (-1.26 $) ; STRK : estimé +0.5 %, obtenu -2.1 % (-1.05 $) ; ALGO : estimé +0.5 %, obtenu -0.9 % (-0.43 $)**
 
