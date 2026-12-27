@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 12 (27/12 07:38), approche : cassure
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 72 trades, 16 gagnants, moyenne -6.46% par trade, total -232.69$
+
+Causes des pertes, selon elle :
+
+- PERDU XLM long x10: Entrée collée à une résistance, levier trop gros (x10), stop trop serré (1.2%).
+- PERDU AAVE long x20: Entrée collée à une résistance, levier trop gros (x20), stop trop serré (1.2%).
+- PERDU ETH long x10: Entrée collée à une résistance, levier trop gros (x10), stop trop serré (1.2%).
+- PERDU POL long x20: Entrée collée à une résistance, levier trop gros (x20), stop trop serré (1.2%).
+
+Ses nouvelles règles :
+
+- Sens du trade: Préférer les shorts en dessous de la MA200 1h et les longs au-dessus.
+- Entrée: Utiliser des signaux de graphique (score graphique, croisement MACD, rebond sur moyenne mobile) avec un volume suffisant (x1.5 minimum).
+- Levier: 10 si le score est de 3 à 5, 20 si le score est de 4 ou 5.
+- Stop: 0.5 à 1.2 % du prix, ajusté en fonction de l'agitation du marché (stop de 1% plus petit que l'agitation normale sur 1h).
+- Objectif: 0.8 à 2 % du prix, ajusté en fonction des conditions du marché.
+- Mise: 50$
+
 ## Version 11 (27/12 06:59), approche : suivi de tendance
 
 Résultat avec ces règles : 11 trades, 3 gagnants, moyenne -6.86% par trade, total -37.72$.
@@ -239,7 +261,7 @@ Son bilan : Bases souples et très agressives données au départ. Mise fixe de 
 
 | Approche | Trades | Gagnants | Moyenne par trade | Total |
 |---|---|---|---|---|
-| suivi de tendance (en cours) | 79 | 17 | -6.96 % | -275.07 $ |
+| suivi de tendance | 79 | 17 | -6.96 % | -275.07 $ |
 
 Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 
@@ -267,6 +289,26 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 - sortie décidée par toi : 27 trades, 7 gagnants, moyenne -4.73% par trade, total -63.79$
 
 ## Analyse de chaque trade
+
+**27/12 07:38, NEXO : estimé +1.5 %, obtenu -14.7 % (-7.36 $) ; AVAX : estimé +1.2 %, obtenu -7.2 % (-3.58 $) ; STRK : estimé +3.2 %, obtenu -35.6 % (-17.79 $) ; UNI : estimé +2.5 %, obtenu +14.0 % (+7.02 $) ; SUI : estimé +1.4 %, obtenu -13.7 % (-6.83 $) ; ZRO : estimé +1.2 %, obtenu -7.5 % (-3.77 $) ; INJ : estimé +1.5 %, obtenu -13.7 % (-6.83 $) ; ALGO : estimé +1.5 %, obtenu -14.2 % (-7.08 $) ; DASH : estimé +1.5 %, obtenu -14.2 % (-7.09 $)**
+
+- Bilan : 72 trades, 16 gagnants, moyenne -6.46% par trade, total -232.69$
+- Ce qui marche : Sortie à l'objectif
+- Enquête NEXO : volume pendant le trade : x0.7 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 66% ; Bitcoin a fait -0.27% pendant le trade ; support à 0.19% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +3/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête AVAX : volume pendant le trade : x0.3 la normale (x0.3 à l'entrée) ; part des achats pendant le trade : 45% ; Bitcoin a fait -0.09% pendant le trade ; support à 0.07% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête STRK : volume pendant le trade : x3.9 la normale (x5.3 à l'entrée) ; part des achats pendant le trade : 46% ; Bitcoin a fait +0.04% pendant le trade ; support à 4.74% du prix d'entrée ; stop de 1.5% plus petit que l'agitation normale sur 1h (1.9%) ; graphique à l'entrée : score -5/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête SUI : volume pendant le trade : x0.4 la normale (x0.8 à l'entrée) ; part des achats pendant le trade : 57% ; Bitcoin a fait +0.22% pendant le trade : le marché entier est allé contre toi ; support à 0.07% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +5/5 dans ton sens ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
+- Enquête ZRO : volume pendant le trade : x1.4 la normale (x0.9 à l'entrée) ; part des achats pendant le trade : 41% ; Bitcoin a fait +0.04% pendant le trade ; support à 0.16% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; stop de 0.6% plus petit que l'agitation normale sur 1h (1.0%) ; graphique à l'entrée : score +1/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête INJ : volume pendant le trade : x0.2 la normale (x0.2 à l'entrée) ; part des achats pendant le trade : 61% ; Bitcoin a fait +0.25% pendant le trade : le marché entier est allé contre toi ; support à 0.10% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score -3/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête ALGO : volume pendant le trade : x0.7 la normale (x0.4 à l'entrée) ; part des achats pendant le trade : 68% ; Bitcoin a fait +0.26% pendant le trade : le marché entier est allé contre toi ; support à 0.19% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +1/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête DASH : volume pendant le trade : x0.7 la normale (x2.1 à l'entrée) ; part des achats pendant le trade : 48% ; Bitcoin a fait +0.26% pendant le trade : le marché entier est allé contre toi ; support à 0.07% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score -1/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : PERDU XLM long x10: Entrée collée à une résistance, levier trop gros (x10), stop trop serré (1.2%).
+- Cause selon l'IA : PERDU AAVE long x20: Entrée collée à une résistance, levier trop gros (x20), stop trop serré (1.2%).
+- Cause selon l'IA : PERDU ETH long x10: Entrée collée à une résistance, levier trop gros (x10), stop trop serré (1.2%).
+- Cause selon l'IA : PERDU POL long x20: Entrée collée à une résistance, levier trop gros (x20), stop trop serré (1.2%).
+- Cause selon l'IA : PERDU ASTER short x10: Entrée collée à un support, levier trop gros (x10), stop trop serré (0.5%).
+- Cause selon l'IA : PERDU ADA short x10: Entrée collée à un support, levier trop gros (x10), stop trop serré (0.5%).
+- Décision : nouvelle approche, cassure
 
 **27/12 07:19, STRK : estimé +2.5 %, obtenu +28.7 % (+14.34 $) ; LTC : estimé +1.5 %, obtenu +2.5 % (+1.26 $)**
 
