@@ -1,22 +1,22 @@
-# Labo de stratégies, solde : 9532.27 $
+# Labo de stratégies, solde : 9533.21 $
 
-**-467.73 $ (-4.68 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 17:47.
+**-466.79 $ (-4.67 %)** depuis le départ à 10000.00 $ fictifs. Session terminée.
 
-Depuis le passage au labo (27/12 08:28) : **-95.17 $**, 43 trades fermés.
+Depuis le passage au labo (27/12 08:28) : **-94.22 $**, 43 trades fermés.
 
 | | |
 |---|---|
 | Argent libre | 8809.22 $ |
-| Valeur des coins détenus | 723.05 $ |
-| **Solde total** | **9532.27 $** |
+| Valeur des coins détenus | 723.99 $ |
+| **Solde total** | **9533.21 $** |
 | Gains et pertes encaissés | -490.78 $ |
-| Frais, spread et financement (déjà déduits) | -165.21 $ |
+| Frais, spread et financement (déjà déduits) | -164.98 $ |
 
 | Comparaison | Solde |
 |---|---|
-| Garder du Bitcoin | 10140.09 $ |
-| Hasard | 9993.68 $ |
-| IA | 9532.27 $ |
+| Garder du Bitcoin | 10139.05 $ |
+| Hasard | 9993.02 $ |
+| IA | 9533.21 $ |
 
 Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 dernières).
 
@@ -33,7 +33,7 @@ Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 derniè
 | S23 | labo | 1 | 🔴 -4.27 $ | 0/3 | à l'essai |
 | S28 | labo | 2 | 🔴 -12.70 $ | 0/3 | à l'essai |
 
-[Leurs règles et le journal du labo](carnet-ia.md). 226373 stratégies testées, 0 abandonnées en direct.
+[Leurs règles et le journal du labo](carnet-ia.md). 227166 stratégies testées, 0 abandonnées en direct.
 
 ## Trades en cours
 
@@ -41,18 +41,18 @@ Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 derniè
 |---|---|---|---|---|---|---|
 | ATOM | ancienne | Long x20 | 🔴 -0.12 $ (-0.2 %) | 0.936 $ | 0.937 $ | -1.2 % / +1.5 % |
 | BNB | ancienne | Long x20 | 🟢 +4.40 $ (+8.8 %) | 467.60 $ | 470.20 $ | -1.2 % / +1.5 % |
-| HYPE | ancienne | Long x10 | 🟢 +0.64 $ (+1.3 %) | 69.39 $ | 69.56 $ | -1.2 % / +1.5 % |
+| HYPE | ancienne | Long x10 | 🟢 +0.72 $ (+1.4 %) | 69.39 $ | 69.57 $ | -1.2 % / +1.5 % |
 | JST | ancienne | Short x10 | 🟢 +1.42 $ (+2.8 %) | 0.1704 $ | 0.1698 $ | -1.2 % / +1.5 % |
-| POL | ancienne | Short x10 | 🔴 -2.95 $ (-5.9 %) | 0.05657 $ | 0.05684 $ | -1.2 % / +1.2 % |
-| QNT | S28 | Long x10 | 🟢 +1.40 $ (+2.8 %) | 117.43 $ | 117.88 $ | -0.84 % / +8 % |
+| POL | ancienne | Short x10 | 🔴 -2.51 $ (-5.0 %) | 0.05657 $ | 0.05679 $ | -1.2 % / +1.2 % |
+| QNT | S28 | Long x10 | 🟢 +1.65 $ (+3.3 %) | 117.43 $ | 117.94 $ | -0.84 % / +8 % |
 | ALGO | S28 | Long x10 | 🟢 +8.12 $ (+16.2 %) | 0.1042 $ | 0.106 $ | -0.84 % / +8 % |
 | ICP | S28 | Long x10 | 🟢 +2.63 $ (+5.3 %) | 1.429 $ | 1.438 $ | -0.84 % / +8 % |
 | NEXO | S28 | Long x10 | 🔴 -1.49 $ (-3.0 %) | 0.515 $ | 0.514 $ | -0.84 % / +8 % |
-| LINK | S28 | Long x10 | 🟢 +3.00 $ (+6.0 %) | 7.803 $ | 7.858 $ | -0.84 % / +8 % |
-| NEAR | S24 | Long x10 | 🟢 +2.69 $ (+5.4 %) | 2.184 $ | 2.198 $ | -0.66 % / +6.38 % |
-| INJ | S24 | Long x10 | 🟢 +4.60 $ (+9.2 %) | 5.076 $ | 5.128 $ | -0.66 % / +6.38 % |
-| MORPHO | S28 | Long x10 | 🔴 -2.43 $ (-4.9 %) | 1.571 $ | 1.565 $ | -0.84 % / +8 % |
-| STRK | S23 | Long x10 | 🟢 +1.14 $ (+2.3 %) | 0.06073 $ | 0.06093 $ | -0.66 % / +6.38 % |
+| LINK | S28 | Long x10 | 🟢 +2.94 $ (+5.9 %) | 7.803 $ | 7.857 $ | -0.84 % / +8 % |
+| NEAR | S24 | Long x10 | 🟢 +2.46 $ (+4.9 %) | 2.184 $ | 2.197 $ | -0.66 % / +6.38 % |
+| INJ | S24 | Long x10 | 🟢 +4.90 $ (+9.8 %) | 5.076 $ | 5.131 $ | -0.66 % / +6.38 % |
+| MORPHO | S28 | Long x10 | 🔴 -2.75 $ (-5.5 %) | 1.571 $ | 1.564 $ | -0.84 % / +8 % |
+| STRK | S23 | Long x10 | 🟢 +1.63 $ (+3.3 %) | 0.06073 $ | 0.06099 $ | -0.66 % / +6.38 % |
 
 14 trades ouverts, 130 fermés dont 29 gagnants. Mise fixe : 50 $ par trade, avant levier.
 
@@ -213,7 +213,7 @@ Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 derniè
 
 Labo : 46 cryptos. Écartées, prix douteux ou figés : TRX, SHIB, PEPE, ETC.
 
-Technique : 28 appels à l'IA, 0 ratés ; 870 relevés, 28 erreurs ; 18.1 h simulées au total. Actualité : Cointelegraph, Decrypt.
+Technique : 28 appels à l'IA, 0 ratés ; 872 relevés, 28 erreurs ; 18.1 h simulées au total. Actualité : Cointelegraph, Decrypt.
 
 ## Messages techniques (heure UTC)
 
