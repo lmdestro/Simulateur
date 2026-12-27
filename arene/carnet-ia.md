@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 4 (27/12 01:00)
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : Il faut ajuster les règles pour mieux gérer les stops et les entrées, et redoubler d'attention sur les sorties prématurées.
+
+Causes des pertes, selon elle :
+
+- GAM long x10 : entrée trop tardive, le prix a déjà commencé à baisser
+- ZRO short x10 : stop trop serré, le prix a rebondi après la sortie
+- UNI short x10 : stop trop serré, le prix a rebondi après la sortie
+- STRK short x10 : stop trop serré, le prix a rebondi après la sortie
+
+Ses nouvelles règles :
+
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain (levier 3 à 10).
+- S'assurer d'entrer dans les tendances avant qu'elles ne se confirment, et ne pas attendre trop longtemps.
+- Réduire le levier à 3 ou 4 pour limiter les pertes potentielles.
+- Ne pas hésiter à fermer rapidement un trade dont l'élan 15min et 1h se retourne, même si le gain semble faible.
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains.
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens.
+
 ## Version 3 (26/12 23:14)
 
 Résultat avec ces règles : 8 trades, 4 gagnants, moyenne -1.84% par trade, total -7.36$.
@@ -68,6 +90,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 11 trades, 7 gagnants, moyenne -0.11% par trade, total -0.61$
 
 ## Analyse de chaque trade
+
+**27/12 01:00, SHIB : estimé -1 %, obtenu +1.9 % (+0.94 $) ; ZRO : estimé -2.5 %, obtenu -10.8 % (-5.38 $) ; UNI : estimé -2 %, obtenu -5.9 % (-2.95 $) ; STRK : estimé -12 %, obtenu -6.6 % (-3.31 $) ; PUMP : estimé -12 %, obtenu -6.2 % (-3.08 $)**
+
+- Bilan : Il faut ajuster les règles pour mieux gérer les stops et les entrées, et redoubler d'attention sur les sorties prématurées.
+- Ce qui marche : les trades qui ont gagné rapidement et qui ont été sortis tôt, comme TAO long x10 et NIGHT short x7
+- Problème : GAM long x10 : entrée trop tardive, le prix a déjà commencé à baisser
+- Problème : ZRO short x10 : stop trop serré, le prix a rebondi après la sortie
+- Problème : UNI short x10 : stop trop serré, le prix a rebondi après la sortie
+- Problème : STRK short x10 : stop trop serré, le prix a rebondi après la sortie
+- Décision : règles corrigées
 
 **27/12 00:00, TAO : estimé -1.5 %, obtenu +3.2 % (+1.62 $)**
 
