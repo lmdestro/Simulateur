@@ -1,4 +1,5 @@
 name: Simulateur memecoins
+run-name: "Labo (départ 10 000 $)"
 
 on:
   workflow_dispatch:
