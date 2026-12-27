@@ -1,6 +1,6 @@
 # Labo de stratégies, solde : 9529.30 $
 
-**-470.70 $ (-4.71 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 22:42.
+**-470.70 $ (-4.71 %)** depuis le départ à 10000.00 $ fictifs. Session terminée.
 
 Depuis le passage au labo (27/12 08:28) : **-98.14 $**, 59 trades fermés.
 
@@ -33,7 +33,7 @@ Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 derniè
 | S31 | labo | 0 | - | 0/3 | à l'essai |
 | S23 | labo | 7 | 🔴 -22.09 $ | 0/3 | à l'essai |
 
-[Leurs règles et le journal du labo](carnet-ia.md). 426176 stratégies testées, 1 abandonnées en direct.
+[Leurs règles et le journal du labo](carnet-ia.md). 426343 stratégies testées, 1 abandonnées en direct.
 
 ## Trades en cours
 

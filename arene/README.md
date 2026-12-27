@@ -1,6 +1,6 @@
 # Solde : 9529.30 $
 
-Argent libre : **9231.23 $**. PNL des trades ouverts : **-1.93 $**. Mis à jour à 22:42.
+Argent libre : **9231.23 $**. PNL des trades ouverts : **-1.93 $**. En pause.
 
 | Trade | Entrée → actuel | Misé | PNL |
 |---|---|---|---|
