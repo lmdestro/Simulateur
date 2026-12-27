@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 10 (27/12 10:11), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : Le suivi d'élan semble être une approche prometteuse, mais il faut ajuster les règles pour éviter les pertes importantes.
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance : plusieurs trades ont été ouverts dans le mauvais sens, comme pour ICP et STRK.
+- Entrée trop tardive : certains trades ont été ouverts trop tard, comme pour STRK et TAO.
+- Stop trop serré : le stop a été mis trop serré, ce qui a entraîné des pertes importantes, comme pour STRK et UNI.
+- Gain laissé filer : certains trades ont été fermés trop tôt, laissant filer le gain, comme pour STRK et TAO.
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3).
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Réduire le levier à 3 pour limiter les pertes potentielles.
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment.
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains.
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens.
+
 ## Version 9 (27/12 09:40), suivi d'élan, levier x3
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -1.56% par trade, total -0.78$.
@@ -206,6 +228,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 20 trades, 9 gagnants, moyenne -2.12% par trade, total -21.23$
 
 ## Analyse de chaque trade
+
+**27/12 10:11, STRK : estimé +10 %, obtenu -1.6 % (-0.78 $)**
+
+- Bilan : Le suivi d'élan semble être une approche prometteuse, mais il faut ajuster les règles pour éviter les pertes importantes.
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
+- Problème : Mauvais sens par rapport à la tendance : plusieurs trades ont été ouverts dans le mauvais sens, comme pour ICP et STRK.
+- Problème : Entrée trop tardive : certains trades ont été ouverts trop tard, comme pour STRK et TAO.
+- Problème : Stop trop serré : le stop a été mis trop serré, ce qui a entraîné des pertes importantes, comme pour STRK et UNI.
+- Problème : Gain laissé filer : certains trades ont été fermés trop tôt, laissant filer le gain, comme pour STRK et TAO.
+- Décision : règles corrigées
 
 **27/12 09:40, UNI : estimé -5.9 %, obtenu -28.0 % (-14.01 $) ; STRK : estimé -10 %, obtenu +3.4 % (+1.71 $)**
 
