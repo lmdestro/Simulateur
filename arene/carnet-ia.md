@@ -1,8 +1,8 @@
 # Journal du labo
 
-150322 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 48, dont 4 retenues.
+152337 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 51, dont 5 retenues.
 
-Note à battre : **11.08**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **11.24**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
 ## Stratégies en direct
 
@@ -19,23 +19,26 @@ Note à battre : **11.08**. C'est la meilleure note obtenue par pure chance sur 
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
+| acheteurs < 37 et fond < -2.21 et force < 0.0686 et macd < 0.155 ; long seulement ; stop 1.29 %, objectif 3.62 %, 435 min max | 3.31 | +0.80 % | 58 % | +0.12 % |
+| acheteurs < 37 et fond < -2.21 et h4 < -0.232 et macd < 0.128 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.30 | +0.85 % | 61 % | +0.32 % |
 | btc15 < 0.355 et fond < -2.09 et force < -0.299 et ma50 < -0.553 ; long seulement ; stop 1.49 %, objectif 3.35 %, 315 min max | 3.28 | +0.30 % | 49 % | +0.15 % |
 | fond < -2.09 et force < -0.396 et ma50 < -0.612 et serie > -2 ; long seulement ; stop 1.49 %, objectif 3.35 %, 315 min max | 3.27 | +0.22 % | 47 % | +0.09 % |
 | fond < -2.09 et force < 0.0363 et ma50 < -0.517 et meche > -101 ; long seulement ; stop 1.49 %, objectif 3.64 %, 315 min max | 3.24 | +0.31 % | 48 % | +0.07 % |
 | fond < -2.09 et force < -0.299 et ma50 < -0.612 ; long seulement ; stop 1.49 %, objectif 3.35 %, 315 min max | 3.22 | +0.25 % | 48 % | +0.13 % |
-| acheteurs < 37 et fond < -2.21 et force < 0.0686 et macd < 0.137 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.21 | +0.82 % | 59 % | +0.10 % |
-| acheteurs < 37 et fond < -2.21 et force < 0.0536 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.11 | +0.78 % | 58 % | +0.10 % |
-| acheteurs < 37 et fond < -2.21 et force < 0.069 et rsi < 0.996 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.11 | +0.78 % | 58 % | +0.09 % |
-| btc1h < -0.15 et ma200 < -1.64 et place24 < 22.4 ; long seulement ; stop 1.27 %, objectif 3.64 %, 435 min max | 3.11 | +0.23 % | 43 % | +0.41 % |
-| compression < 1.13 et fond < -1.79 et macd < 0.118 et place24 < 30 ; long seulement ; stop 1.14 %, objectif 3.42 %, 435 min max | 3.10 | +0.31 % | 45 % | +0.05 % |
-| acheteurs < 37 et fond < -2.21 et force < 0.069 et place24 < 98.1 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.07 | +0.78 % | 58 % | +0.08 % |
+| acheteurs < 37 et fond < -2.21 et h4 < -0.178 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.19 | +0.81 % | 60 % | +0.32 % |
+| acheteurs < 37 et fond < -2.21 et force < 0.069 et h1 < 0 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.19 | +0.80 % | 58 % | +0.11 % |
+| acheteurs < 37 et fond < -2.21 et force < 0.069 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.15 | +0.79 % | 58 % | +0.08 % |
+| acheteurs < 37 et fond < -2.21 et force < 0.069 et place24 < 130 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.15 | +0.79 % | 58 % | +0.08 % |
 
 ## Ce que l'IA retient
 
-Les pertes notables montrent que les trades contre les obstacles, à la MA200 et en présence de forte pression acheteure pendant le trade sont à éviter. De plus, des entrées trop collées aux obstacles, des volumes bas pendant le trade et des mouvements déjà étirés sont également des facteurs à considérer avec prudence.
+Les pertes récentes suggèrent que le marché est susceptible de réagir contre les traders en cas de forte pression des acheteurs pendant le trade, une forte hausse de Bitcoin, ou une entrée dans un mouvement déjà étiré. Ces conditions montrent également que des entrées proches d'obstacles ou de niveaux de support/résistance peuvent être potentiellement risquantes.
 
 ## Journal
 
+- 27/12 11:41 : Idée de l'IA « Stratégie de support et résistance » : retenue par le labo (+0.22 % par trade). acheteurs < 40 et ma200 < -1.4 et place24 > 18 ; long seulement ; stop 2.5 %, objectif 5 %, 320 min max
+- 27/12 11:41 : Idée de l'IA « Stratégie de force relative et de rejet » : rejetée par le labo. btc1h > -0.5 et force < -0.1 et meche > -70 et volume1h > 0.2 ; long seulement ; stop 3 %, objectif 8 %, 360 min max
+- 27/12 11:41 : Idée de l'IA « Stratégie de consolidation et de rejet » : rejetée par le labo. btc1h < 0.45 et foule < 18 et ma50 < -0.65 et meche > -60 ; long seulement ; stop 2 %, objectif 6 %, 240 min max
 - 27/12 11:31 : Idée de l'IA « Force relative faible et fond prof » : retenue par le labo (+0.49 % par trade). fond < -2.5 et force < -0.2 et ma50 < -0.1 et place24 < 25 ; long seulement ; stop 2.5 %, objectif 8 %, 360 min max
 - 27/12 11:31 : Idée de l'IA « Bande de Bollinger étirée et rejet » : rejetée par le labo. btc1h < -0.2 et compression > 1.3 et meche > 85 et place24 < 20 ; long seulement ; stop 1.5 %, objectif 5 %, 15 min max
 - 27/12 11:31 : Idée de l'IA « Cross de pression acheteuse et fond prof » : rejetée par le labo. fond < -2.3 et foule < 15 et volume > 0.25 et volume1h < 0.15 ; long seulement ; stop 2.5 %, objectif 7 %, 240 min max
