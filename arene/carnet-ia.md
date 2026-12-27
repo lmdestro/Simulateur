@@ -1,8 +1,8 @@
 # Journal du labo
 
-41330 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 18, dont 2 retenues.
+43117 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 18, dont 2 retenues.
 
-Note à battre : **52.39**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **200.25**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
 ## Stratégies en direct
 
