@@ -155,7 +155,7 @@ class Arene:
         self.btc = Compte("Garder du Bitcoin", marche, capital, etat.get("btc"))
         self.jumeaux, self.secondes, self.courbe = etat.get("jumeaux", {}), etat.get("secondes", 0), etat.get("courbe", [])
         self.equipe, self.cimetiere, self.journal = etat.get("equipe", []), etat.get("cimetiere", []), etat.get("journal", [])
-        if etat.get("labo_version") != 2:                      # premières recettes trouvées sur des prix défectueux : on repart propre
+        if etat.get("labo_version") != 3:                      # premières recettes trouvées sur des prix défectueux : on repart propre
             self.equipe, self.cimetiere, etat = [], [], {**etat, "labo": None}
         self.vus, self.compteur = etat.get("vus", len(self.ia.e["trades"])), etat.get("compteur", 0)
         self.debut_labo = etat.get("debut_labo") or {"t": marche.horloge(), "solde": None, "a": len(self.ia.e["trades"])}
@@ -168,7 +168,7 @@ class Arene:
     def etat(self):
         return {"ia": self.ia.e, "hasard": self.hasard.e, "btc": self.btc.e, "jumeaux": self.jumeaux, "secondes": self.secondes, "courbe": self.courbe[-200:],
                 "equipe": self.equipe, "cimetiere": self.cimetiere[-150:], "journal": self.journal[-150:], "vus": self.vus, "compteur": self.compteur,
-                "labo_version": 2, "debut_labo": self.debut_labo, "labo": self.labo.etat(), "idees_ia": self.idees_ia}
+                "labo_version": 3, "debut_labo": self.debut_labo, "labo": self.labo.etat(), "idees_ia": self.idees_ia}
 
     def noter(self, texte):
         self.journal.append(f"{jour(self.m.horloge())} : {texte}")

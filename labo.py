@@ -176,11 +176,11 @@ def tester(r, D):
 def juger(q, g):
     """Moyenne par trade et solidité. Les trades d'une même heure comptent pour un seul : ils se ressemblent."""
     if len(g) < 2:
-        return {"n": len(g), "moyenne": 0.0, "reussite": 0.0, "solidite": -9.0}
+        return {"n": len(g), "heures": 0, "moyenne": 0.0, "reussite": 0.0, "solidite": -9.0}
     _, groupe = np.unique(q // 12, return_inverse=True)
     m = np.bincount(groupe, g) / np.bincount(groupe)
     s = m.std(ddof=1) if len(m) > 1 else 0
-    return {"n": len(g), "moyenne": float(g.mean()), "reussite": float((g > 0).mean() * 100), "solidite": float(m.mean() / s * math.sqrt(len(m))) if s > 0 else -9.0}
+    return {"n": len(g), "heures": len(m), "moyenne": float(g.mean()), "reussite": float((g > 0).mean() * 100), "solidite": float(m.mean() / s * math.sqrt(len(m))) if s > 0 else -9.0}
 
 
 def evaluer(r, D):
@@ -190,7 +190,9 @@ def evaluer(r, D):
     q, g = x
     vieux = q < D.coupe
     A, V = juger(q[vieux], g[vieux]), juger(q[~vieux], g[~vieux])
-    ok = A["n"] >= TRADES_APPRIS and V["n"] >= TRADES_VERIFIES and A["moyenne"] > 0 and V["moyenne"] > 0 and V["solidite"] > 0.5
+    if A["heures"] < 30:                                       # tout s'est joué en quelques heures : un seul coup de chance
+        return None
+    ok = V["heures"] >= 8 and A["n"] >= TRADES_APPRIS and V["n"] >= TRADES_VERIFIES and A["moyenne"] > 0 and V["moyenne"] > 0 and V["solidite"] > 0.5
     return {"appris": A, "verifie": V, "valide": bool(ok), "note": A["solidite"]}
 
 
