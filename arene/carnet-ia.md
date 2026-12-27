@@ -251,6 +251,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 15:36, STRK : estimé +2 %, obtenu -4.0 % (-2.00 $) ; UNI : estimé +5 %, obtenu -3.8 % (-1.89 $) ; ALGO : estimé +10 %, obtenu +1.7 % (+0.85 $)**
+
+- Bilan : 26 gagnants, 32 perdants, moyenne -0.95% par trade, total -27.47$
+- Ce qui marche : La stratégie de suivi d'élan 1h et 4h avec un volume supérieur à la normale a montré des résultats positifs, avec des gains importants dans certains trades.
+- Problème : Mauvais sens par rapport à la tendance : certains trades étaient entrés dans le mauvais sens, ce qui a entraîné des pertes importantes.
+- Problème : Entrée trop tardive : certains trades ont été ouverts trop tard, ce qui a limité les gains potentiels.
+- Problème : Stop trop serré : le stop a été déclenché trop tôt dans certains cas, laissant filer des gains potentiels.
+- Problème : Gain laissé filer : dans certains trades, le gain a été laissé filer, ce qui a entraîné des pertes finales.
+- Décision : règles gardées
+
 **27/12 15:15, DOGE : estimé +1.2 %, obtenu -2.3 % (-1.17 $) ; JUP : estimé +1.5 %, obtenu -1.2 % (-0.61 $) ; ZRO : estimé -2.5 %, obtenu +0.2 % (+0.09 $)**
 
 - Bilan : 24 gagnants, 30 pertes, moyenne -0.91% par trade, total -24.51$
