@@ -1,6 +1,6 @@
 # Journal du labo
 
-124097 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 42, dont 3 retenues.
+126486 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 42, dont 3 retenues.
 
 Note à battre : **325.77**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -19,11 +19,15 @@ Note à battre : **325.77**. C'est la meilleure note obtenue par pure chance sur
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| fond < -2.18 et h24 > -0.382 et place24 < 38.2 et volume1h < 0.997 ; long seulement ; stop 3.5 %, objectif 0.42 %, 480 min max | 40.66 | +0.23 % | 100 % | +0.15 % |
-| fond < -1.82 et h24 > -0.382 et h4 < 1.8 et place24 < 38.2 ; long seulement ; stop 3.5 %, objectif 0.68 %, 480 min max | 23.73 | +0.42 % | 95 % | +0.19 % |
-| fond < -2.11 et h24 > -0.405 et place24 < 42.7 ; long seulement ; stop 2.84 %, objectif 0.78 %, 480 min max | 16.09 | +0.46 % | 95 % | +0.14 % |
+| fond < -1.82 et h24 > -0.382 et h4 < 1.8 et place24 < 39.3 ; long seulement ; stop 3.5 %, objectif 0.68 %, 480 min max | 23.57 | +0.42 % | 95 % | +0.19 % |
+| fond < -1.78 et h24 > -0.548 et place24 < 38.2 ; long seulement ; stop 3.1 %, objectif 0.66 %, 480 min max | 12.62 | +0.36 % | 95 % | +0.07 % |
 | compression < 2.03 et fond < -2.11 et h24 > -0.632 et place24 < 42.7 ; long seulement ; stop 3.47 %, objectif 0.78 %, 480 min max | 11.26 | +0.41 % | 94 % | +0.26 % |
-| h24 > -0.405 et place24 < 42.7 et serie < 4.19 ; long seulement ; stop 2.84 %, objectif 1.3 %, 480 min max | -0.20 | +0.04 % | 64 % | +0.08 % |
+| fond < -1.78 et force < 0.345 et h24 > -0.553 et place24 < 38.2 ; long seulement ; stop 3.1 %, objectif 0.66 %, 480 min max | 11.20 | +0.36 % | 94 % | +0.07 % |
+| fond < -1.78 et h24 > -0.553 et macd < 0.0245 et place24 < 38.2 ; long seulement ; stop 3.5 %, objectif 0.66 %, 480 min max | 7.96 | +0.34 % | 94 % | +0.09 % |
+| fond < -2.11 et h24 > -0.517 et place24 < 42.7 et serie < 4.19 ; long seulement ; stop 2.84 %, objectif 0.78 %, 305 min max | 3.62 | +0.28 % | 86 % | +0.22 % |
+| fond < -2.24 et foule > 17.1 et ma50 < -0.336 ; long seulement ; stop 3.44 %, objectif 1.09 %, 480 min max | 0.38 | +0.12 % | 75 % | +0.26 % |
+| compression < 0.763 et h1 > 0.304 et place24 > 31 et rsi < 0.995 ; long et short en miroir ; stop 1 %, objectif 1.5 %, 480 min max | -0.24 | +0.02 % | 49 % | +0.15 % |
+| h24 > -0.75 et ma200 < 0.151 et place24 < 42.7 ; long seulement ; stop 3.47 %, objectif 0.78 %, 480 min max | -1.29 | +0.02 % | 78 % | +0.03 % |
 
 ## Ce que l'IA retient
 
