@@ -296,6 +296,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 18:09, PUMP : estimé -2.5 %, obtenu -1.5 % (-0.75 $) ; STRK : estimé -2.5 %, obtenu -1.7 % (-0.87 $) ; ALGO : estimé -2.5 %, obtenu -0.0 % (-0.01 $)**
+
+- Bilan : 27 gagnants, 37 trades, moyenne +1.19% par trade, total +22.04$
+- Ce qui marche : Les trades longs dans le sens de 1h et 4h ont tendance à être plus rentables, indiquant que ces tendances peuvent être fiables.
+- Problème : Mauvais sens par rapport à la tendance : plusieurs trades ont été perdants alors que le prix a finalement bougé dans le sens du trade.
+- Problème : Entrée trop tardive : certains trades ont été entrés après que la tendance se soit confirmée, ce qui a réduit la marge de profit potentielle.
+- Problème : Stop trop serré : le prix a parfois repris dans le sens du trade après la sortie, ce qui aurait permis de conserver des gains.
+- Problème : Gain laissé filer : certains trades ont été sortis trop tôt, laissant filer des gains potentiels.
+- Décision : règles gardées
+
 **27/12 17:51, PUMP : estimé +2.2 %, obtenu -6.4 % (-3.20 $)**
 
 - Bilan : 61 trades, 27 gagnants, moyenne -0.85% par trade, total -25.91$
