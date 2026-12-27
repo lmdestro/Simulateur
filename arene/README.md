@@ -1,14 +1,14 @@
-# Top 50 crypto avec levier, solde : 969.67 $
+# Top 50 crypto avec levier, solde : 970.38 $
 
-**-30.33 $ (-3.03 %)** depuis le départ à 1000.00 $ fictifs. Mis à jour à 11:14.
+**-29.62 $ (-2.96 %)** depuis le départ à 1000.00 $ fictifs. Mis à jour à 11:16.
 
 | | |
 |---|---|
 | Argent libre | 771.35 $ |
-| Valeur des coins détenus | 198.32 $ |
-| **Solde total** | **969.67 $** |
+| Valeur des coins détenus | 199.03 $ |
+| **Solde total** | **970.38 $** |
 | Gains et pertes encaissés | -28.65 $ |
-| Gains et pertes en cours | -1.68 $ |
+| Gains et pertes en cours | -0.97 $ |
 
 ## Ce que coûtent les trades
 
@@ -25,9 +25,9 @@ Déjà déduit du solde.
 
 | | Solde |
 |---|---|
-| Hasard | 1011.93 $ |
-| Garder du Bitcoin | 1004.81 $ |
-| IA | 969.67 $ |
+| Hasard | 1011.28 $ |
+| Garder du Bitcoin | 1007.49 $ |
+| IA | 970.38 $ |
 
 « Hasard » ouvre et ferme en même temps que l'IA, même mise et même levier, mais coin et sens tirés au sort. « Garder du Bitcoin » est sans levier.
 
@@ -37,10 +37,10 @@ Approche en cours : **suivi d'élan**, levier x3. Dernière décision de l'IA : 
 
 | Coin | Sens | Misé | Vaut | Résultat | Estimé | Prix d'entrée | Prix actuel | Stop / objectif |
 |---|---|---|---|---|---|---|---|---|
-| UNI | Long x3 | 50.00 $ | 48.13 $ | 🔴 -1.87 $ (-3.7 %) | +6.9 % | 4.704 $ | 4.65 $ | -2 % / +4.5 % |
-| STRK | Short x3 | 50.00 $ | 50.85 $ | 🟢 +0.85 $ (+1.7 %) | -2.5 % | 0.06411 $ | 0.06368 $ | -2.5 % / +3 % |
-| TAO | Long x3 | 50.00 $ | 49.61 $ | 🔴 -0.39 $ (-0.8 %) | +2.5 % | 184.80 $ | 184.50 $ | -2 % / +4.5 % |
-| ENA | Long x3 | 50.00 $ | 49.74 $ | 🔴 -0.26 $ (-0.5 %) | +3.2 % | 0.1307 $ | 0.1306 $ | -2 % / +4.5 % |
+| UNI | Long x3 | 50.00 $ | 48.41 $ | 🔴 -1.59 $ (-3.2 %) | +6.9 % | 4.704 $ | 4.659 $ | -2 % / +4.5 % |
+| STRK | Short x3 | 50.00 $ | 50.81 $ | 🟢 +0.81 $ (+1.6 %) | -2.5 % | 0.06411 $ | 0.0637 $ | -2.5 % / +3 % |
+| TAO | Long x3 | 50.00 $ | 49.85 $ | 🔴 -0.15 $ (-0.3 %) | +2.5 % | 184.80 $ | 184.80 $ | -2 % / +4.5 % |
+| ENA | Long x3 | 50.00 $ | 49.96 $ | 🔴 -0.04 $ (-0.1 %) | +3.2 % | 0.1307 $ | 0.1308 $ | -2 % / +4.5 % |
 
 Mise fixe : 50 $ par trade, avant levier. Il faut 50 $ libres pour en ouvrir un.
 
@@ -137,4 +137,4 @@ Long = pari sur la hausse, short = pari sur la baisse. Frais (0.05% de la positi
 
 50 cryptos suivies, choisies par capitalisation : BTC, ETH, BNB, XRP, SOL, TRX, HYPE, ZEC, DOGE, LINK, ADA, XLM, BCH, LTC, NEAR, UNI, AVAX, SUI, TAO, GRAM, HBAR, SHIB, ENA, QNT, PEPE, AAVE, JST, MORPHO, PUMP, SKY, ASTER, WLD, ALGO, DOT, ICP, ETC, ARB, ONDO, JUP, NIGHT, POL, RENDER, CAKE, NEXO, INJ, ATOM, STRK, ZRO, DASH, FIL.
 
-Technique : 1 appels à l'IA, 0 ratés ; 6 relevés, 0 erreurs ; 8.2 h simulées au total.
+Technique : 1 appels à l'IA, 0 ratés ; 12 relevés, 0 erreurs ; 8.3 h simulées au total.
