@@ -1,6 +1,6 @@
 # Journal du labo
 
-41341 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 12, dont 0 retenues.
+42473 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 12, dont 0 retenues.
 
 Note à battre : **5.21**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -21,10 +21,11 @@ Contrôle des mesures, valeur médiane : rsi 51.0, bollinger 53.4, acheteurs 50.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
+| btc1h < -0.31 et compression < 3.28 et ma200 < -3.17 et ma50 < 0.578 ; long seulement ; stop 0.58 %, objectif 3 %, suiveur 1.79 %, 320 min max | 3.20 | +0.16 % | 33 % | +0.06 % |
+| btc1h < -0.31 et ma200 < -3.17 et ma50 < 0.578 ; long seulement ; stop 0.58 %, objectif 3 %, suiveur 1.79 %, 320 min max | 2.94 | +0.11 % | 32 % | +0.06 % |
 | ma200 < -3.31 et rsi < 47.6 et volume1h < 1.63 ; long seulement ; stop 0.58 %, objectif 5.81 %, suiveur 1.61 %, 435 min max | 2.72 | +0.07 % | 30 % | +0.25 % |
 | btc1h < -0.33 et h1 < 0.202 et ma20 < 1.13 et ma200 < -2.89 ; long seulement ; stop 0.59 %, objectif 2.91 %, suiveur 2.03 %, 355 min max | 2.66 | +0.13 % | 31 % | +0.29 % |
-| btc1h < -0.3 et m15 < 0.0856 et ma200 < -2.95 et volume1h < 2.99 ; long seulement ; stop 0.59 %, objectif 2.77 %, suiveur 1.89 %, 435 min max | 2.57 | +0.10 % | 30 % | +0.21 % |
-| btc1h < -0.324 et ma20 < 1.33 et ma200 < -3 ; long seulement ; stop 0.59 %, objectif 3.06 %, suiveur 1.64 %, 320 min max | 2.38 | +0.09 % | 33 % | +0.26 % |
+| btc1h < -0.335 et ma200 < -2.14 et rsi < 52.1 ; long seulement ; stop 0.58 %, objectif 2.98 %, suiveur 2.06 %, 320 min max | 1.13 | +0.00 % | 28 % | +0.13 % |
 
 ## Ce que l'IA retient
 
