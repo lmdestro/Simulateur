@@ -1,6 +1,6 @@
 # Journal du labo
 
-66560 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 24, dont 2 retenues.
+68810 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 27, dont 2 retenues.
 
 Note à battre : **207.96**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -19,15 +19,19 @@ Note à battre : **207.96**. C'est la meilleure note obtenue par pure chance sur
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| fond < -1.81 et foule > 18.7 et h24 > -0.751 et ma200 < 0.302 ; long seulement ; stop 3.5 %, objectif 0.98 %, 425 min max | 8.74 | +0.51 % | 86 % | +0.41 % |
-| acheteurs < 42.5 et fond < -2.24 et h4 < 0.441 ; long seulement ; stop 3.47 %, objectif 2.46 %, 480 min max | 3.34 | +0.74 % | 72 % | +0.12 % |
+| fond < -1.76 et foule > 26.1 et h24 > -0.751 et ma200 < 0.302 ; long seulement ; stop 3.5 %, objectif 1.05 %, 425 min max | 9.66 | +0.59 % | 89 % | +0.43 % |
+| fond < -1.81 et h24 > -0.556 et macd < 0.0955 et meche > 7.69 ; long seulement ; stop 3.5 %, objectif 2.16 %, 480 min max | 3.76 | +0.82 % | 76 % | +0.45 % |
+| foule < 17.4 et m15 > -1.05 et place24 < 7.77 et serie > -5 ; long seulement ; stop 1.5 %, objectif 4 %, 360 min max | 0.86 | +0.06 % | 42 % | +0.22 % |
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons suggèrent que les conditions devraient être assez courantes pour générer des signaux. Il est également important de veiller à ce que les conditions ne soient pas trop strictes, car cela pourrait entraîner peu de signaux. Les volumes et les part des achats pendant le trade sont importants, ainsi que les correlations avec Bitcoin et la force relative du marché. L'équilibre
+Les pertes et les abandons mettent en évidence des conditions où l'agitation du marché ou la pression des acheteurs s'avèrent déterminantes. Il est donc essentiel de prendre en compte le volume des transactions et la part des achats lors de l'entrée en position. De plus, le mouvement de Bitcoin et la pression de la foule semblent influencer fortement les résultats. Les conditions trop restrictives
 
 ## Journal
 
+- 27/12 10:12 : Idée de l'IA « Compression avant explosion et variation » : rejetée par le labo. btc15 > 0.62 et compression < 0.6 et fond < -2.65 et h24 > -2.25 ; long seulement ; stop 3.2 %, objectif 8 %, 420 min max
+- 27/12 10:12 : Idée de l'IA « Mèches de rejet et variation 15 min » : rejetée par le labo. bollinger < -1.4 et m15 > -0.21 et meche > 85 et volume1h > 0.3 ; long seulement ; stop 2.8 %, objectif 4 %, 240 min max
+- 27/12 10:12 : Idée de l'IA « Comportement de la foule et variation de » : rejetée par le labo. acheteurs > 47 et btc1h > 0.565 et compression < 0.58 et ma200 < 0.25 ; long seulement ; stop 2.94 %, objectif 6 %, 360 min max
 - 27/12 10:03 : Idée de l'IA « Stratégie basée sur la force relative et » : rejetée par le labo. btc1h > 0.3 et force > 0.25 et macd < 0 et volume1h > 0.25 ; long seulement ; stop 2.94 %, objectif 5.2 %, 360 min max
 - 27/12 10:03 : Idée de l'IA « Stratégie basée sur la foule et l'épuis » : rejetée par le labo. btc1h > 0.5 et foule < 15 et ma200 < 0.25 et meche < -10 ; long seulement ; stop 2.94 %, objectif 8 %, 400 min max
 - 27/12 10:03 : Idée de l'IA « Stratégie de compression avant explosion » : rejetée par le labo. btc1h > 0.3 et compression < 0.5 et fond < -2.3 et serie > -3 ; long seulement ; stop 3.5 %, objectif 6.4 %, 300 min max
