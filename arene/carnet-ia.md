@@ -382,6 +382,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 20:05, BTC : estimé +1.7 %, obtenu +2.3 % (+1.14 $)**
+
+- Bilan : 1 trades, 1 gagnants, moyenne +2.29% par trade, total +1.14$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Ne pas attendre trop longtemps avant d'œ
+- Problème : Entrée trop tardive : plusieurs trades ont été ouverts après que le mouvement a commencé, ce qui a entraîné des pertes importantes.
+- Problème : Stop trop serré : le prix a souvent repris dans le sens du trade après la sortie, ce qui a entraîné des pertes.
+- Problème : Gain laissé filer : certains trades ont montré un gain initial positif, mais ont été fermés prématurément, laissant filer les gains potentiels.
+- Problème : Levier trop gros : le levier a souvent amplifié les pertes, même si quelques trades ont été gagnants.
+- Décision : règles gardées
+
 **27/12 19:56, DOGE : estimé +2.5 %, obtenu -4.5 % (-2.23 $) ; SHIB : estimé +5.2 %, obtenu +3.4 % (+1.71 $)**
 
 - Bilan : 2 trades, 1 gagnant, moyenne +5.19% par trade, total +2.59$
