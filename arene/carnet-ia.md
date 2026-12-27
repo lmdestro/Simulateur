@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 11 (27/12 11:07), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : Total -25.06$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance
+- Entrée trop tardive
+- Stop trop serré
+- Gain laissé filer (au mieux positif, fini perdant)
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment.
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains.
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens.
+
 ## Version 10 (27/12 10:11), suivi d'élan, levier x3
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -17.54% par trade, total -8.77$.
@@ -228,6 +249,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 21 trades, 9 gagnants, moyenne -2.86% par trade, total -30.00$
 
 ## Analyse de chaque trade
+
+**27/12 11:07, TAO : estimé -15 %, obtenu -17.5 % (-8.77 $)**
+
+- Bilan : Total -25.06$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
+- Problème : Mauvais sens par rapport à la tendance
+- Problème : Entrée trop tardive
+- Problème : Stop trop serré
+- Problème : Gain laissé filer (au mieux positif, fini perdant)
+- Décision : règles corrigées
 
 **27/12 10:11, STRK : estimé +10 %, obtenu -1.6 % (-0.78 $)**
 
