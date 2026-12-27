@@ -1,22 +1,22 @@
-# Labo de stratégies, solde : 9546.94 $
+# Labo de stratégies, solde : 9549.49 $
 
-**-453.06 $ (-4.53 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 18:56.
+**-450.51 $ (-4.51 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 18:58.
 
-Depuis le passage au labo (27/12 08:28) : **-80.50 $**, 49 trades fermés.
+Depuis le passage au labo (27/12 08:28) : **-77.95 $**, 49 trades fermés.
 
 | | |
 |---|---|
 | Argent libre | 9117.97 $ |
-| Valeur des coins détenus | 428.97 $ |
-| **Solde total** | **9546.94 $** |
+| Valeur des coins détenus | 431.52 $ |
+| **Solde total** | **9549.49 $** |
 | Gains et pertes encaissés | -482.03 $ |
-| Frais, spread et financement (déjà déduits) | -165.67 $ |
+| Frais, spread et financement (déjà déduits) | -165.55 $ |
 
 | Comparaison | Solde |
 |---|---|
-| Garder du Bitcoin | 10156.93 $ |
-| Hasard | 9985.78 $ |
-| IA | 9546.94 $ |
+| Garder du Bitcoin | 10161.02 $ |
+| Hasard | 9984.96 $ |
+| IA | 9549.49 $ |
 
 Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 dernières).
 
@@ -33,20 +33,20 @@ Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 derniè
 | S31 | labo | 0 | - | 0/3 | à l'essai |
 | S23 | labo | 1 | 🔴 -4.27 $ | 0/3 | à l'essai |
 
-[Leurs règles et le journal du labo](carnet-ia.md). 268617 stratégies testées, 1 abandonnées en direct.
+[Leurs règles et le journal du labo](carnet-ia.md). 269805 stratégies testées, 1 abandonnées en direct.
 
 ## Trades en cours
 
 | Coin | Stratégie | Sens | Résultat | Prix d'entrée | Prix actuel | Stop / objectif |
 |---|---|---|---|---|---|---|
-| ATOM | ancienne | Long x20 | 🟢 +0.93 $ (+1.9 %) | 0.936 $ | 0.938 $ | -1.2 % / +1.5 % |
-| BNB | ancienne | Long x20 | 🟢 +3.31 $ (+6.6 %) | 467.60 $ | 469.70 $ | -1.2 % / +1.5 % |
-| HYPE | ancienne | Long x10 | 🟢 +3.52 $ (+7.0 %) | 69.39 $ | 69.96 $ | -1.2 % / +1.5 % |
-| JST | ancienne | Short x10 | 🟢 +2.18 $ (+4.4 %) | 0.1704 $ | 0.1695 $ | -1.2 % / +1.5 % |
-| POL | ancienne | Short x10 | 🔴 -2.78 $ (-5.6 %) | 0.05657 $ | 0.05682 $ | -1.2 % / +1.2 % |
+| ATOM | ancienne | Long x20 | 🟢 +2.00 $ (+4.0 %) | 0.936 $ | 0.939 $ | -1.2 % / +1.5 % |
+| BNB | ancienne | Long x20 | 🟢 +3.53 $ (+7.1 %) | 467.60 $ | 469.80 $ | -1.2 % / +1.5 % |
+| HYPE | ancienne | Long x10 | 🟢 +4.10 $ (+8.2 %) | 69.39 $ | 70.04 $ | -1.2 % / +1.5 % |
+| JST | ancienne | Short x10 | 🟢 +2.24 $ (+4.5 %) | 0.1704 $ | 0.1695 $ | -1.2 % / +1.5 % |
+| POL | ancienne | Short x10 | 🔴 -2.60 $ (-5.2 %) | 0.05657 $ | 0.0568 $ | -1.2 % / +1.2 % |
 | NEAR | S24 | Long x10 | 🟢 +7.72 $ (+15.4 %) | 2.184 $ | 2.22 $ | -0.66 % / +6.38 % |
-| INJ | S24 | Long x10 | 🟢 +9.42 $ (+18.8 %) | 5.076 $ | 5.177 $ | -0.66 % / +6.38 % |
-| STRK | S23 | Long x10 | 🟢 +4.67 $ (+9.3 %) | 0.06073 $ | 0.06136 $ | -0.66 % / +6.38 % |
+| INJ | S24 | Long x10 | 🟢 +9.72 $ (+19.4 %) | 5.076 $ | 5.18 $ | -0.66 % / +6.38 % |
+| STRK | S23 | Long x10 | 🟢 +4.83 $ (+9.7 %) | 0.06073 $ | 0.06138 $ | -0.66 % / +6.38 % |
 
 8 trades ouverts, 136 fermés dont 33 gagnants. Mise fixe : 50 $ par trade, avant levier.
 
@@ -207,10 +207,11 @@ Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 derniè
 
 Labo : 46 cryptos. Écartées, prix douteux ou figés : TRX, SHIB, PEPE, ETC.
 
-Technique : 6 appels à l'IA, 0 ratés ; 189 relevés, 6 erreurs ; 19.2 h simulées au total. Actualité : Cointelegraph, Decrypt.
+Technique : 7 appels à l'IA, 0 ratés ; 195 relevés, 7 erreurs ; 19.2 h simulées au total. Actualité : Cointelegraph, Decrypt.
 
 ## Messages techniques (heure UTC)
 
+- 17:56 Actualité CoinDesk indisponible : HTTP Error 429: Too Many Requests
 - 17:49 18:49  Idée de l'IA « Stratégie Compression-Acheteurs-RSI » : rejetée par le labo. acheteurs < 45 et compression < 0.1 et rsi > 70 ; long seulement ; stop 0.6 %, objectif 7 %, suiveur 1.3 %, 300 min m
 - 17:49 18:49  Idée de l'IA « Stratégie MA200-Meche-Acheteurs » : rejetée par le labo. acheteurs < 40 et ma200 < -2.5 et meche > 50 ; long seulement ; stop 0.62 %, objectif 6.2 %, suiveur 1.3 %, 360 min max
 - 17:49 18:49  Idée de l'IA « Combinaison Volume-Acheteurs-Meche-Bitco » : rejetée par le labo. acheteurs < 42 et btc1h < -0.2 et meche > 60 et volume1h < 2.5 ; long seulement ; stop 0.65 %, objectif 6.5 %, s
