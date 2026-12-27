@@ -486,6 +486,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 00:15, SHIB : estimé +2.5 %, obtenu -1.3 % (-0.63 $) ; ZEC : estimé +2 %, obtenu +0.8 % (+0.39 $)**
+
+- Bilan : 40 gagnants, 56 perdants, moyenne -0.85% par trade, total -40.88$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale
+- Problème : Entrée trop tardive dans les tendances
+- Problème : Stop trop serré
+- Problème : Gain laissé filer
+- Problème : Levier trop gros
+- Décision : règles gardées
+
 **27/12 23:54, ZRO : estimé +1.5 %, obtenu -6.2 % (-3.08 $) ; LINK : estimé +0.5 %, obtenu -6.5 % (-3.27 $) ; DOGE : estimé +3.5 %, obtenu -6.5 % (-3.24 $) ; TAO : estimé +2 %, obtenu -8.1 % (-4.03 $)**
 
 - Bilan : 14.69$ de gains pour les trades longs et 61.94$ de gains pour les trades avec objectif, ce qui montre que ces approches peuvent être rentables.
