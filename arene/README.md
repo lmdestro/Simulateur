@@ -1,6 +1,6 @@
-# Solde : 999.34 $
+# Solde : 996.02 $
 
-Argent libre : **999.34 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 00:24.
+Argent libre : **949.34 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 00:26.
 
 ✅ Trades gagnants : **7** &nbsp; ❌ Trades perdants : **4**
 
@@ -8,7 +8,9 @@ Gain ou perte depuis le début, remises comprises : **-0.66 $**
 
 ## Trades ouverts
 
-Aucun trade ouvert.
+| Trade | Entrée → actuel | Misé | PNL |
+|---|---|---|---|
+| **SOL** Long x50 | 59.305 $ → 59.245 $ | 50 $ | 🔴 **-3.32 $** (-7 %) |
 
 ## Derniers trades fermés
 
