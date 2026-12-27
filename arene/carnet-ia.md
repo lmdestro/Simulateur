@@ -1,8 +1,8 @@
 # Journal du labo
 
-132211 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 45, dont 3 retenues.
+134379 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 45, dont 3 retenues.
 
-Note à battre : **7.14**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **9.14**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
 ## Stratégies en direct
 
@@ -15,16 +15,16 @@ Note à battre : **7.14**. C'est la meilleure note obtenue par pure chance sur u
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| fond < -2.09 et force < 2.11 et serie > -5.39 ; long seulement ; stop 1.65 %, objectif 6.34 %, 320 min max | 2.34 | +0.52 % | 49 % | +0.16 % |
-| fond < -2.06 et force < 2.11 ; long seulement ; stop 1.65 %, objectif 6.34 %, 320 min max | 2.33 | +0.49 % | 49 % | +0.19 % |
-| fond < -2.09 et ma50 < -0.565 et serie > -5.39 ; long seulement ; stop 1.65 %, objectif 4 %, 320 min max | 2.26 | +0.37 % | 50 % | +0.12 % |
-| compression < 1.13 et fond < -1.75 et h1 < 0.312 et place24 < 27.8 ; long seulement ; stop 1.28 %, objectif 3.35 %, 435 min max | 2.19 | +0.25 % | 45 % | +0.23 % |
-| fond < -2.13 et force < 2.11 et h24 > -0.323 et serie > -4.13 ; long seulement ; stop 1.65 %, objectif 6.34 %, 320 min max | 2.06 | +0.94 % | 65 % | +0.54 % |
-| acheteurs < 42 et fond < -1.6 et force < 0.0835 et foule < 56.5 ; long seulement ; stop 1.47 %, objectif 8 %, 480 min max | 2.01 | +0.76 % | 52 % | +0.08 % |
-| fond < -2.09 et force < 2.11 et ma50 < -0.565 et serie > -5.39 ; long seulement ; stop 1.65 %, objectif 6.34 %, 320 min max | 1.91 | +0.52 % | 50 % | +0.14 % |
-| acheteurs < 42 et fond < -2.02 et foule < 56.5 ; long seulement ; stop 1.47 %, objectif 6 %, 480 min max | 1.80 | +0.76 % | 52 % | +0.07 % |
-| foule < 56.5 et ma20 > 5.82e+08 et place24 < 3.12 et serie > -1.35 ; long seulement ; stop 1.47 %, objectif 4.25 %, 480 min max | 1.73 | +0.14 % | 39 % | +0.43 % |
-| foule < 56.5 et place24 < 3.12 ; long seulement ; stop 1.47 %, objectif 4.25 %, 480 min max | 1.72 | +0.12 % | 38 % | +0.45 % |
+| compression < 1.13 et fond < -1.96 et place24 < 27.8 ; long seulement ; stop 1.28 %, objectif 3.35 %, 435 min max | 2.65 | +0.29 % | 45 % | +0.24 % |
+| acheteurs < 42 et force < 0.0835 et ma200 < -1.51 et meche > -72.7 ; long seulement ; stop 1.28 %, objectif 3.64 %, 435 min max | 2.60 | +0.24 % | 43 % | +0.61 % |
+| compression < 1.13 et fond < -1.75 et h1 < 0.312 et place24 < 20.7 ; long seulement ; stop 1.28 %, objectif 3.35 %, 435 min max | 2.59 | +0.23 % | 45 % | +0.26 % |
+| fond < -2.02 et ma20 < 3.5e+11 et ma50 < -0.85 ; long seulement ; stop 1.65 %, objectif 3.43 %, 320 min max | 2.51 | +0.49 % | 57 % | +0.11 % |
+| acheteurs < 42 et fond < -2.13 et force < 0.0835 et ma50 < 0.0222 ; long seulement ; stop 1.47 %, objectif 3.64 %, 480 min max | 2.43 | +0.73 % | 59 % | +0.05 % |
+| fond < -2.09 et force < 1.46 et serie > -5.39 ; long seulement ; stop 1.65 %, objectif 8 %, 320 min max | 2.38 | +0.59 % | 49 % | +0.14 % |
+| fond < -2.09 et serie > -5.39 ; long seulement ; stop 1.65 %, objectif 7.35 %, 320 min max | 2.36 | +0.53 % | 49 % | +0.14 % |
+| fond < -2.04 et volume > 0.108 ; long seulement ; stop 1.65 %, objectif 6.34 %, 320 min max | 2.35 | +0.48 % | 48 % | +0.17 % |
+| acheteurs < 42 et fond < -2.35 et ma200 < -1.51 ; long seulement ; stop 1.28 %, objectif 3.64 %, 435 min max | 2.34 | +0.67 % | 50 % | +0.37 % |
+| fond < -2.08 et meche > -45 ; long seulement ; stop 1.65 %, objectif 8 %, 320 min max | 2.34 | +0.57 % | 48 % | +0.18 % |
 
 ## Ce que l'IA retient
 
