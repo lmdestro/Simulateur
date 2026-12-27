@@ -4,7 +4,7 @@ Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché
 
 ## Version 4 (27/12 02:59), approche : suivi de tendance
 
-Résultat avec ces règles : 11 trades, 2 gagnants, moyenne -7.83% par trade, total -43.09$.
+Résultat avec ces règles : 12 trades, 2 gagnants, moyenne -7.95% par trade, total -47.68$.
 
 Son bilan : Après 31 trades, l'approche actuelle (suivi de tendance) a perdu. Il est nécessaire de changer d'approche.
 
@@ -85,33 +85,50 @@ Son bilan : Bases souples et très agressives données au départ. Mise fixe de 
 
 | Approche | Trades | Gagnants | Moyenne par trade | Total |
 |---|---|---|---|---|
-| suivi de tendance (en cours) | 43 | 7 | -8.50 % | -182.66 $ |
+| suivi de tendance (en cours) | 44 | 7 | -8.51 % | -187.25 $ |
 
 Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 
 ## Ce qui gagne et ce qui perd
 
 - long : 32 trades, 4 gagnants, moyenne -10.82% par trade, total -173.14$
-- short : 11 trades, 3 gagnants, moyenne -1.73% par trade, total -9.52$
-- dans le sens de 1h et 4h : 17 trades, 1 gagnants, moyenne -11.43% par trade, total -97.18$
+- short : 12 trades, 3 gagnants, moyenne -2.35% par trade, total -14.11$
+- dans le sens de 1h et 4h : 18 trades, 1 gagnants, moyenne -11.31% par trade, total -101.77$
 - contre 1h ou 4h : 26 trades, 6 gagnants, moyenne -6.58% par trade, total -85.48$
-- levier 10 : 21 trades, 4 gagnants, moyenne -4.23% par trade, total -44.39$
+- levier 10 : 22 trades, 4 gagnants, moyenne -4.45% par trade, total -48.98$
 - levier 20 : 22 trades, 3 gagnants, moyenne -12.57% par trade, total -138.27$
-- avec la MA200 1h : 24 trades, 5 gagnants, moyenne -7.90% par trade, total -94.77$
+- avec la MA200 1h : 25 trades, 5 gagnants, moyenne -7.95% par trade, total -99.36$
 - contre la MA200 1h : 19 trades, 2 gagnants, moyenne -9.25% par trade, total -87.88$
-- score graphique 3 à 5 dans le sens du trade : 16 trades, 2 gagnants, moyenne -9.18% par trade, total -73.44$
+- score graphique 3 à 5 dans le sens du trade : 17 trades, 2 gagnants, moyenne -9.18% par trade, total -78.03$
 - score graphique négatif dans le sens du trade : 16 trades, 3 gagnants, moyenne -7.58% par trade, total -60.68$
 - MACD qui vient de croiser dans le bon sens : 4 trades, 0 gagnants, moyenne -11.78% par trade, total -23.57$
 - volume fort à l'entrée (x1,5 et plus) : 8 trades, 1 gagnants, moyenne -6.69% par trade, total -26.77$
 - volume faible (moins de x0,8) : 18 trades, 2 gagnants, moyenne -9.19% par trade, total -82.73$
-- entrée collée à une résistance (long) ou un support (short) : 33 trades, 6 gagnants, moyenne -7.34% par trade, total -121.14$
+- entrée collée à une résistance (long) ou un support (short) : 34 trades, 6 gagnants, moyenne -7.40% par trade, total -125.73$
 - moins de 15 min : 7 trades, 0 gagnants, moyenne -12.95% par trade, total -45.33$
-- 15 min et plus : 36 trades, 7 gagnants, moyenne -7.63% par trade, total -137.33$
-- sortie au stop : 28 trades, 0 gagnants, moyenne -15.15% par trade, total -212.13$
+- 15 min et plus : 37 trades, 7 gagnants, moyenne -7.67% par trade, total -141.92$
+- sortie au stop : 29 trades, 0 gagnants, moyenne -14.95% par trade, total -216.72$
 - sortie à l'objectif : 6 trades, 6 gagnants, moyenne +19.65% par trade, total +58.95$
 - sortie décidée par toi : 9 trades, 1 gagnants, moyenne -6.55% par trade, total -29.48$
 
 ## Analyse de chaque trade
+
+**27/12 04:10, PEPE : estimé +2 %, obtenu -3.7 % (-1.83 $) ; DASH : estimé +1.5 %, obtenu -18.1 % (-9.06 $) ; WLD : estimé +0.5 %, obtenu -13.2 % (-6.62 $) ; PUMP : estimé +1.5 %, obtenu -12.4 % (-6.20 $) ; AVAX : estimé +1.5 %, obtenu -12.1 % (-6.07 $)**
+
+- Bilan : 43 trades, 7 gagnants, moyenne -8.50% par trade, total -182.66$
+- Ce qui marche : sortie à l'objectif
+- Enquête PEPE : volume pendant le trade : x1.1 la normale (x7.2 à l'entrée) ; part des achats pendant le trade : 59% ; Bitcoin a fait -0.04% pendant le trade ; support à 1.06% du prix d'entrée, avant ton objectif de 1.5% ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête DASH : volume pendant le trade : x1.5 la normale (x0.1 à l'entrée) ; part des achats pendant le trade : 42% ; Bitcoin a fait -0.20% pendant le trade : le marché entier est allé contre toi ; résistance à 0.20% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +3/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête WLD : volume pendant le trade : x0.8 la normale (x0.4 à l'entrée) ; part des achats pendant le trade : 45% ; Bitcoin a fait -0.26% pendant le trade : le marché entier est allé contre toi ; résistance à 0.83% du prix d'entrée, avant ton objectif de 1.5% ; graphique à l'entrée : score -3/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
+- Enquête PUMP : volume pendant le trade : x0.7 la normale (x0.6 à l'entrée) ; part des achats pendant le trade : 48% ; Bitcoin a fait -0.19% pendant le trade : le marché entier est allé contre toi ; résistance à 0.16% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; stop de 0.5% plus petit que l'agitation normale sur 1h (0.9%) ; graphique à l'entrée : score +5/5 dans ton sens ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
+- Enquête AVAX : volume pendant le trade : x0.4 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 58% ; Bitcoin a fait -0.30% pendant le trade : le marché entier est allé contre toi ; résistance à 0.26% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +1/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : STRK long x20 : entrée trop tardive, stop trop serré (le prix est reparti dans ton sens après la sortie)
+- Cause selon l'IA : TAO long x20 : levier trop gros (20) et entrée trop tardive
+- Cause selon l'IA : ALGO long x20 : estimé +1.5% vs obtenu -15.2% -> écart important, peut-être un problème de timing ou de volume
+- Cause selon l'IA : ONDO long x10 : levier trop gros (10) et entrée trop tardive
+- Cause selon l'IA : DASH long x20 : levier trop gros (20) et entrée trop tardive, marché entier allé contre toi
+- Cause selon l'IA : WLD long x10 : levier trop gros (10) et entrée trop tardive, marché entier allé contre toi
+- Décision : règles gardées
 
 **27/12 03:37, PEPE : estimé +1.5 %, obtenu +22.3 % (+11.17 $) ; TAO : estimé +1.6 %, obtenu -27.0 % (-13.51 $) ; ALGO : estimé +1.5 %, obtenu -15.2 % (-7.58 $) ; ONDO : estimé +1.2 %, obtenu -6.9 % (-3.46 $) ; ZRO : estimé +1.5 %, obtenu +11.9 % (+5.94 $) ; STRK : estimé +2 %, obtenu -11.7 % (-5.86 $)**
 
