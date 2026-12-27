@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 20 (27/12 21:06), force relative, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 33 gagnants, 50 trades, -20.03$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance :
+- Entrée trop tardive :
+- Stop trop serré (le prix est reparti dans ton sens après la sortie) :
+- Gain laissé filer (au mieux positif, fini perdant) :
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 19 (27/12 20:29), force relative, levier x3
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -0.52% par trade, total -0.26$.
@@ -423,6 +444,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 55 trades, 21 gagnants, moyenne -1.25% par trade, total -34.44$
 
 ## Analyse de chaque trade
+
+**27/12 21:06, NIGHT : estimé +0.5 %, obtenu -0.5 % (-0.26 $)**
+
+- Bilan : 33 gagnants, 50 trades, -20.03$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Ne pas attendre trop longtemps avant d'œ
+- Problème : Mauvais sens par rapport à la tendance :
+- Problème : Entrée trop tardive :
+- Problème : Stop trop serré (le prix est reparti dans ton sens après la sortie) :
+- Problème : Gain laissé filer (au mieux positif, fini perdant) :
+- Décision : règles corrigées
 
 **27/12 20:29, PUMP : estimé +1.5 %, obtenu -4.2 % (-2.10 $) ; NIGHT : estimé -2.5 %, obtenu -4.6 % (-2.29 $)**
 
