@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 8 (27/12 08:38), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : Le suivi d'élan semble être la meilleure approche, mais il faut ajuster le levier et la gestion des stops.
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance : Pour ZRO short, STRK short, SHIB short, TAO long, TAO long, STRK long, NEAR long, le sens de la tendance était mauvais.
+- Entrée trop tardive : Pour STRK short, STRK long, le signal d'entrée n'a pas été pris à temps.
+- Stop trop serré : Pour ICP long, STRK short, STRK long, le stop a été atteint trop rapidement.
+- Gain laissé filer : Pour PUMP short, TAO long, ICP long, le gain a été laissé filer.
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3).
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Réduire le levier à 3 pour limiter les pertes potentielles.
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment.
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains.
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens.
+
 ## Version 7 (27/12 08:19), suivi d'élan, levier x4
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -7.32% par trade, total -3.66$.
@@ -161,6 +183,16 @@ Pas encore de trade fermé.
 - sortie décidée par toi : 17 trades, 7 gagnants, moyenne -3.30% par trade, total -28.03$
 
 ## Analyse de chaque trade
+
+**27/12 08:38, NEAR : estimé +2 %, obtenu -7.3 % (-3.66 $)**
+
+- Bilan : Le suivi d'élan semble être la meilleure approche, mais il faut ajuster le levier et la gestion des stops.
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Problème : Mauvais sens par rapport à la tendance : Pour ZRO short, STRK short, SHIB short, TAO long, TAO long, STRK long, NEAR long, le sens de la tendance était mauvais.
+- Problème : Entrée trop tardive : Pour STRK short, STRK long, le signal d'entrée n'a pas été pris à temps.
+- Problème : Stop trop serré : Pour ICP long, STRK short, STRK long, le stop a été atteint trop rapidement.
+- Problème : Gain laissé filer : Pour PUMP short, TAO long, ICP long, le gain a été laissé filer.
+- Décision : règles corrigées
 
 **27/12 08:19, TAO : estimé +4.3 %, obtenu -15.2 % (-7.59 $) ; STRK : estimé +10 %, obtenu -26.8 % (-13.40 $)**
 
