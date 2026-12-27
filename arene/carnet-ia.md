@@ -1,8 +1,8 @@
 # Journal du labo
 
-21384 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 12, dont 1 retenues.
+23345 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 15, dont 2 retenues.
 
-Note à battre : **15.37**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **15.72**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
 ## Stratégies en direct
 
@@ -19,18 +19,16 @@ Note à battre : **15.37**. C'est la meilleure note obtenue par pure chance sur 
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| fond < -2.23 et h24 > -1.54 et meche > 0 et place24 < 70.1 ; long seulement ; stop 3.5 %, objectif 3.84 %, 480 min max | 5.36 | +1.42 % | 77 % | +0.23 % |
-| fond < -2.23 et force < 0.261 et h24 > -1.8 ; long seulement ; stop 3.5 %, objectif 6.43 %, 480 min max | 5.26 | +1.68 % | 76 % | +0.23 % |
-| fond < -2.23 et force < 0.233 et h24 > -1.8 et serie < 1.04 ; long seulement ; stop 3.49 %, objectif 6.43 %, 480 min max | 5.25 | +1.65 % | 75 % | +0.27 % |
-| acheteurs < 56.6 et fond < -2.19 et h24 > -1.8 et ma200 < 1.31 ; long seulement ; stop 2.85 %, objectif 3.79 %, 480 min max | 4.28 | +1.19 % | 75 % | +0.07 % |
-| acheteurs < 43.8 et fond < -2.24 et place24 < 67.5 ; long seulement ; stop 3.5 %, objectif 3.09 %, 480 min max | 3.05 | +0.80 % | 69 % | +0.04 % |
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons ont montré que des conditions telles que le volume élevé, la part des achats au marché et la réaction de Bitcoin étaient souvent des indicateurs de trades perdants. Il est donc important d'éviter ces signaux potentiellement négatifs.
+Les dernières pertes et abandonnés suggèrent que les volumes élevés et les entrées près d'obstacles (supports) sont des facteurs critiques. Les conditions de marché entier en désaccord avec la direction prédite du trade et l'entrée en désaccord avec le graphique sont également des points d'attention.
 
 ## Journal
 
+- 27/12 09:30 : Idée de l'IA « Stratégie de Force Relative et de Meche » : rejetée par le labo. force > 10 et meche > 70 ; long seulement ; stop 3 %, objectif 5 %, 420 min max
+- 27/12 09:30 : Idée de l'IA « Stratégie de Compression et de Bollinger » : rejetée par le labo. bollinger < -1.5 et compression < 0.6 ; long seulement ; stop 2 %, objectif 7 %, 240 min max
+- 27/12 09:30 : Idée de l'IA « Stratégie de Comportement de la Foule et » : retenue par le labo (+0.09 % par trade). foule > 20 et h1 < -0.5 et ma200 < -1 ; long seulement ; stop 2.5 %, objectif 6 %, 325 min max
 - 27/12 09:21 : Idée de l'IA « Stratégie de volume et de pression des a » : rejetée par le labo. acheteurs > 50 et btc1h < -0.25 et foule < 10 et volume > 0.5 ; long seulement ; stop 3 %, objectif 8 %, 480 min max
 - 27/12 09:21 : Idée de l'IA « Stratégie de volatilité et de réaction à » : rejetée par le labo. btc1h > 0.35 et compression < 0.6 et ma200 > 0.02 et place24 < 30 ; long seulement ; stop 2.5 %, objectif 6 %, 360 min max
 - 27/12 09:21 : Idée de l'IA « Stratégie du mélange de pression et de m » : rejetée par le labo. fond < -2.25 et foule > 20 et h24 < -2.54 et meche > 60 ; long seulement ; stop 3.5 %, objectif 8 %, 420 min max
