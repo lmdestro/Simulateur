@@ -1,8 +1,8 @@
 # Journal du labo
 
-148803 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 48, dont 4 retenues.
+150322 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 48, dont 4 retenues.
 
-Note à battre : **11.05**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **11.08**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
 ## Stratégies en direct
 
@@ -24,7 +24,7 @@ Note à battre : **11.05**. C'est la meilleure note obtenue par pure chance sur 
 | fond < -2.09 et force < 0.0363 et ma50 < -0.517 et meche > -101 ; long seulement ; stop 1.49 %, objectif 3.64 %, 315 min max | 3.24 | +0.31 % | 48 % | +0.07 % |
 | fond < -2.09 et force < -0.299 et ma50 < -0.612 ; long seulement ; stop 1.49 %, objectif 3.35 %, 315 min max | 3.22 | +0.25 % | 48 % | +0.13 % |
 | acheteurs < 37 et fond < -2.21 et force < 0.0686 et macd < 0.137 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.21 | +0.82 % | 59 % | +0.10 % |
-| acheteurs < 37 et fond < -2.21 et force < 0.069 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.14 | +0.80 % | 59 % | +0.10 % |
+| acheteurs < 37 et fond < -2.21 et force < 0.0536 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.11 | +0.78 % | 58 % | +0.10 % |
 | acheteurs < 37 et fond < -2.21 et force < 0.069 et rsi < 0.996 ; long seulement ; stop 1.38 %, objectif 3.62 %, 435 min max | 3.11 | +0.78 % | 58 % | +0.09 % |
 | btc1h < -0.15 et ma200 < -1.64 et place24 < 22.4 ; long seulement ; stop 1.27 %, objectif 3.64 %, 435 min max | 3.11 | +0.23 % | 43 % | +0.41 % |
 | compression < 1.13 et fond < -1.79 et macd < 0.118 et place24 < 30 ; long seulement ; stop 1.14 %, objectif 3.42 %, 435 min max | 3.10 | +0.31 % | 45 % | +0.05 % |
