@@ -1,8 +1,8 @@
 # Journal du labo
 
-99292 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 33, dont 2 retenues.
+101527 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 36, dont 2 retenues.
 
-Note à battre : **242.22**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **252.77**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
 ## Stratégies en direct
 
@@ -20,16 +20,16 @@ Note à battre : **242.22**. C'est la meilleure note obtenue par pure chance sur
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
 | fond < -1.78 et h24 > -0.576 et place24 < 42.7 ; long seulement ; stop 3.5 %, objectif 0.74 %, 480 min max | 13.49 | +0.40 % | 92 % | +0.22 % |
-| fond < -1.78 et h24 > -0.576 et h4 < 0.675 et place24 < 42.7 ; long seulement ; stop 3.5 %, objectif 0.65 %, 480 min max | 11.47 | +0.35 % | 94 % | +0.13 % |
-| btc1h < 1.19 et fond < -1.78 et h24 > -0.581 et place24 < 42.7 ; long seulement ; stop 3.5 %, objectif 0.74 %, 480 min max | 11.44 | +0.39 % | 92 % | +0.22 % |
-| btc1h > -0.293 et fond < -1.89 et h24 > -1.8 et ma50 < -0.26 ; long seulement ; stop 3.01 %, objectif 1.09 %, 480 min max | 2.63 | +0.57 % | 86 % | +0.30 % |
 
 ## Ce que l'IA retient
 
-Les analyses de pertes suggèrent que l'entrée dans des trades contre la tendance de fond (part des achats élevée pendant le trade) et des entrées collées à des obstacles (support/résistance) peuvent augmenter le risque de pertes. Le marché entier allant contre nous est également un facteur important. Il faut donc éviter de trader des cryptos dont le volume est faible par rapport à la normale et de
+Les pertes récentes suggèrent que les conditions de marché favorables sont plus courtes et plus abruptes, avec des volumes réduits pendant les trades. Les signaux contre le mouvement général du marché (Bitcoin) sont également fréquents, ce qui indique que les conditions de marché doivent être favorables et que le volume de trade doit être relativement faible. Les entrées proches des obstacles (bou
 
 ## Journal
 
+- 27/12 10:44 : Idée de l'IA « Stratégie de force relative et pression » : rejetée par le labo. btc1h < 0.2 et force > 0.15 et place24 > 0.5 et volume1h > 0.3 ; long seulement ; stop 1.5 %, objectif 4 %, 240 min max
+- 27/12 10:44 : Idée de l'IA « Stratégie de mèche de rejet et pression » : rejetée par le labo. btc15 > 0.3 et meche > 40 et place24 > 0.7 et volume1h > 0.4 ; long seulement ; stop 1.2 %, objectif 5 %, 300 min max
+- 27/12 10:44 : Idée de l'IA « Stratégie de pression de volume » : rejetée par le labo. btc15 > 0.3 et place24 > 0.5 et volume > 0.3 et volume1h < 0.3 ; long seulement ; stop 1.2 %, objectif 3 %, 240 min max
 - 27/12 10:33 : Idée de l'IA « Stratégie de la foule et de la variance » : rejetée par le labo. compression < 0.5 et foule > 25 et h1 > 0 ; long seulement ; stop 3.5 %, objectif 6 %, 240 min max
 - 27/12 10:33 : Idée de l'IA « Stratégie de la force relative et du fo » : rejetée par le labo. force > 1.5 et h1 > 0 ; long seulement ; stop 2.5 %, objectif 4 %, 180 min max
 - 27/12 10:33 : Idée de l'IA « Stratégie des mèches de rejet et du fond » : rejetée par le labo. fond < -3 et meche > 40 ; long seulement ; stop 3.5 %, objectif 2 %, 300 min max
