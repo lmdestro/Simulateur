@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 8 (27/12 05:57), approche : suivi de tendance
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 12 gagnants, 46 perdants, moyenne -6.95% par trade, total -201.41$
+
+Causes des pertes, selon elle :
+
+- ALGO: Entrée collée à l'obstacle (résistance) et stop trop serré (0.5% vs agitation normale 0.7%).
+- TAO: Graphique à l'entrée négatif et stop trop serré (1% vs agitation normale 1.0%).
+- RENDER: Stop trop serré (1.2% vs agitation normale 0.6%).
+- ARB: Stop trop serré (1.2% vs agitation normale 0.8%).
+
+Ses nouvelles règles :
+
+- Sens du trade: Préférer les shorts en dessous de la MA200 1h et les longs au-dessus.
+- Entrée: Utiliser des signaux de graphique (score graphique, croisement MACD, rebond sur moyenne mobile) avec un volume suffisant (x1,5 minimum).
+- Levier: 10 si le score est de 3 à 5, 20 si le score est de 4 ou 5.
+- Stop: 0,5 à 1,2 % du prix, ajusté en fonction de l'agitation du marché (stop de 1% plus petit que l'agitation normale sur 1h).
+- Objectif: 0,8 à 2 % du prix, ajusté en fonction des conditions du marché.
+- Mise: 50$
+
 ## Version 7 (27/12 05:27), approche : suivi de tendance
 
 Résultat avec ces règles : 3 trades, 1 gagnants, moyenne -4.97% par trade, total -7.45$.
@@ -179,6 +201,20 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 - sortie décidée par toi : 19 trades, 5 gagnants, moyenne -4.51% par trade, total -42.82$
 
 ## Analyse de chaque trade
+
+**27/12 05:57, INJ : estimé +1.4 %, obtenu +11.6 % (+5.81 $) ; ALGO : estimé +1 %, obtenu -4.8 % (-2.38 $) ; TAO : estimé +2 %, obtenu -21.8 % (-10.88 $)**
+
+- Bilan : 12 gagnants, 46 perdants, moyenne -6.95% par trade, total -201.41$
+- Ce qui marche : Sortie à l'objectif
+- Enquête ALGO : volume pendant le trade : x0.4 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 61% ; Bitcoin a fait -0.06% pendant le trade ; résistance à 0.37% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; stop de 0.5% plus petit que l'agitation normale sur 1h (0.7%) ; graphique à l'entrée : score +1/5 dans ton sens ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
+- Enquête TAO : volume pendant le trade : x0.5 la normale (x0.6 à l'entrée) ; part des achats pendant le trade : 42% ; Bitcoin a fait -0.06% pendant le trade ; résistance à 2.70% du prix d'entrée ; graphique à l'entrée : score -1/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : ALGO: Entrée collée à l'obstacle (résistance) et stop trop serré (0.5% vs agitation normale 0.7%).
+- Cause selon l'IA : TAO: Graphique à l'entrée négatif et stop trop serré (1% vs agitation normale 1.0%).
+- Cause selon l'IA : RENDER: Stop trop serré (1.2% vs agitation normale 0.6%).
+- Cause selon l'IA : ARB: Stop trop serré (1.2% vs agitation normale 0.8%).
+- Cause selon l'IA : ONDO: Stop trop serré (0.8% vs agitation normale 0.8%).
+- Cause selon l'IA : BTC: Stop trop serré (0.6% vs agitation normale 0.3%).
+- Décision : règles corrigées
 
 **27/12 05:27, BTC : estimé +1.5 %, obtenu -3.0 % (-1.49 $) ; DOGE : estimé +1.5 %, obtenu +6.3 % (+3.14 $) ; LINK : estimé +1.5 %, obtenu -5.4 % (-2.70 $)**
 
