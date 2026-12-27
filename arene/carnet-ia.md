@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 15 (27/12 19:40), retour à la moyenne, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : Il est nécessaire de réviser les règles pour améliorer les performances. Les règles suivantes sont proposées pour corriger les problèmes identifiés et optimiser les trades futurs.
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive : dans de nombreux trades perdus, l'entrée a été trop tardive, laissant le marché se déplacer dans le sens opposé avant l'entrée.
+- Stop trop serré : le stop a été mis trop serré dans plusieurs trades perdus, ce qui a conduit à des sorties prématurées et des pertes importantes.
+- Gain laissé filer : dans certains trades, le gain a été laissé filer au lieu d'être pris, ce qui a conduit à des pertes importantes.
+- Levier trop gros : l'utilisation d'un levier trop important a amplifié les pertes dans les trades perdus, surtout ceux qui ont été sortis prématurément.
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment.
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains.
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens.
+
 ## Version 14 (27/12 19:05), retour à la moyenne, levier x3
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -3.10% par trade, total -1.55$.
@@ -317,6 +338,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 42 trades, 16 gagnants, moyenne -1.48% par trade, total -31.09$
 
 ## Analyse de chaque trade
+
+**27/12 19:40, PUMP : estimé -6.4 %, obtenu -3.1 % (-1.55 $)**
+
+- Bilan : Il est nécessaire de réviser les règles pour améliorer les performances. Les règles suivantes sont proposées pour corriger les problèmes identifiés et optimiser les trades futurs.
+- Ce qui marche : Les trades gagnants ont montré que suivre l'élan 1h et 4h avec un volume supérieur à la normale, fixer le stop à -2.5% et l'objectif à +4%, et ne pas attendre trop longtemps avant d'entrer dans les趋势，
+- Problème : Entrée trop tardive : dans de nombreux trades perdus, l'entrée a été trop tardive, laissant le marché se déplacer dans le sens opposé avant l'entrée.
+- Problème : Stop trop serré : le stop a été mis trop serré dans plusieurs trades perdus, ce qui a conduit à des sorties prématurées et des pertes importantes.
+- Problème : Gain laissé filer : dans certains trades, le gain a été laissé filer au lieu d'être pris, ce qui a conduit à des pertes importantes.
+- Problème : Levier trop gros : l'utilisation d'un levier trop important a amplifié les pertes dans les trades perdus, surtout ceux qui ont été sortis prématurément.
+- Décision : règles corrigées
 
 **27/12 19:05, ZEC : estimé +2 %, obtenu -8.2 % (-4.08 $) ; STRK : estimé -2 %, obtenu -2.3 % (-1.15 $) ; ALGO : estimé -2.5 %, obtenu -2.3 % (-1.14 $) ; NEAR : estimé -2.5 %, obtenu -8.4 % (-4.19 $)**
 
