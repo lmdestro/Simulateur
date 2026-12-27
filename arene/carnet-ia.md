@@ -1,14 +1,14 @@
 # Journal du labo
 
-379486 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 159, dont 7 retenues.
+381176 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 159, dont 7 retenues.
 
 Note à battre : **7.61**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.8, acheteurs 49.7, place24 52.8 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.8, acheteurs 49.7, place24 53.0 (attendu : vers 50).
 
 ## Stratégies en direct
 
-- **S23** (labo, « croisement ») : ma200 < -1.73 et volume1h < 2.46 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 2 trades, -2.01 $. Attendu au labo : +0.08 % du prix par trade.
+- **S23** (labo, « croisement ») : ma200 < -1.73 et volume1h < 2.46 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 3 trades, -6.19 $. Attendu au labo : +0.08 % du prix par trade.
 - **S24** (labo, « croisement ») : ma200 < -1.7 et meche < 0 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 2 %, 320 min max. En direct : 2 trades, +21.54 $. Attendu au labo : +0.05 % du prix par trade.
 - **S25** (labo, « croisement ») : bollinger < 12.8 et ma200 < -2.64 et place24 < 33.3 ; long seulement ; stop 0.5 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.02 % du prix par trade.
 - **S26** (labo, « croisement ») : h4 < -1.28 et m15 < -0.159 et ma200 < -2.64 ; long seulement ; stop 0.48 %, objectif 7.92 %, suiveur 3 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.02 % du prix par trade.
@@ -135,6 +135,7 @@ Sur les stratégies abandonnées, les pertes sont principalement dues à une ent
 
 ## Enquêtes sur les dernières pertes
 
+- STRK (S23, -4.18 $) : volume pendant le trade : x1.5 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 32% ; Bitcoin a fait -0.14% pendant le trade ; résistance à 0.20% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 6.38% ; stop de 0.66% plus petit que l'agitation normale sur 1h (1.2%) ; graphique à l'entrée : score -2/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : The $10B question: Where is crypto safe after 2026
 - MORPHO (S28, -3.39 $) : volume pendant le trade : x2.8 la normale (x9.0 à l'entrée) ; part des achats pendant le trade : 56% ; Bitcoin a fait +1.00% pendant le trade ; résistance à 0.06% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 8% ; graphique à l'entrée : score +0/5 dans ton sens ; actualité sur ce coin : aucune trouvée ; actualité générale : The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers ; Bitcoin s government adoption came with a hefty price tag in 2026
 - NEXO (S28, -1.49 $) : volume pendant le trade : x0.5 la normale (x2.7 à l'entrée) ; part des achats pendant le trade : 75% ; Bitcoin a fait +0.84% pendant le trade ; résistance à 0.19% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 8% ; stop de 0.84% plus petit que l'agitation normale sur 1h (1.6%) ; graphique à l'entrée : score -2/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers ; Bitcoin s government adoption came with a hefty price tag in 2026
 - CAKE (S15, -3.17 $) : volume pendant le trade : x0.7 la normale (x0.3 à l'entrée) ; part des achats pendant le trade : 49% ; Bitcoin a fait +0.31% pendant le trade : le marché entier est allé contre toi ; support à 0.33% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 8% ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers ; Bitcoin s government adoption came with a hefty price tag in 2026
@@ -149,4 +150,3 @@ Sur les stratégies abandonnées, les pertes sont principalement dues à une ent
 - NIGHT (suivi de tendance, -5.44 $) : volume pendant le trade : x1.5 la normale (x1.5 à l'entrée) ; part des achats pendant le trade : 43% ; Bitcoin a fait +1.54% pendant le trade ; résistance à 0.33% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +5/5 dans ton sens ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
 - MORPHO (suivi de tendance, -3.43 $) : volume pendant le trade : x1.1 la normale (x3.3 à l'entrée) ; part des achats pendant le trade : 43% ; Bitcoin a fait +1.69% pendant le trade : le marché entier est allé contre toi ; support à 0.19% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
 - QNT (suivi de tendance, -1.54 $) : volume pendant le trade : x0.8 la normale (x0.8 à l'entrée) ; part des achats pendant le trade : 36% ; Bitcoin a fait +1.62% pendant le trade : le marché entier est allé contre toi ; support à 0.05% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
-- GRAM (suivi de tendance, -1.95 $) : volume pendant le trade : x0.6 la normale (x0.3 à l'entrée) ; part des achats pendant le trade : 52% ; Bitcoin a fait +1.53% pendant le trade : le marché entier est allé contre toi ; support à 0.14% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; stop de 0.6% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score +1/5 dans ton sens ; actualité sur ce coin : aucune trouvée
