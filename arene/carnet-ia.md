@@ -250,6 +250,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 14:09, JST : estimé -2.5 %, obtenu -0.6 % (-0.30 $)**
+
+- Bilan : 22 gagnants, moyenne +0.33% par trade, total +3.66$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
+- Problème : Entrée trop tardive dans le trade PERDU ALGO short x10 : estimé -1.5%, obtenu -16.1% de la mise (-8.05$).
+- Problème : Stop trop serré dans le trade PERDU JST short x3 : estimé -2.5%, obtenu -0.6% de la mise (-0.30$). Le prix a continué à baisser après la sortie.
+- Problème : Gain laissé filer dans le trade PERDU ICP short x10 : estimé -3.9%, obtenu -14.5% de la mise (-7.27$). Le prix a continué à baisser après la sortie.
+- Problème : Levier trop gros dans le trade PERDU JST long x3 : estimé +1.5%, obtenu -1.3% de la mise (-0.66$). Le levier a amplifié la perte.
+- Décision : règles gardées
+
 **27/12 13:32, STRK : estimé -2.5 %, obtenu +13.0 % (+6.51 $) ; UNI : estimé +6.9 %, obtenu -2.5 % (-1.24 $) ; TAO : estimé +2.5 %, obtenu +2.5 % (+1.23 $)**
 
 - Bilan : 21 trades, 12 gagnants, moyenne +0.38% par trade, total +3.96$
