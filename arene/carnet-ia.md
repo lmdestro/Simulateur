@@ -1,10 +1,10 @@
 # Journal du labo
 
-298129 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 123, dont 4 retenues.
+299596 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 126, dont 4 retenues.
 
 Note à battre : **7.60**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 51.0, bollinger 53.7, acheteurs 49.9, place24 48.8 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 51.1, bollinger 53.7, acheteurs 50.0, place24 48.8 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -24,10 +24,13 @@ Contrôle des mesures, valeur médiane : rsi 51.0, bollinger 53.7, acheteurs 49.
 
 ## Ce que l'IA retient
 
-Les pertes notables ont souvent été associées à des conditions de marché ou de volume inattendues, des mouvements de Bitcoin contraires aux attentes, ou des entrées trop proches de résistances importantes. Les conditions trop rares pour générer des signaux suffisants peuvent conduire à des tests inutiles et à des pertes inutiles.
+Les pertes et les abandonnements mettent en évidence la nécessité de respecter certaines conditions pour maximiser les gains. Les volumes excessifs ou insuffisants, la réaction de Bitcoin, la position de la foule des acheteurs, ainsi que le comportement du graphique jouent des rôles cruciaux. Il est essentiel de ne pas entrer dans une position lorsque le marché semble délibérément aller contre la叵
 
 ## Journal
 
+- 27/12 19:40 : Idée de l'IA « Stratégie du Ralentissement Bollinger » : rejetée par le labo. compression < 3.5 et volume1h > 1.5 ; long seulement ; stop 0.6 %, objectif 6.65 %, suiveur 1.3 %, 240 min max
+- 27/12 19:40 : Idée de l'IA « Stratégie du Volume Élastique » : rejetée par le labo. ma200 < -2.5 et volume1h < 1 ; long seulement ; stop 0.62 %, objectif 8 %, suiveur 1.3 %, 300 min max
+- 27/12 19:40 : Idée de l'IA « Stratégie du Rejet de Foule » : rejetée par le labo. meche > 75 et rsi > 80 ; long seulement ; stop 0.5 %, objectif 6.38 %, suiveur 1.3 %, 240 min max
 - 27/12 19:30 : Idée de l'IA « Récession cryptomonnaire et force baissi » : rejetée par le labo. force < -0.2 et foule < 40 et ma50 < -1.7 ; long seulement ; stop 0.6 %, objectif 5.8 %, suiveur 1.3 %, 360 min max
 - 27/12 19:30 : Idée de l'IA « Compression de la foule et épuisement du » : rejetée par le labo. compression > 1.2 et foule > 55 et ma200 < -3.01 ; long seulement ; stop 0.4 %, objectif 7 %, suiveur 1.3 %, 240 min max
 - 27/12 19:30 : Idée de l'IA « Mélange de forces et de mèches » : rejetée par le labo. btc1h < -0.25 et force < -0.18 et foule < 50 et meche < -80 ; long seulement ; stop 0.65 %, objectif 6.35 %, suiveur 1.3 %, 180 min max
@@ -125,9 +128,6 @@ Les pertes notables ont souvent été associées à des conditions de marché ou
 - 27/12 14:17 : Idée de l'IA « Stratégie Mélange de Tendance et de Boll » : rejetée par le labo. bollinger > 0.85 et btc15 < -0.25 et btc1h < -0.3 et foule > 0.5 ; long seulement ; stop 0.55 %, objectif 7 %, suiveur 1.3 %, 180 min max
 - 27/12 14:07 : Idée de l'IA « Foule de Vendeurs » : retenue par le labo (+0.07 % par trade). btc1h < -0.1 et foule < 41.8 et ma200 < -2.23 et meche > -50 ; long seulement ; stop 1.3 %, objectif 6 %, suiveur 1.3 %, 245 min max
 - 27/12 14:07 : Idée de l'IA « Compression avant Explosion » : retenue par le labo (+0.12 % par trade). bollinger < 15 et btc1h < -0.05 et ma200 < -2 et place24 < 50 ; long seulement ; stop 1.1 %, objectif 7 %, suiveur 1.3 %, 300 min max
-- 27/12 14:07 : Idée de l'IA « Bougie de Force » : retenue par le labo (+0.08 % par trade). btc1h < -0.05 et h1 < -0.1 et ma200 < -1.29 ; long seulement ; stop 1.2 %, objectif 6 %, suiveur 1.3 %, 240 min max
-- 27/12 13:56 : Idée de l'IA « Stratégie de la Foule Haussière » : rejetée par le labo. btc1h < -0.25 et foule > 0.5 et ma20 < -0.8 et ma200 < -3 ; long seulement ; stop 0.4 %, objectif 5.5 %, suiveur 1.3 %, 300 min max
-- 27/12 13:56 : Idée de l'IA « Stratégie de Compression avant Explosion » : rejetée par le labo. btc1h < -0.3 et compression < 0.8 et h24 < -1.5 et ma200 < -3.5 ; long seulement ; stop 0.5 %, objectif 6.5 %, suiveur 1.3 %, 360 min max
 
 ## Abandonnées
 
