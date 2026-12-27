@@ -1,22 +1,22 @@
-# Labo de stratégies, solde : 9557.57 $
+# Labo de stratégies, solde : 9558.15 $
 
-**-442.43 $ (-4.42 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 21:26.
+**-441.85 $ (-4.42 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 21:28.
 
-Depuis le passage au labo (27/12 08:28) : **-69.87 $**, 53 trades fermés.
+Depuis le passage au labo (27/12 08:28) : **-69.29 $**, 53 trades fermés.
 
 | | |
 |---|---|
 | Argent libre | 9299.10 $ |
-| Valeur des coins détenus | 258.46 $ |
-| **Solde total** | **9557.57 $** |
+| Valeur des coins détenus | 259.05 $ |
+| **Solde total** | **9558.15 $** |
 | Gains et pertes encaissés | -450.90 $ |
-| Frais, spread et financement (déjà déduits) | -166.88 $ |
+| Frais, spread et financement (déjà déduits) | -166.79 $ |
 
 | Comparaison | Solde |
 |---|---|
-| Garder du Bitcoin | 10192.18 $ |
-| Hasard | 9982.37 $ |
-| IA | 9557.57 $ |
+| Garder du Bitcoin | 10203.18 $ |
+| Hasard | 9979.97 $ |
+| IA | 9558.15 $ |
 
 Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 dernières).
 
@@ -33,17 +33,17 @@ Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 derniè
 | S31 | labo | 0 | - | 0/3 | à l'essai |
 | S23 | labo | 2 | 🔴 -2.01 $ | 0/3 | à l'essai |
 
-[Leurs règles et le journal du labo](carnet-ia.md). 373809 stratégies testées, 1 abandonnées en direct.
+[Leurs règles et le journal du labo](carnet-ia.md). 375339 stratégies testées, 1 abandonnées en direct.
 
 ## Trades en cours
 
 | Coin | Stratégie | Sens | Résultat | Prix d'entrée | Prix actuel | Stop / objectif |
 |---|---|---|---|---|---|---|
 | ATOM | ancienne | Long x20 | 🟢 +0.90 $ (+1.8 %) | 0.936 $ | 0.938 $ | -1.2 % / +1.5 % |
-| BNB | ancienne | Long x20 | 🟢 +5.63 $ (+11.3 %) | 467.60 $ | 470.80 $ | -1.2 % / +1.5 % |
-| JST | ancienne | Short x10 | 🔴 -0.16 $ (-0.3 %) | 0.1704 $ | 0.1703 $ | -1.2 % / +1.5 % |
-| POL | ancienne | Short x10 | 🔴 -1.20 $ (-2.4 %) | 0.05657 $ | 0.05664 $ | -1.2 % / +1.2 % |
-| ALGO | S23 | Long x10 | 🟢 +3.29 $ (+6.6 %) | 0.1053 $ | 0.1061 $ | -0.66 % / +6.38 % |
+| BNB | ancienne | Long x20 | 🟢 +6.27 $ (+12.5 %) | 467.60 $ | 471.10 $ | -1.2 % / +1.5 % |
+| JST | ancienne | Short x10 | 🔴 -0.42 $ (-0.8 %) | 0.1704 $ | 0.1704 $ | -1.2 % / +1.5 % |
+| POL | ancienne | Short x10 | 🔴 -1.47 $ (-2.9 %) | 0.05657 $ | 0.05667 $ | -1.2 % / +1.2 % |
+| ALGO | S23 | Long x10 | 🟢 +3.76 $ (+7.5 %) | 0.1053 $ | 0.1062 $ | -0.66 % / +6.38 % |
 
 5 trades ouverts, 140 fermés dont 37 gagnants. Mise fixe : 50 $ par trade, avant levier.
 
@@ -204,7 +204,7 @@ Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 derniè
 
 Labo : 46 cryptos. Écartées, prix douteux ou figés : TRX, SHIB, PEPE, ETC.
 
-Technique : 21 appels à l'IA, 0 ratés ; 645 relevés, 21 erreurs ; 21.7 h simulées au total. Actualité : Cointelegraph, Decrypt.
+Technique : 21 appels à l'IA, 0 ratés ; 651 relevés, 21 erreurs ; 21.7 h simulées au total. Actualité : Cointelegraph, Decrypt.
 
 ## Messages techniques (heure UTC)
 
