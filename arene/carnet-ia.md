@@ -486,6 +486,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 22:28, NIGHT : estimé -2.5 %, obtenu +8.8 % (+4.40 $)**
+
+- Bilan : 38 gagnants, moyenne -0.68% par trade, total -30.11$
+- Ce qui marche : Version 22 a donné les meilleurs résultats avec 2 trades, 2 gagnants, moyenne +6.44% par trade, total +6.44$
+- Problème : Perte sur ARB short x3 : mauvais sens par rapport à la tendance (estimé -2.5%, obtenu -2.9%)
+- Problème : Perte sur UNI short x3 : mauvais sens par rapport à la tendance (estimé +2.8%, obtenu -2.5%)
+- Problème : Perte sur STRK long x3 : entrée trop tardive (estimé +0.5%, obtenu -2.1%)
+- Problème : Perte sur ALGO long x3 : entrée trop tardive (estimé +0.5%, obtenu -0.9%)
+- Décision : règles gardées
+
 **27/12 22:16, ZEC : estimé -2.5 %, obtenu +4.1 % (+2.04 $)**
 
 - Bilan : +28.30$
