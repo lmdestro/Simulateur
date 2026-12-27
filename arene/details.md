@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+10.26 $** en 14 trades, dont 10 gagnants. 2.2 h simulées.
+Résultat cumulé, toutes remises comprises : **+10.26 $** en 14 trades, dont 10 gagnants. 2.3 h simulées.
 
 ## Stratégies en jeu
 
@@ -9,7 +9,7 @@ Résultat cumulé, toutes remises comprises : **+10.26 $** en 14 trades, dont 10
 - **B6** : jouer contre pente de régression 30 s (force 3.49), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 0.7 ; stop 0.378 %, objectif 0.27 %, suiveur 0.42 %, 177 s maximum. Depuis son dernier réglage : 6 trades, +22.23 $. Corrections : 0. Attendu : +0.021 % du prix par trade. Note -0.09. Sur prix inédits : 4 trades, +0.045 % en moyenne.
 - **B7** : ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.49), volume ≥ 3 fois la normale, confirmé par rond 30 s ≥ 0.7 ; stop 0.681 %, objectif 0.118 %, suiveur 0.663 %, 271 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.073 % du prix par trade. Note 4.32. Sur prix inédits : 0 trades, +0.000 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 5866598 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 5875308 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
 
 ## Banc d'essai
 
@@ -65,7 +65,7 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 |---|---|---|---|---|---|---|
 | 00:29:54 | SOL Short x50 (B6) | 179 s | durée | +0.52 $ | 🟢 +2.34 $ |  |
 | 00:29:50 | BTC Short x50 (B6) | 179 s | durée | +0.52 $ | 🟢 +2.62 $ |  |
-| 00:26:45 | SOL Long x50 (B6) | 22 s | objectif | +0.52 $ | 🟢 +5.95 $ |  |
+| 00:26:45 | SOL Long x50 (B6) | 22 s | objectif | +0.52 $ | 🟢 +5.95 $ | bonne sortie, ça a encore baissé contre lui |
 | 00:18:25 | ETH Long x50 (B6) | 179 s | durée | +0.49 $ | 🟢 +1.68 $ | bonne sortie, ça a encore baissé contre lui |
 | 00:14:52 | BTC Long x50 (B6) | 179 s | objectif | +0.49 $ | 🟢 +6.37 $ | sortie correcte |
 | 00:14:49 | XRP Long x50 (B6) | 179 s | durée | +0.49 $ | 🟢 +3.26 $ | bonne sortie, ça a encore baissé contre lui |
@@ -80,5 +80,5 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 
 Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0318 %, XRP 0.0277 %, BNB 0.0366 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 3244 relevés, 0 erreurs. Labo : 257460 essais réels, 257376 sur faux marché. 
+Technique : 3364 relevés, 0 erreurs. Labo : 266170 essais réels, 266085 sur faux marché. 
 
