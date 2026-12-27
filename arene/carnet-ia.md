@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 5 (27/12 01:27)
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 13 trades, 7 gagnants, moyenne -2.24% par trade, total -14.55$.
+
+Causes des pertes, selon elle :
+
+- GAGNÉ TAO long x10 : estimé +2.5%, obtenu +8.7% de la mise (+4.35$), prix +0.97% (au mieux +1.24%), frais et spread 1.5% de la mise, 13 min, sortie : IA, ordre逆
+- GAGNÉ NIGHT short x7 : estimé -1.5%, obtenu +2.8% de la mise (+1.38$), prix +0.50% (au mieux +0.70%), frais et spread 0.9% de la mise, 26 min, sortie : IA, ord
+- PERDU GRAM long x10 : estimé +0.5%, obtenu -21.5% de la mise (-10.77$), prix -2.05% (au mieux +0.14%), frais et spread 2.4% de la mise, 61 min, sortie : stop à
+- PERDU ZRO short x10 : estimé -2.5%, obtenu -10.8% de la mise (-5.38$), prix -0.97% (au mieux +0.16%), frais et spread 4.2% de la mise, 124 min, sortie : IA, ZRO
+
+Ses nouvelles règles :
+
+- Suivre l'élan : long si 1h et 4h montent, short si 1h et 4h baissent, avec un volume supérieur à la normale (levier 3 à 10).
+- Prendre les excès : short après une forte hausse si RSI au-dessus de 75, long après une forte chute si RSI sous 25 (levier 3 à 10).
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens.
+- Fermer vite un trade dont l'élan 15min et 1h se retourne, et réutiliser les 50$ sur une meilleure occasion (levier 3 à 10).
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Réduire le levier à 3 ou 4 pour limiter les pertes potentielles.
+
 ## Version 4 (27/12 01:00)
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -6.35% par trade, total -3.18$.
@@ -90,6 +112,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 12 trades, 7 gagnants, moyenne -0.63% par trade, total -3.78$
 
 ## Analyse de chaque trade
+
+**27/12 01:27, TAO : estimé +2.2 %, obtenu -6.4 % (-3.18 $)**
+
+- Bilan : 13 trades, 7 gagnants, moyenne -2.24% par trade, total -14.55$.
+- Ce qui marche : GAGNÉ TAO short x10 : estimé -1.5%, obtenu +3.2% de la mise (+1.62$), prix +0.43% (au mieux +2.99%), frais et spread 1.6% de la mise, 132 min, sortie : IA, TAO
+- Problème : GAGNÉ TAO long x10 : estimé +2.5%, obtenu +8.7% de la mise (+4.35$), prix +0.97% (au mieux +1.24%), frais et spread 1.5% de la mise, 13 min, sortie : IA, ordre逆
+- Problème : GAGNÉ NIGHT short x7 : estimé -1.5%, obtenu +2.8% de la mise (+1.38$), prix +0.50% (au mieux +0.70%), frais et spread 0.9% de la mise, 26 min, sortie : IA, ord
+- Problème : PERDU GRAM long x10 : estimé +0.5%, obtenu -21.5% de la mise (-10.77$), prix -2.05% (au mieux +0.14%), frais et spread 2.4% de la mise, 61 min, sortie : stop à
+- Problème : PERDU ZRO short x10 : estimé -2.5%, obtenu -10.8% de la mise (-5.38$), prix -0.97% (au mieux +0.16%), frais et spread 4.2% de la mise, 124 min, sortie : IA, ZRO
+- Décision : règles corrigées
 
 **27/12 01:00, SHIB : estimé -1 %, obtenu +1.9 % (+0.94 $) ; ZRO : estimé -2.5 %, obtenu -10.8 % (-5.38 $) ; UNI : estimé -2 %, obtenu -5.9 % (-2.95 $) ; STRK : estimé -12 %, obtenu -6.6 % (-3.31 $) ; PUMP : estimé -12 %, obtenu -6.2 % (-3.08 $)**
 
