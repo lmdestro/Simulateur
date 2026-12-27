@@ -1,10 +1,10 @@
 # Journal du labo
 
-83237 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 30, dont 3 retenues.
+84613 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 33, dont 3 retenues.
 
 Note à battre : **5.21**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.7, bollinger 53.0, acheteurs 50.3, place24 39.5 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.7, bollinger 53.0, acheteurs 50.3, place24 39.7 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -24,10 +24,13 @@ Contrôle des mesures, valeur médiane : rsi 50.7, bollinger 53.0, acheteurs 50.
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons montrent que les entrées trop prises, les volumes anormalement élevés et les contraires de marché peuvent être des facteurs déclencheurs de pertes. Les graphiques et les conditions de marché sont également importants, les trades entrant en situation de surachat peuvent rencontrer des difficultés.
+Les pertes et les abandons suggèrent que des entrées précoces et des conditions de volume anormalement haut peuvent être problématiques. La concurrence des acheteurs est également un facteur crucial, avec des entrées lorsque la part des achats est basse. Les entrées sur des supports ou résistances proches peuvent être trop risquées. Le comportement de Bitcoin et la foule sont importants, mais les殚
 
 ## Journal
 
+- 27/12 14:17 : Idée de l'IA « Stratégie Force Relative et Compression » : rejetée par le labo. btc1h < -0.4 et compression < 0.7 et force < -0.6 ; long seulement ; stop 0.45 %, objectif 6 %, suiveur 1.3 %, 240 min max
+- 27/12 14:17 : Idée de l'IA « Stratégie Rejet et Volume » : rejetée par le labo. btc1h < -0.2 et meche > 60 et volume1h > 3 ; long seulement ; stop 0.5 %, objectif 5 %, suiveur 1.3 %, 120 min max
+- 27/12 14:17 : Idée de l'IA « Stratégie Mélange de Tendance et de Boll » : rejetée par le labo. bollinger > 0.85 et btc15 < -0.25 et btc1h < -0.3 et foule > 0.5 ; long seulement ; stop 0.55 %, objectif 7 %, suiveur 1.3 %, 180 min max
 - 27/12 14:07 : Idée de l'IA « Foule de Vendeurs » : retenue par le labo (+0.07 % par trade). btc1h < -0.1 et foule < 41.8 et ma200 < -2.23 et meche > -50 ; long seulement ; stop 1.3 %, objectif 6 %, suiveur 1.3 %, 245 min max
 - 27/12 14:07 : Idée de l'IA « Compression avant Explosion » : retenue par le labo (+0.12 % par trade). bollinger < 15 et btc1h < -0.05 et ma200 < -2 et place24 < 50 ; long seulement ; stop 1.1 %, objectif 7 %, suiveur 1.3 %, 300 min max
 - 27/12 14:07 : Idée de l'IA « Bougie de Force » : retenue par le labo (+0.08 % par trade). btc1h < -0.05 et h1 < -0.1 et ma200 < -1.29 ; long seulement ; stop 1.2 %, objectif 6 %, suiveur 1.3 %, 240 min max
@@ -125,9 +128,6 @@ Les pertes et les abandons montrent que les entrées trop prises, les volumes an
 - 27/12 09:52 : Idée de l'IA « Strategy Gamma » : rejetée par le labo. foule > 40 et meche > 50 et serie > 5 et volume1h > 0.7 ; long seulement ; stop 2 %, objectif 8 %, 240 min max
 - 27/12 09:52 : Idée de l'IA « Strategy Beta » : rejetée par le labo. btc1h > 0.5 et force > -0.5 et foule > 20 et ma200 > 0.5 ; long seulement ; stop 2.5 %, objectif 4 %, 360 min max
 - 27/12 09:52 : Idée de l'IA « Strategy Alpha » : rejetée par le labo. acheteurs > 70 et compression < 0.4 et fond < -2.5 et volume > 0.8 ; long seulement ; stop 3.5 %, objectif 6 %, 480 min max
-- 27/12 09:42 : Idée de l'IA « Stratégie du marronnier » : rejetée par le labo. btc15 < -0.45 et fond < -1.5 et ma200 < -0.5 et place24 > 200 ; long seulement ; stop 1.2 %, objectif 6 %, 240 min max
-- 27/12 09:42 : Idée de l'IA « Stratégie de pression volumétrique » : rejetée par le labo. acheteurs > 75 et ma50 > 0.15 et rsi < 0.75 et volume > 1.5 ; long seulement ; stop 1 %, objectif 8 %, 420 min max
-- 27/12 09:42 : Idée de l'IA « Stratégie du marché adverse » : rejetée par le labo. bollinger < 0.592 et h1 > 0.33 et meche < -40 et rsi > 1.25 ; long seulement ; stop 0.8 %, objectif 6 %, 360 min max
 
 ## Enquêtes sur les dernières pertes
 
