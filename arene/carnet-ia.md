@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 9 (27/12 09:40), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 23 trades, 10 gagnants, moyenne -1.35% par trade, total -15.51$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance : plusieurs trades ont été ouverts dans le mauvais sens, comme pour ICP, TAO et STRK.
+- Entrée trop tardive : certains trades ont été ouverts trop tard, comme pour STRK, SHIB et NEAR.
+- Stop trop serré : le stop a été déclenché trop tôt, laissant filer des gains potentiels, comme pour STRK et SHIB.
+- Gain laissé filer : le stop a été mis trop bas, laissant filer des gains, comme pour STRK et SHIB.
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Réduire le levier à 3 pour limiter les pertes potentielles.
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment.
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains.
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens.
+
 ## Version 8 (27/12 08:38), suivi d'élan, levier x3
 
 Résultat avec ces règles : 3 trades, 2 gagnants, moyenne -4.28% par trade, total -6.43$.
@@ -184,6 +206,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 19 trades, 9 gagnants, moyenne -2.15% par trade, total -20.45$
 
 ## Analyse de chaque trade
+
+**27/12 09:40, UNI : estimé -5.9 %, obtenu -28.0 % (-14.01 $) ; STRK : estimé -10 %, obtenu +3.4 % (+1.71 $)**
+
+- Bilan : 23 trades, 10 gagnants, moyenne -1.35% par trade, total -15.51$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Problème : Mauvais sens par rapport à la tendance : plusieurs trades ont été ouverts dans le mauvais sens, comme pour ICP, TAO et STRK.
+- Problème : Entrée trop tardive : certains trades ont été ouverts trop tard, comme pour STRK, SHIB et NEAR.
+- Problème : Stop trop serré : le stop a été déclenché trop tôt, laissant filer des gains potentiels, comme pour STRK et SHIB.
+- Problème : Gain laissé filer : le stop a été mis trop bas, laissant filer des gains, comme pour STRK et SHIB.
+- Décision : règles corrigées
 
 **27/12 09:08, STRK : estimé +10 %, obtenu +11.7 % (+5.87 $)**
 
