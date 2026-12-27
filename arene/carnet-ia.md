@@ -268,6 +268,18 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 
 ## Analyse de chaque trade
 
+**27/12 07:19, STRK : estimé +2.5 %, obtenu +28.7 % (+14.34 $) ; LTC : estimé +1.5 %, obtenu +2.5 % (+1.26 $)**
+
+- Bilan : 70 trades, 16 gagnants, moyenne -6.34% par trade, total -221.75$
+- Ce qui marche : Sortie à l'objectif
+- Cause selon l'IA : STRK short x20: Stop trop serré (le prix est reparti dans ton sens après la sortie).
+- Cause selon l'IA : POL long x20: Entrée trop tardive (le prix a continué à baisser après l'entrée).
+- Cause selon l'IA : ASTR short x10: Gain laissé filer (au mieux positif, fini perdant).
+- Cause selon l'IA : ADA short x10: Stop trop serré (le prix est reparti dans ton sens après la sortie).
+- Cause selon l'IA : STRK short x20: Stop trop serré (le prix est reparti dans ton sens après la sortie).
+- Cause selon l'IA : LTC short x10: Stop trop serré (le prix est reparti dans ton sens après la sortie).
+- Décision : règles gardées
+
 **27/12 06:59, ASTER : estimé +2 %, obtenu -6.4 % (-3.18 $) ; ADA : estimé +1.5 %, obtenu -1.1 % (-0.53 $)**
 
 - Bilan : 68 trades, 14 gagnants, moyenne -6.98% par trade, total -237.35$
