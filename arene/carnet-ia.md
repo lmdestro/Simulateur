@@ -2,7 +2,7 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
-## Version 7 (27/12 08:19)
+## Version 7 (27/12 08:19), suivi d'élan, levier x4
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -7.32% par trade, total -3.66$.
 
@@ -24,7 +24,7 @@ Ses nouvelles règles :
 - Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains.
 - Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens.
 
-## Version 6 (27/12 01:48)
+## Version 6 (27/12 01:48), suivi d'élan, levier x4
 
 Résultat avec ces règles : 5 trades, 1 gagnants, moyenne +7.19% par trade, total +17.98$.
 
@@ -46,7 +46,7 @@ Ses nouvelles règles :
 - S'assurer d'entrer dans les tendances avant qu'elles ne se confirment.
 - Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains.
 
-## Version 5 (27/12 01:27)
+## Version 5 (27/12 01:27), suivi d'élan, levier x4
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -17.71% par trade, total -8.86$.
 
@@ -68,7 +68,7 @@ Ses nouvelles règles :
 - Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
 - Réduire le levier à 3 ou 4 pour limiter les pertes potentielles.
 
-## Version 4 (27/12 01:00)
+## Version 4 (27/12 01:00), suivi d'élan, levier x4
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -6.35% par trade, total -3.18$.
 
@@ -90,7 +90,7 @@ Ses nouvelles règles :
 - Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains.
 - Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens.
 
-## Version 3 (26/12 23:14)
+## Version 3 (26/12 23:14), suivi d'élan, levier x4
 
 Résultat avec ces règles : 8 trades, 4 gagnants, moyenne -1.84% par trade, total -7.36$.
 
@@ -111,7 +111,7 @@ Ses nouvelles règles :
 - Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
 - Réduire le levier à 3 ou 4 pour limiter les pertes potentielles.
 
-## Version 2 (26/12 22:35)
+## Version 2 (26/12 22:35), suivi d'élan, levier x4
 
 Résultat avec ces règles : 1 trades, 1 gagnants, moyenne +2.03% par trade, total +1.01$.
 
@@ -132,7 +132,7 @@ Ses nouvelles règles :
 - Fixer le stop à -3% et l'objectif à +4% pour éviter de laisser filer le gain.
 - Réduire le levier à 3 ou 4 pour limiter les pertes potentielles.
 
-## Version 1 (au départ)
+## Version 1 (au départ), suivi d'élan, levier x4
 
 Résultat avec ces règles : 3 trades, 2 gagnants, moyenne -3.35% par trade, total -5.03$.
 
@@ -142,6 +142,10 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Prendre aussi les excès : short après une forte hausse si RSI au-dessus de 75, long après une forte chute si RSI sous 25
 - Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
 - Fermer vite un trade dont l'élan 15min et 1h se retourne, et réutiliser les 50$ sur une meilleure occasion
+
+## Approches essayées
+
+Pas encore de trade fermé.
 
 ## Ce qui gagne et ce qui perd
 
