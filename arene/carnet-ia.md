@@ -2,6 +2,26 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 22 (27/12 21:58), force relative, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 36 gagnants, 51 perdants, moyenne -0.84% par trade, total -36.55$
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive dans les tendances
+- Stop trop serré
+- Gain laissé filer
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 21 (27/12 21:40), force relative, levier x3
 
 Résultat avec ces règles : 2 trades, 2 gagnants, moyenne +3.89% par trade, total +3.89$.
@@ -465,6 +485,15 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 59 trades, 24 gagnants, moyenne -1.06% par trade, total -31.28$
 
 ## Analyse de chaque trade
+
+**27/12 21:58, PUMP : estimé +1.5 %, obtenu +3.4 % (+1.72 $)**
+
+- Bilan : 36 gagnants, 51 perdants, moyenne -0.84% par trade, total -36.55$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale, long sur les coins qui montent quand les autres baissent, short sur les plus faibles, maintenir plusieurs positions ouvertes sur des coins
+- Problème : Entrée trop tardive dans les tendances
+- Problème : Stop trop serré
+- Problème : Gain laissé filer
+- Décision : règles corrigées
 
 **27/12 21:50, NEAR : estimé -3.5 %, obtenu +4.4 % (+2.18 $)**
 
