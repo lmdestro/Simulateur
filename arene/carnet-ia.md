@@ -1,10 +1,10 @@
 # Journal du labo
 
-426343 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 177, dont 7 retenues.
+427259 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 177, dont 7 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 51.0, acheteurs 49.5, place24 53.3 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 50.7, acheteurs 49.5, place24 53.3 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -21,10 +21,10 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 51.0, acheteurs 49.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-
-## Ce que l'IA retient
-
-Les pertes et les abandons suggèrent que l'entrée des trades doit être prudemment considérée. Les volumes excessifs, les mouvements de Bitcoin contre les attentes, et les graphiques défavorables ont été des facteurs importants. Des conditions qui exigent une coïncidence de plusieurs facteurs peuvent être trop restrictives. Des stratégies avec des conditions plus souples mais toujours pertinentes à
+| acheteurs < 44.9 et h1 < -0.123 et ma200 < -2.75 ; long seulement ; stop 0.61 %, objectif 5.31 %, suiveur 1.69 %, 320 min max | 1.88 | +0.17 % | 32 % | +0.12 % |
+| acheteurs < 44.9 et ma200 < -2.14 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.69 %, 315 min max | 1.52 | +0.05 % | 29 % | +0.28 % |
+| ma200 < -3.01 et rsi < 39.4 et serie < -1.41 ; long seulement ; stop 0.52 %, objectif 6.65 %, suiveur 1.64 %, 220 min max | 1.47 | +0.10 % | 29 % | +0.00 % |
+| acheteurs < 43 et ma200 < -2.05 et rsi < 49 ; long seulement ; stop 0.61 %, objectif 4 %, suiveur 1.69 %, 315 min max | 1.31 | +0.01 % | 31 % | +0.34 % |
 
 ## Journal
 
