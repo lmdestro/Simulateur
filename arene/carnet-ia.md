@@ -1,6 +1,6 @@
 # Journal du labo
 
-201866 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 81, dont 4 retenues.
+203256 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 84, dont 4 retenues.
 
 Note à battre : **5.21**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -21,15 +21,16 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.5, acheteurs 49.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 44.8 et btc15 < -0.0225 et btc1h < -0.311 et ma200 < -2.3 ; long seulement ; stop 0.59 %, objectif 6.78 %, suiveur 1.64 %, 480 min max | 2.13 | +0.29 % | 33 % | +0.36 % |
-| acheteurs < 44.8 et btc1h < -0.317 et h4 < 0.487 et ma200 < -1.88 ; long seulement ; stop 0.59 %, objectif 6.78 %, suiveur 1.63 %, 430 min max | 1.90 | +0.19 % | 32 % | +0.26 % |
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons suggèrent que les stratégies trop contraignantes, comme être trop précis sur le volume, le prix d'entrée, la partie des achats pendant le trade, ou les signaux graphiques, peuvent réduire les chances de réussite. Il est important de trouver un équilibre entre la rigueur des conditions et leur pertinence pour les marchés en constante évolution.
+Les pertes et les abandons révèlent des signaux importants à éviter. En particulier, le volume pendant le trade trop élevé, les entrées collées à des obstacles, des agitations de marché contre la tendance et des graphiques adverses. Ces signaux montrent que l'entrée doit être plus prudente et que des marges de sécurité supplémentaires sont nécessaires.
 
 ## Journal
 
+- 27/12 17:12 : Idée de l'IA « Stratégie de l'épuisement du volume » : rejetée par le labo. bollinger > 10 et btc1h < -0.1 et place24 < 20 ; long seulement ; stop 0.5 %, objectif 6 %, suiveur 1.3 %, 240 min max
+- 27/12 17:12 : Idée de l'IA « Stratégie de la compression avant l'expé » : rejetée par le labo. compression < 0.5 et h1 > 0.1 et ma200 > -1.5 ; long seulement ; stop 0.6 %, objectif 7 %, suiveur 1.3 %, 360 min max
+- 27/12 17:12 : Idée de l'IA « Stratégie du marché adverse » : rejetée par le labo. btc1h < -0.2 et foule > 50 et meche > 50 ; long seulement ; stop 0.5 %, objectif 6 %, suiveur 1.3 %, 240 min max
 - 27/12 17:01 : Idée de l'IA « Strategy Bollinger Band Breakout » : rejetée par le labo. bollinger > 20 et compression < 0.05 ; long seulement ; stop 0.55 %, objectif 8 %, suiveur 1.3 %, 420 min max
 - 27/12 17:01 : Idée de l'IA « Strategy Volatile Momentum » : rejetée par le labo. meche > 50 et volume1h > 3 ; long seulement ; stop 0.6 %, objectif 6 %, suiveur 1.3 %, 240 min max
 - 27/12 17:01 : Idée de l'IA « Strategy Cryptoluna » : rejetée par le labo. btc15 < -0.2 et foule > 45 et place24 < 30 ; long seulement ; stop 0.65 %, objectif 7 %, suiveur 1.3 %, 360 min max
@@ -127,9 +128,6 @@ Les pertes et les abandons suggèrent que les stratégies trop contraignantes, c
 - 27/12 12:24 : Idée de l'IA « Stratégie de croisement de bandes de B » : rejetée par le labo. bollinger > 0.75 et btc15 < -0.1 et meche < -50 ; long seulement ; stop 2 %, objectif 4 %, 240 min max
 - 27/12 12:24 : Idée de l'IA « Stratégie basée sur la force relative et » : rejetée par le labo. force > 0.85 et ma50 > 1.5 et place24 < 35 ; long seulement ; stop 2 %, objectif 5 %, 360 min max
 - 27/12 12:24 : Idée de l'IA « Stratégie de compression avant explosion » : rejetée par le labo. btc15 > -0.15 et compression < 1.5 et ma20 > -2.5 ; long seulement ; stop 2.5 %, objectif 5 %, 180 min max
-- 27/12 12:08 : Idée de l'IA « Stratégie du miroir du volume » : rejetée par le labo. fond > -3 et ma50 < 0.05 et place24 < 10 et volume1h < 0.8 ; long seulement ; stop 2 %, objectif 4 %, 240 min max
-- 27/12 12:08 : Idée de l'IA « Stratégie du volume et des rejets » : rejetée par le labo. h1 > 0.5 et meche > 50 et place24 > 25 et volume > 1.5 ; long seulement ; stop 3 %, objectif 6 %, 240 min max
-- 27/12 12:08 : Idée de l'IA « Stratégie de la force relative et du mou » : rejetée par le labo. btc15 > -0.25 et compression < 0.8 et force > 0.45 ; long seulement ; stop 2 %, objectif 5 %, 360 min max
 
 ## Enquêtes sur les dernières pertes
 
