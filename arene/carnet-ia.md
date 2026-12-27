@@ -1,10 +1,10 @@
 # Journal du labo
 
-125921 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 48, dont 3 retenues.
+127498 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 51, dont 3 retenues.
 
 Note à battre : **5.21**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.5, acheteurs 50.0, place24 41.0 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.3, acheteurs 50.0, place24 41.1 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -24,10 +24,13 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.5, acheteurs 50.
 
 ## Ce que l'IA retient
 
-Les pertes notables se sont produites dans des conditions où le volume a été anormalement élevé pendant le trade, ou où le marché de Bitcoin a été en désaccord avec la tendance attendue. De plus, des entrées contre le graphique, près de la bande de Bollinger ou dans des zones d'obstacles ont été sources de mauvaise performance. Cette analyse montre que la prudence est nécessaire avec les entrées à
+Les pertes et les abandons suggèrent que les conditions de volume, la part des achats au marché et le comportement de Bitcoin sont des facteurs importants à considérer. Il faut également éviter les conditions trop rares et les entrées contre le graphique.
 
 ## Journal
 
+- 27/12 15:19 : Idée de l'IA « Volume et Meche » : rejetée par le labo. btc1h < -0.1 et ma200 < -2.5 et meche > 50 et volume1h > 3 ; long seulement ; stop 0.6 %, objectif 8 %, suiveur 1.3 %, 300 min max
+- 27/12 15:19 : Idée de l'IA « Compression et RSI » : rejetée par le labo. btc15 < -0.2 et btc1h < -0.25 et compression < 10 et rsi < 40 ; long seulement ; stop 0.4 %, objectif 7 %, suiveur 1.3 %, 240 min max
+- 27/12 15:19 : Idée de l'IA « Foule et Récession » : rejetée par le labo. acheteurs < 41.6 et btc1h < -0.25 et foule < 40 et volume1h < 1.5 ; long seulement ; stop 0.5 %, objectif 6 %, suiveur 1.3 %, 180 min max
 - 27/12 15:08 : Idée de l'IA « Stratégie des acheteurs dominants » : rejetée par le labo. acheteurs > 50 et btc1h < -0.1 et foule > 60 ; long seulement ; stop 1 %, objectif 3 %, suiveur 1.3 %, 120 min max
 - 27/12 15:08 : Idée de l'IA « Stratégie de compression avant explosion » : rejetée par le labo. btc1h < -0.1 et compression < 2 et place24 > 60 ; long seulement ; stop 0.9 %, objectif 6 %, suiveur 1.3 %, 180 min max
 - 27/12 15:08 : Idée de l'IA « Stratégie des mèches haussières et force » : rejetée par le labo. btc1h < -0.15 et force > 0 et meche > 70 ; long seulement ; stop 1.1 %, objectif 4 %, suiveur 1.3 %, 240 min max
@@ -125,9 +128,6 @@ Les pertes notables se sont produites dans des conditions où le volume a été 
 - 27/12 10:53 : Idée de l'IA « Stratégie Compression et Mèches de Rejet » : rejetée par le labo. btc1h > 0.1 et compression < 0.5 et meche > 80 ; long seulement ; stop 3 %, objectif 8 %, 180 min max
 - 27/12 10:53 : Idée de l'IA « Stratégie Épuisement du Volume et Moulin » : rejetée par le labo. btc1h > 0.2 et force > 0.5 et volume1h < 0.8 ; long seulement ; stop 2 %, objectif 6 %, 360 min max
 - 27/12 10:53 : Idée de l'IA « Stratégie Mélange de Pression et de Vol » : rejetée par le labo. acheteurs > 95 et btc1h > 0.3 et volume > 0.25 ; long seulement ; stop 3.5 %, objectif 4 %, 240 min max
-- 27/12 10:44 : Idée de l'IA « Stratégie de force relative et pression » : rejetée par le labo. btc1h < 0.2 et force > 0.15 et place24 > 0.5 et volume1h > 0.3 ; long seulement ; stop 1.5 %, objectif 4 %, 240 min max
-- 27/12 10:44 : Idée de l'IA « Stratégie de mèche de rejet et pression » : rejetée par le labo. btc15 > 0.3 et meche > 40 et place24 > 0.7 et volume1h > 0.4 ; long seulement ; stop 1.2 %, objectif 5 %, 300 min max
-- 27/12 10:44 : Idée de l'IA « Stratégie de pression de volume » : rejetée par le labo. btc15 > 0.3 et place24 > 0.5 et volume > 0.3 et volume1h < 0.3 ; long seulement ; stop 1.2 %, objectif 3 %, 240 min max
 
 ## Enquêtes sur les dernières pertes
 
