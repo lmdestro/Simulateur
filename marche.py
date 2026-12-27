@@ -13,6 +13,15 @@ EXCLUS = set("U USDT USDC DAI USDE USDS FDUSD TUSD USD1 PYUSD BUSD USDP RLUSD US
 TAILLE = 50
 
 
+TECHNIQUE = []
+
+
+def fond(*x, **_):
+    """Message d'arrière-plan : visible dans la page Détails, pas dans le direct."""
+    TECHNIQUE.append(time.strftime("%H:%M ", time.gmtime()) + " ".join(str(y) for y in x)[:200])
+    del TECHNIQUE[:-40]
+
+
 def lire(url):
     req = urllib.request.Request(url, headers={"User-Agent": "simulateur-papier/1.0", "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=20) as r:
@@ -31,7 +40,7 @@ class Marche:
             return self.lire(url)
         except Exception as err:
             self.erreurs += 1
-            print(f"{quoi} indisponible : {err}", flush=True)
+            fond(f"{quoi} indisponible : {err}", flush=True)
 
     def choisir_top(self, obligatoires=()):
         """Les 50 plus grosses capitalisations négociables ; à défaut, les 50 plus échangées."""

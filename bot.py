@@ -16,7 +16,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import ia
-from marche import Marche
+from marche import TECHNIQUE, Marche, fond
 
 DOSSIER = Path(os.environ.get("DOSSIER", "arene"))
 FRAIS = 0.0005                # 0,05 % de la position (mise x levier) par ordre ; l'écart achat/vente réel s'ajoute
@@ -94,7 +94,7 @@ class Compte:
         t = self.m.horloge()
         self.e["operations"].append({"quand": jour(t), "sorte": sorte, "coin": c, "montant": montant, "gain": gain})
         if self.bavard:
-            print(f"{heure(t)}  {sorte:<5}  {c:<8} {montant:+9.2f} $" + ("" if gain is None else f"   résultat {gain:+.2f} $"), flush=True)
+            fond(f"{heure(t)}  {sorte:<5}  {c:<8} {montant:+9.2f} $" + ("" if gain is None else f"   résultat {gain:+.2f} $"), flush=True)
 
     def ouvrir(self, c, mise, sens=1, levier=1, stop=0.0, objectif=0.0, raison=""):
         if c in self.e["positions"] or c not in self.m.cote or mise > self.e["libre"] + 0.005:
@@ -144,6 +144,39 @@ class Compte:
         for x in self.e["trades"][-30:]:
             if x["apres_pct"] is None and t - x["ferme"] >= 1800 and x["coin"] in self.m.cote:
                 x["apres_pct"] = (self.m.cote[x["coin"]][1] / x["prix_sortie"] - 1) * 100 * x["sens"]
+
+
+def pnl(compte, c):
+    p = compte.e["positions"][c]
+    g = compte.valeur(c) - p["mise"]
+    return g, g / p["mise"] * 100
+
+
+def ecran(a):
+    """Le direct : le solde, puis les trades ouverts. Rien d'autre."""
+    s, P = a.ia, a.ia.e["positions"]
+    L = ["", "━" * 30, f"{heure(a.m.horloge())}   SOLDE  {s.total():.2f} $", f"        libre  {s.e['libre']:.2f} $", "━" * 30]
+    for c in sorted(P, key=lambda c: -pnl(s, c)[0]):
+        p, (g, pc) = P[c], pnl(s, c)
+        L += [f"{'🟢' if g >= 0 else '🔴'} {c}  {'LONG' if p['sens'] > 0 else 'SHORT'} x{p['levier']:g}   PNL {g:+.2f} $ ({pc:+.0f} %)",
+              f"   {prix(p['entree'])} → {prix(s.sortie(c, p))}   misé {p['mise']:.0f} $"]
+    print("\n".join(L if P else L + ["Aucun trade ouvert."]), flush=True)
+
+
+def page_simple(a, en_cours):
+    s, P = a.ia, a.ia.e["positions"]
+    gain = sum(pnl(s, c)[0] for c in P)
+    L = [f"# Solde : {s.total():.2f} $", "", f"Argent libre : **{s.e['libre']:.2f} $**. PNL des trades ouverts : **{gain:+.2f} $**. "
+         + (f"Mis à jour à {heure(a.m.horloge())}." if en_cours else "En pause."), ""]
+    if P:
+        L += ["| Trade | Entrée → actuel | Misé | PNL |", "|---|---|---|---|"]
+        for c in sorted(P, key=lambda c: -pnl(s, c)[0]):
+            p, (g, pc) = P[c], pnl(s, c)
+            L.append(f"| **{c}** {'Long' if p['sens'] > 0 else 'Short'} x{p['levier']:g} | {prix(p['entree'])} → {prix(s.sortie(c, p))} | {p['mise']:.0f} $ | "
+                     f"{'🟢' if g >= 0 else '🔴'} **{g:+.2f} $** ({pc:+.1f} %) |")
+    else:
+        L.append("Aucun trade ouvert.")
+    return "\n".join(L + ["", "[Détails : historique, stratégies, frais, comparaisons](details.md)"]) + "\n"
 
 
 class Arene:
@@ -226,7 +259,7 @@ class Arene:
 
     def _echec(self, err):
         self.echecs += 1
-        print(f"{heure(self.m.horloge())}  IA sans réponse exploitable ({err})", flush=True)
+        fond(f"{heure(self.m.horloge())}  IA sans réponse exploitable ({err})", flush=True)
 
     # --- Décider
     def question_marche(self):
@@ -262,7 +295,7 @@ class Arene:
         self.prochaine = self.m.horloge() + 60 * min(5, max(1, float(r.get("minutes_avant_prochaine_decision") or 2)))
         faits = [f"{a.get('action')} {str(a.get('coin', ''))[:12]}" for a in (r.get("actions") or [])[:6]]
         self.derniere = f"{heure(self.m.horloge())}, {', '.join(faits) or 'attendre'} ; prochaine décision vers {heure(self.prochaine)}".replace("|", "/")
-        print(f"{heure(self.m.horloge())}  IA : {self.derniere}", flush=True)
+        fond(f"{heure(self.m.horloge())}  IA : {self.derniere}", flush=True)
         for a in (r.get("actions") or [])[:6]:
             c, quoi = str(a.get("coin", "")).upper().strip(), a.get("action")
             raison = " ".join(str(a.get("raison", "")).split())[:120].replace("|", "/")
@@ -376,7 +409,7 @@ class Arene:
                               "trades": [f"{x['coin']} : estimé {x.get('estime', 0):+g} %, obtenu {x['pct']:+.1f} % ({x['gain']:+.2f} $)" for x in neufs]})
         if not change:
             self.bilan_a, self.dernier_achat = len(self.ia.e["trades"]), self.m.horloge()
-            print(f"{heure(self.m.horloge())}  Bilan fait, règles gardées", flush=True)
+            fond(f"{heure(self.m.horloge())}  Bilan fait, règles gardées", flush=True)
             return
         self.bilan_a, self.dernier_achat = len(self.ia.e["trades"]), self.m.horloge()
         if nouvelle:
@@ -385,7 +418,7 @@ class Arene:
         self.carnets.append({"approche": approche, "levier": voulu, "numero": len(self.carnets) + 1, "a": self.bilan_a, "quand": jour(self.m.horloge()), "regles": regles,
                              "causes": [" ".join(str(x).split())[:160] for x in r.get("causes_des_pertes") or []][:4],
                              "bilan": " ".join(str(r.get("bilan", "")).split())[:300]})
-        print(f"{heure(self.m.horloge())}  NOUVELLES RÈGLES : " + " / ".join(regles), flush=True)
+        fond(f"{heure(self.m.horloge())}  NOUVELLES RÈGLES : " + " / ".join(regles), flush=True)
 
     # --- Pages
     def page(self, en_cours):
@@ -434,7 +467,7 @@ class Arene:
 
     def sauver(self, en_cours):
         DOSSIER.mkdir(parents=True, exist_ok=True)
-        for nom, texte in (("etat.json", json.dumps(self.etat())), ("README.md", self.page(en_cours)), ("carnet-ia.md", self.carnet_md())):
+        for nom, texte in (("etat.json", json.dumps(self.etat())), ("README.md", page_simple(self, en_cours)), ("details.md", self.page(en_cours) + "\n## Messages techniques (heure UTC)\n\n" + "\n".join("- " + x for x in TECHNIQUE[::-1]) + "\n"), ("carnet-ia.md", self.carnet_md())):
             (DOSSIER / nom).write_text(texte, encoding="utf-8")
 
 
@@ -444,7 +477,7 @@ def publier():
     for cmd in (["add", str(DOSSIER)], ["commit", "-qm", "Résultats top 50"], ["pull", "-q", "--rebase"], ["push", "-q"]):
         r = subprocess.run(["git", *cmd], capture_output=True, text=True)
         if r.returncode:
-            print("git", cmd[0], ":", (r.stderr or r.stdout).strip()[:200], flush=True)
+            fond("git", cmd[0], ":", (r.stderr or r.stdout).strip()[:200], flush=True)
             if cmd[0] == "pull":
                 subprocess.run(["git", "rebase", "--abort"], capture_output=True)
             if cmd[0] in ("commit", "pull"):
@@ -462,7 +495,7 @@ def main():
     m.choisir_top([c for x in (a.ia, a.hasard, a.btc) for c in x.e["positions"]])
     if not m.coins:
         raise SystemExit("Aucune crypto trouvée : Binance n'a pas répondu.")
-    print(f"{len(m.coins)} cryptos par {m.source} : {' '.join(m.coins)}", flush=True)
+    fond(f"{len(m.coins)} cryptos par {m.source} : {' '.join(m.coins)}", flush=True)
     stop = []
     for sig in (signal.SIGINT, signal.SIGTERM):
         signal.signal(sig, lambda *_: stop.append(1))
@@ -475,7 +508,7 @@ def main():
             m.mesurer()
         a.releve()
         if n % 3 == 0:
-            print(f"{heure(t)}  SOLDE {a.ia.total():.2f} $  (libre {a.ia.e['libre']:.2f})  hasard {a.hasard.total():.2f}  bitcoin {a.btc.total():.2f}", flush=True)
+            ecran(a)
         n += 1
         a.secondes += t - dernier
         dernier = t
@@ -486,7 +519,7 @@ def main():
         time.sleep(max(1, 20 - (time.time() - t)))
     a.sauver(False)          # les positions restent ouvertes pour la session suivante
     publier()
-    print(a.page(False))
+    ecran(a)
     if not m.releves:
         raise SystemExit("Aucun prix reçu.")
 
