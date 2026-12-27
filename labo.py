@@ -78,6 +78,8 @@ def mesurer(o, h, b, c, v, a, btc):
     macd = expo(c, 12) - expo(c, 26)
     normal, taille = glisse(v, 288), h - b
     haut, bas = extreme(h, 288, np.max), extreme(b, 288, np.min)
+    ecart = np.where(ecart > m20 * 1e-4, ecart, np.nan)        # prix figé : la mesure n'a pas de sens
+    gains = np.where(gains + pertes > m20 * 1e-5, gains, np.nan)
     largeur = ecart / m20
     signe, serie = np.sign(d), np.zeros_like(c)
     for i in range(1, c.shape[1]):
@@ -88,7 +90,7 @@ def mesurer(o, h, b, c, v, a, btc):
     foule = np.where(vivants > 0, np.sum(h1 > 0, axis=0) / np.maximum(1, vivants) * 100, np.nan)
     m15 = variation(c, 3)
     return {"m15": m15, "h1": h1, "h4": variation(c, 48), "h24": variation(c, 288),
-            "rsi": 100 * gains / (gains + pertes), "bollinger": (c - m20 + 2 * ecart) / (4 * ecart) * 100, "place24": (c - bas) / (haut - bas) * 100,
+            "rsi": 100 * gains / (gains + pertes), "bollinger": np.clip((c - m20 + 2 * ecart) / (4 * ecart) * 100, -100, 200), "place24": (c - bas) / (haut - bas) * 100,
             "ma20": (c / m20 - 1) * 100, "ma50": (c / m50 - 1) * 100, "ma200": (c / m200 - 1) * 100, "fond": (c / glisse(c, 2400) - 1) * 100,
             "macd": (macd - expo(macd, 9)) / c * 100, "volume": v / normal, "volume1h": glisse(v, 12) / normal, "compression": largeur / glisse(largeur, 288),
             "meche": ((np.minimum(o, c) - b) - (h - np.maximum(o, c))) / taille * 100, "acheteurs": glisse(a, 12) / glisse(v, 12) * 100,
@@ -226,12 +228,12 @@ class Labo:
     def __init__(self, etat=None):
         self.D, self.verrou, self.idees = None, threading.Lock(), []
         self.archive = {signature(r): (r, None) for r in (etat or {}).get("recettes", []) if propre(r)}
-        self.testees = (etat or {}).get("testees", 0)
+        self.testees, self.record = (etat or {}).get("testees", 0), (etat or {}).get("record", 0.0)
         self.actif, self.fil, self.interdites = True, None, set()
         self.temoin = None                                 # le même labo, sur le faux marché
 
     def etat(self):
-        return {"recettes": [r for r, _ in self.classement(40)], "testees": self.testees}
+        return {"recettes": [r for r, _ in self.classement(40)], "testees": self.testees, "record": self.barre()}
 
     # --- Inventer
     def condition(self):
@@ -325,7 +327,9 @@ class Labo:
 
     def barre(self):
         """Meilleure note obtenue par pure chance, sur le faux marché."""
-        return max((j["note"] for _, j in self.temoin.classement(1) if j), default=0.0) if self.temoin else 0.0
+        x = max((j["note"] for _, j in self.temoin.classement(1) if j), default=0.0) if self.temoin else 0.0
+        self.record = max(self.record, x)                  # gardé d'une session à l'autre
+        return self.record
 
     def solide(self, j):
         return bool(self.temoin and self.temoin.testees >= 500 and j and j["valide"] and j["note"] > self.barre())
@@ -418,6 +422,24 @@ class Histoire:
             ou = np.array([(a - t[0]) // PAS for a, _ in L], int)
             X[:, i, ou] = np.array([[float(x[j]) for j in (1, 2, 3, 4, 7, 10)] for _, x in L]).T
             self.brutes[c] = [self.k[c][a] for a in sorted(self.k[c])[-300:]]
+        # Données douteuses : saut de plus de 25 % en 5 min, trop de trous, ou prix figé la plupart du temps. Le labo y trouverait de faux trésors.
+        with np.errstate(all="ignore"):
+            saut = np.abs(np.diff(np.log(X[3]), axis=1))
+            mouvement = (X[1] / X[2] - 1) * 100
+        garde = []
+        for i, c in enumerate(coins):
+            vus = ~np.isnan(X[3, i])
+            ok = vus.sum() > 1500 and np.nanmax(saut[i]) < 0.25 and np.nanmax(mouvement[i]) < 40
+            ok = ok and vus[vus.argmax():].mean() > 0.98 and np.nanmean(saut[i] == 0) < 0.35 and np.nanmedian(mouvement[i]) > 0.03
+            if ok:
+                garde.append(i)
+        ecartes = [c for i, c in enumerate(coins) if i not in garde]
+        if ecartes != getattr(self, "ecartes", None):
+            self.ecartes = ecartes
+            print("Écartés du labo, prix douteux ou figés :", " ".join(ecartes) or "aucun", flush=True)
+        if len(garde) < 5:
+            return None
+        X, coins = X[:, garde], [coins[i] for i in garde]
         spread = {c: min(1.0, max(0.0, (a - v) / a * 100)) for c, (a, v) in self.m.cote.items()}
         brut = (*X, spread)
         return Donnees(coins, t, *X, spread), brut

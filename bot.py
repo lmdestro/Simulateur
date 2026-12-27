@@ -155,6 +155,8 @@ class Arene:
         self.btc = Compte("Garder du Bitcoin", marche, capital, etat.get("btc"))
         self.jumeaux, self.secondes, self.courbe = etat.get("jumeaux", {}), etat.get("secondes", 0), etat.get("courbe", [])
         self.equipe, self.cimetiere, self.journal = etat.get("equipe", []), etat.get("cimetiere", []), etat.get("journal", [])
+        if etat.get("labo_version") != 2:                      # premières recettes trouvées sur des prix défectueux : on repart propre
+            self.equipe, self.cimetiere, etat = [], [], {**etat, "labo": None}
         self.vus, self.compteur = etat.get("vus", len(self.ia.e["trades"])), etat.get("compteur", 0)
         self.debut_labo = etat.get("debut_labo") or {"t": marche.horloge(), "solde": None, "a": len(self.ia.e["trades"])}
         self.labo = L.Labo(etat.get("labo"))
@@ -166,7 +168,7 @@ class Arene:
     def etat(self):
         return {"ia": self.ia.e, "hasard": self.hasard.e, "btc": self.btc.e, "jumeaux": self.jumeaux, "secondes": self.secondes, "courbe": self.courbe[-200:],
                 "equipe": self.equipe, "cimetiere": self.cimetiere[-150:], "journal": self.journal[-150:], "vus": self.vus, "compteur": self.compteur,
-                "debut_labo": self.debut_labo, "labo": self.labo.etat(), "idees_ia": self.idees_ia}
+                "labo_version": 2, "debut_labo": self.debut_labo, "labo": self.labo.etat(), "idees_ia": self.idees_ia}
 
     def noter(self, texte):
         self.journal.append(f"{jour(self.m.horloge())} : {texte}")
@@ -185,13 +187,9 @@ class Arene:
         D, brut = x
         self.labo.rafraichir(D, tout)
         if tout:
-            ancien = self.labo.temoin
-            temoin = L.Labo()
-            temoin.D = L.faux_marche(D, brut, 7)               # toujours le même tirage : sa barre se construit dans la durée
-            if ancien:
-                temoin.archive, temoin.testees = dict(ancien.archive), ancien.testees
-                temoin.rafraichir(temoin.D, True)
-            self.labo.temoin = temoin
+            if self.labo.temoin is None:                       # un seul faux marché par session : sa barre ne fait que monter
+                self.labo.temoin = L.Labo()
+                self.labo.temoin.D = L.faux_marche(D, brut, 7)
         return True
 
     def nouvelle_bougie(self):
@@ -399,11 +397,17 @@ class Arene:
         O += ["", f"{len(e['positions'])} trades ouverts, {len(T)} fermés dont {sum(x['gain'] > 0 for x in T)} gagnants. Mise fixe : {MISE} $ par trade, avant levier.", "",
               "## Achats et ventes", "", "| Quand | | Coin | Montant | Résultat |", "|---|---|---|---|---|"]
         O += [ligne(o["quand"], o["sorte"].capitalize(), o["coin"], f"{o['montant']:+.2f} $", "" if o["gain"] is None else feu(o["gain"])) for o in e["operations"][-150:][::-1]]
-        return "\n".join(O + ["", f"Technique : {self.appels} appels à l'IA, {self.echecs} ratés ; {self.m.releves} relevés, {self.m.erreurs} erreurs ; {self.secondes / 3600:.1f} h simulées au total. "
+        return "\n".join(O + ["", f"Labo : {len(self.labo.D.coins) if self.labo.D else 0} cryptos. Écartées, prix douteux ou figés : {', '.join(getattr(self.histoire, 'ecartes', None) or []) or 'aucune'}.", "", f"Technique : {self.appels} appels à l'IA, {self.echecs} ratés ; {self.m.releves} relevés, {self.m.erreurs} erreurs ; {self.secondes / 3600:.1f} h simulées au total. "
                                f"Actualité : {', '.join(self.m.journaux_ok) or 'aucun journal joignable'}."]) + "\n"
 
     def carnet_md(self):
-        barre, haut = self.labo.barre(), [z for z in self.labo.classement(400) if z[1] and z[1]["valide"]]
+        barre, haut = self.labo.barre(), []
+        familles = set()
+        for z in self.labo.classement(400):                    # une par famille, pour ne pas lister dix fois la même idée
+            f = frozenset(L.famille(z[0]))
+            if z[1] and z[1]["valide"] and f not in familles:
+                familles.add(f)
+                haut.append(z)
         O = ["# Journal du labo", "", f"{self.labo.testees} stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : {self.idees_ia[0]}, dont {self.idees_ia[1]} retenues.", "",
              f"Note à battre : **{barre:.2f}**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.", "",
              "## Stratégies en direct", ""]
