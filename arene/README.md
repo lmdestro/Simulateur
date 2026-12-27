@@ -1,22 +1,22 @@
-# Labo de stratégies, solde : 9577.20 $
+# Labo de stratégies, solde : 9582.02 $
 
-**-422.80 $ (-4.23 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 10:20.
+**-417.98 $ (-4.18 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 10:22.
 
-Depuis le passage au labo (27/12 08:28) : **-50.24 $**, 19 trades fermés.
+Depuis le passage au labo (27/12 08:28) : **-45.42 $**, 19 trades fermés.
 
 | | |
 |---|---|
 | Argent libre | 8266.00 $ |
-| Valeur des coins détenus | 1311.20 $ |
-| **Solde total** | **9577.20 $** |
+| Valeur des coins détenus | 1316.02 $ |
+| **Solde total** | **9582.02 $** |
 | Gains et pertes encaissés | -434.00 $ |
-| Frais, spread et financement (déjà déduits) | -152.46 $ |
+| Frais, spread et financement (déjà déduits) | -153.21 $ |
 
 | Comparaison | Solde |
 |---|---|
-| Garder du Bitcoin | 10125.22 $ |
-| Hasard | 9966.47 $ |
-| IA | 9577.20 $ |
+| Garder du Bitcoin | 10129.72 $ |
+| Hasard | 9970.53 $ |
+| IA | 9582.02 $ |
 
 Progression régulière : **pas encore** (0 heure(s) en hausse sur les 6 dernières).
 
@@ -33,7 +33,7 @@ Progression régulière : **pas encore** (0 heure(s) en hausse sur les 6 derniè
 | S15 | labo | 0 | - | 0/3 | à l'essai |
 | S16 | labo | 0 | - | 0/3 | à l'essai |
 
-[Leurs règles et le journal du labo](carnet-ia.md). 75820 stratégies testées, 0 abandonnées en direct.
+[Leurs règles et le journal du labo](carnet-ia.md). 77396 stratégies testées, 0 abandonnées en direct.
 
 ## Trades en cours
 
@@ -41,30 +41,30 @@ Progression régulière : **pas encore** (0 heure(s) en hausse sur les 6 derniè
 |---|---|---|---|---|---|---|
 | SHIB | ancienne | Short x10 | 🔴 -5.32 $ (-10.6 %) | 0.00000316 $ | 0.00000319 $ | -1 % / +1.2 % |
 | GRAM | ancienne | Short x10 | 🔴 -0.56 $ (-1.1 %) | 0.726 $ | 0.726 $ | -0.6 % / +1.2 % |
-| HBAR | ancienne | Short x10 | 🔴 -5.08 $ (-10.2 %) | 0.04646 $ | 0.04688 $ | -1.2 % / +1.2 % |
+| HBAR | ancienne | Short x10 | 🔴 -5.29 $ (-10.6 %) | 0.04646 $ | 0.0469 $ | -1.2 % / +1.2 % |
 | QNT | ancienne | Short x10 | 🔴 -1.65 $ (-3.3 %) | 118.38 $ | 118.64 $ | -1.2 % / +1.2 % |
 | ATOM | ancienne | Long x20 | 🟢 +4.24 $ (+8.5 %) | 0.936 $ | 0.941 $ | -1.2 % / +1.5 % |
 | MORPHO | ancienne | Short x10 | 🔴 -1.18 $ (-2.4 %) | 1.566 $ | 1.568 $ | -0.8 % / +1.2 % |
 | PEPE | ancienne | Long x20 | 🟢 +9.56 $ (+19.1 %) | 0.00000376 $ | 0.00000380 $ | -1.5 % / +2.5 % |
-| NIGHT | ancienne | Long x20 | 🔴 -8.98 $ (-18.0 %) | 0.03919 $ | 0.03888 $ | -1.2 % / +1.5 % |
-| BNB | ancienne | Long x20 | 🟢 +3.85 $ (+7.7 %) | 467.60 $ | 469.90 $ | -1.2 % / +1.5 % |
-| HYPE | ancienne | Long x10 | 🔴 -1.54 $ (-3.1 %) | 69.39 $ | 69.25 $ | -1.2 % / +1.5 % |
-| BTC | ancienne | Long x20 | 🟢 +8.69 $ (+17.4 %) | 49 352.74 $ | 49 834.05 $ | -0.8 % / +1.5 % |
+| NIGHT | ancienne | Long x20 | 🔴 -7.20 $ (-14.4 %) | 0.03919 $ | 0.03895 $ | -1.2 % / +1.5 % |
+| BNB | ancienne | Long x20 | 🟢 +4.06 $ (+8.1 %) | 467.60 $ | 470.00 $ | -1.2 % / +1.5 % |
+| HYPE | ancienne | Long x10 | 🔴 -1.47 $ (-2.9 %) | 69.39 $ | 69.26 $ | -1.2 % / +1.5 % |
+| BTC | ancienne | Long x20 | 🟢 +9.14 $ (+18.3 %) | 49 352.74 $ | 49 856.16 $ | -0.8 % / +1.5 % |
 | DOGE | ancienne | Long x10 | 🟢 +2.87 $ (+5.7 %) | 0.04855 $ | 0.04888 $ | -0.6 % / +1.5 % |
-| SOL | ancienne | Short x10 | 🔴 -5.53 $ (-11.1 %) | 59.9 $ | 60.5 $ | -1.2 % / +1.5 % |
-| JST | ancienne | Short x10 | 🟢 +1.12 $ (+2.2 %) | 0.1704 $ | 0.1699 $ | -1.2 % / +1.5 % |
-| ADA | ancienne | Long x10 | 🟢 +3.42 $ (+6.8 %) | 0.1267 $ | 0.1277 $ | -0.6 % / +1.5 % |
-| LTC | ancienne | Long x10 | 🟢 +4.74 $ (+9.5 %) | 41.86 $ | 42.3 $ | -0.6 % / +1.5 % |
-| AVAX | ancienne | Short x10 | 🔴 -3.73 $ (-7.5 %) | 5.753 $ | 5.79 $ | -1 % / +1 % |
-| SUI | ancienne | Long x10 | 🟢 +5.36 $ (+10.7 %) | 0.5704 $ | 0.5771 $ | -1 % / +1.5 % |
+| SOL | ancienne | Short x10 | 🔴 -5.87 $ (-11.7 %) | 59.9 $ | 60.54 $ | -1.2 % / +1.5 % |
+| JST | ancienne | Short x10 | 🟢 +1.06 $ (+2.1 %) | 0.1704 $ | 0.1699 $ | -1.2 % / +1.5 % |
+| ADA | ancienne | Long x10 | 🟢 +3.82 $ (+7.6 %) | 0.1267 $ | 0.1278 $ | -0.6 % / +1.5 % |
+| LTC | ancienne | Long x10 | 🟢 +5.45 $ (+10.9 %) | 41.86 $ | 42.36 $ | -0.6 % / +1.5 % |
+| AVAX | ancienne | Short x10 | 🔴 -3.99 $ (-8.0 %) | 5.753 $ | 5.793 $ | -1 % / +1 % |
+| SUI | ancienne | Long x10 | 🟢 +5.71 $ (+11.4 %) | 0.5704 $ | 0.5775 $ | -1 % / +1.5 % |
 | ZRO | ancienne | Long x10 | 🔴 -1.33 $ (-2.7 %) | 0.617 $ | 0.616 $ | -1 % / +1.5 % |
-| DASH | ancienne | Long x10 | 🟢 +1.31 $ (+2.6 %) | 30.05 $ | 30.16 $ | -1 % / +1.5 % |
-| INJ | ancienne | Long x10 | 🟢 +1.31 $ (+2.6 %) | 5.193 $ | 5.212 $ | -1 % / +1.5 % |
-| ICP | ancienne | Long x20 | 🟢 +5.96 $ (+11.9 %) | 1.432 $ | 1.442 $ | -1.2 % / +1.5 % |
-| POL | ancienne | Short x10 | 🔴 -0.78 $ (-1.6 %) | 0.05657 $ | 0.0566 $ | -1.2 % / +1.2 % |
-| DOT | S11 | Long x10 | 🔴 -3.25 $ (-6.5 %) | 0.547 $ | 0.544 $ | -1.52 % / +6 % |
-| CAKE | S15 | Short x10 | 🔴 -0.18 $ (-0.4 %) | 1.527 $ | 1.526 $ | -3 % / +8 % |
-| ONDO | S11 | Long x10 | 🔴 -2.12 $ (-4.2 %) | 0.1549 $ | 0.1544 $ | -1.52 % / +6 % |
+| DASH | ancienne | Long x10 | 🟢 +2.31 $ (+4.6 %) | 30.05 $ | 30.22 $ | -1 % / +1.5 % |
+| INJ | ancienne | Long x10 | 🟢 +1.51 $ (+3.0 %) | 5.193 $ | 5.214 $ | -1 % / +1.5 % |
+| ICP | ancienne | Long x20 | 🟢 +6.65 $ (+13.3 %) | 1.432 $ | 1.443 $ | -1.2 % / +1.5 % |
+| POL | ancienne | Short x10 | 🔴 -1.22 $ (-2.4 %) | 0.05657 $ | 0.05665 $ | -1.2 % / +1.2 % |
+| DOT | S11 | Long x10 | 🔴 -2.33 $ (-4.7 %) | 0.547 $ | 0.545 $ | -1.52 % / +6 % |
+| CAKE | S15 | Short x10 | 🔴 -0.50 $ (-1.0 %) | 1.527 $ | 1.527 $ | -3 % / +8 % |
+| ONDO | S11 | Long x10 | 🔴 -2.44 $ (-4.9 %) | 0.1549 $ | 0.1543 $ | -1.52 % / +6 % |
 
 26 trades ouverts, 106 fermés dont 21 gagnants. Mise fixe : 50 $ par trade, avant levier.
 
@@ -225,4 +225,4 @@ Progression régulière : **pas encore** (0 heure(s) en hausse sur les 6 derniè
 
 Labo : 46 cryptos. Écartées, prix douteux ou figés : TRX, SHIB, PEPE, ETC.
 
-Technique : 8 appels à l'IA, 0 ratés ; 234 relevés, 8 erreurs ; 11.3 h simulées au total. Actualité : Cointelegraph, Decrypt.
+Technique : 8 appels à l'IA, 0 ratés ; 240 relevés, 8 erreurs ; 11.3 h simulées au total. Actualité : Cointelegraph, Decrypt.
