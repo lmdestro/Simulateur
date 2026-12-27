@@ -290,6 +290,20 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 
 ## Analyse de chaque trade
 
+**27/12 07:57, ICP : estimé +1.5 %, obtenu -13.1 % (-6.56 $) ; POL : estimé +1.5 %, obtenu -13.0 % (-6.52 $)**
+
+- Bilan : 81 trades, 17 gagnants, moyenne -7.11% par trade, total -288.15$
+- Ce qui marche : Sortie à l'objectif
+- Enquête ICP : volume pendant le trade : x0.6 la normale (x3.2 à l'entrée) ; part des achats pendant le trade : 42% ; Bitcoin a fait +0.14% pendant le trade ; support à 0.07% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +3/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête POL : volume pendant le trade : x0.5 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 57% ; Bitcoin a fait +0.25% pendant le trade : le marché entier est allé contre toi ; support à 0.05% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +3/5 dans ton sens ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : ICP: Volume pendant le trade x0.6 la normale, part des achats pendant le trade 42%, Bitcoin a fait +0.14% pendant le trade, support à 0.07% du prix d'entrée, gr
+- Cause selon l'IA : +3/5 dans ton sens, actualité: aucune trouvée
+- Cause selon l'IA : POL: Volume pendant le trade x0.5 la normale, part des achats pendant le trade 57%, Bitcoin a fait +0.25% pendant le trade, support à 0.05% du prix d'entrée, gr
+- Cause selon l'IA : +3/5 dans ton sens, entrée collée à l'obstacle, avant ton objectif de 1.2%, entrée au bord de la bande de Bollinger, mouvement déjà étiré, actualité: aucune tro
+- Cause selon l'IA : STRK: Ecart MA200 1h +17.5%, Bollinger 85, RSI 65, volume x5.3, agitation 1.9%, stop -1.5% objectif +1.5%, sortie par stop
+- Cause selon l'IA : SUI: Volume x0.8, stop -1.2% objectif +1.2%, sortie par stop, entrée collée à l'obstacle, avant ton objectif de 1.2%, actualité: aucune trouvée
+- Décision : règles gardées
+
 **27/12 07:38, NEXO : estimé +1.5 %, obtenu -14.7 % (-7.36 $) ; AVAX : estimé +1.2 %, obtenu -7.2 % (-3.58 $) ; STRK : estimé +3.2 %, obtenu -35.6 % (-17.79 $) ; UNI : estimé +2.5 %, obtenu +14.0 % (+7.02 $) ; SUI : estimé +1.4 %, obtenu -13.7 % (-6.83 $) ; ZRO : estimé +1.2 %, obtenu -7.5 % (-3.77 $) ; INJ : estimé +1.5 %, obtenu -13.7 % (-6.83 $) ; ALGO : estimé +1.5 %, obtenu -14.2 % (-7.08 $) ; DASH : estimé +1.5 %, obtenu -14.2 % (-7.09 $)**
 
 - Bilan : 72 trades, 16 gagnants, moyenne -6.46% par trade, total -232.69$
