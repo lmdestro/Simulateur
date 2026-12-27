@@ -1,8 +1,8 @@
 # Journal du labo
 
-169447 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 57, dont 5 retenues.
+171154 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 57, dont 5 retenues.
 
-Note à battre : **8.91**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **9.97**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
 Contrôle des mesures, valeur médiane : rsi 1.0, bollinger 50.0, acheteurs 50.2, place24 35.1 (attendu : vers 50).
 
@@ -22,15 +22,15 @@ Contrôle des mesures, valeur médiane : rsi 1.0, bollinger 50.0, acheteurs 50.2
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
 | acheteurs < 41.1 et fond < 1.55 et ma200 < -1.62 et macd > -0.17 ; long seulement ; stop 1.28 %, objectif 3.54 %, 435 min max | 3.27 | +0.44 % | 46 % | +0.60 % |
+| acheteurs < 41 et fond < 1.6 et force > -0.87 et ma200 < -1.78 ; long seulement ; stop 1.28 %, objectif 3.22 %, 435 min max | 2.75 | +0.33 % | 45 % | +0.58 % |
 | acheteurs < 41.1 et fond < 0.732 et ma200 < -1.62 ; long seulement ; stop 1.28 %, objectif 3.54 %, 480 min max | 2.70 | +0.55 % | 49 % | +0.54 % |
-| acheteurs < 43.9 et fond < 1.27 et h4 < 1.45 et ma200 < -1.95 ; long seulement ; stop 1.28 %, objectif 3.22 %, 330 min max | 2.40 | +0.24 % | 43 % | +0.61 % |
+| acheteurs < 60.9 et compression < 0.843 et h1 < 0.934 et ma50 < -1.71 ; long seulement ; stop 0.85 %, objectif 2.23 %, 250 min max | 2.67 | +0.28 % | 44 % | +0.18 % |
+| acheteurs < 43.9 et fond < 1.14 et h4 < 1.45 et ma200 < -1.95 ; long seulement ; stop 1.28 %, objectif 3.22 %, 330 min max | 2.42 | +0.24 % | 44 % | +0.61 % |
+| acheteurs < 41 et ma200 < -1.48 et place24 < 28.4 et serie > -1.18 ; long seulement ; stop 1.28 %, objectif 5.38 %, 435 min max | 2.40 | +0.38 % | 42 % | +0.62 % |
 | acheteurs < 43.9 et h24 < 0.474 et m15 > -0.538 et ma200 < -1.43 ; long seulement ; stop 0.88 %, objectif 3.44 %, 435 min max | 2.38 | +0.07 % | 34 % | +0.29 % |
-| acheteurs < 41 et ma200 < -1.48 et place24 < 28.4 et serie > -1.19 ; long seulement ; stop 1.28 %, objectif 3.54 %, 435 min max | 2.35 | +0.26 % | 43 % | +0.59 % |
-| compression < 1.13 et fond < 1.02 et ma200 < -1.45 ; long seulement ; stop 0.82 %, objectif 3.28 %, 435 min max | 2.29 | +0.07 % | 32 % | +0.36 % |
-| acheteurs < 41 et fond < 1.6 et ma200 < -1.78 et rsi < 0.996 ; long seulement ; stop 1.28 %, objectif 3.22 %, 435 min max | 2.19 | +0.33 % | 45 % | +0.66 % |
-| acheteurs < 43.9 et ma200 < -1.43 et macd > -0.0548 ; long seulement ; stop 0.88 %, objectif 3.44 %, 435 min max | 2.18 | +0.02 % | 32 % | +0.48 % |
-| acheteurs < 41 et ma200 < -1.48 et place24 < 28.4 ; long seulement ; stop 1.52 %, objectif 3.54 %, 480 min max | 2.16 | +0.26 % | 47 % | +0.62 % |
-| acheteurs < 41.2 et ma200 < -1.51 ; long seulement ; stop 1.75 %, objectif 6.26 %, 480 min max | 2.16 | +0.50 % | 50 % | +0.57 % |
+| compression < 1.13 et fond < 0.828 et ma200 < -1.45 ; long seulement ; stop 0.82 %, objectif 4.59 %, 435 min max | 2.35 | +0.23 % | 32 % | +0.37 % |
+| btc15 < 0.158 et compression < 1.13 et fond < 0.858 et ma200 < -1.45 ; long seulement ; stop 0.82 %, objectif 3.04 %, 435 min max | 2.30 | +0.07 % | 32 % | +0.38 % |
+| acheteurs < 43.9 et m15 > -0.587 et ma200 < -1.43 et macd > -0.0491 ; long seulement ; stop 1.46 %, objectif 3.44 %, 435 min max | 2.25 | +0.11 % | 43 % | +0.64 % |
 
 ## Ce que l'IA retient
 
