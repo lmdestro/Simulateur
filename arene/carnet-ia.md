@@ -4,7 +4,7 @@ Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché
 
 ## Version 4 (27/12 02:59), approche : suivi de tendance
 
-Résultat avec ces règles : aucun trade.
+Résultat avec ces règles : 3 trades, 1 gagnants, moyenne -6.61% par trade, total -9.92$.
 
 Son bilan : Après 31 trades, l'approche actuelle (suivi de tendance) a perdu. Il est nécessaire de changer d'approche.
 
@@ -85,30 +85,30 @@ Son bilan : Bases souples et très agressives données au départ. Mise fixe de 
 
 | Approche | Trades | Gagnants | Moyenne par trade | Total |
 |---|---|---|---|---|
-| suivi de tendance (en cours) | 32 | 5 | -8.72 % | -139.57 $ |
+| suivi de tendance (en cours) | 35 | 6 | -8.54 % | -149.49 $ |
 
 Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 
 ## Ce qui gagne et ce qui perd
 
-- long : 25 trades, 4 gagnants, moyenne -9.65% par trade, total -120.64$
-- short : 7 trades, 1 gagnants, moyenne -5.41% par trade, total -18.94$
+- long : 27 trades, 4 gagnants, moyenne -10.50% par trade, total -141.73$
+- short : 8 trades, 2 gagnants, moyenne -1.94% par trade, total -7.76$
 - dans le sens de 1h et 4h : 13 trades, 1 gagnants, moyenne -11.88% par trade, total -77.22$
-- contre 1h ou 4h : 19 trades, 4 gagnants, moyenne -6.56% par trade, total -62.35$
-- levier 10 : 14 trades, 2 gagnants, moyenne -5.38% par trade, total -37.66$
-- levier 20 : 18 trades, 3 gagnants, moyenne -11.32% par trade, total -101.91$
-- avec la MA200 1h : 17 trades, 3 gagnants, moyenne -8.78% par trade, total -74.67$
-- contre la MA200 1h : 15 trades, 2 gagnants, moyenne -8.65% par trade, total -64.90$
+- contre 1h ou 4h : 22 trades, 5 gagnants, moyenne -6.57% par trade, total -72.27$
+- levier 10 : 15 trades, 3 gagnants, moyenne -3.53% par trade, total -26.48$
+- levier 20 : 20 trades, 3 gagnants, moyenne -12.30% par trade, total -123.01$
+- avec la MA200 1h : 19 trades, 4 gagnants, moyenne -8.11% par trade, total -77.00$
+- contre la MA200 1h : 16 trades, 2 gagnants, moyenne -9.06% par trade, total -72.49$
 - score graphique 3 à 5 dans le sens du trade : 13 trades, 2 gagnants, moyenne -8.67% par trade, total -56.35$
-- score graphique négatif dans le sens du trade : 12 trades, 3 gagnants, moyenne -6.19% par trade, total -37.16$
-- MACD qui vient de croiser dans le bon sens : 3 trades, 0 gagnants, moyenne -10.66% par trade, total -15.99$
+- score graphique négatif dans le sens du trade : 13 trades, 3 gagnants, moyenne -6.88% par trade, total -44.74$
+- MACD qui vient de croiser dans le bon sens : 4 trades, 0 gagnants, moyenne -11.78% par trade, total -23.57$
 - volume fort à l'entrée (x1,5 et plus) : 6 trades, 1 gagnants, moyenne -6.36% par trade, total -19.08$
-- volume faible (moins de x0,8) : 10 trades, 0 gagnants, moyenne -10.16% par trade, total -50.80$
-- entrée collée à une résistance (long) ou un support (short) : 26 trades, 4 gagnants, moyenne -7.96% par trade, total -103.48$
+- volume faible (moins de x0,8) : 13 trades, 1 gagnants, moyenne -9.34% par trade, total -60.72$
+- entrée collée à une résistance (long) ou un support (short) : 28 trades, 5 gagnants, moyenne -7.13% par trade, total -99.89$
 - moins de 15 min : 6 trades, 0 gagnants, moyenne -14.50% par trade, total -43.49$
-- 15 min et plus : 26 trades, 5 gagnants, moyenne -7.39% par trade, total -96.08$
-- sortie au stop : 21 trades, 0 gagnants, moyenne -15.51% par trade, total -162.82$
-- sortie à l'objectif : 4 trades, 4 gagnants, moyenne +20.92% par trade, total +41.84$
+- 15 min et plus : 29 trades, 6 gagnants, moyenne -7.31% par trade, total -106.00$
+- sortie au stop : 23 trades, 0 gagnants, moyenne -15.99% par trade, total -183.92$
+- sortie à l'objectif : 5 trades, 5 gagnants, moyenne +21.21% par trade, total +53.02$
 - sortie décidée par toi : 7 trades, 1 gagnants, moyenne -5.31% par trade, total -18.59$
 
 ## Analyse de chaque trade
