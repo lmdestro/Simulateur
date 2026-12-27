@@ -1,6 +1,6 @@
 # Journal du labo
 
-88407 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 30, dont 2 retenues.
+90771 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 33, dont 2 retenues.
 
 Note à battre : **236.63**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -20,15 +20,16 @@ Note à battre : **236.63**. C'est la meilleure note obtenue par pure chance sur
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
 | fond < -1.81 et h24 > -0.72 et ma200 < 0.139 et volume > 0.386 ; long seulement ; stop 3.5 %, objectif 0.71 %, 480 min max | 19.65 | +0.42 % | 93 % | +0.04 % |
-| fond < -1.81 et h24 > -0.588 et ma200 < 0.136 et volume1h < 0.838 ; long seulement ; stop 3.5 %, objectif 0.55 %, 480 min max | 17.62 | +0.30 % | 96 % | +0.20 % |
-| fond < -1.8 et h24 > -0.602 et h4 < 0.959 et meche > 0 ; long seulement ; stop 3.5 %, objectif 0.7 %, 480 min max | 14.91 | +0.36 % | 92 % | +0.11 % |
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons montrent que les entrées trop serrées aux niveaux de support ou de résistance, des mèches de rejet excessives, une agression de volume ou une part de volumes d'achat élevée pendant le trade sont de mauvais signes. En revanche, un marché en faveur du trader, une faible agitation de volume, une entrée collée à un support ou un niveau de résistance sont des signaux positifs
+Les analyses de pertes suggèrent que l'entrée dans des trades contre la tendance de fond (part des achats élevée pendant le trade) et des entrées collées à des obstacles (support/résistance) peuvent augmenter le risque de pertes. Le marché entier allant contre nous est également un facteur important. Il faut donc éviter de trader des cryptos dont le volume est faible par rapport à la normale et de
 
 ## Journal
 
+- 27/12 10:33 : Idée de l'IA « Stratégie de la foule et de la variance » : rejetée par le labo. compression < 0.5 et foule > 25 et h1 > 0 ; long seulement ; stop 3.5 %, objectif 6 %, 240 min max
+- 27/12 10:33 : Idée de l'IA « Stratégie de la force relative et du fo » : rejetée par le labo. force > 1.5 et h1 > 0 ; long seulement ; stop 2.5 %, objectif 4 %, 180 min max
+- 27/12 10:33 : Idée de l'IA « Stratégie des mèches de rejet et du fond » : rejetée par le labo. fond < -3 et meche > 40 ; long seulement ; stop 3.5 %, objectif 2 %, 300 min max
 - 27/12 10:23 : Idée de l'IA « Stratégie de consolidation avant l'explo » : rejetée par le labo. compression < 0.7 et h1 < 0.2 ; long seulement ; stop 1.5 %, objectif 6 %, 300 min max
 - 27/12 10:23 : Idée de l'IA « Stratégie de croisement avec la foule » : rejetée par le labo. btc1h < -0.5 et foule < 50 et volume1h < 0.15 ; long seulement ; stop 2.5 %, objectif 4 %, 360 min max
 - 27/12 10:23 : Idée de l'IA « Stratégie de pression de volume » : rejetée par le labo. btc1h > 0.2 et meche < -50 et volume1h < 0.25 ; long seulement ; stop 2 %, objectif 3 %, 120 min max
