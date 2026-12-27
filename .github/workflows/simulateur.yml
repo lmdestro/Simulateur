@@ -37,7 +37,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Installer numpy
-        run: python3 -c 'import numpy' 2>/dev/null || pip install --quiet --break-system-packages numpy==2.2.6
+        run: python3 --version && pip install --quiet --upgrade --break-system-packages 'numpy>=2.3.5'
       - name: Installer l'IA
         continue-on-error: true
         timeout-minutes: 12

@@ -37,6 +37,20 @@ MESURES = {
 }
 
 
+def verifier_calcul():
+    """Un numpy trop vieux pour son Python réutilise à tort des tableaux et fausse les formules en silence. On refuse alors de démarrer."""
+    def formule(g, p):
+        return 100 * g / (g + p)
+    g, p = np.full((50, 5000), 2.0), np.full((50, 5000), 2.0)
+    x = formule(g, p)
+    if not (np.all(x == 50) and np.all(g == 2)):
+        raise SystemExit(f"numpy {np.__version__} calcule faux sur ce Python : arrêt.")
+    b = 100 * np.exp(np.cumsum(np.random.default_rng(0).normal(0, 0.002, (3, 3000)), axis=1))
+    m = mesurer(b, b * 1.001, b * 0.999, b, np.ones_like(b), np.ones_like(b) / 2, 0)
+    if not 35 < np.nanmedian(m["rsi"]) < 65 or not 25 < np.nanmedian(m["bollinger"]) < 75 or abs(np.nanmedian(m["acheteurs"]) - 50) > 0.1:
+        raise SystemExit("Mesures incohérentes : arrêt.")
+
+
 def glisse(x, n):
     """Moyenne mobile sur n colonnes, NaN tant qu'il manque des données."""
     vide = np.isnan(x)

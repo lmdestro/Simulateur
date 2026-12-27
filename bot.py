@@ -188,9 +188,8 @@ class Arene:
         self.btc = Compte("Garder du Bitcoin", marche, capital, etat.get("btc"))
         self.jumeaux, self.secondes, self.courbe = etat.get("jumeaux", {}), etat.get("secondes", 0), etat.get("courbe", [])
         self.equipe, self.cimetiere, self.journal = etat.get("equipe", []), etat.get("cimetiere", []), etat.get("journal", [])
-        self.trier = etat.get("labo_version") != 5             # nouveau barème : on rejuge l'équipe une fois
-        if self.trier and etat.get("labo"):
-            etat = {**etat, "labo": {"testees": etat["labo"]["testees"], "record": 0.0}}
+        if etat.get("labo_version") != 6:                      # avant, les mesures étaient fausses sur la machine GitHub : on repart propre
+            self.equipe, self.cimetiere, etat = [], [], {**etat, "labo": None, "idees_ia": [0, 0]}
         self.vus, self.compteur = etat.get("vus", len(self.ia.e["trades"])), etat.get("compteur", 0)
         self.debut_labo = etat.get("debut_labo") or {"t": marche.horloge(), "solde": None, "a": len(self.ia.e["trades"])}
         self.labo = L.Labo(etat.get("labo"))
@@ -202,7 +201,7 @@ class Arene:
     def etat(self):
         return {"ia": self.ia.e, "hasard": self.hasard.e, "btc": self.btc.e, "jumeaux": self.jumeaux, "secondes": self.secondes, "courbe": self.courbe[-200:],
                 "equipe": self.equipe, "cimetiere": self.cimetiere[-150:], "journal": self.journal[-150:], "vus": self.vus, "compteur": self.compteur,
-                "labo_version": 5, "debut_labo": self.debut_labo, "labo": self.labo.etat(), "idees_ia": self.idees_ia}
+                "labo_version": 6, "debut_labo": self.debut_labo, "labo": self.labo.etat(), "idees_ia": self.idees_ia}
 
     def noter(self, texte):
         self.journal.append(f"{jour(self.m.horloge())} : {texte}")
@@ -240,13 +239,6 @@ class Arene:
 
     # --- L'équipe en direct
     def recruter(self):
-        if self.trier:
-            self.trier = False
-            for z in [z for z in self.equipe if not z["n"] and not any(p.get("approche") == z["id"] for p in self.ia.e["positions"].values())]:
-                j = self.labo.essayer(z["recette"])
-                if not j or not j["valide"]:
-                    self.equipe.remove(z)
-                    self.noter(f"{z['id']} retirée avant tout trade : ne passe plus le nouveau barème")
         while len(self.equipe) < EQUIPE and self.labo.testees >= 300:
             x = self.labo.choisir([z["recette"] for z in self.equipe])
             if not x:
@@ -492,6 +484,7 @@ def main():
     chemin, etat = DOSSIER / "etat.json", None
     if chemin.exists() and os.environ.get("REMISE_A_ZERO") != "true":
         etat = json.loads(chemin.read_text(encoding="utf-8"))
+    L.verifier_calcul()
     m = Marche()
     a = Arene(capital, m, etat)
     m.choisir_top([c for x in (a.ia, a.hasard, a.btc) for c in x.e["positions"]])
