@@ -113,6 +113,22 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 
 ## Analyse de chaque trade
 
+**27/12 03:37, PEPE : estimé +1.5 %, obtenu +22.3 % (+11.17 $) ; TAO : estimé +1.6 %, obtenu -27.0 % (-13.51 $) ; ALGO : estimé +1.5 %, obtenu -15.2 % (-7.58 $) ; ONDO : estimé +1.2 %, obtenu -6.9 % (-3.46 $) ; ZRO : estimé +1.5 %, obtenu +11.9 % (+5.94 $) ; STRK : estimé +2 %, obtenu -11.7 % (-5.86 $)**
+
+- Bilan : 37 trades, 7 gagnants, moyenne -7.95% par trade, total -147.02$
+- Ce qui marche : Sortie à l'objectif
+- Enquête TAO : volume pendant le trade : x0.5 la normale (x0.6 à l'entrée) ; part des achats pendant le trade : 43% ; Bitcoin a fait -0.05% pendant le trade ; résistance à 1.47% du prix d'entrée, avant ton objectif de 1.5% ; stop de 1.2% plus petit que l'agitation normale sur 1h (1.4%) ; graphique à l'entrée : score +1/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Enquête ALGO : volume pendant le trade : x1.2 la normale (x0.4 à l'entrée) ; part des achats pendant le trade : 45% ; Bitcoin a fait -0.13% pendant le trade ; résistance à 0.38% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score -3/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête ONDO : volume pendant le trade : x0.8 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 41% ; Bitcoin a fait +0.07% pendant le trade ; résistance à 0.98% du prix d'entrée, avant ton objectif de 1.5% ; stop de 0.5% plus petit que l'agitation normale sur 1h (0.7%) ; graphique à l'entrée : score -1/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête STRK : volume pendant le trade : x1.1 la normale (x2.4 à l'entrée) ; part des achats pendant le trade : 74% ; Bitcoin a fait -0.07% pendant le trade ; support à 0.43% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; stop de 1% plus petit que l'agitation normale sur 1h (1.1%) ; graphique à l'entrée : score -1/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : STRK short x10: Entrée trop tardive, stop trop serré (le prix est reparti dans ton sens après la sortie).
+- Cause selon l'IA : XRP long x20: Mauvais sens par rapport à la tendance, stop trop serré (le prix est reparti dans ton sens après la sortie).
+- Cause selon l'IA : ALGO short x10: Mauvais sens par rapport à la tendance, stop trop serré (le prix est reparti dans ton sens après la sortie).
+- Cause selon l'IA : BTC long x10: Mauvais sens par rapport à la tendance, stop trop serré (le prix est reparti dans ton sens après la sortie).
+- Cause selon l'IA : TAO long x20: Mauvais sens par rapport à la tendance, stop trop serré (le prix est reparti dans ton sens après la sortie).
+- Cause selon l'IA : ALGO long x20: Mauvais sens par rapport à la tendance, stop trop serré (le prix est reparti dans ton sens après la sortie).
+- Décision : règles gardées
+
 **27/12 02:59, XRP : estimé +1.5 %, obtenu -11.0 % (-5.52 $) ; NEAR : estimé +2 %, obtenu +0.6 % (+0.30 $) ; ALGO : estimé +2.5 %, obtenu -2.0 % (-0.98 $) ; BTC : estimé +1.5 %, obtenu -2.3 % (-1.15 $) ; NIGHT : estimé +1.5 %, obtenu +30.3 % (+15.16 $) ; STRK : estimé +1.5 %, obtenu -29.8 % (-14.91 $)**
 
 - Bilan : Après 31 trades, l'approche actuelle (suivi de tendance) a perdu. Il est nécessaire de changer d'approche.
