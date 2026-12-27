@@ -1,0 +1,59 @@
+name: Simulateur memecoins
+run-name: "Barjot x100 à x300 (départ 100 $)"
+
+on:
+  workflow_dispatch:
+    inputs:
+      heures:
+        description: "Durée en heures (5.5 maximum)"
+        default: "5"
+      capital:
+        description: "Capital fictif par stratégie, en dollars (premier lancement ou remise à zéro)"
+        default: "100"
+      perte_max:
+        description: "Une stratégie s'arrête si elle perd ce pourcentage"
+        default: "50"
+      relances:
+        description: "Sessions à enchaîner ensuite (4 relances de 4.8 h = 24 h en tout)"
+        default: "0"
+      remise_a_zero:
+        description: "Tout effacer, y compris ce que l'IA a appris"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: arene-${{ github.ref }}
+
+jobs:
+  simuler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installer numpy
+        run: python3 --version && pip install --quiet --upgrade --break-system-packages 'numpy>=2.3.5'
+      - name: Simuler
+        env:
+          HEURES: ${{ inputs.heures }}
+          CAPITAL: ${{ inputs.capital }}
+          PERTE_MAX: ${{ inputs.perte_max }}
+          REMISE_A_ZERO: ${{ inputs.remise_a_zero }}
+          PUBLIER: "1"
+        run: |
+          git config user.name "simulateur"
+          git config user.email "simulateur@users.noreply.github.com"
+          exec python3 bot.py
+      - name: Enchaîner la session suivante
+        if: success() && inputs.relances != '0' && inputs.relances != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESTE: ${{ inputs.relances }}
+          HEURES: ${{ inputs.heures }}
+          CAPITAL: ${{ inputs.capital }}
+        run: |
+          case "$RESTE" in [1-4]) ;; *) echo "Nombre de relances non valide, arrêt."; exit 0;; esac
+          gh workflow run simulateur.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f heures="$HEURES" -f capital="$CAPITAL" -f relances="$((RESTE - 1))" -f remise_a_zero=false
