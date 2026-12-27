@@ -4,7 +4,7 @@ Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché
 
 ## Version 11 (27/12 11:07), suivi d'élan, levier x3
 
-Résultat avec ces règles : 33 trades, 16 gagnants, moyenne -0.15% par trade, total -2.41$.
+Résultat avec ces règles : 34 trades, 16 gagnants, moyenne -0.33% par trade, total -5.58$.
 
 Son bilan : Total -25.06$
 
@@ -232,20 +232,20 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Approches essayées
 
-- suivi d'élan : 20 trades, 9 gagnants, moyenne +0.21% par trade, total +2.12$
+- suivi d'élan : 21 trades, 9 gagnants, moyenne -0.10% par trade, total -1.05$
 
 ## Ce qui gagne et ce qui perd
 
-- long : 34 trades, 16 gagnants, moyenne +1.20% par trade, total +20.48$
+- long : 35 trades, 16 gagnants, moyenne +0.99% par trade, total +17.32$
 - short : 24 trades, 10 gagnants, moyenne -4.00% par trade, total -47.95$
 - dans le sens de 1h et 4h : 23 trades, 10 gagnants, moyenne +2.17% par trade, total +24.95$
-- contre 1h ou 4h : 35 trades, 16 gagnants, moyenne -3.00% par trade, total -52.42$
-- levier 3 à 5 : 21 trades, 9 gagnants, moyenne +0.20% par trade, total +2.08$
+- contre 1h ou 4h : 36 trades, 16 gagnants, moyenne -3.09% par trade, total -55.59$
+- levier 3 à 5 : 22 trades, 9 gagnants, moyenne -0.10% par trade, total -1.08$
 - levier 6 à 10 : 37 trades, 17 gagnants, moyenne -1.60% par trade, total -29.55$
 - moins de 15 min : 2 trades, 1 gagnants, moyenne -9.05% par trade, total -9.05$
-- 15 min et plus : 56 trades, 25 gagnants, moyenne -0.66% par trade, total -18.42$
+- 15 min et plus : 57 trades, 25 gagnants, moyenne -0.76% par trade, total -21.59$
 - sortie au stop suiveur : 1 trades, 1 gagnants, moyenne +0.18% par trade, total +0.09$
-- sortie au stop : 5 trades, 0 gagnants, moyenne -17.87% par trade, total -44.68$
+- sortie au stop : 6 trades, 0 gagnants, moyenne -15.95% par trade, total -47.85$
 - sortie à l'objectif : 2 trades, 2 gagnants, moyenne +49.62% par trade, total +49.62$
 - sortie décidée par toi : 35 trades, 15 gagnants, moyenne -1.65% par trade, total -28.90$
 
