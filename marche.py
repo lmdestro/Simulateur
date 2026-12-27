@@ -139,21 +139,6 @@ class Marche:
             L.append("actualité générale : " + " ; ".join(a["titre"] for a in general[:2]))
         return L
 
-    def mesurer(self):
-        """Indicateurs tirés de 25 h de bougies de 5 minutes et de 10 jours de bougies d'une heure."""
-        if self.horloge() - self.t_heures >= 1800:
-            self.t_heures = self.horloge()
-            for c in self.coins:
-                k = self.essai("Bougies 1h " + c, f"{BINANCE}/klines?symbol={c}USDT&interval=1h&limit=250")
-                time.sleep(self.pause)
-                if k:
-                    self.heures[c] = [float(x[4]) for x in k]
-        for c in self.coins:
-            k = self.essai("Historique " + c, f"{BINANCE}/klines?symbol={c}USDT&interval=5m&limit=300")
-            time.sleep(self.pause)
-            if k and len(k) >= 60:
-                self.mesures[c] = {**indicateurs(k), **graphique(k, self.heures.get(c, []))}
-
 
 def indicateurs(k):
     p, v = [float(x[4]) for x in k], [float(x[7]) for x in k]
