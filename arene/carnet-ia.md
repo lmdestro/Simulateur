@@ -486,6 +486,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 23:07, SHIB : estimé -2.5 %, obtenu +6.2 % (+3.09 $)**
+
+- Bilan : 2.52$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Ne pas attendre trop longtemps avant d'進
+- Problème : Mauvais sens par rapport à la tendance pour ALGO, STRK, PUMP, ZEC et NIGHT : le prix a repris dans le sens inverse après la sortie.
+- Problème : Entrée trop tardive pour PUMP, NIGHT, ZEC : le prix a déjà commencé à rebondir avant l'entrée.
+- Problème : Stop trop serré pour PUMP, NIGHT, ZEC : le prix a repris dans le sens inverse après la sortie.
+- Problème : Gain laissé filer pour PUMP, NIGHT, ZEC : le prix a repris dans le sens inverse après la sortie.
+- Décision : règles gardées
+
 **27/12 22:28, NIGHT : estimé -2.5 %, obtenu +8.8 % (+4.40 $)**
 
 - Bilan : 38 gagnants, moyenne -0.68% par trade, total -30.11$
