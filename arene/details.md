@@ -1,12 +1,12 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+1.10 $** en 1 trades, dont 1 gagnants. 0.8 h simulées.
+Résultat cumulé, toutes remises comprises : **+1.10 $** en 1 trades, dont 1 gagnants. 0.9 h simulées.
 
 ## Stratégies en jeu
 
 - **B4** : jouer contre le croisement des moyennes sur 60 s (force 3.31), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.696 %, objectif 0.095 %, suiveur 0.268 %, 491 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.018 % du prix par trade. Note 0.77. Sur prix inédits : 3 trades, -0.132 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 5320526 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 5341637 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
 
 ## Banc d'essai
 
@@ -22,13 +22,13 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte.
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
 | jouer contre le croisement des moyennes sur 60 s (force 3.55), volume ≥ 3 fois la normale, confirmé par flux 300 s ≥ -1, sort si rsi 300 s se retourne de 1.5 ; stop 0.31 %, objectif 0.18 %, suiveur 0.124 %, 279 s maximum | 3.11 | +0.047 % | +0.045 % | 60 |
-| jouer contre le croisement des moyennes sur 60 s (force 3.55), volume ≥ 3 fois la normale, confirmé par flux 300 s ≥ -1, sort si rsi 300 s se retourne de 1.5 ; stop 0.316 %, objectif 0.178 %, suiveur 0.116 %, 279 s maximum | 3.10 | +0.046 % | +0.045 % | 60 |
-| jouer contre le croisement des moyennes sur 60 s (force 3.55), volume ≥ 3 fois la normale, confirmé par flux 300 s ≥ -1, sort si rsi 300 s se retourne de 1.5 ; stop 0.312 %, objectif 0.178 %, suiveur 0.116 %, 279 s maximum | 3.10 | +0.046 % | +0.045 % | 60 |
-| jouer contre le croisement des moyennes sur 60 s (force 3.55), volume ≥ 3 fois la normale, confirmé par flux 300 s ≥ -1, sort si rsi 300 s se retourne de 1.5 ; stop 0.31 %, objectif 0.178 %, suiveur 0.116 %, 279 s maximum | 3.10 | +0.046 % | +0.045 % | 60 |
-| jouer contre le croisement des moyennes sur 60 s (force 3.55), volume ≥ 3 fois la normale, confirmé par flux 300 s ≥ -1, sort si rsi 300 s se retourne de 1.5 ; stop 0.31 %, objectif 0.177 %, suiveur 0.116 %, 279 s maximum | 3.09 | +0.046 % | +0.045 % | 60 |
-| jouer contre le croisement des moyennes sur 60 s (force 3.55), volume ≥ 3 fois la normale, confirmé par flux 300 s ≥ -1, sort si rsi 300 s se retourne de 1.5 ; stop 0.315 %, objectif 0.178 %, suiveur 0.117 %, 279 s maximum | 3.09 | +0.046 % | +0.045 % | 60 |
-| jouer contre le croisement des moyennes sur 60 s (force 3.55), volume ≥ 3 fois la normale, confirmé par flux 300 s ≥ -1, sort si rsi 300 s se retourne de 1.5 ; stop 0.312 %, objectif 0.178 %, suiveur 0.118 %, 279 s maximum | 3.09 | +0.046 % | +0.045 % | 60 |
-| jouer contre le croisement des moyennes sur 60 s (force 3.55), volume ≥ 3 fois la normale, confirmé par flux 300 s ≥ -1, sort si rsi 300 s se retourne de 1.5 ; stop 0.319 %, objectif 0.178 %, suiveur 0.118 %, 279 s maximum | 3.09 | +0.045 % | +0.045 % | 60 |
+| jouer contre le croisement des moyennes sur 60 s (force 3.55), volume ≥ 3 fois la normale, confirmé par flux 300 s ≥ -1, sort si rsi 300 s se retourne de 1.5 ; stop 0.312 %, objectif 0.18 %, suiveur 0.124 %, 279 s maximum | 3.11 | +0.047 % | +0.045 % | 60 |
+| jouer contre le croisement des moyennes sur 60 s (force 3.55), volume ≥ 3 fois la normale, confirmé par flux 300 s ≥ -1, sort si rsi 300 s se retourne de 1.5 ; stop 0.315 %, objectif 0.18 %, suiveur 0.124 %, 279 s maximum | 3.11 | +0.047 % | +0.045 % | 60 |
+| jouer contre le croisement des moyennes sur 60 s (force 3.55), volume ≥ 3 fois la normale, confirmé par flux 300 s ≥ -1, sort si rsi 300 s se retourne de 1.5 ; stop 0.314 %, objectif 0.18 %, suiveur 0.124 %, 279 s maximum | 3.11 | +0.047 % | +0.045 % | 60 |
+| jouer contre le croisement des moyennes sur 60 s (force 3.55), volume ≥ 3 fois la normale, confirmé par flux 300 s ≥ -1, sort si rsi 300 s se retourne de 1.5 ; stop 0.319 %, objectif 0.18 %, suiveur 0.124 %, 279 s maximum | 3.11 | +0.047 % | +0.045 % | 60 |
+| jouer contre le croisement des moyennes sur 60 s (force 3.55), volume ≥ 3 fois la normale, confirmé par flux 300 s ≥ -1, sort si rsi 300 s se retourne de 1.5 ; stop 0.325 %, objectif 0.18 %, suiveur 0.124 %, 279 s maximum | 3.11 | +0.047 % | +0.045 % | 60 |
+| jouer contre le croisement des moyennes sur 60 s (force 3.55), volume ≥ 3 fois la normale, confirmé par flux 300 s ≥ -1, sort si rsi 300 s se retourne de 1.5 ; stop 0.316 %, objectif 0.18 %, suiveur 0.124 %, 279 s maximum | 3.11 | +0.047 % | +0.045 % | 60 |
+| jouer contre le croisement des moyennes sur 60 s (force 3.55), volume ≥ 3 fois la normale, confirmé par flux 300 s ≥ -1, sort si rsi 300 s se retourne de 1.5 ; stop 0.327 %, objectif 0.18 %, suiveur 0.124 %, 279 s maximum | 3.11 | +0.047 % | +0.045 % | 60 |
 
 ## Pourquoi les trades se ferment
 
@@ -58,5 +58,5 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte.
 
 Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0316 %, XRP 0.0275 %, BNB 0.0364 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 3004 relevés, 0 erreurs. Labo : 526936 essais réels, 526860 sur faux marché. 
+Technique : 3124 relevés, 0 erreurs. Labo : 548047 essais réels, 547971 sur faux marché. 
 
