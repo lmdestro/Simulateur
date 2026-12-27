@@ -250,6 +250,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 13:09, ALGO : estimé +2.5 %, obtenu +3.3 % (+1.63 $) ; ZRO : estimé +2.5 %, obtenu +0.2 % (+0.09 $) ; JST : estimé +1.5 %, obtenu -1.3 % (-0.66 $)**
+
+- Bilan : 100%
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
+- Problème : Entrée trop tardive dans le sens de la tendance : dans plusieurs trades perdus, l'entrée a été trop tardive, ce qui a entraîné une perte significative.
+- Problème : Stop trop serré : dans certains trades, le stop a été placé trop serré, ce qui a entraîné des pertes inutiles lorsque le prix a rebondi.
+- Problème : Gain laissé filer : dans plusieurs trades, le gain a été laissé filer, ce qui a entraîné une perte finale.
+- Problème : Levier trop gros : dans certains trades, le levier a été trop important, amplifiant les pertes.
+- Décision : règles gardées
+
 **27/12 11:07, TAO : estimé -15 %, obtenu -17.5 % (-8.77 $)**
 
 - Bilan : Total -25.06$
