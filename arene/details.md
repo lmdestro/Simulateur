@@ -1,22 +1,22 @@
-# Labo de stratégies, solde : 9557.36 $
+# Labo de stratégies, solde : 9557.90 $
 
-**-442.64 $ (-4.43 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 13:34.
+**-442.10 $ (-4.42 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 13:36.
 
-Depuis le passage au labo (27/12 08:28) : **-70.08 $**, 34 trades fermés.
+Depuis le passage au labo (27/12 08:28) : **-69.54 $**, 34 trades fermés.
 
 | | |
 |---|---|
 | Argent libre | 8951.24 $ |
-| Valeur des coins détenus | 606.12 $ |
-| **Solde total** | **9557.36 $** |
+| Valeur des coins détenus | 606.66 $ |
+| **Solde total** | **9557.90 $** |
 | Gains et pertes encaissés | -448.76 $ |
-| Frais, spread et financement (déjà déduits) | -155.28 $ |
+| Frais, spread et financement (déjà déduits) | -155.42 $ |
 
 | Comparaison | Solde |
 |---|---|
-| Garder du Bitcoin | 10105.58 $ |
-| Hasard | 9975.41 $ |
-| IA | 9557.36 $ |
+| Garder du Bitcoin | 10112.30 $ |
+| Hasard | 9972.09 $ |
+| IA | 9557.90 $ |
 
 Progression régulière : **pas encore** (1 heure(s) en hausse sur les 6 dernières).
 
@@ -33,24 +33,24 @@ Progression régulière : **pas encore** (1 heure(s) en hausse sur les 6 derniè
 | S29 | labo | 0 | - | 0/3 | à l'essai |
 | S30 | labo | 0 | - | 0/3 | à l'essai |
 
-[Leurs règles et le journal du labo](carnet-ia.md). 55355 stratégies testées, 0 abandonnées en direct.
+[Leurs règles et le journal du labo](carnet-ia.md). 56907 stratégies testées, 0 abandonnées en direct.
 
 ## Trades en cours
 
 | Coin | Stratégie | Sens | Résultat | Prix d'entrée | Prix actuel | Stop / objectif |
 |---|---|---|---|---|---|---|
-| ATOM | ancienne | Long x20 | 🟢 +2.07 $ (+4.1 %) | 0.936 $ | 0.939 $ | -1.2 % / +1.5 % |
+| ATOM | ancienne | Long x20 | 🟢 +3.14 $ (+6.3 %) | 0.936 $ | 0.94 $ | -1.2 % / +1.5 % |
 | PEPE | ancienne | Long x20 | 🟢 +9.52 $ (+19.0 %) | 0.00000376 $ | 0.00000380 $ | -1.5 % / +2.5 % |
-| BNB | ancienne | Long x20 | 🟢 +2.10 $ (+4.2 %) | 467.60 $ | 469.10 $ | -1.2 % / +1.5 % |
-| HYPE | ancienne | Long x10 | 🔴 -3.65 $ (-7.3 %) | 69.39 $ | 68.96 $ | -1.2 % / +1.5 % |
-| DOGE | ancienne | Long x10 | 🟢 +1.82 $ (+3.6 %) | 0.04855 $ | 0.04878 $ | -0.6 % / +1.5 % |
-| JST | ancienne | Short x10 | 🟢 +0.27 $ (+0.5 %) | 0.1704 $ | 0.1701 $ | -1.2 % / +1.5 % |
-| AVAX | ancienne | Short x10 | 🔴 -2.36 $ (-4.7 %) | 5.753 $ | 5.774 $ | -1 % / +1 % |
-| DASH | ancienne | Long x10 | 🟢 +1.46 $ (+2.9 %) | 30.05 $ | 30.17 $ | -1 % / +1.5 % |
-| POL | ancienne | Short x10 | 🔴 -2.04 $ (-4.1 %) | 0.05657 $ | 0.05674 $ | -1.2 % / +1.2 % |
-| CAKE | S15 | Short x10 | 🔴 -0.85 $ (-1.7 %) | 1.527 $ | 1.528 $ | -3 % / +8 % |
-| ONDO | S11 | Long x10 | 🔴 -0.85 $ (-1.7 %) | 0.1549 $ | 0.1548 $ | -1.52 % / +6 % |
-| XLM | S28 | Long x10 | 🔴 -1.37 $ (-2.7 %) | 0.1159 $ | 0.1157 $ | -0.84 % / +8 % |
+| BNB | ancienne | Long x20 | 🟢 +2.31 $ (+4.6 %) | 467.60 $ | 469.20 $ | -1.2 % / +1.5 % |
+| HYPE | ancienne | Long x10 | 🔴 -3.44 $ (-6.9 %) | 69.39 $ | 68.99 $ | -1.2 % / +1.5 % |
+| DOGE | ancienne | Long x10 | 🟢 +2.33 $ (+4.7 %) | 0.04855 $ | 0.04883 $ | -0.6 % / +1.5 % |
+| JST | ancienne | Short x10 | 🟢 +0.01 $ (+0.0 %) | 0.1704 $ | 0.1702 $ | -1.2 % / +1.5 % |
+| AVAX | ancienne | Short x10 | 🔴 -2.71 $ (-5.4 %) | 5.753 $ | 5.778 $ | -1 % / +1 % |
+| DASH | ancienne | Long x10 | 🟢 +1.79 $ (+3.6 %) | 30.05 $ | 30.19 $ | -1 % / +1.5 % |
+| POL | ancienne | Short x10 | 🔴 -3.01 $ (-6.0 %) | 0.05657 $ | 0.05685 $ | -1.2 % / +1.2 % |
+| CAKE | S15 | Short x10 | 🔴 -1.18 $ (-2.4 %) | 1.527 $ | 1.529 $ | -3 % / +8 % |
+| ONDO | S11 | Long x10 | 🔴 -1.17 $ (-2.3 %) | 0.1549 $ | 0.1547 $ | -1.52 % / +6 % |
+| XLM | S28 | Long x10 | 🔴 -0.94 $ (-1.9 %) | 0.1159 $ | 0.1158 $ | -0.84 % / +8 % |
 
 12 trades ouverts, 121 fermés dont 28 gagnants. Mise fixe : 50 $ par trade, avant levier.
 
@@ -211,10 +211,13 @@ Progression régulière : **pas encore** (1 heure(s) en hausse sur les 6 derniè
 
 Labo : 46 cryptos. Écartées, prix douteux ou figés : TRX, SHIB, PEPE, ETC.
 
-Technique : 4 appels à l'IA, 0 ratés ; 105 relevés, 4 erreurs ; 13.9 h simulées au total. Actualité : Cointelegraph, Decrypt.
+Technique : 4 appels à l'IA, 0 ratés ; 112 relevés, 4 erreurs ; 13.9 h simulées au total. Actualité : Cointelegraph, Decrypt.
 
 ## Messages techniques (heure UTC)
 
+- 12:35 13:35  Idée de l'IA « Combinaison BTC1h et Compression » : rejetée par le labo. btc1h < -2 et compression < 0.5 ; long seulement ; stop 1 %, objectif 6 %, suiveur 1.3 %, 240 min max
+- 12:35 13:35  Idée de l'IA « Combinaison Meche et Acheteurs » : rejetée par le labo. acheteurs < 25 et meche > 80 ; long seulement ; stop 0.5 %, objectif 7 %, suiveur 1.3 %, 180 min max
+- 12:35 13:35  Idée de l'IA « Combinaison Foule et Ma200 » : rejetée par le labo. foule > 75 et ma200 < -2.5 ; long seulement ; stop 1.5 %, objectif 5.5 %, suiveur 1.3 %, 240 min max
 - 12:31 Actualité CoinDesk indisponible : HTTP Error 429: Too Many Requests
 - 12:25 13:25  Idée de l'IA « Croisement de Volume et de Part des Achè » : rejetée par le labo. acheteurs > 60 et volume1h < 0.5 ; long seulement ; stop 0.3 %, objectif 6 %, suiveur 1.3 %, 180 min max
 - 12:25 13:25  Idée de l'IA « Réaction à la Balle de Bollinger » : rejetée par le labo. bollinger > 18 et compression < 1 ; long seulement ; stop 0.5 %, objectif 5 %, suiveur 1.3 %, 240 min max

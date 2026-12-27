@@ -1,10 +1,10 @@
 # Journal du labo
 
-55355 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 18, dont 0 retenues.
+56907 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 21, dont 0 retenues.
 
 Note à battre : **5.21**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.8, bollinger 53.2, acheteurs 50.3, place24 37.7 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.7, bollinger 53.1, acheteurs 50.3, place24 37.9 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -21,14 +21,16 @@ Contrôle des mesures, valeur médiane : rsi 50.8, bollinger 53.2, acheteurs 50.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 41.6 et btc1h < -0.289 et h4 < -1.25 ; long seulement ; stop 1 %, objectif 3.52 %, suiveur 3.98 %, 205 min max | 1.37 | +0.10 % | 44 % | +0.03 % |
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons mettent en évidence des entrées collées à des obstacles, un marché entier allé contre la position et des volumes inhabituellement élevés ou faibles pendant le trade. Cela suggère que les conditions devraient être évitées ou prises avec prudence. Pour éviter les entrées collées à des obstacles, des marges de sécurité supplémentaires devraient être intégrées. En revanche,
+Les pertes et les abandons ont révélé que des conditions trop rares ou trop spécifiques peuvent entraîner des trades inactifs. Il est donc important de se concentrer sur des combinaisons qui ont une probabilité plus élevée d'apparaître dans le cours normal des choses.
 
 ## Journal
 
+- 27/12 13:35 : Idée de l'IA « Combinaison BTC1h et Compression » : rejetée par le labo. btc1h < -2 et compression < 0.5 ; long seulement ; stop 1 %, objectif 6 %, suiveur 1.3 %, 240 min max
+- 27/12 13:35 : Idée de l'IA « Combinaison Meche et Acheteurs » : rejetée par le labo. acheteurs < 25 et meche > 80 ; long seulement ; stop 0.5 %, objectif 7 %, suiveur 1.3 %, 180 min max
+- 27/12 13:35 : Idée de l'IA « Combinaison Foule et Ma200 » : rejetée par le labo. foule > 75 et ma200 < -2.5 ; long seulement ; stop 1.5 %, objectif 5.5 %, suiveur 1.3 %, 240 min max
 - 27/12 13:25 : Idée de l'IA « Croisement de Volume et de Part des Achè » : rejetée par le labo. acheteurs > 60 et volume1h < 0.5 ; long seulement ; stop 0.3 %, objectif 6 %, suiveur 1.3 %, 180 min max
 - 27/12 13:25 : Idée de l'IA « Réaction à la Balle de Bollinger » : rejetée par le labo. bollinger > 18 et compression < 1 ; long seulement ; stop 0.5 %, objectif 5 %, suiveur 1.3 %, 240 min max
 - 27/12 13:25 : Idée de l'IA « Force Relative Croisée avec Volume et R套 » : rejetée par le labo. btc1h < -0.2 et force < -2.5 et volume1h > 1.5 ; long seulement ; stop 0.3 %, objectif 4 %, suiveur 1.3 %, 300 min max
@@ -126,9 +128,6 @@ Les pertes et les abandons mettent en évidence des entrées collées à des obs
 - 27/12 09:15 : S16 entre en direct (à l'essai) : btc1h > 0.415 et fond < -1.96 et ma50 < 0.0222 ; long seulement ; stop 3.5 %, objectif 3.35 %, 480 min max
 - 27/12 09:11 : Idée de l'IA « Stratégie des bougies haussières avec éx » : rejetée par le labo. btc1h < -0.416 et ma200 < -0.84 et serie > 3 ; long seulement ; stop 0.8 %, objectif 2 %, 360 min max
 - 27/12 09:11 : Idée de l'IA « Stratégie du volume et de la foule » : rejetée par le labo. acheteurs > 60 et btc1h > 0.416 et foule > 75 et volume > 1.2 ; long seulement ; stop 1 %, objectif 2.5 %, 240 min max
-- 27/12 09:11 : Idée de l'IA « Stratégie de compression avant explosion » : rejetée par le labo. btc1h < 0.416 et compression < 0.2 et ma200 > 0.84 et meche > 0 ; long seulement ; stop 0.5 %, objectif 1.5 %, 120 min max
-- 27/12 09:10 : S15 entre en direct (à l'essai) : compression < 0.592 et fond < -2.55 et foule < 17.4 et volume > 0.21 ; long et short en miroir ; stop 3 %, objectif 8 %, 480 min max
-- 27/12 09:10 : S14 entre en direct (à l'essai) : h24 < -2.82 et rsi < 0.995 et serie > -1.35 ; long seulement ; stop 1.47 %, objectif 8 %, 480 min max
 
 ## Enquêtes sur les dernières pertes
 
