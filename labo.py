@@ -1,5 +1,7 @@
 """Le labo : mesures à la seconde, stratégies de scalping, recherche et corrections."""
+import collections
 import ctypes
+import json
 import math
 import random
 import subprocess
@@ -8,6 +10,8 @@ import time
 from pathlib import Path
 
 import numpy as np
+
+import atelier as A
 
 ICI = Path(__file__).parent
 FEN = (5, 10, 20, 30, 60, 120, 300, 600)
@@ -37,6 +41,7 @@ def compiler():
     if not so.exists() or so.stat().st_mtime < (ICI / "moteur.c").stat().st_mtime:
         subprocess.run(["gcc", "-O3", "-shared", "-fPIC", "-o", str(so), str(ICI / "moteur.c"), "-lm"], check=True)
     f = ctypes.CDLL(str(so)).rejouer
+    f.moyenne = ctypes.CDLL(str(so)).moyenne_expo
     f.restype = ctypes.c_int
     return f
 
@@ -63,10 +68,8 @@ def avant(x, w, f):
 
 
 def ema(x, w):
-    a, r, v = 2 / (w + 1), np.empty(len(x)), x[0]
-    for i, y in enumerate(x.tolist()):
-        v += a * (y - v)
-        r[i] = v
+    x, r = np.ascontiguousarray(x, dtype=np.float64), np.empty(len(x))
+    REJOUER.moyenne(len(x), P(x), ctypes.c_double(2 / (w + 1)), P(r))
     return r
 
 
@@ -74,6 +77,7 @@ class Donnees:
     """Bougies d'une seconde : X = {coin: tableau 6 x n (ouverture, haut, bas, clôture, volume, volume acheteur)}."""
     def __init__(self, X, meneur="BTC"):
         self.X, self.coins, self.meneur, self.cache, self.verrou = X, list(X), meneur, {}, threading.Lock()
+        self.recentes = collections.deque()
         self.n = min(x.shape[1] for x in X.values())
         self.sigma = {}
         for c, x in X.items():
@@ -82,10 +86,18 @@ class Donnees:
 
     def mesure(self, c, nom, w):
         k = (c, nom, w)
-        if k not in self.cache:
-            m = np.nan_to_num(self._calcul(c, nom, w)).astype(np.float32)
-            self.cache[k] = np.ascontiguousarray(m)
-        return self.cache[k]
+        m = self.cache.get(k)
+        if m is None:
+            if nom.startswith("f:"):
+                m = A.calculer(lambda x, y: self.mesure(c, x, y), json.loads(nom[2:]))
+            else:
+                m = self._calcul(c, nom, w)
+            m = self.cache[k] = np.ascontiguousarray(np.clip(np.nan_to_num(m), -12, 12).astype(np.float32))
+            if nom.startswith("f:"):                       # les formules sont innombrables : seules les dernières restent en mémoire
+                self.recentes.append(k)
+                while len(self.recentes) > 100:
+                    self.cache.pop(self.recentes.popleft(), None)
+        return m
 
     def _calcul(self, c, nom, w):
         o, h, l, p, v, a = self.X[c]
@@ -106,7 +118,7 @@ class Donnees:
             return self.mesure(self.meneur, "elan", w) - self.mesure(c, "elan", w)
         if nom == "rsi":
             d = np.diff(p, prepend=p[0])
-            return (somme(np.maximum(d, 0), w) / np.maximum(somme(np.abs(d), w), 1e-12) - 0.5) * 2 * min(3.5, math.sqrt(w) / 1.5)
+            return (somme(np.maximum(d, 0), w) / np.maximum(somme(np.abs(d), w), 1e-12) - 0.5) * 2 * math.sqrt(w) / 1.4
         if nom == "bollinger":
             q = p / p[0] - 1                                   # recentré : la variance reste précise
             moy = somme(q, w) / w
@@ -128,7 +140,8 @@ class Donnees:
             return np.clip((p - bas) / np.maximum(haut - bas, 1e-12) * 2 - 1, -2, 2) * 2
         if nom == "volume":
             return somme(v, w) / w / np.maximum(somme(v, MEMOIRE) / MEMOIRE, 1e-9)
-        raise KeyError(nom)
+        return A.indicateur(nom, w, self.X[c], self.sigma[c], somme, avant, ema, lambda x, y: self.mesure(c, x, y),
+                            lambda x, y: [self.mesure(d, x, y)[-len(p):] for d in self.coins if d != c])
 
 
 def faux_marche(X, graine=None):
@@ -147,6 +160,30 @@ def faux_marche(X, graine=None):
     return F
 
 
+def formule(r):
+    return json.loads(r["famille"][2:]) if r["famille"].startswith("f:") else [r["famille"], r["w"]]
+
+
+def ecrire(r, a):
+    """Range une formule dans la stratégie ; un indicateur seul garde l'écriture simple."""
+    if a[0] in A.DIRECTION:
+        r["famille"], r["w"] = a
+    else:
+        r["famille"], r["w"] = "f:" + json.dumps(a), 0
+
+
+def idee(r):
+    """Deux réglages de la même idée ont la même signature : ils ne comptent pas pour deux stratégies."""
+    return "+".join(sorted({x[0] for x in A.feuilles(formule(r))})) + "|" + str(r["sens"])
+
+
+def technique(r):
+    f = r["famille"]
+    if not f.startswith("f:"):
+        return A.DIRECTION[f] + (" suivi" if r["sens"] > 0 else " à contre-pied")
+    return "création " + " + ".join(sorted({{**A.DIRECTION, **A.AMBIANCE}[x[0]] for x in A.feuilles(formule(r))})) + ("" if r["sens"] > 0 else " à contre-pied")
+
+
 def borner(r, cout):
     """Garde une stratégie dans des limites jouables : le stop doit toujours passer avant la liquidation à x100."""
     r = dict(r)
@@ -156,13 +193,17 @@ def borner(r, cout):
     r["objectif"] = round(lim(r["objectif"], cout * 100 + 0.03, 2), 3)
     r["suiveur"] = round(lim(r["suiveur"], 0.02, 1), 3)
     r["duree"] = int(lim(r["duree"], 15, 600))
+    if r["famille"].startswith("f:"):
+        r["w"] = 0
+    elif r["w"] not in FEN:
+        r["w"] = 60
     r.setdefault("confirme", None)
     r.setdefault("sortie", None)
     return r
 
 
 def confirmation():
-    return [random.choice(list(FAMILLES)), random.choice(FEN), random.choice((-2, -1, 0, 0.7, 1.5))]
+    return [random.choice(list(A.DIRECTION)), random.choice(FEN), random.choice((-2, -1, 0, 0.7, 1.5))]
 
 
 def surveillance():
@@ -170,7 +211,8 @@ def surveillance():
 
 
 def inventer(cout):
-    r = {"famille": random.choice(list(FAMILLES)), "w": random.choice(FEN), "seuil": random.uniform(1, 3.5), "sens": random.choice((1, -1)),
+    f = "f:" + json.dumps(A.creer()) if random.random() < 0.65 else random.choice(list(A.DIRECTION))
+    r = {"famille": f, "w": random.choice(FEN), "seuil": random.uniform(1, 3.5), "sens": random.choice((1, -1)),
          "stop": random.choice((0.05, 0.08, 0.12, 0.18, 0.28, 0.45)), "objectif": random.choice((0.08, 0.13, 0.2, 0.35, 0.6, 1)),
          "suiveur": random.choice((0.04, 0.07, 0.12, 0.2, 0.35, 0.7)), "duree": random.choice((20, 45, 90, 180, 360, 600)),
          "tendance": None, "volume": None}
@@ -188,7 +230,9 @@ def inventer(cout):
 def croiser(a, b, cout):
     """Crée une stratégie à partir de deux bonnes : la première décide, la seconde confirme ou dit quand sortir."""
     r = dict(a)
-    if random.random() < 0.6:
+    if random.random() < 0.5:                              # une formule nouvelle, née des deux
+        ecrire(r, A.marier(formule(a), formule(b)))
+    elif not b["famille"].startswith("f:"):
         r["confirme"] = [b["famille"], b["w"], random.choice((0, 0.5, 1)) if a["sens"] == b["sens"] else random.choice((-1, 0))]
     for k in ("stop", "objectif", "suiveur", "duree", "sortie", "tendance", "volume"):
         if random.random() < 0.35:
@@ -204,7 +248,7 @@ def muter(r, cout):
             k = random.choice(("seuil", "stop", "objectif", "suiveur", "duree"))
             r[k] *= random.uniform(0.6, 1.6)
         elif q < 0.6:
-            r["w"] = random.choice(FEN)
+            ecrire(r, A.changer(formule(r)))
         elif q < 0.68:
             r["confirme"] = random.choice((None, confirmation(), confirmation()))
         elif q < 0.77:
@@ -223,7 +267,10 @@ def cle(r):
 
 
 def decrire(r):
-    x = f"{FAMILLES[r['famille']][0 if r['sens'] > 0 else 1]} sur {r['w']} s (force {r['seuil']:g})"
+    if r["famille"] in FAMILLES:
+        x = f"{FAMILLES[r['famille']][0 if r['sens'] > 0 else 1]} sur {r['w']} s (force {r['seuil']:g})"
+    else:
+        x = f"{'✨ ' if r['famille'].startswith('f:') else ''}{'suivre' if r['sens'] > 0 else 'jouer contre'} {A.lire(formule(r))} (force {r['seuil']:g})"
     if r["tendance"]:
         x += f", tendance {r['tendance'][0] // 60} min ≥ {r['tendance'][1]:g}"
     if r["volume"]:
@@ -295,7 +342,8 @@ def evaluer(r, D, couts):
         if len(moy) < mini * 0.6:
             return None
         res.append((float(moy.mean() / (moy.std() + 0.02) * math.sqrt(len(moy))), float(x.mean()), len(x), float((x > 0).mean() * 100)))
-    return {"note": min(res[0][0], res[1][0]), "appris": res[0], "controle": res[1], "par_jour": len(g) / max(1, D.n - 1500) * 86400}
+    complexe = 0.08 * (len(A.feuilles(formule(r))) - 1 + bool(r.get("confirme")) + bool(r.get("sortie")))      # à résultat égal, la plus simple gagne
+    return {"note": min(res[0][0], res[1][0]) - complexe, "appris": res[0], "controle": res[1], "par_jour": len(g) / max(1, D.n - 1500) * 86400}
 
 
 def resume(x, y, duree):
@@ -334,7 +382,7 @@ class Labo:
         """Meilleures stratégies rentables partout, robustes, une seule par idée."""
         vues, res = set(deja), []
         for r, j in self.classement(1200):
-            k = (r["famille"], r["w"], r["sens"])
+            k = idee(r)
             if j["appris"][1] <= 0 or j["controle"][1] <= 0 or k in vues:
                 continue
             vues.add(k)                                  # on ne juge que la meilleure version de chaque idée
@@ -356,6 +404,13 @@ class Labo:
             self.essayer(r, True)
         for r in basf:
             self.essayer(r, False)
+        for a in A.CLASSIQUES.values():                      # les classiques repassent l'examen à chaque mise à jour, sur le vrai et le faux marché
+            for sens in (1, -1):
+                x = inventer(max(self.couts.values()))
+                ecrire(x, a)
+                x.update(sens=sens, seuil=1.8, confirme=None)
+                self.essayer(x, True)
+                self.essayer(x, False)
 
     def essayer(self, r, vrai=True):
         r = borner(r, max(self.couts.values()))

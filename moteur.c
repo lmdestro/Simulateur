@@ -34,3 +34,8 @@ int rejouer(int n, const double *o, const double *h, const double *l, const doub
     }
     return k;
 }
+void moyenne_expo(int n, const double *x, double a, double *r)
+{
+    double v = x[0];
+    for (int i = 0; i < n; i++) { v += a * (x[i] - v); r[i] = v; }
+}
