@@ -1,6 +1,6 @@
 # Journal du labo
 
-167867 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 66, dont 4 retenues.
+169081 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 69, dont 4 retenues.
 
 Note à battre : **5.21**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -24,10 +24,13 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 51.8, acheteurs 49.
 
 ## Ce que l'IA retient
 
-Les pertes notables montrent que les conditions avec un volume important pendant le trade ou un Bitcoin qui se déplace en sens inverse du trade peuvent être déterminants. De plus, entrer contre les tendances graphiques semble être une erreur coûteuse. Il est donc crucial de mettre en place des conditions qui minimisent ces risques tout en conservant un bon signal de trade.
+Les pertes observées suggèrent une tendance à entrer contre les tendances du marché général et des volumes élevés, ce qui peut indiquer une surachat ou une survente. Les entrées collées aux obstacles sans respecter un bon timing et un bon niveau de support ou résistance sont également problématiques. Des indicateurs comme le MACD, le RSI et le volume de la dernière heure pourraient être utiles à l
 
 ## Journal
 
+- 27/12 16:21 : Idée de l'IA « Bande de Bollinger étroite et volume réc » : rejetée par le labo. bollinger < 10 et btc1h < -0.3 et ma200 < -2.5 et volume1h > 3 ; long seulement ; stop 1 %, objectif 6 %, suiveur 1.3 %, 240 min max
+- 27/12 16:21 : Idée de l'IA « Foule et compression avant explosion » : rejetée par le labo. btc1h < -0.2 et compression < 1.5 et foule > 50 et volume1h > 2.5 ; long seulement ; stop 0.8 %, objectif 4 %, suiveur 1.3 %, 300 min max
+- 27/12 16:21 : Idée de l'IA « Croisement de pression » : rejetée par le labo. btc1h < -0.25 et force < 0.45 et meche > 50 et volume1h > 3.5 ; long seulement ; stop 1.2 %, objectif 5 %, suiveur 1.3 %, 180 min max
 - 27/12 16:10 : Idée de l'IA « Stratégie de Compression avant Explosion » : rejetée par le labo. btc15 < -0.2 et btc1h < -0.2 et compression < 0.15 et ma200 < -3 ; long seulement ; stop 0.98 %, objectif 7 %, suiveur 1.3 %, 240 min max
 - 27/12 16:10 : Idée de l'IA « Stratégie de Mèches de Rejet » : rejetée par le labo. ma200 < -2.5 et meche > -75 et rsi < 30 ; long seulement ; stop 0.97 %, objectif 6.5 %, suiveur 1.3 %, 180 min max
 - 27/12 16:10 : Idée de l'IA « Stratégie de Pression Volatile » : rejetée par le labo. btc1h < -0.25 et foule < 40 et volume > 3 et volume1h < 2.5 ; long seulement ; stop 0.95 %, objectif 7 %, suiveur 1.3 %, 300 min max
@@ -125,9 +128,6 @@ Les pertes notables montrent que les conditions avec un volume important pendant
 - 27/12 11:31 : Idée de l'IA « Bande de Bollinger étirée et rejet » : rejetée par le labo. btc1h < -0.2 et compression > 1.3 et meche > 85 et place24 < 20 ; long seulement ; stop 1.5 %, objectif 5 %, 15 min max
 - 27/12 11:31 : Idée de l'IA « Cross de pression acheteuse et fond prof » : rejetée par le labo. fond < -2.3 et foule < 15 et volume > 0.25 et volume1h < 0.15 ; long seulement ; stop 2.5 %, objectif 7 %, 240 min max
 - 27/12 11:25 : S21 entre en direct (à l'essai) : acheteurs < 43.9 et ma200 < -1.62 et place24 < 31.7 ; long seulement ; stop 1.28 %, objectif 3.54 %, 435 min max
-- 27/12 11:25 : S20 entre en direct (à l'essai) : acheteurs < 42 et force < 0.0835 et ma200 < -1.51 et meche > -72.7 ; long seulement ; stop 1.28 %, objectif 3.64 %, 435 min max
-- 27/12 11:25 : S19 entre en direct (à l'essai) : compression < 1.13 et fond < -1.75 et place24 < 20.7 ; long seulement ; stop 1.28 %, objectif 3.35 %, 435 min max
-- 27/12 11:25 : S18 entre en direct (à l'essai) : acheteurs < 43.9 et fond < 1.6 et ma200 < -1.62 et rsi < 0.996 ; long seulement ; stop 1.28 %, objectif 3.22 %, 435 min max
 
 ## Enquêtes sur les dernières pertes
 
