@@ -1,6 +1,6 @@
 # Conscience du bot
 
-3 trades vécus, 2 échecs expliqués, 0 règles en vigueur.
+4 trades vécus, 2 échecs expliqués, 0 règles en vigueur.
 
 C'est sa mémoire : il note pourquoi il perd, en tire des règles, puis vérifie qu'elles étaient justes.
 
@@ -12,8 +12,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 23:14 | XRP Short | -3.66 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes |  |
-| 23:14 | BTC Short | -4.60 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes |  |
+| 23:14 | XRP Short | -3.66 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | sortie correcte |
+| 23:14 | BTC Short | -4.60 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
 
 ## Ce qui a changé dans sa tête
 
@@ -22,3 +22,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
+| moyennes à contre-pied avec volume fort | 3 | -0.083 % |
+| moyennes à contre-pied contre la tendance | 3 | -0.083 % |
+| moyennes à contre-pied en marché normal | 3 | -0.083 % |
+| moyennes à contre-pied entre 20 h et 24 h | 3 | -0.083 % |
+| short contre la tendance | 3 | -0.083 % |
