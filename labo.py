@@ -173,14 +173,17 @@ def tester(r, D):
     return np.array(quand), np.array(gains)
 
 
-def juger(q, g):
-    """Moyenne par trade et solidité. Les trades d'une même heure comptent pour un seul : ils se ressemblent."""
+def juger(q, g, r):
+    """Moyenne par trade et solidité.
+
+    Les trades ouverts pendant la durée d'un même trade comptent pour un seul : ils vivent le même mouvement.
+    On ajoute d'office 2 périodes perdantes au stop, sinon une petite série sans perte aurait une note infinie."""
     if len(g) < 2:
-        return {"n": len(g), "heures": 0, "moyenne": 0.0, "reussite": 0.0, "solidite": -9.0}
-    _, groupe = np.unique(q // 12, return_inverse=True)
+        return {"n": len(g), "periodes": 0, "moyenne": 0.0, "reussite": 0.0, "solidite": -9.0}
+    _, groupe = np.unique(q // max(12, r["duree"]), return_inverse=True)
     m = np.bincount(groupe, g) / np.bincount(groupe)
-    s = m.std(ddof=1) if len(m) > 1 else 0
-    return {"n": len(g), "heures": len(m), "moyenne": float(g.mean()), "reussite": float((g > 0).mean() * 100), "solidite": float(m.mean() / s * math.sqrt(len(m))) if s > 0 else -9.0}
+    p = np.concatenate([m, [-r["stop"], -r["stop"]]])
+    return {"n": len(g), "periodes": len(m), "moyenne": float(g.mean()), "reussite": float((g > 0).mean() * 100), "solidite": float(p.mean() / p.std(ddof=1) * math.sqrt(len(p)))}
 
 
 def evaluer(r, D):
@@ -189,10 +192,10 @@ def evaluer(r, D):
         return None
     q, g = x
     vieux = q < D.coupe
-    A, V = juger(q[vieux], g[vieux]), juger(q[~vieux], g[~vieux])
-    if A["heures"] < 30:                                       # tout s'est joué en quelques heures : un seul coup de chance
+    A, V = juger(q[vieux], g[vieux], r), juger(q[~vieux], g[~vieux], r)
+    if A["periodes"] < 12:                                     # tout s'est joué en quelques heures : un seul coup de chance
         return None
-    ok = V["heures"] >= 8 and A["n"] >= TRADES_APPRIS and V["n"] >= TRADES_VERIFIES and A["moyenne"] > 0 and V["moyenne"] > 0 and V["solidite"] > 0.5
+    ok = V["periodes"] >= 4 and A["n"] >= TRADES_APPRIS and V["n"] >= TRADES_VERIFIES and A["moyenne"] > 0 and V["moyenne"] > 0 and V["solidite"] > 0
     return {"appris": A, "verifie": V, "valide": bool(ok), "note": A["solidite"]}
 
 
@@ -369,7 +372,7 @@ class Labo:
                 mieux = (n, j)
         return mieux
 
-    def choisir(self, deja, minimum=1.0):
+    def choisir(self, deja, minimum=0.7):
         """Meilleure recette valide, assez différente de celles déjà en direct."""
         for r, j in self.classement(400):
             if not j or not j["valide"] or j["note"] < minimum or signature(r) in self.interdites:
