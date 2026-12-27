@@ -1,8 +1,8 @@
 # Journal du labo
 
-28607 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 15, dont 2 retenues.
+30635 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 15, dont 2 retenues.
 
-Note à battre : **35.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **39.41**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
 ## Stratégies en direct
 
@@ -19,6 +19,10 @@ Note à battre : **35.66**. C'est la meilleure note obtenue par pure chance sur 
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
+| acheteurs < 43.1 et btc1h < 0.54 et fond < -2.43 et h24 > -3.42 ; long seulement ; stop 2.76 %, objectif 3.09 %, 480 min max | 5.88 | +1.35 % | 78 % | +0.05 % |
+| fond < -2.24 et h24 > -0.741 et ma20 > 2.22e+06 et rsi < 1.44 ; long seulement ; stop 2.24 %, objectif 3.09 %, 480 min max | 3.93 | +0.95 % | 70 % | +0.22 % |
+| acheteurs < 42.3 et fond < -2.24 et ma50 < -0.286 ; long seulement ; stop 3.5 %, objectif 3.09 %, 480 min max | 3.80 | +0.94 % | 71 % | +0.15 % |
+| btc1h < 0.358 et ma20 > 1.23e+08 et ma200 < -1.26 ; long et short en miroir ; stop 2 %, objectif 4 %, 360 min max | 0.34 | +0.06 % | 47 % | +0.23 % |
 
 ## Ce que l'IA retient
 
@@ -60,6 +64,8 @@ Les dernières pertes et abandonnés suggèrent que les volumes élevés et les 
 
 ## Enquêtes sur les dernières pertes
 
+- WLD (suivi de tendance, -16.12 $) : volume pendant le trade : x0.5 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 54% ; Bitcoin a fait +0.94% pendant le trade : le marché entier est allé contre toi ; support à 0.67% du prix d'entrée, avant ton objectif de 1.5% ; graphique à l'entrée : score +3/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- NEAR (suivi de tendance, -3.67 $) : volume pendant le trade : x0.6 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 48% ; Bitcoin a fait +0.94% pendant le trade : le marché entier est allé contre toi ; support à 0.22% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; stop de 0.6% plus petit que l'agitation normale sur 1h (0.6%) ; graphique à l'entrée : score +1/5 dans ton sens ; actualité sur ce coin : aucune trouvée
 - NEXO (cassure, -7.36 $) : volume pendant le trade : x2.0 la normale (x10.5 à l'entrée) ; part des achats pendant le trade : 78% ; Bitcoin a fait +0.52% pendant le trade : le marché entier est allé contre toi ; support à 0.20% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +3/5 dans ton sens ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
 - DOT (suivi de tendance, -7.03 $) : volume pendant le trade : x0.6 la normale (x0.6 à l'entrée) ; part des achats pendant le trade : 66% ; Bitcoin a fait +0.80% pendant le trade : le marché entier est allé contre toi ; support à 0.18% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score -1/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - ETH (suivi de tendance, -6.68 $) : volume pendant le trade : x1.2 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 54% ; Bitcoin a fait +1.09% pendant le trade : le marché entier est allé contre toi ; support à 0.09% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score -1/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
@@ -73,5 +79,3 @@ Les dernières pertes et abandonnés suggèrent que les volumes élevés et les 
 - CAKE (suivi de tendance, -3.84 $) : volume pendant le trade : x0.3 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 53% ; Bitcoin a fait +0.61% pendant le trade : le marché entier est allé contre toi ; support à 0.07% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score -1/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
 - ZEC (suivi de tendance, -7.27 $) : volume pendant le trade : x0.8 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 59% ; Bitcoin a fait +0.69% pendant le trade : le marché entier est allé contre toi ; support à 0.07% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score -1/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
 - ALGO (cassure, -7.84 $) : volume pendant le trade : x1.7 la normale (x0.8 à l'entrée) ; part des achats pendant le trade : 46% ; Bitcoin a fait +0.32% pendant le trade ; résistance à 1.47% du prix d'entrée, avant ton objectif de 1.5% ; graphique à l'entrée : score +5/5 dans ton sens ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
-- XRP (suivi de tendance, -3.65 $) : volume pendant le trade : x0.7 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 41% ; Bitcoin a fait +0.56% pendant le trade : le marché entier est allé contre toi ; support à 0.11% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +1/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
-- STRK (cassure, -16.22 $) : volume pendant le trade : x2.9 la normale (x5.7 à l'entrée) ; part des achats pendant le trade : 49% ; Bitcoin a fait +0.24% pendant le trade ; résistance à 0.98% du prix d'entrée, avant ton objectif de 1.5% ; stop de 1.2% plus petit que l'agitation normale sur 1h (2.2%) ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
