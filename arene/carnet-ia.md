@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 7 (27/12 05:27), approche : suivi de tendance
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 55 trades, 11 gagnants, moyenne -7.05% par trade, total -193.96$
+
+Causes des pertes, selon elle :
+
+- BTC: Volume pendant le trade: x0.5 la normale (x0.4 à l'entrée), part des achats pendant le trade: 53%, support à 0.10% du prix d'entrée: entrée collée à l'obst
+- LINK: Volume pendant le trade: x0.7 la normale (x0.3 à l'entrée), part des achats pendant le trade: 41%, Bitcoin a fait +0.10% pendant le trade, résistance à 0.
+- UNI: Entrée collée à un support, avant ton objectif de 1.2%
+- ZRO: Entrée collée à une résistance, avant ton objectif de 1.2%
+
+Ses nouvelles règles :
+
+- Sens du trade: Préférer les longs en dessous de la MA200 1h et les shorts au-dessus
+- Entrée: Utiliser des signaux de graphique (score graphique, croisement MACD, rebond sur moyenne mobile) avec un volume suffisant (x1,5 minimum)
+- Levier: 10 si le score est de 3 à 5, 20 si le score est de 4 ou 5
+- Stop: 0,5 à 1,2 % du prix, ajusté en fonction de l'agitation du marché (stop de 1% plus petit que l'agitation normale sur 1h)
+- Objectif: 0,8 à 2 % du prix, ajusté en fonction des conditions du marché
+- Mise: 50$
+
 ## Version 6 (27/12 04:49), approche : suivi de tendance
 
 Résultat avec ces règles : 7 trades, 2 gagnants, moyenne -5.75% par trade, total -20.12$.
@@ -157,6 +179,20 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 - sortie décidée par toi : 16 trades, 4 gagnants, moyenne -4.42% par trade, total -35.37$
 
 ## Analyse de chaque trade
+
+**27/12 05:27, BTC : estimé +1.5 %, obtenu -3.0 % (-1.49 $) ; DOGE : estimé +1.5 %, obtenu +6.3 % (+3.14 $) ; LINK : estimé +1.5 %, obtenu -5.4 % (-2.70 $)**
+
+- Bilan : 55 trades, 11 gagnants, moyenne -7.05% par trade, total -193.96$
+- Ce qui marche : Sortie à l'objectif
+- Enquête BTC : volume pendant le trade : x0.5 la normale (x0.4 à l'entrée) ; part des achats pendant le trade : 53% ; support à 0.10% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +1/5 dans ton sens ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête LINK : volume pendant le trade : x0.7 la normale (x0.3 à l'entrée) ; part des achats pendant le trade : 41% ; Bitcoin a fait +0.10% pendant le trade ; résistance à 0.06% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +3/5 dans ton sens ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : BTC: Volume pendant le trade: x0.5 la normale (x0.4 à l'entrée), part des achats pendant le trade: 53%, support à 0.10% du prix d'entrée: entrée collée à l'obst
+- Cause selon l'IA : LINK: Volume pendant le trade: x0.7 la normale (x0.3 à l'entrée), part des achats pendant le trade: 41%, Bitcoin a fait +0.10% pendant le trade, résistance à 0.
+- Cause selon l'IA : UNI: Entrée collée à un support, avant ton objectif de 1.2%
+- Cause selon l'IA : ZRO: Entrée collée à une résistance, avant ton objectif de 1.2%
+- Cause selon l'IA : RENDER: Entrée collée à une résistance, avant ton objectif de 1.5%
+- Cause selon l'IA : ARB: Entrée collée à une résistance, avant ton objectif de 1.5%
+- Décision : règles corrigées
 
 **27/12 05:08, HYPE : estimé +1.5 %, obtenu +0.8 % (+0.41 $) ; RENDER : estimé +1.5 %, obtenu -15.9 % (-7.94 $) ; ARB : estimé +1.5 %, obtenu -13.5 % (-6.77 $) ; ONDO : estimé +1 %, obtenu -9.5 % (-4.77 $)**
 
