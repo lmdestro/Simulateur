@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 3 (27/12 02:27), approche : suivi de tendance
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 26 trades, 3 gagnants, moyenne -10.19% par trade, total -132.47$
+
+Causes des pertes, selon elle :
+
+- WLD: Entrée collée à une résistance, stop trop serré, levier trop gros, mauvais sens par rapport à la tendance de fond.
+- INJ: Entrée trop tardive, stop trop serré, levier trop gros, volume faible.
+- JUP: Entrée trop tardive, stop trop serré, levier trop gros, volume faible.
+- ENA: Entrée trop tardive, stop trop serré, levier trop gros, mauvais sens par rapport à la tendance de fond.
+
+Ses nouvelles règles :
+
+- Sens du trade: Préférer les longs en dessous de la MA200 1h et les shorts au-dessus /
+- Entrée: Utiliser des signaux de graphique (score graphique, croisement MACD, rebond sur moyenne mobile) avec un volume suffisant (x1,5 minimum) /
+- Levier: 10 si le score est de 3 à 5, 20 si le score est de 4 ou 5 /
+- Stop: 0,5 à 1,2 % du prix, ajusté en fonction de l'agitation du marché (stop de 1% plus petit que l'agitation normale sur 1h) /
+- Objectif: 0,8 à 2 % du prix, ajusté en fonction des conditions du marché /
+- Mise: 50$ /
+
 ## Version 2 (26/12 23:11), approche : suivi de tendance
 
 Résultat avec ces règles : 22 trades, 2 gagnants, moyenne -11.19% par trade, total -123.11$.
@@ -68,6 +90,21 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 - sortie décidée par toi : 3 trades, 0 gagnants, moyenne -7.49% par trade, total -11.24$
 
 ## Analyse de chaque trade
+
+**27/12 02:27, ICP : estimé +1.5 %, obtenu -13.7 % (-6.86 $) ; ARB : estimé +1.5 %, obtenu -23.0 % (-11.51 $) ; STRK : estimé +2 %, obtenu -14.0 % (-7.00 $)**
+
+- Bilan : 26 trades, 3 gagnants, moyenne -10.19% par trade, total -132.47$
+- Ce qui marche : Sortie à l'objectif
+- Enquête ICP : volume pendant le trade : x1.8 la normale (x1.2 à l'entrée) ; part des achats pendant le trade : 48% ; Bitcoin a fait -0.18% pendant le trade : le marché entier est allé contre toi ; résistance à 0.21% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score -5/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête ARB : volume pendant le trade : x0.7 la normale (x1.0 à l'entrée) ; part des achats pendant le trade : 49% ; Bitcoin a fait -0.10% pendant le trade ; résistance à 0.67% du prix d'entrée, avant ton objectif de 1.5% ; graphique à l'entrée : score -5/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête STRK : volume pendant le trade : x0.6 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 49% ; Bitcoin a fait -0.12% pendant le trade ; support à 0.56% du prix d'entrée, avant ton objectif de 1.5% ; graphique à l'entrée : score -3/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : WLD: Entrée collée à une résistance, stop trop serré, levier trop gros, mauvais sens par rapport à la tendance de fond.
+- Cause selon l'IA : INJ: Entrée trop tardive, stop trop serré, levier trop gros, volume faible.
+- Cause selon l'IA : JUP: Entrée trop tardive, stop trop serré, levier trop gros, volume faible.
+- Cause selon l'IA : ENA: Entrée trop tardive, stop trop serré, levier trop gros, mauvais sens par rapport à la tendance de fond.
+- Cause selon l'IA : SUI: Entrée trop tardive, stop trop serré, levier trop gros, volume faible.
+- Cause selon l'IA : ATOM: Entrée trop tardive, stop trop serré, levier trop gros, volume faible.
+- Décision : règles corrigées
 
 **27/12 02:06, HBAR : estimé +1 %, obtenu -11.0 % (-5.52 $) ; ZRO : estimé +1 %, obtenu -2.0 % (-1.02 $) ; DOT : estimé +1.5 %, obtenu -9.4 % (-4.70 $) ; WLD : estimé +1.5 %, obtenu -22.3 % (-11.16 $) ; INJ : estimé +1.5 %, obtenu -11.2 % (-5.62 $) ; JUP : estimé +0.8 %, obtenu -6.1 % (-3.06 $) ; ENA : estimé +2.5 %, obtenu -26.6 % (-13.32 $) ; SUI : estimé +1.5 %, obtenu -14.0 % (-7.02 $) ; ATOM : estimé +1.5 %, obtenu -12.7 % (-6.33 $) ; TAO : estimé +10 %, obtenu +16.6 % (+8.31 $) ; UNI : estimé +1.5 %, obtenu -26.7 % (-13.37 $) ; FIL : estimé +1.5 %, obtenu -11.0 % (-5.52 $)**
 
