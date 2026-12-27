@@ -12,6 +12,9 @@ on:
       perte_max:
         description: "Une stratégie s'arrête si elle perd ce pourcentage"
         default: "50"
+      relances:
+        description: "Sessions à enchaîner ensuite (4 relances de 4.8 h = 24 h en tout)"
+        default: "0"
       remise_a_zero:
         description: "Tout effacer, y compris ce que l'IA a appris"
         type: boolean
@@ -19,6 +22,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: arene-${{ github.ref }}
@@ -50,3 +54,13 @@ jobs:
           git config user.name "simulateur"
           git config user.email "simulateur@users.noreply.github.com"
           exec python3 bot.py
+      - name: Enchaîner la session suivante
+        if: success() && inputs.relances != '0' && inputs.relances != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESTE: ${{ inputs.relances }}
+          HEURES: ${{ inputs.heures }}
+          CAPITAL: ${{ inputs.capital }}
+        run: |
+          case "$RESTE" in [1-4]) ;; *) echo "Nombre de relances non valide, arrêt."; exit 0;; esac
+          gh workflow run simulateur.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f heures="$HEURES" -f capital="$CAPITAL" -f relances="$((RESTE - 1))" -f remise_a_zero=false
