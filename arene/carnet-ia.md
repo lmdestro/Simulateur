@@ -1,24 +1,43 @@
 # Journal du labo
 
-1337 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 6, dont 1 retenues.
+2894 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 6, dont 1 retenues.
 
-Note à battre : **8.01**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
+Note à battre : **9.88**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
 ## Stratégies en direct
 
+- **S9** (labo, « croisement ») : btc1h > 0.415 et fond < -2.13 et rsi < 0.995 et serie > -4.13 ; long seulement ; stop 3.5 %, objectif 6.41 %, 325 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.58 % du prix par trade.
+- **S10** (labo, « croisement ») : btc1h > 0.273 et h24 < -3.52 ; long seulement ; stop 2.94 %, objectif 8 %, 480 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.24 % du prix par trade.
+- **S11** (labo, « croisement ») : btc1h > 0.415 et fond < -2.55 et m15 > -0.313 ; long seulement ; stop 1.52 %, objectif 6 %, 415 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +1.03 % du prix par trade.
+- **S12** (labo, « croisement ») : fond < -1.87 et h24 < -1.41 ; long seulement ; stop 2.94 %, objectif 4.92 %, 480 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.50 % du prix par trade.
+- **S13** (labo, « croisement ») : h24 < -2.82 et ma50 < 0.0292 ; long seulement ; stop 2.94 %, objectif 8 %, 480 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.20 % du prix par trade.
+- **S14** (labo, « croisement ») : h24 < -2.82 et rsi < 0.995 et serie > -1.35 ; long seulement ; stop 1.47 %, objectif 8 %, 480 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.08 % du prix par trade.
+- **S15** (labo, « trouvaille ») : compression < 0.592 et fond < -2.55 et foule < 17.4 et volume > 0.21 ; long et short en miroir ; stop 3 %, objectif 8 %, 480 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.50 % du prix par trade.
 
 ## Meilleures au labo
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| btc1h > 0.471 et fond < -1.85 ; long seulement ; stop 1.26 %, objectif 4.92 %, 240 min max | 1.49 | +0.43 % | 45 % | +0.34 % |
-| h1 > -0.784 et ma20 > 2.64e+12 et serie > -2 ; long et short en miroir ; stop 0.8 %, objectif 4 %, 305 min max | 1.22 | +0.30 % | 34 % | +0.05 % |
-| btc15 > 0.211 et fond < -1.58 et h1 < -0.239 et serie < 1.16 ; long et short en miroir ; stop 3 %, objectif 4.92 %, 480 min max | 1.12 | +0.14 % | 50 % | +0.16 % |
-| fond < -1.58 et force > 0.0611 et h1 < -0.239 et serie < 1 ; long et short en miroir ; stop 3 %, objectif 4.92 %, 480 min max | 0.90 | +0.21 % | 51 % | +0.31 % |
-| force < 0.263 et ma20 > 2.19e+12 et serie > -2 ; long seulement ; stop 3.5 %, objectif 4 %, 325 min max | 0.73 | +0.26 % | 47 % | +0.21 % |
+| btc1h > 0.415 et fond < -2.13 et rsi < 0.995 et serie > -4.13 ; long seulement ; stop 3.5 %, objectif 6.41 %, 325 min max | 3.04 | +0.57 % | 55 % | +0.01 % |
+| btc1h > 0.415 et fond < -2.13 et ma50 < 0.0292 et serie > -2 ; long seulement ; stop 3.5 %, objectif 8 %, 325 min max | 2.69 | +0.54 % | 58 % | +0.58 % |
+| btc1h > 0.415 et fond < -2.13 et serie > -2.8 ; long seulement ; stop 3.5 %, objectif 4.92 %, 480 min max | 2.65 | +1.10 % | 62 % | +0.15 % |
+| btc1h > 0.273 et h24 < -3.52 ; long seulement ; stop 2.94 %, objectif 8 %, 480 min max | 2.62 | +0.24 % | 44 % | +0.19 % |
+| fond < -2.67 et ma200 > -1.81 et rsi < 0.995 ; long seulement ; stop 1 %, objectif 6.2 %, 415 min max | 2.61 | +0.58 % | 42 % | +0.05 % |
+| btc1h > 0.415 et fond < -2.55 et m15 > -0.313 ; long seulement ; stop 1.52 %, objectif 6 %, 415 min max | 2.55 | +1.02 % | 59 % | +0.13 % |
+| btc1h > 0.415 et fond < -2.13 ; long seulement ; stop 3.5 %, objectif 4.92 %, 480 min max | 2.51 | +1.03 % | 62 % | +0.16 % |
+| fond < -1.87 et h24 < -1.41 ; long seulement ; stop 2.94 %, objectif 4.92 %, 480 min max | 2.44 | +0.49 % | 53 % | +0.23 % |
+| fond < -1.87 et force < 0 et h24 < -1.65 ; long seulement ; stop 2.94 %, objectif 4.92 %, 480 min max | 2.24 | +0.51 % | 52 % | +0.27 % |
+| h24 < -2.82 et ma50 < 0.0292 ; long seulement ; stop 2.94 %, objectif 8 %, 480 min max | 2.13 | +0.20 % | 45 % | +0.24 % |
 
 ## Journal
 
+- 27/12 09:10 : S15 entre en direct (à l'essai) : compression < 0.592 et fond < -2.55 et foule < 17.4 et volume > 0.21 ; long et short en miroir ; stop 3 %, objectif 8 %, 480 min max
+- 27/12 09:10 : S14 entre en direct (à l'essai) : h24 < -2.82 et rsi < 0.995 et serie > -1.35 ; long seulement ; stop 1.47 %, objectif 8 %, 480 min max
+- 27/12 09:10 : S13 entre en direct (à l'essai) : h24 < -2.82 et ma50 < 0.0292 ; long seulement ; stop 2.94 %, objectif 8 %, 480 min max
+- 27/12 09:10 : S12 entre en direct (à l'essai) : fond < -1.87 et h24 < -1.41 ; long seulement ; stop 2.94 %, objectif 4.92 %, 480 min max
+- 27/12 09:10 : S11 entre en direct (à l'essai) : btc1h > 0.415 et fond < -2.55 et m15 > -0.313 ; long seulement ; stop 1.52 %, objectif 6 %, 415 min max
+- 27/12 09:10 : S10 entre en direct (à l'essai) : btc1h > 0.273 et h24 < -3.52 ; long seulement ; stop 2.94 %, objectif 8 %, 480 min max
+- 27/12 09:10 : S9 entre en direct (à l'essai) : btc1h > 0.415 et fond < -2.13 et rsi < 0.995 et serie > -4.13 ; long seulement ; stop 3.5 %, objectif 6.41 %, 325 min max
 - 27/12 08:46 : Idée de l'IA « Stratégie Bollinger et RSI » : retenue par le labo (+0.12 % par trade). bollinger < -2.5 et h4 < -2.36 et rsi > 0.435 ; long seulement ; stop 3 %, objectif 7 %, 420 min max
 - 27/12 08:46 : Idée de l'IA « Stratégie RSI et Volume » : rejetée par le labo. rsi < 0.5 et volume1h > 10 ; long seulement ; stop 2 %, objectif 6 %, 180 min max
 - 27/12 08:46 : Idée de l'IA « Stratégie Foule et Compression avant Exp » : rejetée par le labo. compression < 0.3 et foule > 50 ; long seulement ; stop 3 %, objectif 5 %, 300 min max
