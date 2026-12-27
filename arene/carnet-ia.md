@@ -1,10 +1,10 @@
 # Journal du labo
 
-305490 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 126, dont 4 retenues.
+306840 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 129, dont 4 retenues.
 
 Note à battre : **7.60**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 51.2, bollinger 53.9, acheteurs 50.0, place24 49.1 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 51.2, bollinger 54.1, acheteurs 50.0, place24 49.1 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -21,14 +21,16 @@ Contrôle des mesures, valeur médiane : rsi 51.2, bollinger 53.9, acheteurs 50.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 44.8 et btc1h < -0.335 et ma200 < -2.29 et volume > 0.0798 ; long seulement ; stop 0.62 %, objectif 6.65 %, suiveur 1.64 %, 330 min max | 2.15 | +0.28 % | 36 % | +0.18 % |
 
 ## Ce que l'IA retient
 
-Les pertes et les abandonnements mettent en évidence la nécessité de respecter certaines conditions pour maximiser les gains. Les volumes excessifs ou insuffisants, la réaction de Bitcoin, la position de la foule des acheteurs, ainsi que le comportement du graphique jouent des rôles cruciaux. Il est essentiel de ne pas entrer dans une position lorsque le marché semble délibérément aller contre la叵
+Les pertes et les abandons suggèrent des erreurs dans l'évaluation du marché et des conditions de trading. Les facteurs tels que le volume de la bougie, la part des achats, la variation de Bitcoin, et le graphique sont essentiels. Les conditions trop restrictives ou les entrées en contre-courant ont conduit à des pertes. La fréquence des conditions est importante pour une bonne utilisation.
 
 ## Journal
 
+- 27/12 19:50 : Idée de l'IA « Stratégie du MACD et du volume » : rejetée par le labo. h1 < -0.932 et macd < 0 et volume1h > 2.5 ; long seulement ; stop 0.62 %, objectif 8 %, suiveur 1.3 %, 415 min max
+- 27/12 19:50 : Idée de l'IA « Stratégie du RSI et de la compression » : rejetée par le labo. compression < 1.2 et ma200 < -2.64 et rsi < 34 ; long seulement ; stop 0.48 %, objectif 7.92 %, suiveur 1.3 %, 320 min max
+- 27/12 19:50 : Idée de l'IA « Stratégie des mèches de rejet et du fond » : rejetée par le labo. acheteurs < 44.8 et btc1h < -0.324 et foule > 50 et meche > 50 ; long seulement ; stop 0.61 %, objectif 6.66 %, suiveur 1.3 %, 375 min max
 - 27/12 19:40 : Idée de l'IA « Stratégie du Ralentissement Bollinger » : rejetée par le labo. compression < 3.5 et volume1h > 1.5 ; long seulement ; stop 0.6 %, objectif 6.65 %, suiveur 1.3 %, 240 min max
 - 27/12 19:40 : Idée de l'IA « Stratégie du Volume Élastique » : rejetée par le labo. ma200 < -2.5 et volume1h < 1 ; long seulement ; stop 0.62 %, objectif 8 %, suiveur 1.3 %, 300 min max
 - 27/12 19:40 : Idée de l'IA « Stratégie du Rejet de Foule » : rejetée par le labo. meche > 75 et rsi > 80 ; long seulement ; stop 0.5 %, objectif 6.38 %, suiveur 1.3 %, 240 min max
@@ -126,9 +128,6 @@ Les pertes et les abandonnements mettent en évidence la nécessité de respecte
 - 27/12 14:28 : Idée de l'IA « Stratégie de compression avant explosion » : rejetée par le labo. btc1h < -0.2 et compression < 1.5 et ma200 > -3.5 et meche > 30 ; long seulement ; stop 0.8 %, objectif 3.5 %, suiveur 1.3 %, 240 min max
 - 27/12 14:17 : Idée de l'IA « Stratégie Force Relative et Compression » : rejetée par le labo. btc1h < -0.4 et compression < 0.7 et force < -0.6 ; long seulement ; stop 0.45 %, objectif 6 %, suiveur 1.3 %, 240 min max
 - 27/12 14:17 : Idée de l'IA « Stratégie Rejet et Volume » : rejetée par le labo. btc1h < -0.2 et meche > 60 et volume1h > 3 ; long seulement ; stop 0.5 %, objectif 5 %, suiveur 1.3 %, 120 min max
-- 27/12 14:17 : Idée de l'IA « Stratégie Mélange de Tendance et de Boll » : rejetée par le labo. bollinger > 0.85 et btc15 < -0.25 et btc1h < -0.3 et foule > 0.5 ; long seulement ; stop 0.55 %, objectif 7 %, suiveur 1.3 %, 180 min max
-- 27/12 14:07 : Idée de l'IA « Foule de Vendeurs » : retenue par le labo (+0.07 % par trade). btc1h < -0.1 et foule < 41.8 et ma200 < -2.23 et meche > -50 ; long seulement ; stop 1.3 %, objectif 6 %, suiveur 1.3 %, 245 min max
-- 27/12 14:07 : Idée de l'IA « Compression avant Explosion » : retenue par le labo (+0.12 % par trade). bollinger < 15 et btc1h < -0.05 et ma200 < -2 et place24 < 50 ; long seulement ; stop 1.1 %, objectif 7 %, suiveur 1.3 %, 300 min max
 
 ## Abandonnées
 
