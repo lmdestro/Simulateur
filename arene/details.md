@@ -1,22 +1,22 @@
-# Labo de stratégies, solde : 9535.10 $
+# Labo de stratégies, solde : 9536.12 $
 
-**-464.90 $ (-4.65 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 18:24.
+**-463.88 $ (-4.64 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 18:26.
 
-Depuis le passage au labo (27/12 08:28) : **-92.34 $**, 49 trades fermés.
+Depuis le passage au labo (27/12 08:28) : **-91.32 $**, 49 trades fermés.
 
 | | |
 |---|---|
 | Argent libre | 9117.97 $ |
-| Valeur des coins détenus | 417.13 $ |
-| **Solde total** | **9535.10 $** |
+| Valeur des coins détenus | 418.15 $ |
+| **Solde total** | **9536.12 $** |
 | Gains et pertes encaissés | -482.03 $ |
-| Frais, spread et financement (déjà déduits) | -165.62 $ |
+| Frais, spread et financement (déjà déduits) | -165.59 $ |
 
 | Comparaison | Solde |
 |---|---|
-| Garder du Bitcoin | 10144.17 $ |
-| Hasard | 9994.04 $ |
-| IA | 9535.10 $ |
+| Garder du Bitcoin | 10146.19 $ |
+| Hasard | 9991.66 $ |
+| IA | 9536.12 $ |
 
 Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 dernières).
 
@@ -32,20 +32,20 @@ Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 derniè
 | S30 | labo | 0 | - | 0/3 | à l'essai |
 | S23 | labo | 1 | 🔴 -4.27 $ | 0/3 | à l'essai |
 
-[Leurs règles et le journal du labo](carnet-ia.md). 246361 stratégies testées, 1 abandonnées en direct.
+[Leurs règles et le journal du labo](carnet-ia.md). 248020 stratégies testées, 1 abandonnées en direct.
 
 ## Trades en cours
 
 | Coin | Stratégie | Sens | Résultat | Prix d'entrée | Prix actuel | Stop / objectif |
 |---|---|---|---|---|---|---|
 | ATOM | ancienne | Long x20 | 🔴 -1.20 $ (-2.4 %) | 0.936 $ | 0.936 $ | -1.2 % / +1.5 % |
-| BNB | ancienne | Long x20 | 🟢 +3.11 $ (+6.2 %) | 467.60 $ | 469.60 $ | -1.2 % / +1.5 % |
-| HYPE | ancienne | Long x10 | 🟢 +0.86 $ (+1.7 %) | 69.39 $ | 69.59 $ | -1.2 % / +1.5 % |
-| JST | ancienne | Short x10 | 🟢 +1.39 $ (+2.8 %) | 0.1704 $ | 0.1698 $ | -1.2 % / +1.5 % |
-| POL | ancienne | Short x10 | 🔴 -2.24 $ (-4.5 %) | 0.05657 $ | 0.05676 $ | -1.2 % / +1.2 % |
-| NEAR | S24 | Long x10 | 🟢 +3.60 $ (+7.2 %) | 2.184 $ | 2.202 $ | -0.66 % / +6.38 % |
-| INJ | S24 | Long x10 | 🟢 +7.36 $ (+14.7 %) | 5.076 $ | 5.156 $ | -0.66 % / +6.38 % |
-| STRK | S23 | Long x10 | 🟢 +4.26 $ (+8.5 %) | 0.06073 $ | 0.06131 $ | -0.66 % / +6.38 % |
+| BNB | ancienne | Long x20 | 🟢 +3.32 $ (+6.6 %) | 467.60 $ | 469.70 $ | -1.2 % / +1.5 % |
+| HYPE | ancienne | Long x10 | 🟢 +1.43 $ (+2.9 %) | 69.39 $ | 69.67 $ | -1.2 % / +1.5 % |
+| JST | ancienne | Short x10 | 🟢 +1.51 $ (+3.0 %) | 0.1704 $ | 0.1697 $ | -1.2 % / +1.5 % |
+| POL | ancienne | Short x10 | 🔴 -2.60 $ (-5.2 %) | 0.05657 $ | 0.0568 $ | -1.2 % / +1.2 % |
+| NEAR | S24 | Long x10 | 🟢 +4.06 $ (+8.1 %) | 2.184 $ | 2.204 $ | -0.66 % / +6.38 % |
+| INJ | S24 | Long x10 | 🟢 +7.46 $ (+14.9 %) | 5.076 $ | 5.157 $ | -0.66 % / +6.38 % |
+| STRK | S23 | Long x10 | 🟢 +4.18 $ (+8.4 %) | 0.06073 $ | 0.0613 $ | -0.66 % / +6.38 % |
 
 8 trades ouverts, 136 fermés dont 33 gagnants. Mise fixe : 50 $ par trade, avant levier.
 
@@ -206,10 +206,11 @@ Progression régulière : **pas encore** (3 heure(s) en hausse sur les 6 derniè
 
 Labo : 46 cryptos. Écartées, prix douteux ou figés : TRX, SHIB, PEPE, ETC.
 
-Technique : 3 appels à l'IA, 0 ratés ; 92 relevés, 3 erreurs ; 18.6 h simulées au total. Actualité : Cointelegraph, Decrypt.
+Technique : 4 appels à l'IA, 0 ratés ; 99 relevés, 4 erreurs ; 18.7 h simulées au total. Actualité : Cointelegraph, Decrypt.
 
 ## Messages techniques (heure UTC)
 
+- 17:25 Actualité CoinDesk indisponible : HTTP Error 429: Too Many Requests
 - 17:19 18:19  Idée de l'IA « Stratégie de force relative et mélange » : rejetée par le labo. btc1h < -0.2 et force > 0 et ma200 < -3.5 et volume1h > 2.5 ; long seulement ; stop 0.6 %, objectif 7 %, suiveur 1
 - 17:19 18:19  Idée de l'IA « Stratégie de compression et de mèche » : rejetée par le labo. compression < 1.5 et h24 < -1 et ma200 < -3 et meche > 50 ; long seulement ; stop 0.8 %, objectif 6.5 %, suiveur 1.3
 - 17:19 18:19  Idée de l'IA « Stratégie de pression de la foule » : rejetée par le labo. btc1h > -0.1 et foule < 30 et ma200 < -2 et volume1h > 3 ; long seulement ; stop 0.7 %, objectif 7 %, suiveur 1.3 %, 36
