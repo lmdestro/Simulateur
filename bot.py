@@ -19,7 +19,7 @@ import numpy as np
 
 import ia
 import labo as L
-from marche import BINANCE, Marche, graphique, indicateurs
+from marche import TECHNIQUE, BINANCE, Marche, graphique, indicateurs, fond
 
 DOSSIER = Path(os.environ.get("DOSSIER", "arene"))
 FRAIS = 0.0005                # 0,05 % de la position (mise x levier) par ordre ; l'écart achat/vente réel s'ajoute
@@ -88,7 +88,7 @@ class Compte:
         t = self.m.horloge()
         self.e["operations"].append({"quand": jour(t), "sorte": sorte, "coin": c, "montant": montant, "gain": gain})
         if self.bavard:
-            print(f"{heure(t)}  {sorte:<5}  {c:<8} {montant:+9.2f} $" + ("" if gain is None else f"   résultat {gain:+.2f} $"), flush=True)
+            fond(f"{heure(t)}  {sorte:<5}  {c:<8} {montant:+9.2f} $" + ("" if gain is None else f"   résultat {gain:+.2f} $"), flush=True)
 
     def ouvrir(self, c, mise, sens=1, levier=1, stop=0.0, objectif=0.0, raison=""):
         if c in self.e["positions"] or c not in self.m.cote or mise > self.e["libre"] + 0.005:
@@ -146,6 +146,39 @@ AJUSTEMENTS = 3                # essais de réparation avant remplacement
 PAR_STRATEGIE = 6              # trades ouverts au plus par stratégie
 
 
+def pnl(compte, c):
+    p = compte.e["positions"][c]
+    g = compte.valeur(c) - p["mise"]
+    return g, g / p["mise"] * 100
+
+
+def ecran(a):
+    """Le direct : le solde, puis les trades ouverts. Rien d'autre."""
+    s, P = a.ia, a.ia.e["positions"]
+    L = ["", "━" * 30, f"{heure(a.m.horloge())}   SOLDE  {s.total():.2f} $", f"        libre  {s.e['libre']:.2f} $", "━" * 30]
+    for c in sorted(P, key=lambda c: -pnl(s, c)[0]):
+        p, (g, pc) = P[c], pnl(s, c)
+        L += [f"{'🟢' if g >= 0 else '🔴'} {c}  {'LONG' if p['sens'] > 0 else 'SHORT'} x{p['levier']:g}   PNL {g:+.2f} $ ({pc:+.0f} %)",
+              f"   {prix(p['entree'])} → {prix(s.sortie(c, p))}   misé {p['mise']:.0f} $"]
+    print("\n".join(L if P else L + ["Aucun trade ouvert."]), flush=True)
+
+
+def page_simple(a, en_cours):
+    s, P = a.ia, a.ia.e["positions"]
+    gain = sum(pnl(s, c)[0] for c in P)
+    L = [f"# Solde : {s.total():.2f} $", "", f"Argent libre : **{s.e['libre']:.2f} $**. PNL des trades ouverts : **{gain:+.2f} $**. "
+         + (f"Mis à jour à {heure(a.m.horloge())}." if en_cours else "En pause."), ""]
+    if P:
+        L += ["| Trade | Entrée → actuel | Misé | PNL |", "|---|---|---|---|"]
+        for c in sorted(P, key=lambda c: -pnl(s, c)[0]):
+            p, (g, pc) = P[c], pnl(s, c)
+            L.append(f"| **{c}** {'Long' if p['sens'] > 0 else 'Short'} x{p['levier']:g} | {prix(p['entree'])} → {prix(s.sortie(c, p))} | {p['mise']:.0f} $ | "
+                     f"{'🟢' if g >= 0 else '🔴'} **{g:+.2f} $** ({pc:+.1f} %) |")
+    else:
+        L.append("Aucun trade ouvert.")
+    return "\n".join(L + ["", "[Détails : historique, stratégies, frais, comparaisons](details.md)"]) + "\n"
+
+
 class Arene:
     def __init__(self, capital, marche, etat=None, demander=ia.demander, en_fil=True):
         etat = etat or {}
@@ -155,9 +188,9 @@ class Arene:
         self.btc = Compte("Garder du Bitcoin", marche, capital, etat.get("btc"))
         self.jumeaux, self.secondes, self.courbe = etat.get("jumeaux", {}), etat.get("secondes", 0), etat.get("courbe", [])
         self.equipe, self.cimetiere, self.journal = etat.get("equipe", []), etat.get("cimetiere", []), etat.get("journal", [])
-        self.trier = etat.get("labo_version") != 4             # nouveau barème : on rejuge l'équipe une fois
+        self.trier = etat.get("labo_version") != 5             # nouveau barème : on rejuge l'équipe une fois
         if self.trier and etat.get("labo"):
-            etat = {**etat, "labo": {**etat["labo"], "record": 0.0}}
+            etat = {**etat, "labo": {"testees": etat["labo"]["testees"], "record": 0.0}}
         self.vus, self.compteur = etat.get("vus", len(self.ia.e["trades"])), etat.get("compteur", 0)
         self.debut_labo = etat.get("debut_labo") or {"t": marche.horloge(), "solde": None, "a": len(self.ia.e["trades"])}
         self.labo = L.Labo(etat.get("labo"))
@@ -169,11 +202,11 @@ class Arene:
     def etat(self):
         return {"ia": self.ia.e, "hasard": self.hasard.e, "btc": self.btc.e, "jumeaux": self.jumeaux, "secondes": self.secondes, "courbe": self.courbe[-200:],
                 "equipe": self.equipe, "cimetiere": self.cimetiere[-150:], "journal": self.journal[-150:], "vus": self.vus, "compteur": self.compteur,
-                "labo_version": 4, "debut_labo": self.debut_labo, "labo": self.labo.etat(), "idees_ia": self.idees_ia}
+                "labo_version": 5, "debut_labo": self.debut_labo, "labo": self.labo.etat(), "idees_ia": self.idees_ia}
 
     def noter(self, texte):
         self.journal.append(f"{jour(self.m.horloge())} : {texte}")
-        print(f"{heure(self.m.horloge())}  {texte}", flush=True)
+        fond(f"{heure(self.m.horloge())}  {texte}", flush=True)
 
     # --- Prix et labo
     def preparer(self):
@@ -320,7 +353,7 @@ class Arene:
                 self._recevoir(r)
             except Exception as err:
                 self.echecs += 1
-                print(f"{heure(t)}  IA sans réponse exploitable ({str(err)[:120]})", flush=True)
+                fond(f"{heure(t)}  IA sans réponse exploitable ({str(err)[:120]})", flush=True)
         if self.fil or t < self.prochaine or self.labo.D is None:
             return
         self.prochaine = t + 600
@@ -418,6 +451,7 @@ class Arene:
                 haut.append(z)
         O = ["# Journal du labo", "", f"{self.labo.testees} stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : {self.idees_ia[0]}, dont {self.idees_ia[1]} retenues.", "",
              f"Note à battre : **{barre:.2f}**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.", "",
+             "Contrôle des mesures, valeur médiane : " + (", ".join(f"{n} {np.nanmedian(self.labo.D.m[n][:, -300:]):.1f}" for n in ("rsi", "bollinger", "acheteurs", "place24")) + " (attendu : vers 50)" if self.labo.D else "-") + ".", "",
              "## Stratégies en direct", ""]
         for z in self.equipe:
             O += [f"- **{z['id']}{' 🏆' if z['champion'] else ''}** ({z['recette']['origine']}, « {z['recette']['nom']} ») : {L.decrire(z['recette'])}. En direct : {z['n']} trades, {z['total']:+.2f} $. Attendu au labo : {z['attendu']:+.2f} % du prix par trade."]
@@ -435,7 +469,7 @@ class Arene:
 
     def sauver(self, en_cours):
         DOSSIER.mkdir(parents=True, exist_ok=True)
-        for nom, texte in (("etat.json", json.dumps(self.etat())), ("README.md", self.page(en_cours)), ("carnet-ia.md", self.carnet_md())):
+        for nom, texte in (("etat.json", json.dumps(self.etat())), ("README.md", page_simple(self, en_cours)), ("details.md", self.page(en_cours) + "\n## Messages techniques (heure UTC)\n\n" + "\n".join("- " + x for x in TECHNIQUE[::-1]) + "\n"), ("carnet-ia.md", self.carnet_md())):
             (DOSSIER / nom).write_text(texte, encoding="utf-8")
 
 
@@ -445,7 +479,7 @@ def publier():
     for cmd in (["add", str(DOSSIER)], ["commit", "-qm", "Résultats top 50"], ["pull", "-q", "--rebase"], ["push", "-q"]):
         r = subprocess.run(["git", *cmd], capture_output=True, text=True)
         if r.returncode:
-            print("git", cmd[0], ":", (r.stderr or r.stdout).strip()[:200], flush=True)
+            fond("git", cmd[0], ":", (r.stderr or r.stdout).strip()[:200], flush=True)
             if cmd[0] == "pull":
                 subprocess.run(["git", "rebase", "--abort"], capture_output=True)
             if cmd[0] in ("commit", "pull"):
@@ -463,10 +497,10 @@ def main():
     m.choisir_top([c for x in (a.ia, a.hasard, a.btc) for c in x.e["positions"]])
     if not m.coins:
         raise SystemExit("Aucune crypto trouvée : Binance n'a pas répondu.")
-    print(f"{len(m.coins)} cryptos par {m.source} : {' '.join(m.coins)}", flush=True)
+    fond(f"{len(m.coins)} cryptos par {m.source} : {' '.join(m.coins)}", flush=True)
     m.coter()
     a.releve()                                 # stops et objectifs d'abord : les anciens trades n'attendent pas le labo
-    print("Chargement de 17 jours de bougies...", flush=True)
+    fond("Chargement de 17 jours de bougies...", flush=True)
     a.preparer()
     a.t_tout = time.time()
     a.labo.demarrer()
@@ -486,7 +520,7 @@ def main():
         a.enquetes()
         a.releve()
         if n % 3 == 0:
-            print(f"{heure(t)}  SOLDE {a.ia.total():.2f} $  (libre {a.ia.e['libre']:.2f})  hasard {a.hasard.total():.2f}  bitcoin {a.btc.total():.2f}", flush=True)
+            ecran(a)
         n += 1
         a.secondes += t - dernier
         dernier = t
@@ -498,7 +532,7 @@ def main():
     a.labo.actif = False
     a.sauver(False)          # les positions restent ouvertes pour la session suivante
     publier()
-    print(a.page(False))
+    ecran(a)
     if not m.releves:
         raise SystemExit("Aucun prix reçu.")
 

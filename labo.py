@@ -15,6 +15,8 @@ import time
 
 import numpy as np
 
+from marche import fond
+
 PAS = 300_000                      # bougies de 5 minutes, en ms
 LONGUEUR, CHAUFFE = 5000, 2400     # la moyenne de fond (200 h) demande 2400 bougies
 FRAIS_AR = 0.10                    # frais d'un aller-retour, en % de la position
@@ -235,6 +237,7 @@ class Labo:
         self.archive = {signature(r): (r, None) for r in (etat or {}).get("recettes", []) if propre(r)}
         self.testees, self.record = (etat or {}).get("testees", 0), (etat or {}).get("record", 0.0)
         self.actif, self.fil, self.interdites = True, None, set()
+        self.bornes = (None, {})
         self.temoin = None                                 # le même labo, sur le faux marché
 
     def etat(self):
@@ -282,8 +285,16 @@ class Labo:
         return propre({**a, "nom": "croisement", "conditions": random.sample(C, min(len(C), random.choice((2, 3, 4)))), "objectif": b["objectif"], "origine": "labo"})
 
     # --- Tester
+    def borner(self, r):
+        """Ramène chaque seuil dans ce que la mesure vaut réellement : pas de « ma20 < 350 milliards »."""
+        if self.bornes[0] is not self.D:
+            with np.errstate(all="ignore"):
+                self.bornes = (self.D, {n: np.nanquantile(self.D.m[n][:, self.D.debut:], (0.01, 0.99)) for n in MESURES})
+        return propre({**r, "conditions": [[n, o, min(self.bornes[1][n][1], max(self.bornes[1][n][0], v))] for n, o, v in r["conditions"]]})
+
     def essayer(self, r):
-        if not r or self.D is None:
+        r = self.borner(r) if r and self.D is not None else None
+        if not r:
             return None
         s = signature(r)
         if s in self.interdites:
@@ -347,7 +358,7 @@ class Labo:
                 if self.temoin:
                     self.temoin.etape()                    # autant d'essais des deux côtés
             except Exception as err:
-                print("Labo :", str(err)[:120], flush=True)
+                fond("Labo :", str(err)[:120], flush=True)
             time.sleep(min(2, time.time() - t) + 0.02)     # laisse la moitié du temps au reste
 
     def demarrer(self):
@@ -441,7 +452,7 @@ class Histoire:
         ecartes = [c for i, c in enumerate(coins) if i not in garde]
         if ecartes != getattr(self, "ecartes", None):
             self.ecartes = ecartes
-            print("Écartés du labo, prix douteux ou figés :", " ".join(ecartes) or "aucun", flush=True)
+            fond("Écartés du labo, prix douteux ou figés :", " ".join(ecartes) or "aucun", flush=True)
         if len(garde) < 5:
             return None
         X, coins = X[:, garde], [coins[i] for i in garde]

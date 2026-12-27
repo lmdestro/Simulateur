@@ -18,6 +18,15 @@ JOURNAUX = {"CoinDesk": "https://www.coindesk.com/arc/outboundfeeds/rss/", "Coin
             "Decrypt": "https://decrypt.co/feed"}
 
 
+TECHNIQUE = []
+
+
+def fond(*x, **_):
+    """Message d'arrière-plan : visible dans la page Détails, pas dans le direct."""
+    TECHNIQUE.append(time.strftime("%H:%M ", time.gmtime()) + " ".join(str(y) for y in x)[:200])
+    del TECHNIQUE[:-40]
+
+
 def lire(url):
     req = urllib.request.Request(url, headers={"User-Agent": "simulateur-papier/1.0", "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=20) as r:
@@ -44,7 +53,7 @@ class Marche:
             return self.lire(url)
         except Exception as err:
             self.erreurs += 1
-            print(f"{quoi} indisponible : {err}", flush=True)
+            fond(f"{quoi} indisponible : {err}", flush=True)
 
     def choisir_top(self, obligatoires=()):
         """Les 50 plus grosses capitalisations négociables ; à défaut, les 50 plus échangées."""
@@ -85,7 +94,7 @@ class Marche:
                 ok.append(journal)
             except Exception as err:
                 self.erreurs += 1
-                print(f"Actualité {journal} indisponible : {str(err)[:80]}", flush=True)
+                fond(f"Actualité {journal} indisponible : {str(err)[:80]}", flush=True)
         self.journaux_ok = ok
         self.actus = sorted(vues.values(), key=lambda a: -a["t"])[:150]
 
