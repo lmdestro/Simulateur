@@ -466,6 +466,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 21:50, NEAR : estimé -3.5 %, obtenu +4.4 % (+2.18 $)**
+
+- Bilan : Le levier de 3 à 10 a été maintenu.
+- Ce qui marche : La stratégie de suivre l'élan 1h et 4h avec un volume supérieur à la normale semble fonctionner, comme en témoignent les trades gagnants SHIB long x3, BTC long x3, ETH long x3, LINK long x3 et PUMP短空x
+- Problème : Mauvais sens par rapport à la tendance : certains trades ont été entrés dans le mauvais sens, comme ARB short x3 et UNI short x3, qui ont fini par gagner.
+- Problème : Entrée trop tardive : certains trades ont été entrés après que le mouvement a commencé, comme ALGO long x3 et STRK long x3, qui ont fini par perdre.
+- Problème : Stop trop serré : le stop a été atteint trop rapidement dans certains cas, comme ARB short x3 et UNI short x3, qui ont fini par gagner.
+- Problème : Gain laissé filer : dans certains trades, le gain a été laissé filer, comme PUMP long x3, qui a fini par perdre.
+- Décision : règles gardées
+
 **27/12 21:40, ZEC : estimé +2.2 %, obtenu -5.3 % (-2.65 $)**
 
 - Bilan : 7 trades, 3 gagnants, moyenne -0.22% par trade, total -0.77$
