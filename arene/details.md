@@ -7,7 +7,7 @@ Résultat cumulé, toutes remises comprises : **+0.00 $** en 0 trades, dont 0 ga
 - **B4** : jouer contre le croisement des moyennes sur 60 s (force 3.31), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1 ; stop 0.696 %, objectif 0.095 %, suiveur 0.268 %, 491 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.023 % du prix par trade. Note 0.82. Sur prix inédits : 3 trades, -0.125 % en moyenne.
 - **B5** : rattraper le Bitcoin sur 60 s (force 1.96), volume ≥ 0.7 fois la normale, confirmé par compression 20 s ≥ 0.7 ; stop 0.28 %, objectif 1 %, suiveur 0.04 %, 360 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.001 % du prix par trade. Note -0.59. Sur prix inédits : 0 trades, +0.000 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 4924767 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 4944809 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
 
 ## Banc d'essai
 
@@ -54,7 +54,7 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte.
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
 
-Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0315 %, XRP 0.0275 %, BNB 0.0364 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
+Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0316 %, XRP 0.0275 %, BNB 0.0364 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 604 relevés, 0 erreurs. Labo : 131177 essais réels, 131111 sur faux marché. 
+Technique : 724 relevés, 0 erreurs. Labo : 151219 essais réels, 151153 sur faux marché. 
 
