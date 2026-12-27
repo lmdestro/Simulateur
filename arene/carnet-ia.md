@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 16 (27/12 19:48), retour à la moyenne, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 1 trades, 1 gagnants, moyenne +5.19% par trade, total +2.59$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance
+- Entrée trop tardive
+- Stop trop serré
+- Gain laissé filer (au mieux positif, fini perdant)
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Réduire le levier à 3 pour limiter les pertes potentielles
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 15 (27/12 19:40), retour à la moyenne, levier x3
 
 Résultat avec ces règles : 1 trades, 1 gagnants, moyenne +5.19% par trade, total +2.59$.
@@ -338,6 +360,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 43 trades, 17 gagnants, moyenne -1.33% par trade, total -28.49$
 
 ## Analyse de chaque trade
+
+**27/12 19:48, NIGHT : estimé +2.5 %, obtenu +5.2 % (+2.59 $)**
+
+- Bilan : 1 trades, 1 gagnants, moyenne +5.19% par trade, total +2.59$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Réduire le levier à 3 pour limiter les p
+- Problème : Mauvais sens par rapport à la tendance
+- Problème : Entrée trop tardive
+- Problème : Stop trop serré
+- Problème : Gain laissé filer (au mieux positif, fini perdant)
+- Décision : règles corrigées
 
 **27/12 19:40, PUMP : estimé -6.4 %, obtenu -3.1 % (-1.55 $)**
 
