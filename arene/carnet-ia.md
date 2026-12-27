@@ -1,6 +1,6 @@
 # Journal du labo
 
-34705 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 9, dont 0 retenues.
+35698 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 9, dont 0 retenues.
 
 Note à battre : **5.21**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -21,9 +21,15 @@ Contrôle des mesures, valeur médiane : rsi 50.9, bollinger 53.3, acheteurs 50.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| btc1h < -0.33 et ma200 < -2.95 et macd < -0.00103 ; long seulement ; stop 0.6 %, objectif 2.91 %, suiveur 1.3 %, 320 min max | 2.14 | +0.10 % | 38 % | +0.02 % |
+| btc1h < -0.33 et h1 < 0.202 et ma20 < 1.13 et ma200 < -2.89 ; long seulement ; stop 0.59 %, objectif 2.91 %, suiveur 1.64 %, 355 min max | 2.64 | +0.09 % | 34 % | +0.22 % |
+| btc1h < -0.33 et h1 < 0.202 et ma200 < -2.89 ; long seulement ; stop 0.59 %, objectif 2.91 %, suiveur 1.64 %, 355 min max | 2.64 | +0.09 % | 34 % | +0.22 % |
+| btc1h < -0.306 et h1 < 0.202 et ma200 < -2.79 et serie < -1.86 ; long seulement ; stop 0.58 %, objectif 3.02 %, suiveur 3.02 %, 435 min max | 2.38 | +0.15 % | 28 % | +0.13 % |
+| btc1h < -0.306 et ma200 < -2.79 et serie < -1.86 ; long seulement ; stop 0.58 %, objectif 3.02 %, suiveur 3.02 %, 435 min max | 2.29 | +0.12 % | 27 % | +0.13 % |
 | btc1h < -0.33 et ma20 < 1.13 et ma200 < -2.95 et macd < -0.00103 ; long seulement ; stop 0.6 %, objectif 2.91 %, suiveur 1.3 %, 320 min max | 2.14 | +0.10 % | 38 % | +0.02 % |
-| btc1h < -0.314 et ma200 < -2.66 et meche > -0.0132 ; long seulement ; stop 1.47 %, objectif 2.73 %, suiveur 1.3 %, 320 min max | 1.40 | +0.15 % | 56 % | +0.43 % |
+| acheteurs < 41.6 et btc1h < -0.314 et ma200 < -1.71 et ma50 < 0.589 ; long seulement ; stop 1.04 %, objectif 3 %, suiveur 3.08 %, 320 min max | 2.14 | +0.26 % | 46 % | +0.62 % |
+| acheteurs < 41.6 et btc1h < -0.314 et h4 < -0.222 et ma200 < -1.72 ; long seulement ; stop 1.04 %, objectif 2.6 %, suiveur 3.08 %, 320 min max | 2.07 | +0.23 % | 48 % | +0.60 % |
+| btc1h < -0.324 et ma200 < -2.79 et place24 < 71.5 et serie < 2 ; long seulement ; stop 0.76 %, objectif 2.91 %, suiveur 1.83 %, 435 min max | 2.07 | +0.07 % | 35 % | +0.36 % |
+| bollinger < 25.4 et btc1h < -0.3 et ma200 < -2.08 ; long seulement ; stop 1.02 %, objectif 6.66 %, suiveur 1.75 %, 320 min max | 1.04 | +0.26 % | 44 % | +0.21 % |
 
 ## Journal
 
