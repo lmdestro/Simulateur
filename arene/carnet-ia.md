@@ -1,10 +1,10 @@
 # Journal du labo
 
-249102 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 102, dont 4 retenues.
+251061 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 105, dont 4 retenues.
 
 Note à battre : **6.13**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.1, acheteurs 49.8, place24 46.5 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.2, acheteurs 49.8, place24 46.7 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -20,14 +20,16 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.1, acheteurs 49.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| ma200 < -3 et ma50 < -0.49 et macd < -0.0132 ; long seulement ; stop 0.63 %, objectif 4.13 %, suiveur 1.61 %, 480 min max | 1.25 | +0.02 % | 29 % | +0.07 % |
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons montrent que des conditions trop restrictives ou peu probables ne sont pas recommandées. Les volumes importants ou les graphiques contre le sens du trade sont à éviter, ainsi que les entrées collées aux obstacles, surtout lorsque les volumes sont faibles et que Bitcoin va contre le trade. Les conditions doivent être solides et fréquentes pour maximiser la probabilité de勝
+Les pertes et les abandons suggèrent des entrées trop précoces et des conditions de marché non favorables. Il est crucial de respecter les signaux du marché et de ne pas entrer trop tôt, car cela peut entraîner des pertes. Les conditions rares devraient être évitées pour maintenir une cohérence dans le nombre de trades.
 
 ## Journal
 
+- 27/12 18:29 : Idée de l'IA « Long sur convergence et forte pression v » : rejetée par le labo. ma20 > 1.2 et ma200 < -2.5 et ma50 > 0.5 et volume1h > 2 ; long seulement ; stop 0.65 %, objectif 7 %, suiveur 1.3 %, 180 min max
+- 27/12 18:29 : Idée de l'IA « Long sur rejet et forte activité » : rejetée par le labo. btc1h < -0.3 et foule > 60 et meche > 80 et volume1h > 2.5 ; long seulement ; stop 0.8 %, objectif 6 %, suiveur 1.3 %, 360 min max
+- 27/12 18:29 : Idée de l'IA « Long sur compression avant explosion » : rejetée par le labo. btc15 < -0.5 et btc1h < -0.3 et compression < 0.25 et volume1h > 1.5 ; long seulement ; stop 0.75 %, objectif 7 %, suiveur 1.3 %, 240 min max
 - 27/12 18:19 : Idée de l'IA « Stratégie de force relative et mélange » : rejetée par le labo. btc1h < -0.2 et force > 0 et ma200 < -3.5 et volume1h > 2.5 ; long seulement ; stop 0.6 %, objectif 7 %, suiveur 1.3 %, 420 min max
 - 27/12 18:19 : Idée de l'IA « Stratégie de compression et de mèche » : rejetée par le labo. compression < 1.5 et h24 < -1 et ma200 < -3 et meche > 50 ; long seulement ; stop 0.8 %, objectif 6.5 %, suiveur 1.3 %, 240 min max
 - 27/12 18:19 : Idée de l'IA « Stratégie de pression de la foule » : rejetée par le labo. btc1h > -0.1 et foule < 30 et ma200 < -2 et volume1h > 3 ; long seulement ; stop 0.7 %, objectif 7 %, suiveur 1.3 %, 360 min max
@@ -125,9 +127,6 @@ Les pertes et les abandons montrent que des conditions trop restrictives ou peu 
 - 27/12 13:06 : S30 reçoit un stop suiveur à 2 %
 - 27/12 13:06 : S29 reçoit un stop suiveur à 3 %
 - 27/12 13:06 : S28 reçoit un stop suiveur à 2 %
-- 27/12 13:06 : S27 reçoit un stop suiveur à 3 %
-- 27/12 13:06 : S26 reçoit un stop suiveur à 3 %
-- 27/12 13:06 : S25 reçoit un stop suiveur à 3 %
 
 ## Abandonnées
 
