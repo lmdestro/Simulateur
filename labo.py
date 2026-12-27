@@ -275,7 +275,7 @@ def rejouer(r, D, couts):
                     P(vo, F) if vo is not None else None, d(r["volume"][1] if r["volume"] else 0),
                     P(co, F) if co is not None else None, d(r["confirme"][2] if co is not None else 0),
                     P(so, F) if so is not None else None, d(r["sortie"][2] if so is not None else 0),
-                    d(r["stop"] / 100), d(r["objectif"] / 100), d(r["suiveur"] / 100), d(couts[c] + ACTIVATION), r["duree"], d(couts[c]), d(1 / 100),
+                    d(r["stop"] / 100), d(r["objectif"] / 100), d(r["suiveur"] / 100), d(couts[c] + ACTIVATION), r["duree"], d(couts[c]), d(1 / 50),
                     1500, RETARD, M, P(q, ctypes.c_int), P(g), P(m), P(z, ctypes.c_int))
         lots.append((q[:k], g[:k], m[:k], z[:k]))
     return [np.concatenate(y) for y in zip(*lots)]

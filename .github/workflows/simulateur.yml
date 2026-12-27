@@ -1,5 +1,5 @@
 name: Simulateur memecoins
-run-name: "Barjot x100 à x300 (départ 100 $)"
+run-name: "Barjot x50, 50 $ par trade (départ 1 000 $)"
 
 on:
   workflow_dispatch:
