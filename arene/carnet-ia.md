@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 7 (27/12 08:19)
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : Il est nécessaire de réviser les règles pour améliorer les performances.
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance pour ZRO, UNI, STRK, PUMP, TAO, ICP et SHIB. Le sens de la tendance n'a pas été suivi correctement.
+- Entrée trop tardive pour STRK, PUMP, TAO, ICP, ZRO et UNI. Les entrées ont été effectuées après que le prix ait commencé à se retourner.
+- Stop trop serré pour ZRO, UNI, STRK, PUMP, TAO, ICP et SHIB. Le prix a repris la direction du trade après la sortie, entraînant une perte.
+- Gain laissé filer pour STRK, PUMP, TAO, ICP, ZRO, UNI et SHIB. Les gains ont été laissés filer, ce qui a entraîné des pertes.
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Réduire le levier à 3 ou 4 pour limiter les pertes potentielles.
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment.
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains.
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens.
+
 ## Version 6 (27/12 01:48)
 
 Résultat avec ces règles : 5 trades, 1 gagnants, moyenne +7.19% par trade, total +17.98$.
@@ -135,6 +157,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 16 trades, 7 gagnants, moyenne -3.05% par trade, total -24.37$
 
 ## Analyse de chaque trade
+
+**27/12 08:19, TAO : estimé +4.3 %, obtenu -15.2 % (-7.59 $) ; STRK : estimé +10 %, obtenu -26.8 % (-13.40 $)**
+
+- Bilan : Il est nécessaire de réviser les règles pour améliorer les performances.
+- Ce qui marche : La stratégie de suivre l'élan 1h et 4h avec un volume supérieur à la normale a fonctionné pour certaines trades (ex: STRK long x10, TAO short x10, SHIB short x10).
+- Problème : Mauvais sens par rapport à la tendance pour ZRO, UNI, STRK, PUMP, TAO, ICP et SHIB. Le sens de la tendance n'a pas été suivi correctement.
+- Problème : Entrée trop tardive pour STRK, PUMP, TAO, ICP, ZRO et UNI. Les entrées ont été effectuées après que le prix ait commencé à se retourner.
+- Problème : Stop trop serré pour ZRO, UNI, STRK, PUMP, TAO, ICP et SHIB. Le prix a repris la direction du trade après la sortie, entraînant une perte.
+- Problème : Gain laissé filer pour STRK, PUMP, TAO, ICP, ZRO, UNI et SHIB. Les gains ont été laissés filer, ce qui a entraîné des pertes.
+- Décision : règles corrigées
 
 **27/12 08:02, STRK : estimé +4.1 %, obtenu +86.2 % (+43.11 $)**
 
