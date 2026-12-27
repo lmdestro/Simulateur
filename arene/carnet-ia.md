@@ -250,6 +250,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 14:44, ENA : estimé +3.2 %, obtenu -6.5 % (-3.26 $) ; NEAR : estimé +2.5 %, obtenu -6.5 % (-3.26 $)**
+
+- Bilan : 2.33$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
+- Problème : Mauvais sens par rapport à la tendance : JST long x3 et STRK short x3
+- Problème : Entrée trop tardive : ENA long x3 et NEAR long x3
+- Problème : Stop trop serré : JST short x3
+- Problème : Gain laissé filer : UNI long x3 et NEAR short x3
+- Décision : règles gardées
+
 **27/12 14:23, STRK : estimé -2 %, obtenu -0.3 % (-0.15 $) ; UNI : estimé -2 %, obtenu +2.3 % (+1.16 $) ; ALGO : estimé -2.5 %, obtenu +8.4 % (+4.18 $)**
 
 - Bilan : 24 gagnants, 26 perdants, total -16.21$
