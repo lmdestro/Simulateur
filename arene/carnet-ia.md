@@ -1,6 +1,6 @@
 # Journal du labo
 
-34213 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 15, dont 2 retenues.
+36351 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 18, dont 2 retenues.
 
 Note à battre : **41.26**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -19,15 +19,17 @@ Note à battre : **41.26**. C'est la meilleure note obtenue par pure chance sur 
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| h4 < -0.339 et ma50 > 0.75 ; long et short en miroir ; stop 0.8 %, objectif 6 %, 180 min max | -1.24 | +0.16 % | 37 % | +0.61 % |
-| acheteurs > 49.5 et force < -0.125 et h4 > -0.696 et macd > 0.0785 ; long et short en miroir ; stop 0.8 %, objectif 1 %, 240 min max | -2.22 | +0.03 % | 55 % | +0.22 % |
+| fond < -2.23 et foule > 27.6 et ma200 < 0.173 ; long seulement ; stop 3.5 %, objectif 1.53 %, 480 min max | 0.51 | +0.13 % | 67 % | +0.10 % |
 
 ## Ce que l'IA retient
 
-Les dernières pertes et abandonnés suggèrent que les volumes élevés et les entrées près d'obstacles (supports) sont des facteurs critiques. Les conditions de marché entier en désaccord avec la direction prédite du trade et l'entrée en désaccord avec le graphique sont également des points d'attention.
+Les analyses des dernières pertes suggèrent que les entrées qui se situent contre le graphique, avec un volume anormalement élevé ou bas, une participation des acheteurs élevée et une situation du marché entier contre la position sont des indicateurs importants de pertes potentielles. Il est également ressorti que les entrées trop proches des obstacles peuvent augmenter les risques. De plus, les m
 
 ## Journal
 
+- 27/12 09:42 : Idée de l'IA « Stratégie du marronnier » : rejetée par le labo. btc15 < -0.45 et fond < -1.5 et ma200 < -0.5 et place24 > 200 ; long seulement ; stop 1.2 %, objectif 6 %, 240 min max
+- 27/12 09:42 : Idée de l'IA « Stratégie de pression volumétrique » : rejetée par le labo. acheteurs > 75 et ma50 > 0.15 et rsi < 0.75 et volume > 1.5 ; long seulement ; stop 1 %, objectif 8 %, 420 min max
+- 27/12 09:42 : Idée de l'IA « Stratégie du marché adverse » : rejetée par le labo. bollinger < 0.592 et h1 > 0.33 et meche < -40 et rsi > 1.25 ; long seulement ; stop 0.8 %, objectif 6 %, 360 min max
 - 27/12 09:30 : Idée de l'IA « Stratégie de Force Relative et de Meche » : rejetée par le labo. force > 10 et meche > 70 ; long seulement ; stop 3 %, objectif 5 %, 420 min max
 - 27/12 09:30 : Idée de l'IA « Stratégie de Compression et de Bollinger » : rejetée par le labo. bollinger < -1.5 et compression < 0.6 ; long seulement ; stop 2 %, objectif 7 %, 240 min max
 - 27/12 09:30 : Idée de l'IA « Stratégie de Comportement de la Foule et » : retenue par le labo (+0.09 % par trade). foule > 20 et h1 < -0.5 et ma200 < -1 ; long seulement ; stop 2.5 %, objectif 6 %, 325 min max
