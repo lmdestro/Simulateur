@@ -48,6 +48,14 @@ def prix(x):
     return f"{x:,.2f} $".replace(",", " ") if x >= 100 else f"{x:.4g} $" if x >= 0.001 else f"{x:.8f} $"
 
 
+ACTIVATION = 0.002            # le suiveur ne s'active que s'il protège au moins +0,2 % du prix : frais couverts
+
+
+def suiveur(p):
+    """Recul accepté depuis le sommet. Fixé par la stratégie, sinon la moitié de l'objectif (0,6 % au moins)."""
+    return p.get("suiveur") or max(0.006, (p["objectif"] or 0.03) / 2)
+
+
 class Compte:
     def __init__(self, nom, marche, capital, etat=None, bavard=False):
         self.nom, self.m, self.bavard, self.approche = nom, marche, bavard, ""
@@ -127,6 +135,8 @@ class Compte:
                 continue
             elif p["stop"] and var <= -p["stop"]:
                 self.fermer(c, f"stop à -{p['stop'] * 100:g} %")
+            elif p["mieux"] >= suiveur(p) + ACTIVATION and var <= p["mieux"] - suiveur(p):
+                self.fermer(c, f"suiveur : sorti à {var * 100:+.2f} % après un sommet à {p['mieux'] * 100:+.2f} %")
             elif p["objectif"] and var >= p["objectif"]:
                 self.fermer(c, f"objectif à +{p['objectif'] * 100:g} %")
 
@@ -158,7 +168,8 @@ def ecran(a):
     L = ["", "━" * 30, f"{heure(a.m.horloge())}   SOLDE  {s.total():.2f} $", f"        libre  {s.e['libre']:.2f} $", "━" * 30]
     for c in sorted(P, key=lambda c: -pnl(s, c)[0]):
         p, (g, pc) = P[c], pnl(s, c)
-        L += [f"{'🟢' if g >= 0 else '🔴'} {c}  {'LONG' if p['sens'] > 0 else 'SHORT'} x{p['levier']:g}   PNL {g:+.2f} $ ({pc:+.0f} %)",
+        verrou = "  🔒" if p["mieux"] >= suiveur(p) + ACTIVATION else ""
+        L += [f"{'🟢' if g >= 0 else '🔴'} {c}  {'LONG' if p['sens'] > 0 else 'SHORT'} x{p['levier']:g}   PNL {g:+.2f} $ ({pc:+.0f} %){verrou}",
               f"   {prix(p['entree'])} → {prix(s.sortie(c, p))}   misé {p['mise']:.0f} $"]
     print("\n".join(L if P else L + ["Aucun trade ouvert."]), flush=True)
 
@@ -172,8 +183,10 @@ def page_simple(a, en_cours):
         L += ["| Trade | Entrée → actuel | Misé | PNL |", "|---|---|---|---|"]
         for c in sorted(P, key=lambda c: -pnl(s, c)[0]):
             p, (g, pc) = P[c], pnl(s, c)
+            verrou = " 🔒" if p["mieux"] >= suiveur(p) + ACTIVATION else ""
             L.append(f"| **{c}** {'Long' if p['sens'] > 0 else 'Short'} x{p['levier']:g} | {prix(p['entree'])} → {prix(s.sortie(c, p))} | {p['mise']:.0f} $ | "
-                     f"{'🟢' if g >= 0 else '🔴'} **{g:+.2f} $** ({pc:+.1f} %) |")
+                     f"{'🟢' if g >= 0 else '🔴'} **{g:+.2f} $** ({pc:+.1f} %){verrou} |")
+        L += ["", "🔒 = stop suiveur actif : une partie du gain est protégée."]
     else:
         L.append("Aucun trade ouvert.")
     return "\n".join(L + ["", "[Détails : historique, stratégies, frais, comparaisons](details.md)"]) + "\n"
@@ -341,7 +354,7 @@ class Arene:
              ligne("dans le sens de 1h et 4h", [x for x in T if suit(x)]), ligne("contre 1h ou 4h", [x for x in T if x["contexte"] and not suit(x)]),
              ligne("levier 3 à 5", [x for x in T if x["levier"] <= 5]), ligne("levier 6 à 10", [x for x in T if x["levier"] > 5]),
              ligne("moins de 15 min", [x for x in T if x["minutes"] < 15]), ligne("15 min et plus", [x for x in T if x["minutes"] >= 15]),
-             ligne("sortie au stop", [x for x in T if x["raison"].startswith("stop")]), ligne("sortie à l'objectif", [x for x in T if x["raison"].startswith("objectif")]),
+             ligne("sortie au stop suiveur", [x for x in T if x["raison"].startswith("suiveur")]), ligne("sortie au stop", [x for x in T if x["raison"].startswith("stop")]), ligne("sortie à l'objectif", [x for x in T if x["raison"].startswith("objectif")]),
              ligne("sortie décidée par toi", [x for x in T if x["raison"].startswith("IA")])]
         return "\n".join("- " + x for x in L if x) or "- aucun trade"
 
