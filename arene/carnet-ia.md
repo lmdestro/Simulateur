@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 6 (27/12 04:49), approche : suivi de tendance
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : Après 48 trades, l'approche actuelle perd. Il est nécessaire de changer d'approche.
+
+Causes des pertes, selon elle :
+
+- ZRO short x10: Entrée collée à un support, stop trop serré, levier trop gros. Le prix a rebondi dans le sens de la tendance.
+- STRK short x10: Entrée collée à un support, stop trop serré, levier trop gros. Le prix a rebondi dans le sens de la tendance.
+- PEPE short x10: Entrée collée à un support, stop trop serré, levier trop gros. Le prix a rebondi dans le sens de la tendance.
+- DASH long x20: Entrée trop tardive, levier trop gros. Le prix a retourné dans le sens de la tendance.
+
+Ses nouvelles règles :
+
+- Sens du trade: Préférer les longs en dessous de la MA200 1h et les shorts au-dessus.
+- Entrée: Utiliser des signaux de graphique (score graphique, croisement MACD, rebond sur moyenne mobile) avec un volume suffisant (x1,5 minimum).
+- Levier: 10 si le score est de 3 à 5, 20 si le score est de 4 ou 5.
+- Stop: 0,5 à 1,2 % du prix, ajusté en fonction de l'agitation du marché (stop de 1% plus petit que l'agitation normale sur 1h).
+- Objectif: 0,8 à 2 % du prix, ajusté en fonction des conditions du marché.
+- Mise: 50$
+
 ## Version 5 (27/12 04:29), approche : suivi de tendance
 
 Résultat avec ces règles : 3 trades, 1 gagnants, moyenne -0.45% par trade, total -0.67$.
@@ -135,6 +157,20 @@ Elle peut abandonner une approche seulement après 8 trades, et si elle perd.
 - sortie décidée par toi : 10 trades, 2 gagnants, moyenne -4.00% par trade, total -20.02$
 
 ## Analyse de chaque trade
+
+**27/12 04:49, UNI : estimé +1.3 %, obtenu -13.1 % (-6.54 $) ; ETC : estimé +1.5 %, obtenu -7.2 % (-3.60 $) ; STRK : estimé +2 %, obtenu +18.9 % (+9.47 $)**
+
+- Bilan : Après 48 trades, l'approche actuelle perd. Il est nécessaire de changer d'approche.
+- Ce qui marche : Sortie à l'objectif
+- Enquête UNI : volume pendant le trade : x0.8 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 54% ; Bitcoin a fait +0.20% pendant le trade : le marché entier est allé contre toi ; support à 0.27% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score -1/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
+- Enquête ETC : volume pendant le trade : x0.5 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 55% ; Bitcoin a fait +0.16% pendant le trade : le marché entier est allé contre toi ; support à 0.00% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +5/5 dans ton sens ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
+- Cause selon l'IA : ZRO short x10: Entrée collée à un support, stop trop serré, levier trop gros. Le prix a rebondi dans le sens de la tendance.
+- Cause selon l'IA : STRK short x10: Entrée collée à un support, stop trop serré, levier trop gros. Le prix a rebondi dans le sens de la tendance.
+- Cause selon l'IA : PEPE short x10: Entrée collée à un support, stop trop serré, levier trop gros. Le prix a rebondi dans le sens de la tendance.
+- Cause selon l'IA : DASH long x20: Entrée trop tardive, levier trop gros. Le prix a retourné dans le sens de la tendance.
+- Cause selon l'IA : WLD long x10: Entrée trop tardive, levier trop gros. Le prix a retourné dans le sens de la tendance.
+- Cause selon l'IA : PUMP long x20: Entrée trop tardive, levier trop gros. Le prix a retourné dans le sens de la tendance.
+- Décision : règles corrigées
 
 **27/12 04:29, ZRO : estimé +1 %, obtenu -9.2 % (-4.59 $) ; NIGHT : estimé +2 %, obtenu +28.2 % (+14.09 $)**
 
