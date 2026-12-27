@@ -1,6 +1,6 @@
 # Journal du labo
 
-384211 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 159, dont 7 retenues.
+385213 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 159, dont 7 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -21,7 +21,6 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 52.7, acheteurs 49.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 44.8 et btc1h < -0.335 et foule < 30.5 et ma200 < -2.13 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.64 %, 445 min max | 1.91 | +0.27 % | 34 % | +0.28 % |
 
 ## Ce que l'IA retient
 
@@ -136,6 +135,7 @@ Sur les stratégies abandonnées, les pertes sont principalement dues à une ent
 
 ## Enquêtes sur les dernières pertes
 
+- STRK (S23, -4.39 $) : volume pendant le trade : x13.3 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 45% ; Bitcoin a fait -0.03% pendant le trade ; résistance à 0.76% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.66% plus petit que l'agitation normale sur 1h (1.2%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : The $10B question: Where is crypto safe after 2026
 - STRK (S23, -4.18 $) : volume pendant le trade : x1.5 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 32% ; Bitcoin a fait -0.14% pendant le trade ; résistance à 0.20% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 6.38% ; stop de 0.66% plus petit que l'agitation normale sur 1h (1.2%) ; graphique à l'entrée : score -2/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : The $10B question: Where is crypto safe after 2026
 - MORPHO (S28, -3.39 $) : volume pendant le trade : x2.8 la normale (x9.0 à l'entrée) ; part des achats pendant le trade : 56% ; Bitcoin a fait +1.00% pendant le trade ; résistance à 0.06% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 8% ; graphique à l'entrée : score +0/5 dans ton sens ; actualité sur ce coin : aucune trouvée ; actualité générale : The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers ; Bitcoin s government adoption came with a hefty price tag in 2026
 - NEXO (S28, -1.49 $) : volume pendant le trade : x0.5 la normale (x2.7 à l'entrée) ; part des achats pendant le trade : 75% ; Bitcoin a fait +0.84% pendant le trade ; résistance à 0.19% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 8% ; stop de 0.84% plus petit que l'agitation normale sur 1h (1.6%) ; graphique à l'entrée : score -2/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers ; Bitcoin s government adoption came with a hefty price tag in 2026
@@ -150,4 +150,3 @@ Sur les stratégies abandonnées, les pertes sont principalement dues à une ent
 - SOL (suivi de tendance, -7.05 $) : volume pendant le trade : x0.9 la normale (x0.9 à l'entrée) ; part des achats pendant le trade : 56% ; Bitcoin a fait +1.73% pendant le trade : le marché entier est allé contre toi ; support à 0.17% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score -1/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
 - NIGHT (suivi de tendance, -5.44 $) : volume pendant le trade : x1.5 la normale (x1.5 à l'entrée) ; part des achats pendant le trade : 43% ; Bitcoin a fait +1.54% pendant le trade ; résistance à 0.33% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +5/5 dans ton sens ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
 - MORPHO (suivi de tendance, -3.43 $) : volume pendant le trade : x1.1 la normale (x3.3 à l'entrée) ; part des achats pendant le trade : 43% ; Bitcoin a fait +1.69% pendant le trade : le marché entier est allé contre toi ; support à 0.19% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
-- QNT (suivi de tendance, -1.54 $) : volume pendant le trade : x0.8 la normale (x0.8 à l'entrée) ; part des achats pendant le trade : 36% ; Bitcoin a fait +1.62% pendant le trade : le marché entier est allé contre toi ; support à 0.05% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.2% ; graphique à l'entrée : score +5/5 dans ton sens ; actualité sur ce coin : aucune trouvée
