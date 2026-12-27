@@ -135,6 +135,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**27/12 02:06, STRK : estimé -6.6 %, obtenu -4.1 % (-2.06 $) ; SHIB : estimé +1.9 %, obtenu -4.2 % (-2.09 $)**
+
+- Bilan : Les règles doivent être ajustées pour mieux gérer les sorties prématurées et les entrées tardives.
+- Ce qui marche : Le trade moins de 15 min a été très performant (+4.35$), indiquant que les opportunités rapides peuvent être rentables.
+- Problème : Mauvais sens par rapport à la tendance : Le trade ZRO short x10 a été mal orienté par rapport à la tendance, malgré l'élan baissier sur 1h et 4h.
+- Problème : Entrée trop tardive : Les trades UNI short x10, STRK short x10, PUMP short x10 ont été entrés trop tard, le prix a continué à se déplacer dans le sens inverse.
+- Problème : Stop trop serré : Les trades ZRO short x10, UNI short x10, STRK short x10, PUMP short x10 ont été sortis prématurément, laissant filer les gains.
+- Problème : Gain laissé filer : Le trade ICP long x10 a été sorti trop tôt, laissant filer un gain potentiellement plus important.
+- Décision : règles gardées
+
 **27/12 01:48, ICP : estimé +2 %, obtenu -17.7 % (-8.86 $)**
 
 - Bilan : 1 à 6 règles courtes et chiffrées qui corrigent ces causes (sens, entrée, levier 3 à 10, stop, objectif ; la mise est fixe à 50$). Explique aussi l'écart entre estimé et obtenu.
