@@ -2,6 +2,26 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 18 (27/12 20:19), force relative, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 33 gagnants, 47 perdants, total -35.05$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance :
+- DoGE, ARB, UNI, STRK, ALGO : estimé et obtenu ne correspondent pas. Ces cryptomonnaies ont montré une forte tendance baissière, mais l'analyse a été mauvaise, l
+
+Ses nouvelles règles :
+
+- Approche force relative : long sur les coins qui montent quand les autres baissent, short sur les plus faibles
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment.
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains.
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens.
+
 ## Version 17 (27/12 19:56), retour à la moyenne, levier x3
 
 Résultat avec ces règles : 7 trades, 3 gagnants, moyenne -0.22% par trade, total -0.77$.
@@ -381,6 +401,14 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 52 trades, 21 gagnants, moyenne -1.15% par trade, total -29.78$
 
 ## Analyse de chaque trade
+
+**27/12 20:19, ETH : estimé +2.5 %, obtenu +2.4 % (+1.18 $) ; LINK : estimé +2.5 %, obtenu +2.2 % (+1.12 $) ; ARB : estimé -2.5 %, obtenu -2.9 % (-1.46 $) ; UNI : estimé +2.8 %, obtenu -2.5 % (-1.26 $) ; STRK : estimé +0.5 %, obtenu -2.1 % (-1.05 $) ; ALGO : estimé +0.5 %, obtenu -0.9 % (-0.43 $)**
+
+- Bilan : 33 gagnants, 47 perdants, total -35.05$
+- Ce qui marche : NIGHT, SHIB, BTC, ETH, LINK : ces cryptomonnaies ont montré une forte tendance haussière, et l'analyse a été correcte.
+- Problème : Mauvais sens par rapport à la tendance :
+- Problème : DoGE, ARB, UNI, STRK, ALGO : estimé et obtenu ne correspondent pas. Ces cryptomonnaies ont montré une forte tendance baissière, mais l'analyse a été mauvaise, l
+- Décision : règles corrigées
 
 **27/12 20:05, BTC : estimé +1.7 %, obtenu +2.3 % (+1.14 $)**
 
