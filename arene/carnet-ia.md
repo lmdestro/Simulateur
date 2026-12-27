@@ -1,14 +1,14 @@
 # Journal du labo
 
-412605 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 171, dont 7 retenues.
+414254 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 174, dont 7 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 51.6, acheteurs 49.6, place24 53.4 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 51.5, acheteurs 49.5, place24 53.3 (attendu : vers 50).
 
 ## Stratégies en direct
 
-- **S23** (labo, « croisement ») : ma200 < -1.73 et volume1h < 2.46 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 5 trades, -14.40 $. Attendu au labo : +0.08 % du prix par trade.
+- **S23** (labo, « croisement ») : ma200 < -1.73 et volume1h < 2.46 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 6 trades, -18.24 $. Attendu au labo : +0.08 % du prix par trade.
 - **S24** (labo, « croisement ») : ma200 < -1.7 et meche < 0 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 2 %, 320 min max. En direct : 2 trades, +21.54 $. Attendu au labo : +0.05 % du prix par trade.
 - **S25** (labo, « croisement ») : bollinger < 12.8 et ma200 < -2.64 et place24 < 33.3 ; long seulement ; stop 0.5 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.02 % du prix par trade.
 - **S26** (labo, « croisement ») : h4 < -1.28 et m15 < -0.159 et ma200 < -2.64 ; long seulement ; stop 0.48 %, objectif 7.92 %, suiveur 3 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.02 % du prix par trade.
@@ -21,16 +21,16 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 51.6, acheteurs 49.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 44.8 et btc1h < -0.335 et ma200 < -2.45 et macd < 0.037 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.64 %, 445 min max | 2.57 | +0.41 % | 37 % | +0.30 % |
-| acheteurs < 44.8 et bollinger < 24.7 et btc1h < -0.335 et ma200 < -2.18 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.65 %, 290 min max | 2.28 | +0.43 % | 41 % | +0.23 % |
-| acheteurs < 44.8 et btc1h < -0.335 et ma200 < -2.03 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.62 %, 290 min max | 1.53 | +0.24 % | 36 % | +0.18 % |
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons soulignent l'importance de l'agitation du marché, du volume, de la part des achats, de la performance de Bitcoin et de l'orientation du graphique. Les entrées contre le graphique, des stops trop petits par rapport à l'agitation normale, et une absence de volume sont particulièrement nocives. Les conditions doivent donc intégrer ces facteurs pour minimiser les pertes.
+Les pertes et les abandons démontrent que les conditions de trading doivent être bien équilibrées pour éviter des entrées non optimales. Les conditions de volume, de part des achats et de la réaction de Bitcoin sont essentielles. L'alignement du marché et l'agitation de Bitcoin sont souvent déterminants pour la réussite d'un trade.
 
 ## Journal
 
+- 27/12 22:25 : Idée de l'IA « Stratégie 3 Mèche + RSI + Volume1h » : rejetée par le labo. btc1h < -0.2 et meche > -60 et rsi < 30 et volume1h > 3 ; long seulement ; stop 0.5 %, objectif 6 %, suiveur 1.3 %, 280 min max
+- 27/12 22:25 : Idée de l'IA « Stratégie 2 Volume + Bollinger + PartA » : rejetée par le labo. acheteurs > 50 et bollinger > 15 et btc1h < -0.3 et volume > 2 ; long seulement ; stop 0.65 %, objectif 6.5 %, suiveur 1.3 %, 240 min max
+- 27/12 22:25 : Idée de l'IA « Stratégie 1 Compression + Rejet + Mèch » : rejetée par le labo. btc1h < -0.25 et compression < 0.15 et ma200 < -2.5 et meche > -50 ; long seulement ; stop 0.6 %, objectif 6 %, suiveur 1.3 %, 180 min max
 - 27/12 22:15 : Idée de l'IA « Stratégie Bataille » : rejetée par le labo. acheteurs < 40 et btc1h < -0.15 et ma200 < -3.5 et rsi < 32 ; long seulement ; stop 0.7 %, objectif 6 %, suiveur 1.3 %, 240 min max
 - 27/12 22:15 : Idée de l'IA « Stratégie Rumble » : rejetée par le labo. acheteurs < 40 et ma200 < -3.5 et meche > -80 et volume < 1.2 ; long seulement ; stop 0.62 %, objectif 6.3 %, suiveur 1.3 %, 280 min max
 - 27/12 22:15 : Idée de l'IA « Stratégie Morpho » : rejetée par le labo. acheteurs < 35 et btc1h < -0.14 et rsi < 32 et volume > 2.5 ; long seulement ; stop 0.75 %, objectif 6.5 %, suiveur 1.3 %, 300 min max
@@ -128,9 +128,6 @@ Les pertes et les abandons soulignent l'importance de l'agitation du marché, du
 - 27/12 17:01 : Idée de l'IA « Strategy Cryptoluna » : rejetée par le labo. btc15 < -0.2 et foule > 45 et place24 < 30 ; long seulement ; stop 0.65 %, objectif 7 %, suiveur 1.3 %, 360 min max
 - 27/12 16:52 : Idée de l'IA « Strategy 3 Croisement de moyennes » : rejetée par le labo. foule > 50 et ma20 > 1.5 et ma200 < -2 ; long seulement ; stop 0.5 %, objectif 4 %, suiveur 1.3 %, 240 min max
 - 27/12 16:52 : Idée de l'IA « Strategy 2 Corrélation entre la foule » : rejetée par le labo. force > 2 et foule > 50 et h24 > 0.5 ; long seulement ; stop 0.55 %, objectif 5.5 %, suiveur 1.3 %, 360 min max
-- 27/12 16:52 : Idée de l'IA « Strategy 1 Fusion du comportement de l » : rejetée par le labo. btc1h < -0.5 et compression < 0.5 et meche > 50 ; long seulement ; stop 0.65 %, objectif 6.5 %, suiveur 1.3 %, 120 min max
-- 27/12 16:42 : Idée de l'IA « Foule Haussière et RSI » : rejetée par le labo. foule > 50 et ma200 < -3.31 et rsi < 35 et volume1h > 2.84 ; long seulement ; stop 1.17 %, objectif 3.3 %, suiveur 1.3 %, 360 min max
-- 27/12 16:42 : Idée de l'IA « Même Sens et Bollinger » : rejetée par le labo. bollinger < 12.8 et ma200 < -3.31 et ma50 > 0.679 et serie > 3 ; long seulement ; stop 1 %, objectif 3.3 %, suiveur 1.3 %, 300 min max
 
 ## Abandonnées
 
@@ -138,6 +135,7 @@ Les pertes et les abandons soulignent l'importance de l'agitation du marché, du
 
 ## Enquêtes sur les dernières pertes
 
+- ALGO (S23, -3.84 $) : volume pendant le trade : x0.8 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 45% ; Bitcoin a fait -1.36% pendant le trade : le marché entier est allé contre toi ; résistance à 0.85% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.66% plus petit que l'agitation normale sur 1h (1.0%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : The $10B question: Where is crypto safe after 2026
 - STRK (S23, -3.83 $) : volume pendant le trade : x1.5 la normale (x0.9 à l'entrée) ; part des achats pendant le trade : 48% ; Bitcoin a fait -0.26% pendant le trade : le marché entier est allé contre toi ; résistance à 1.63% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.66% plus petit que l'agitation normale sur 1h (1.2%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : The $10B question: Where is crypto safe after 2026
 - STRK (S23, -4.39 $) : volume pendant le trade : x13.3 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 45% ; Bitcoin a fait -0.03% pendant le trade ; résistance à 0.76% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.66% plus petit que l'agitation normale sur 1h (1.2%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : The $10B question: Where is crypto safe after 2026
 - STRK (S23, -4.18 $) : volume pendant le trade : x1.5 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 32% ; Bitcoin a fait -0.14% pendant le trade ; résistance à 0.20% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 6.38% ; stop de 0.66% plus petit que l'agitation normale sur 1h (1.2%) ; graphique à l'entrée : score -2/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : The $10B question: Where is crypto safe after 2026
@@ -152,4 +150,3 @@ Les pertes et les abandons soulignent l'importance de l'agitation du marché, du
 - PEPE (suivi de tendance, -6.45 $) : volume pendant le trade : x1.0 la normale (x2.1 à l'entrée) ; part des achats pendant le trade : 57% ; Bitcoin a fait +0.42% pendant le trade ; résistance à 2.39% du prix d'entrée, avant ton objectif de 2.5% ; graphique à l'entrée : score -5/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin s government adoption came with a hefty price tag in 2026
 - NEXO (S28, -5.28 $) : volume pendant le trade : x2.9 la normale (x3.5 à l'entrée) ; part des achats pendant le trade : 77% ; Bitcoin a fait +0.06% pendant le trade ; résistance à 3.64% du prix d'entrée, avant ton objectif de 8% ; stop de 0.84% plus petit que l'agitation normale sur 1h (1.6%) ; graphique à l'entrée : score +0/5 dans ton sens ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin s government adoption came with a hefty price tag in 2026
 - SOL (suivi de tendance, -7.05 $) : volume pendant le trade : x0.9 la normale (x0.9 à l'entrée) ; part des achats pendant le trade : 56% ; Bitcoin a fait +1.73% pendant le trade : le marché entier est allé contre toi ; support à 0.17% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score -1/5 dans ton sens : tu es entré contre le graphique ; trade contre la MA200 1h, donc contre la tendance de fond ; actualité sur ce coin : aucune trouvée
-- NIGHT (suivi de tendance, -5.44 $) : volume pendant le trade : x1.5 la normale (x1.5 à l'entrée) ; part des achats pendant le trade : 43% ; Bitcoin a fait +1.54% pendant le trade ; résistance à 0.33% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 1.5% ; graphique à l'entrée : score +5/5 dans ton sens ; entrée au bord de la bande de Bollinger : mouvement déjà étiré ; actualité sur ce coin : aucune trouvée
