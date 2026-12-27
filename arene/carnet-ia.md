@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 13 (27/12 17:17), retour à la moyenne, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 27 gagnants, moyenne -0.76% par trade, total -22.71$
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive ou mauvais sens par rapport à la tendance
+- Stop trop serré
+- Gain laissé filer
+- Levier trop gros
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Réduire le levier à 3 pour limiter les pertes potentielles
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 12 (27/12 16:12), retour à la moyenne, levier x3
 
 Résultat avec ces règles : 1 trades, 1 gagnants, moyenne +15.84% par trade, total +7.92$.
@@ -272,6 +294,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 35 trades, 15 gagnants, moyenne -1.65% par trade, total -28.90$
 
 ## Analyse de chaque trade
+
+**27/12 17:17, PUMP : estimé +2.1 %, obtenu +15.8 % (+7.92 $)**
+
+- Bilan : 27 gagnants, moyenne -0.76% par trade, total -22.71$
+- Ce qui marche : Approche retour à la moyenne
+- Problème : Entrée trop tardive ou mauvais sens par rapport à la tendance
+- Problème : Stop trop serré
+- Problème : Gain laissé filer
+- Problème : Levier trop gros
+- Décision : règles corrigées
 
 **27/12 16:12, STRK : estimé +2.5 %, obtenu -6.3 % (-3.17 $)**
 
