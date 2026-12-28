@@ -20,7 +20,7 @@ API = "https://data-api.binance.vision/api/v3"
 COINS = ("BTC", "ETH", "SOL", "XRP", "BNB")      # les plus liquides : les seuls où ce levier existe
 DOSSIER = Path(os.environ.get("DOSSIER", "arene"))
 MISE, LEVIER = 50, 50            # mise minimum en dollars ; même levier pour tous les trades
-MARGE_COURTIER = 0.00015       # 0,015 % de la position, aller-retour, en plus du vrai écart achat/vente
+FRAIS = 0.0010                 # 0,05 % à l'ouverture + 0,05 % à la fermeture, tarif de base courant (Bybit, Kraken, Hyperliquid), en plus du vrai spread
 EQUIPE, ESSAI, FENETRE, AJUSTEMENTS = 3, 10, 20, 3
 BANC, MEME_SENS, EPREUVE = 40, 2, 8        # stratégies suivies sans argent ; positions maximum dans le même sens
 HISTOIRE, QUEUE = 3 * 86400, 2400
@@ -123,7 +123,7 @@ class Marche:
         return {c: np.ascontiguousarray(self.X[c][:, self.X[c].shape[1] - (self.t[c] - fin) - n:self.X[c].shape[1] - (self.t[c] - fin)]) for c in COINS}, fin
 
     def cout(self, c):
-        return self.ecart[c] + MARGE_COURTIER
+        return self.ecart[c] + FRAIS
 
 
 class Barjot:
@@ -134,6 +134,13 @@ class Barjot:
             for z in e.get("equipe", []):
                 z.update(n=0, total=0.0, bilan=0.0, trades=[], entree=marche.horloge())
             e["journal"] = e.get("journal", []) + [f"{heure(marche.horloge())} : Nouveau départ avec {capital} $, {MISE} $ minimum par trade et levier x{LEVIER}. Le savoir est gardé."]
+        if e and e.get("nb") and e.get("frais", 0.00015) != FRAIS:      # nouveau tarif : on garde le solde, mais on compte à part
+            d = (FRAIS - e.get("frais", 0.00015)) * 100
+            e["repere"] = {"t": marche.horloge(), "cumul": e["cumul"], "nb": e["nb"], "gagnes": e["nb_gagnes"]}
+            for v in e.get("conscience", {}).get("vecu", {}).values():      # ses souvenirs sont recalculés au nouveau tarif
+                v[1], v[2] = v[1] - d * v[0], v[2] - 2 * d * v[1] + d * d * v[0]
+            e["journal"] = e.get("journal", []) + [f"{heure(marche.horloge())} : Frais alignés sur les vraies plateformes : {FRAIS * 100:.2f} % aller-retour, plus le spread."]
+        self.repere = e.get("repere")
         self.m, self.capital = marche, capital
         self.conscience, self.fantomes = Conscience(e.get("conscience")), {}
         self.libre, self.positions = e.get("libre", float(capital)), {}
@@ -152,7 +159,7 @@ class Barjot:
         self.labo.total = e.get("testees", 0)
 
     def etat(self):
-        return {"capital": self.capital, "conscience": self.conscience.etat(), "libre": self.libre + sum(p["mise"] for p in list(self.positions.values())), "trades": self.trades[-400:], "equipe": self.equipe, "journal": self.journal[-200:], "cimetiere": self.cimetiere[-60:],
+        return {"capital": self.capital, "frais": FRAIS, "repere": self.repere, "conscience": self.conscience.etat(), "libre": self.libre + sum(p["mise"] for p in list(self.positions.values())), "trades": self.trades[-400:], "equipe": self.equipe, "journal": self.journal[-200:], "cimetiere": self.cimetiere[-60:],
                 "vies": self.vies, "num": self.num, "banc": self.banc, "bannies": self.bannies, "debut_vie": self.debut_vie, "secondes": self.secondes, "nb": self.nb,
                 "nb_gagnes": self.nb_gagnes, "cumul": self.cumul, "par_raison": self.par_raison, "testees": self.labo.total,
                 "recettes": [r for r, _ in self.labo.classement(60)] or self.labo.garder, "barre": self.labo.barre()}
@@ -256,7 +263,7 @@ class Barjot:
             if p["mieux"] >= p["suiveur"] + p["cout"] + L.ACTIVATION and p["mieux"] - p["suiveur"] > niv:
                 niv, nom = p["mieux"] - p["suiveur"], "stop suiveur"
             if bas <= niv:
-                return min(ouv, niv), nom
+                return min(ouv, niv) - L.GLISSEMENT, nom
             if haut >= p["objectif"]:
                 return p["objectif"], "objectif"
             if t - p["t"] >= p["duree"]:
@@ -456,12 +463,13 @@ class Barjot:
     def page(self, en_cours):
         O = [f"# Solde : {self.total():.2f} $", "", f"Argent libre : **{self.libre:.2f} $**. Remis à {self.capital} $ : **{len(self.vies)} fois**. " + (f"Mis à jour à {heure(self.m.horloge())}." if en_cours else "En pause."), "",
              f"✅ Trades gagnants : **{self.nb_gagnes}** &nbsp; ❌ Trades perdants : **{self.nb - self.nb_gagnes}**", "",
-             f"Gain ou perte depuis le début, remises comprises : **{self.cumul:+.2f} $**", "", "## Trades ouverts", ""]
+             f"Gain ou perte depuis le début, remises comprises : **{self.cumul:+.2f} $**", "",
+             *([f"Avec les vrais frais, depuis le {dt.datetime.fromtimestamp(self.repere['t'], ZoneInfo('Europe/Brussels')):%d/%m à %H:%M} : **{self.cumul - self.repere['cumul']:+.2f} $** en {self.nb - self.repere['nb']} trades", ""] if self.repere else []), "## Trades ouverts", ""]
         if self.positions:
             O += ["| Trade | Entrée → actuel | Misé | PNL |", "|---|---|---|---|"]
             O += [f"| **{c}** {'Long' if p['sens'] > 0 else 'Short'} x{p['levier']} | {prix(p['entree'])} → {prix(self.m.cote.get(c, p['entree']))} | {p['mise']:.0f} $ | {'🟢' if g >= 0 else '🔴'} **{g:+.2f} $** ({g / p['mise'] * 100:+.0f} %) |" for c, p, g in self.lignes()]
         else:
-            O.append("Aucun trade ouvert.")
+            O.append("Aucun trade ouvert." if self.equipe else "Aucun trade ouvert : aucune stratégie n'est rentable après les frais pour l'instant, il cherche.")
         if self.trades:
             O += ["", "## Derniers trades fermés", "", "| Heure | Trade | PNL |", "|---|---|---|"]
             O += [f"| {heure(x['t'])} | **{x['coin']}** {'Long' if x['sens'] > 0 else 'Short'} x{x['levier']} | {'🟢' if x['gain'] > 0 else '🔴'} **{x['gain']:+.2f} $** ({x['gain'] / x['mise'] * 100:+.0f} %) |" for x in self.trades[-10:][::-1]]
@@ -483,7 +491,7 @@ class Barjot:
         O += ["", "## Journal", ""] + ["- " + x for x in self.journal[-80:][::-1]]
         O += ["", "## Derniers trades", "", "| Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |", "|---|---|---|---|---|---|---|"]
         O += [f"| {heure(x['t'], True)} | {x['coin']} {'Long' if x['sens'] > 0 else 'Short'} x{x['levier']} ({x['id']}) | {x['tenu']:.0f} s | {x['raison']} | {x['prevu']:+.2f} $ | {'🟢' if x['gain'] > 0 else '🔴'} {x['gain']:+.2f} $ | {x.get('lecon', '')} |" for x in T[-100:][::-1]]
-        O += ["", "Coût compté par trade, aller-retour : " + ", ".join(f"{c} {self.m.cout(c) * 100:.4f} %" for c in COINS) + " de la position (vrai écart achat/vente + 0,015 % de marge du courtier).", "",
+        O += ["", "Coût compté par trade, aller-retour : " + ", ".join(f"{c} {self.m.cout(c) * 100:.4f} %" for c in COINS) + " de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.", "",
               f"Technique : {self.m.releves} relevés, {self.m.erreurs} erreurs. Labo : {self.labo.tests[0]} essais réels, {self.labo.tests[1]} sur faux marché. {self.labo.erreur}", ""] + ["- " + x for x in TECH[::-1]]
         return "\n".join(O) + "\n"
 

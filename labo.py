@@ -18,6 +18,7 @@ FEN = (5, 10, 20, 30, 60, 120, 300, 600)
 MEMOIRE = 900                       # secondes servant à mesurer l'agitation normale
 RETARD = 2                          # secondes entre le signal et l'entrée
 ACTIVATION = 0.0001
+GLISSEMENT = 0.0001                 # un stop est exécuté un peu moins bien que son niveau
 RAISONS = ("stop", "stop suiveur", "objectif", "durée", "liquidation", "retournement")
 # Techniques connues des scalpeurs professionnels, chacune jouable dans les deux sens.
 FAMILLES = {
@@ -192,7 +193,7 @@ def borner(r, cout):
     r["stop"] = round(lim(r["stop"], 0.03, 0.7), 3)          # en % du prix
     r["objectif"] = round(lim(r["objectif"], cout * 100 + 0.03, 2), 3)
     r["suiveur"] = round(lim(r["suiveur"], 0.02, 1), 3)
-    r["duree"] = int(lim(r["duree"], 15, 600))
+    r["duree"] = int(lim(r["duree"], 15, 1800))
     if r["famille"].startswith("f:"):
         r["w"] = 0
     elif r["w"] not in FEN:
@@ -213,8 +214,8 @@ def surveillance():
 def inventer(cout):
     f = "f:" + json.dumps(A.creer()) if random.random() < 0.65 else random.choice(list(A.DIRECTION))
     r = {"famille": f, "w": random.choice(FEN), "seuil": random.uniform(1, 3.5), "sens": random.choice((1, -1)),
-         "stop": random.choice((0.05, 0.08, 0.12, 0.18, 0.28, 0.45)), "objectif": random.choice((0.08, 0.13, 0.2, 0.35, 0.6, 1)),
-         "suiveur": random.choice((0.04, 0.07, 0.12, 0.2, 0.35, 0.7)), "duree": random.choice((20, 45, 90, 180, 360, 600)),
+         "stop": random.choice((0.05, 0.08, 0.12, 0.18, 0.28, 0.45)), "objectif": random.choice((0.18, 0.25, 0.35, 0.5, 0.8, 1.3)),
+         "suiveur": random.choice((0.04, 0.07, 0.12, 0.2, 0.35, 0.7)), "duree": random.choice((60, 120, 240, 480, 900, 1800)),
          "tendance": None, "volume": None}
     if random.random() < 0.45:
         r["tendance"] = [random.choice((120, 300, 600)), random.choice((0, 0.5, 1, -3))]      # -3 : filtre presque neutre

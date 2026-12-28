@@ -27,7 +27,7 @@ int rejouer(int n, const double *o, const double *h, const double *l, const doub
             if (sortie && i > e && i + 2 < n && sortie[i] * cote <= -smin) { r = 5; i += 2; break; }   /* le marché se retourne */
         }
         if (r == 3 || r == 5) g = (o[i] / p - 1) * cote;                     /* durée */
-        g -= cout;
+        g -= cout + (r <= 1 ? 0.0001 : 0);
         if (g <= -liq) { g = -liq; r = 4; }
         quand[k] = e; gain[k] = g; mieux[k] = som; raison[k] = r; k++;
         t = i + 10;
