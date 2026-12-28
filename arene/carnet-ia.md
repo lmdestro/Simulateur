@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 26 (28/12 02:39), force relative, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 63 trades, 26 gagnants, moyenne -0.14% par trade, total -4.41$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance : 2 trades perdus (HBAR, ZRO) étaient dans le mauvais sens par rapport à la tendance à court terme.
+- Entrée trop tardive : 3 trades perdus (STRK, ZRO, PUMP) ont été ouverts trop tard, laissant le prix repartir dans le sens opposé.
+- Stop trop serré : 2 trades perdus (HBAR, STRK) ont été sortis trop tôt, le prix repartant dans le sens du trade après la sortie.
+- Gain laissé filer : 1 trade gagné (JUP) a été sorti trop tôt, laissant filer une partie du gain potentiel (0.97% au lieu de 2.49%).
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+- Utiliser un levier de 3 à 10 pour augmenter les gains potentiels
+
 ## Version 25 (28/12 02:09), force relative, levier x3
 
 Résultat avec ces règles : 4 trades, 1 gagnants, moyenne -1.54% par trade, total -3.09$.
@@ -549,6 +571,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 72 trades, 31 gagnants, moyenne -0.86% par trade, total -30.94$
 
 ## Analyse de chaque trade
+
+**28/12 02:39, STRK : estimé +2.5 %, obtenu -2.4 % (-1.19 $) ; PUMP : estimé +10 %, obtenu -2.6 % (-1.32 $) ; ZRO : estimé -3 %, obtenu -1.9 % (-0.94 $) ; HYPE : estimé -1.5 %, obtenu +0.7 % (+0.37 $)**
+
+- Bilan : 63 trades, 26 gagnants, moyenne -0.14% par trade, total -4.41$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale, fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain, ne pas attendre trop longtemps avant d'entrer dans les趋势。
+- Problème : Mauvais sens par rapport à la tendance : 2 trades perdus (HBAR, ZRO) étaient dans le mauvais sens par rapport à la tendance à court terme.
+- Problème : Entrée trop tardive : 3 trades perdus (STRK, ZRO, PUMP) ont été ouverts trop tard, laissant le prix repartir dans le sens opposé.
+- Problème : Stop trop serré : 2 trades perdus (HBAR, STRK) ont été sortis trop tôt, le prix repartant dans le sens du trade après la sortie.
+- Problème : Gain laissé filer : 1 trade gagné (JUP) a été sorti trop tôt, laissant filer une partie du gain potentiel (0.97% au lieu de 2.49%).
+- Décision : règles corrigées
 
 **28/12 02:09, PUMP : estimé +3.5 %, obtenu -1.8 % (-0.92 $)**
 
