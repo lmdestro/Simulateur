@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 40 (28/12 08:18), suivi d'élan, levier x3
+
+Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -7.82% par trade, total -3.91$.
+
+Son bilan : Le suivi d'élan avec un volume supérieur à la normale et un levier de 3 à 10 semble être la meilleure approche. Il faut ajuster les règles pour éviter les entrées tardives et les stops trop serrés.
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive : dans plusieurs trades perdus, l'entrée a été trop tardive, ce qui a conduit à des pertes importantes. Par exemple, dans le trade STRK long
+- Stop trop serré : le stop a souvent été placé trop serré, ce qui a entraîné des pertes. Par exemple, dans le trade NEAR long
+- Gain laissé filer : dans certains trades, le gain a été laissé filer, ce qui a entraîné une perte. Par exemple, dans le trade ZRO short
+- Levier trop gros : le levier a été trop gros dans certains trades, amplifiant les pertes. Par exemple, dans le trade PUMP long
+
+Ses nouvelles règles :
+
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Utiliser un levier de 3 à 5 pour limiter les pertes et maximiser les gains
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 39 (28/12 08:00), suivi d'élan, levier x3
 
 Résultat avec ces règles : 5 trades, 4 gagnants, moyenne +5.50% par trade, total +13.76$.
@@ -826,26 +847,36 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Approches essayées
 
-- force relative : 31 trades, 15 gagnants, moyenne +0.29% par trade, total +4.49$
 - suivi d'élan : 46 trades, 21 gagnants, moyenne +0.08% par trade, total +1.75$
+- force relative : 32 trades, 15 gagnants, moyenne +0.04% par trade, total +0.58$
 - retour à la moyenne : 17 trades, 4 gagnants, moyenne -1.03% par trade, total -8.79$
 
 ## Ce qui gagne et ce qui perd
 
-- long : 73 trades, 27 gagnants, moyenne -0.60% par trade, total -21.98$
+- long : 74 trades, 27 gagnants, moyenne -0.70% par trade, total -25.89$
 - short : 59 trades, 30 gagnants, moyenne -0.34% par trade, total -10.15$
 - dans le sens de 1h et 4h : 52 trades, 20 gagnants, moyenne +0.90% par trade, total +23.45$
-- contre 1h ou 4h : 80 trades, 37 gagnants, moyenne -1.39% par trade, total -55.58$
-- levier 3 à 5 : 95 trades, 40 gagnants, moyenne -0.05% par trade, total -2.58$
+- contre 1h ou 4h : 81 trades, 37 gagnants, moyenne -1.47% par trade, total -59.49$
+- levier 3 à 5 : 96 trades, 40 gagnants, moyenne -0.14% par trade, total -6.49$
 - levier 6 à 10 : 37 trades, 17 gagnants, moyenne -1.60% par trade, total -29.55$
 - moins de 15 min : 3 trades, 1 gagnants, moyenne -8.38% par trade, total -12.56$
-- 15 min et plus : 129 trades, 56 gagnants, moyenne -0.30% par trade, total -19.57$
+- 15 min et plus : 130 trades, 56 gagnants, moyenne -0.36% par trade, total -23.48$
 - sortie au stop suiveur : 3 trades, 3 gagnants, moyenne +2.18% par trade, total +3.27$
-- sortie au stop : 20 trades, 0 gagnants, moyenne -9.87% par trade, total -98.70$
+- sortie au stop : 21 trades, 0 gagnants, moyenne -9.77% par trade, total -102.61$
 - sortie à l'objectif : 12 trades, 12 gagnants, moyenne +16.26% par trade, total +97.54$
 - sortie décidée par toi : 82 trades, 34 gagnants, moyenne -0.75% par trade, total -30.65$
 
 ## Analyse de chaque trade
+
+**28/12 08:18, AAVE : estimé +2.5 %, obtenu +8.7 % (+4.34 $) ; ONDO : estimé +2.5 %, obtenu -7.9 % (-3.94 $) ; SHIB : estimé -2.5 %, obtenu +9.2 % (+4.58 $) ; ZRO : estimé -2.5 %, obtenu +8.8 % (+4.40 $) ; ARB : estimé -6.5 %, obtenu +8.8 % (+4.38 $)**
+
+- Bilan : Le suivi d'élan avec un volume supérieur à la normale et un levier de 3 à 10 semble être la meilleure approche. Il faut ajuster les règles pour éviter les entrées tardives et les stops trop serrés.
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Problème : Entrée trop tardive : dans plusieurs trades perdus, l'entrée a été trop tardive, ce qui a conduit à des pertes importantes. Par exemple, dans le trade STRK long
+- Problème : Stop trop serré : le stop a souvent été placé trop serré, ce qui a entraîné des pertes. Par exemple, dans le trade NEAR long
+- Problème : Gain laissé filer : dans certains trades, le gain a été laissé filer, ce qui a entraîné une perte. Par exemple, dans le trade ZRO short
+- Problème : Levier trop gros : le levier a été trop gros dans certains trades, amplifiant les pertes. Par exemple, dans le trade PUMP long
+- Décision : règles corrigées
 
 **28/12 08:00, PUMP : estimé +5 %, obtenu -8.6 % (-4.28 $)**
 
@@ -1427,13 +1458,4 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : UNI short x10 : stop trop serré, le prix a rebondi après la sortie
 - Problème : STRK short x10 : stop trop serré, le prix a rebondi après la sortie
 - Décision : règles corrigées
-
-**27/12 00:00, TAO : estimé -1.5 %, obtenu +3.2 % (+1.62 $)**
-
-- Bilan : La version 3 semble être la plus performante avec une moyenne de 4.28% par trade et un total de 6.42$. Cependant, le levier trop élevé a été un facteur majeur de pertes.
-- Ce qui marche : Les règles qui prennent en compte l'élan 1h et 4h, les excès RSI, et la gestion des leviers et des stops ont fonctionné. Les trades gagnants ont été principalement basés sur ces critères.
-- Problème : Le levier trop gros a été une cause majeure de pertes, notamment dans le trade GRAM long x10 où un levier de 10 a conduit à une perte de 21.5%.
-- Problème : L'entrée trop tardive a également été un facteur, comme dans le trade GRAM long x10 où le prix a continué à baisser après la sortie.
-- Problème : Le stop trop serré a également été un facteur de perte, comme dans le trade GRAM long x10 où le prix a rebondi après la sortie.
-- Décision : règles gardées
 
