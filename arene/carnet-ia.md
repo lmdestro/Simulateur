@@ -2,9 +2,31 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 46 (28/12 11:38), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 68 gagnants, moyenne -0.28% par trade, total -21.71$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance : 3 trades perdus (ZRO short x3, NEAR long x3, ZRO long x3) ont été ouverts dans le mauvais sens par rapport à la tendanc
+- Entrée trop tardive : 2 trades perdus (PUMP short x3, ALGO long x3) ont été ouverts trop tard, après que le mouvement ait commencé.
+- Stop trop serré : 2 trades perdus (ZRO short x3, ZRO long x3) ont été sortis prématurément, laissant le prix repartir dans le sens du trade.
+- Gain laissé filer : 1 trade gagnant (STRK short x3) a été sorti trop tôt, laissant le gain filer.
+
+Ses nouvelles règles :
+
+- Suivez l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixez le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne laissez pas trop de temps s'écouler avant d'entrer dans les tendances et assurez-vous d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmentez la vigilance sur les sorties prématurées, et ne laissez pas filer les gains
+- Gardez plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+- Utilisez un levier de 3 à 10 pour maximiser les gains et limiter les pertes
+
 ## Version 45 (28/12 11:15), suivi d'élan, levier x3
 
-Résultat avec ces règles : 2 trades, 1 gagnants, moyenne +0.75% par trade, total +0.75$.
+Résultat avec ces règles : 3 trades, 1 gagnants, moyenne -2.11% par trade, total -3.16$.
 
 Son bilan : 67 gagnants, 83 trades long, 68 trades short, 151 trades total
 
@@ -954,26 +976,36 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Approches essayées
 
-- suivi d'élan : 63 trades, 30 gagnants, moyenne +0.36% par trade, total +11.44$
 - force relative : 35 trades, 17 gagnants, moyenne +0.30% par trade, total +5.22$
+- suivi d'élan : 64 trades, 30 gagnants, moyenne +0.24% par trade, total +7.53$
 - retour à la moyenne : 17 trades, 4 gagnants, moyenne -1.03% par trade, total -8.79$
 
 ## Ce qui gagne et ce qui perd
 
-- long : 84 trades, 32 gagnants, moyenne -0.62% par trade, total -25.97$
+- long : 85 trades, 32 gagnants, moyenne -0.70% par trade, total -29.89$
 - short : 69 trades, 36 gagnants, moyenne +0.12% par trade, total +4.27$
 - dans le sens de 1h et 4h : 59 trades, 24 gagnants, moyenne +1.25% par trade, total +36.95$
-- contre 1h ou 4h : 94 trades, 44 gagnants, moyenne -1.25% par trade, total -58.66$
-- levier 3 à 5 : 116 trades, 51 gagnants, moyenne +0.14% par trade, total +7.84$
+- contre 1h ou 4h : 95 trades, 44 gagnants, moyenne -1.32% par trade, total -62.58$
+- levier 3 à 5 : 117 trades, 51 gagnants, moyenne +0.07% par trade, total +3.93$
 - levier 6 à 10 : 37 trades, 17 gagnants, moyenne -1.60% par trade, total -29.55$
-- moins de 15 min : 3 trades, 1 gagnants, moyenne -8.38% par trade, total -12.56$
+- moins de 15 min : 4 trades, 1 gagnants, moyenne -8.24% par trade, total -16.48$
 - 15 min et plus : 150 trades, 67 gagnants, moyenne -0.12% par trade, total -9.14$
 - sortie au stop suiveur : 3 trades, 3 gagnants, moyenne +2.18% par trade, total +3.27$
-- sortie au stop : 22 trades, 0 gagnants, moyenne -9.70% par trade, total -106.75$
+- sortie au stop : 23 trades, 0 gagnants, moyenne -9.62% par trade, total -110.66$
 - sortie à l'objectif : 15 trades, 15 gagnants, moyenne +14.77% par trade, total +110.74$
 - sortie décidée par toi : 98 trades, 42 gagnants, moyenne -0.52% par trade, total -25.38$
 
 ## Analyse de chaque trade
+
+**28/12 11:38, STRK : estimé -2 %, obtenu +1.5 % (+0.76 $) ; ALGO : estimé +2 %, obtenu -0.0 % (-0.01 $) ; ZRO : estimé +1.2 %, obtenu -7.8 % (-3.91 $)**
+
+- Bilan : 68 gagnants, moyenne -0.28% par trade, total -21.71$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Ne pas attendre trop longtemps avant d'
+- Problème : Mauvais sens par rapport à la tendance : 3 trades perdus (ZRO short x3, NEAR long x3, ZRO long x3) ont été ouverts dans le mauvais sens par rapport à la tendanc
+- Problème : Entrée trop tardive : 2 trades perdus (PUMP short x3, ALGO long x3) ont été ouverts trop tard, après que le mouvement ait commencé.
+- Problème : Stop trop serré : 2 trades perdus (ZRO short x3, ZRO long x3) ont été sortis prématurément, laissant le prix repartir dans le sens du trade.
+- Problème : Gain laissé filer : 1 trade gagnant (STRK short x3) a été sorti trop tôt, laissant le gain filer.
+- Décision : règles corrigées
 
 **28/12 11:15, ZRO : estimé +4.5 %, obtenu -1.9 % (-0.96 $)**
 
@@ -1557,15 +1589,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Stop trop serré : le stop a été déclenché trop rapidement dans certains trades, entraînant des pertes inutiles.
 - Problème : Gain laissé filer : dans plusieurs trades, le prix a rebondi après la sortie, ce qui aurait permis de réaliser un gain plus important.
 - Problème : Levier trop gros : certains trades ont été ouverts avec un levier trop élevé, amplifiant les pertes.
-- Décision : règles gardées
-
-**27/12 14:44, ENA : estimé +3.2 %, obtenu -6.5 % (-3.26 $) ; NEAR : estimé +2.5 %, obtenu -6.5 % (-3.26 $)**
-
-- Bilan : 2.33$
-- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
-- Problème : Mauvais sens par rapport à la tendance : JST long x3 et STRK short x3
-- Problème : Entrée trop tardive : ENA long x3 et NEAR long x3
-- Problème : Stop trop serré : JST short x3
-- Problème : Gain laissé filer : UNI long x3 et NEAR short x3
 - Décision : règles gardées
 
