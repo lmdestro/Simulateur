@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 13.8 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 13.9 h simulées.
 
 ## Stratégies en jeu
 
@@ -11,7 +11,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B18** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après accélération 600 min) si force de tendance (ADX) 5 min ≤ 2) (force 2.89), volume ≥ 1.2 fois la normale ; stop 1.117 %, objectif 1.875 %, suiveur 1.443 %, 207 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.669 % du prix par trade. Note 3.03. Sur prix inédits : 42 trades, +0.035 % en moyenne.
 - **B19** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après accélération 600 min) si volatilité (ATR) 10 min ≥ 0.7) (force 2.89), volume ≥ 1.2 fois la normale ; stop 1.118 %, objectif 1.875 %, suiveur 1.443 %, 207 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.669 % du prix par trade. Note 3.03. Sur prix inédits : 42 trades, +0.005 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 5.97. 225318 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 48, réussis : 6.
+🏆 = meilleure que la chance. Note à atteindre : 6.00. 240607 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 48, réussis : 6.
 
 ## Banc d'essai
 
@@ -29,14 +29,14 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (suite de bougies 300 min 10 min après MACD 300 min)) (force 2.5), volume ≥ 1.2 fois la normale, confirmé par meche 120 min ≥ -2 ; stop 1.005 %, objectif 1.066 %, suiveur 3 %, 255 min maximum | 4.59 | +0.017 % | +0.396 % | 4 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (suite de bougies 300 min 10 min après MACD 300 min)) (force 2.5), volume ≥ 1.2 fois la normale, confirmé par meche 120 min ≥ -2 ; stop 1.005 %, objectif 1.066 %, suiveur 2.215 %, 255 min maximum | 4.59 | +0.017 % | +0.396 % | 4 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (suite de bougies 300 min 10 min après MACD 300 min)) (force 2.5), volume ≥ 1.2 fois la normale, confirmé par meche 120 min ≥ -2 ; stop 1.005 %, objectif 1.066 %, suiveur 1.731 %, 255 min maximum | 4.59 | +0.017 % | +0.396 % | 4 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (suite de bougies 300 min 10 min après MACD 300 min)) (force 2.5), volume ≥ 1.2 fois la normale, confirmé par meche 120 min ≥ -2 ; stop 1.005 %, objectif 1.066 %, suiveur 2.443 %, 255 min maximum | 4.59 | +0.017 % | +0.396 % | 4 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (suite de bougies 300 min 10 min après MACD 300 min)) (force 2.5), volume ≥ 1.2 fois la normale, confirmé par meche 120 min ≥ -2 ; stop 1.005 %, objectif 1.066 %, suiveur 2.055 %, 255 min maximum | 4.59 | +0.017 % | +0.396 % | 4 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (suite de bougies 300 min 10 min après MACD 300 min)) (force 2.5), volume ≥ 1.2 fois la normale, confirmé par meche 120 min ≥ -2 ; stop 1.005 %, objectif 1.066 %, suiveur 1.962 %, 255 min maximum | 4.59 | +0.017 % | +0.396 % | 4 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (suite de bougies 300 min 10 min après MACD 300 min)) (force 2.5), volume ≥ 1.2 fois la normale, confirmé par meche 120 min ≥ -2 ; stop 1.005 %, objectif 1.066 %, suiveur 2.749 %, 255 min maximum | 4.59 | +0.017 % | +0.396 % | 4 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (suite de bougies 300 min 10 min après MACD 300 min)) (force 2.5), volume ≥ 1.2 fois la normale, confirmé par meche 120 min ≥ -2 ; stop 1.005 %, objectif 1.066 %, suiveur 1.757 %, 255 min maximum | 4.59 | +0.017 % | +0.396 % | 4 |
+| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.83), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1 ; stop 1.039 %, objectif 0.403 %, suiveur 2.125 %, 480 min maximum | 5.24 | +0.087 % | +0.167 % | 4 |
+| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.83), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1 ; stop 1.039 %, objectif 0.403 %, suiveur 1.78 %, 480 min maximum | 5.24 | +0.087 % | +0.167 % | 4 |
+| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.83), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1 ; stop 1.039 %, objectif 0.403 %, suiveur 2.638 %, 480 min maximum | 5.24 | +0.087 % | +0.167 % | 4 |
+| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.83), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1 ; stop 1.039 %, objectif 0.403 %, suiveur 1.518 %, 480 min maximum | 5.24 | +0.087 % | +0.167 % | 4 |
+| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.84), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1 ; stop 1.039 %, objectif 0.403 %, suiveur 1.78 %, 480 min maximum | 5.24 | +0.085 % | +0.167 % | 4 |
+| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.83), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1 ; stop 1.039 %, objectif 0.403 %, suiveur 1.855 %, 480 min maximum | 5.24 | +0.087 % | +0.167 % | 4 |
+| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.83), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1 ; stop 1.039 %, objectif 0.403 %, suiveur 2.333 %, 480 min maximum | 5.24 | +0.087 % | +0.167 % | 4 |
+| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.83), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1 ; stop 1.039 %, objectif 0.403 %, suiveur 2.276 %, 480 min maximum | 5.24 | +0.087 % | +0.167 % | 4 |
 
 ## Pourquoi les trades se ferment
 
@@ -133,7 +133,7 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1007 %, SOL 0.1170 %, XRP 0.1130 %, BNB 0.1219 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1170 %, XRP 0.1130 %, BNB 0.1219 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 1668 relevés, 0 erreurs. Labo : 225318 essais réels, 225262 sur faux marché. 
+Technique : 1788 relevés, 0 erreurs. Labo : 240607 essais réels, 240551 sur faux marché. 
 
