@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 41 (28/12 08:25), suivi d'élan, levier x3
+
+Résultat avec ces règles : 1 trades, 1 gagnants, moyenne +8.82% par trade, total +4.41$.
+
+Son bilan : 133 trades, 57 gagnants, moyenne -0.54% par trade, total -36.04$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance : Le trade ZEC long x3 a été perdu car le prix a continué à monter après la sortie.
+- Entrée trop tardive : Le trade NEAR long x3 a été perdu car le prix a commencé à descendre avant la sortie.
+- Stop trop serré : Le trade PUMP long x3 a été perdu car le prix a continué à descendre après la sortie.
+- Gain laissé filer : Le trade ZEC long x3 a été perdu car le prix a continué à monter après la sortie, et le gain a été laissé filer.
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 40 (28/12 08:18), suivi d'élan, levier x3
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -7.82% par trade, total -3.91$.
@@ -847,26 +868,36 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Approches essayées
 
+- force relative : 33 trades, 16 gagnants, moyenne +0.30% par trade, total +4.99$
 - suivi d'élan : 46 trades, 21 gagnants, moyenne +0.08% par trade, total +1.75$
-- force relative : 32 trades, 15 gagnants, moyenne +0.04% par trade, total +0.58$
 - retour à la moyenne : 17 trades, 4 gagnants, moyenne -1.03% par trade, total -8.79$
 
 ## Ce qui gagne et ce qui perd
 
 - long : 74 trades, 27 gagnants, moyenne -0.70% par trade, total -25.89$
-- short : 59 trades, 30 gagnants, moyenne -0.34% par trade, total -10.15$
-- dans le sens de 1h et 4h : 52 trades, 20 gagnants, moyenne +0.90% par trade, total +23.45$
+- short : 60 trades, 31 gagnants, moyenne -0.19% par trade, total -5.74$
+- dans le sens de 1h et 4h : 53 trades, 21 gagnants, moyenne +1.05% par trade, total +27.85$
 - contre 1h ou 4h : 81 trades, 37 gagnants, moyenne -1.47% par trade, total -59.49$
-- levier 3 à 5 : 96 trades, 40 gagnants, moyenne -0.14% par trade, total -6.49$
+- levier 3 à 5 : 97 trades, 41 gagnants, moyenne -0.04% par trade, total -2.09$
 - levier 6 à 10 : 37 trades, 17 gagnants, moyenne -1.60% par trade, total -29.55$
 - moins de 15 min : 3 trades, 1 gagnants, moyenne -8.38% par trade, total -12.56$
-- 15 min et plus : 130 trades, 56 gagnants, moyenne -0.36% par trade, total -23.48$
+- 15 min et plus : 131 trades, 57 gagnants, moyenne -0.29% par trade, total -19.07$
 - sortie au stop suiveur : 3 trades, 3 gagnants, moyenne +2.18% par trade, total +3.27$
 - sortie au stop : 21 trades, 0 gagnants, moyenne -9.77% par trade, total -102.61$
-- sortie à l'objectif : 12 trades, 12 gagnants, moyenne +16.26% par trade, total +97.54$
+- sortie à l'objectif : 13 trades, 13 gagnants, moyenne +15.68% par trade, total +101.94$
 - sortie décidée par toi : 82 trades, 34 gagnants, moyenne -0.75% par trade, total -30.65$
 
 ## Analyse de chaque trade
+
+**28/12 08:25, HYPE : estimé +2.5 %, obtenu -7.8 % (-3.91 $)**
+
+- Bilan : 133 trades, 57 gagnants, moyenne -0.54% par trade, total -36.04$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4%.
+- Problème : Mauvais sens par rapport à la tendance : Le trade ZEC long x3 a été perdu car le prix a continué à monter après la sortie.
+- Problème : Entrée trop tardive : Le trade NEAR long x3 a été perdu car le prix a commencé à descendre avant la sortie.
+- Problème : Stop trop serré : Le trade PUMP long x3 a été perdu car le prix a continué à descendre après la sortie.
+- Problème : Gain laissé filer : Le trade ZEC long x3 a été perdu car le prix a continué à monter après la sortie, et le gain a été laissé filer.
+- Décision : règles corrigées
 
 **28/12 08:18, AAVE : estimé +2.5 %, obtenu +8.7 % (+4.34 $) ; ONDO : estimé +2.5 %, obtenu -7.9 % (-3.94 $) ; SHIB : estimé -2.5 %, obtenu +9.2 % (+4.58 $) ; ZRO : estimé -2.5 %, obtenu +8.8 % (+4.40 $) ; ARB : estimé -6.5 %, obtenu +8.8 % (+4.38 $)**
 
@@ -1447,15 +1478,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : GAGNÉ NIGHT short x7 : estimé -1.5%, obtenu +2.8% de la mise (+1.38$), prix +0.50% (au mieux +0.70%), frais et spread 0.9% de la mise, 26 min, sortie : IA, ord
 - Problème : PERDU GRAM long x10 : estimé +0.5%, obtenu -21.5% de la mise (-10.77$), prix -2.05% (au mieux +0.14%), frais et spread 2.4% de la mise, 61 min, sortie : stop à
 - Problème : PERDU ZRO short x10 : estimé -2.5%, obtenu -10.8% de la mise (-5.38$), prix -0.97% (au mieux +0.16%), frais et spread 4.2% de la mise, 124 min, sortie : IA, ZRO
-- Décision : règles corrigées
-
-**27/12 01:00, SHIB : estimé -1 %, obtenu +1.9 % (+0.94 $) ; ZRO : estimé -2.5 %, obtenu -10.8 % (-5.38 $) ; UNI : estimé -2 %, obtenu -5.9 % (-2.95 $) ; STRK : estimé -12 %, obtenu -6.6 % (-3.31 $) ; PUMP : estimé -12 %, obtenu -6.2 % (-3.08 $)**
-
-- Bilan : Il faut ajuster les règles pour mieux gérer les stops et les entrées, et redoubler d'attention sur les sorties prématurées.
-- Ce qui marche : les trades qui ont gagné rapidement et qui ont été sortis tôt, comme TAO long x10 et NIGHT short x7
-- Problème : GAM long x10 : entrée trop tardive, le prix a déjà commencé à baisser
-- Problème : ZRO short x10 : stop trop serré, le prix a rebondi après la sortie
-- Problème : UNI short x10 : stop trop serré, le prix a rebondi après la sortie
-- Problème : STRK short x10 : stop trop serré, le prix a rebondi après la sortie
 - Décision : règles corrigées
 
