@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 29 (28/12 03:44), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 48 gagnants, 65 trades long, 50 trades short, 16 gagnants dans le sens de 1h et 4h, 32 gagnants contre 1h ou 4h
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive : plusieurs trades ont été ouverts après que le prix a commencé à bouger dans le sens opposé.
+- Stop trop serré : le prix a souvent repris dans le sens du trade après la sortie, générant des pertes.
+- Gain laissé filer : certains trades auraient pu se terminer en gagnant, mais ont été sortis trop tôt.
+- Levier trop gros : le levier a amplifié les pertes, notamment dans les trades perdants.
+
+Ses nouvelles règles :
+
+- Approche suivi d'élan : entrer dans le sens de 1h et 4h quand le volume dépasse la normale
+- Sélectionner les coins qui montent quand les autres baissent (long) et les coins qui baissent quand les autres montent (short) avec un volume supérieur à la moy
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 28 (28/12 03:30), force relative, levier x3
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -2.23% par trade, total -1.12$.
@@ -613,6 +635,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 74 trades, 31 gagnants, moyenne -0.88% par trade, total -32.71$
 
 ## Analyse de chaque trade
+
+**28/12 03:44, PUMP : estimé +5 %, obtenu -2.2 % (-1.12 $)**
+
+- Bilan : 48 gagnants, 65 trades long, 50 trades short, 16 gagnants dans le sens de 1h et 4h, 32 gagnants contre 1h ou 4h
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4%.
+- Problème : Entrée trop tardive : plusieurs trades ont été ouverts après que le prix a commencé à bouger dans le sens opposé.
+- Problème : Stop trop serré : le prix a souvent repris dans le sens du trade après la sortie, générant des pertes.
+- Problème : Gain laissé filer : certains trades auraient pu se terminer en gagnant, mais ont été sortis trop tôt.
+- Problème : Levier trop gros : le levier a amplifié les pertes, notamment dans les trades perdants.
+- Décision : règles corrigées
 
 **28/12 03:30, BTC : estimé -2.5 %, obtenu +8.7 % (+4.35 $)**
 
