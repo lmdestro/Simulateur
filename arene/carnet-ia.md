@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 34 (28/12 05:29), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 51 gagnants, moyenne -0.75% par trade, total -45.54$
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive dans les tendances
+- Stop trop serré
+- Gain laissé filer
+- Levier trop gros
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 33 (28/12 05:03), suivi d'élan, levier x3
 
 Résultat avec ces règles : 1 trades, 1 gagnants, moyenne +3.36% par trade, total +1.68$.
@@ -719,6 +740,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 79 trades, 33 gagnants, moyenne -0.86% par trade, total -34.11$
 
 ## Analyse de chaque trade
+
+**28/12 05:29, STRK : estimé -2.5 %, obtenu +3.4 % (+1.68 $)**
+
+- Bilan : 51 gagnants, moyenne -0.75% par trade, total -45.54$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale, fixer le stop à -2.5% et l'objectif à +4%, ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les
+- Problème : Entrée trop tardive dans les tendances
+- Problème : Stop trop serré
+- Problème : Gain laissé filer
+- Problème : Levier trop gros
+- Décision : règles corrigées
 
 **28/12 05:03, SKY : estimé +1.1 %, obtenu +0.8 % (+0.42 $)**
 
