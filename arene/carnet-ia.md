@@ -1,6 +1,6 @@
 # Journal du labo
 
-854112 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 408, dont 14 retenues.
+855435 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 411, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -22,10 +22,13 @@ Contrôle des mesures, valeur médiane : rsi 45.5, bollinger 38.5, acheteurs 48.
 
 ## Ce que l'IA retient
 
-Les stratégies abandonnées mettent souvent en place des conditions trop strictes ou trop rares, et n'ont pas tenu compte des facteurs comme la pression du volume, le graphique, la direction du Bitcoin, l'agitation du marché, et l'alignement des indicateurs d'épuisement du volume. Par conséquent, les nouvelles stratégies seront conçues pour être plus flexibles et plus adaptées à une variété de scén
+Les stratégies abandonnées et les dernières pertes montrent que les conditions trop restrictives, les entrées contre les graphiques et les stops trop proches des fluctuations normales peuvent entraîner des pertes. La prochaine génération de stratégies devra être plus flexibles et éviter les entrées contre les graphiques ou des stops trop proches de l'agitation normale.
 
 ## Journal
 
+- 28/12 12:07 : Idée de l'IA « Stratégie 3 Mèches de refus et épuisem » : rejetée par le labo. ma200 < -3.56 et ma50 < -0.04 et meche > 0.03 et volume1h > 2 ; long seulement ; stop 0.61 %, objectif 5.8 %, suiveur 1.3 %, 380 min max
+- 28/12 12:07 : Idée de l'IA « Stratégie 2 Compression avant éruption » : rejetée par le labo. bollinger < 8.92 et btc15 < -0.25 et meche > -0.02 et place24 < 1.41 ; long seulement ; stop 1.25 %, objectif 2.35 %, suiveur 1.3 %, 310 min max
+- 28/12 12:07 : Idée de l'IA « Stratégie 1 Comportement de la foule壓 » : rejetée par le labo. acheteurs < 44.9 et btc1h < 0.65 et ma200 < -3.76 et macd < 0.0342 ; long seulement ; stop 0.85 %, objectif 1.54 %, suiveur 1.3 %, 255 min max
 - 28/12 11:56 : Idée de l'IA « Stratégie Compression et RSI » : rejetée par le labo. compression < 0.45 et rsi > 70 ; long seulement ; stop 0.7 %, objectif 4 %, suiveur 1.3 %, 180 min max
 - 28/12 11:56 : Idée de l'IA « Stratégie Force Relative à Bitcoin et Me » : rejetée par le labo. btc1h > 0.2 et meche > 0.02 ; long seulement ; stop 0.8 %, objectif 5.5 %, suiveur 1.3 %, 360 min max
 - 28/12 11:56 : Idée de l'IA « Stratégie Mélange Vol et Boll » : rejetée par le labo. bollinger > 12.5 et volume1h < 1.5 ; long seulement ; stop 0.6 %, objectif 3.5 %, suiveur 1.3 %, 240 min max
@@ -123,9 +126,6 @@ Les stratégies abandonnées mettent souvent en place des conditions trop strict
 - 28/12 07:07 : Idée de l'IA « Stratégie 3 Bollinger Compression et » : rejetée par le labo. bollinger < 7 et compression > 0.3 et h4 < -0.5 et place24 > 1.8 ; long seulement ; stop 0.6 %, objectif 4 %, suiveur 1.3 %, 280 min max
 - 28/12 07:07 : Idée de l'IA « Stratégie 2 Force relative et Volume 1 » : rejetée par le labo. btc1h < -0.2 et force < -0.4 et meche < 10 et volume1h < 0.5 ; long seulement ; stop 0.7 %, objectif 3 %, suiveur 1.3 %, 300 min max
 - 28/12 07:07 : Idée de l'IA « Stratégie 1 Comportement de la foule » : rejetée par le labo. acheteurs < 45 et btc15 < -0.32 et force > -0.3 et place24 > 1.5 ; long seulement ; stop 0.65 %, objectif 5 %, suiveur 1.3 %, 240 min max
-- 28/12 06:57 : Idée de l'IA « Compression avant explosion et pression » : rejetée par le labo. compression < 0.35 et ma200 < -2.2 et ma50 > 0.5 ; long seulement ; stop 0.5 %, objectif 4 %, suiveur 1.3 %, 180 min max
-- 28/12 06:57 : Idée de l'IA « Mélange de forces de Bitcoin et volume » : rejetée par le labo. btc1h > 0.2 et rsi < 45 et volume1h > 1.3 ; long seulement ; stop 0.7 %, objectif 5 %, suiveur 1.3 %, 240 min max
-- 28/12 06:57 : Idée de l'IA « Foule contre le marché et pression de la » : rejetée par le labo. acheteurs > 60 et foule < 25 et ma200 < -2.7 ; long seulement ; stop 0.8 %, objectif 6 %, suiveur 1.3 %, 300 min max
 
 ## Abandonnées
 
