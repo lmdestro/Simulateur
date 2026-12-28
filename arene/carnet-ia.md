@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 37 (28/12 07:39), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : Total -37.52$
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive : le prix a déjà commencé à monter après la sortie dans plusieurs trades perdants.
+- Stop trop serré : le prix a repris la tendance dans plusieurs trades perdants après la sortie.
+- Gain laissé filer : dans certains trades, le prix a continué à monter après l'obtention d'un gain partiel.
+- Levier trop gros : certains trades perdants auraient été moins pénalisés avec un levier plus faible.
+
+Ses nouvelles règles :
+
+- Sélectionner les coins qui montent quand les autres baissent (long) et les coins qui baissent quand les autres montent (short) avec un volume supérieur à la moy
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 36 (28/12 07:02), suivi d'élan, levier x3
 
 Résultat avec ces règles : 1 trades, 1 gagnants, moyenne +8.51% par trade, total +4.25$.
@@ -783,6 +804,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 07:39, NEAR : estimé -2 %, obtenu +8.5 % (+4.25 $)**
+
+- Bilan : Total -37.52$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Problème : Entrée trop tardive : le prix a déjà commencé à monter après la sortie dans plusieurs trades perdants.
+- Problème : Stop trop serré : le prix a repris la tendance dans plusieurs trades perdants après la sortie.
+- Problème : Gain laissé filer : dans certains trades, le prix a continué à monter après l'obtention d'un gain partiel.
+- Problème : Levier trop gros : certains trades perdants auraient été moins pénalisés avec un levier plus faible.
+- Décision : règles corrigées
+
 **28/12 07:02, PUMP : estimé -2.5 %, obtenu +9.1 % (+4.56 $)**
 
 - Bilan : 124 trades, 52 gagnants, moyenne -0.67% par trade, total -41.77$
@@ -1359,14 +1390,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Le trade GRAM long x10 a été entré trop tardivement, le prix a commencé à baisser immédiatement après l'entrée, ce qui a conduit à une perte importante.
 - Problème : Le trade GRAM a également été ouvert avec un levier trop élevé (10), ce qui a amplifié la perte.
 - Problème : Le trade GRAM a également été fermé trop tôt avec un stop trop serré, laissant le prix repartir dans le sens attendu après la sortie.
-- Décision : règles corrigées
-
-**26/12 22:35, GRAM : estimé +0.5 %, obtenu -21.5 % (-10.77 $)**
-
-- Bilan : Il est nécessaire d'ajuster les règles pour améliorer les performances.
-- Ce qui marche : Les règles de suivi de l'élan et d'entrée sur les excès semblent fonctionner bien.
-- Problème : Le trade GRAM long x10 a été entré trop tardivement, car le prix a continué à baisser après la sortie.
-- Problème : Le stop -2% a été trop serré, car le prix a rebondi dans le sens attendu après la sortie.
-- Problème : Le levier de 10 était trop élevé, ce qui a amplifié la perte.
 - Décision : règles corrigées
 
