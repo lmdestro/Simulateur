@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 24 (28/12 01:10), force relative, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 104 trades, 44 gagnants, moyenne -0.88% par trade, total -45.65$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance pour ZRO long x3, DOGE long x3, TAO long x3, POL long x3, HBAR long x3, STRK long x3 : le sens du marché était contre la仗
+- Entrée trop tardive pour SHIB long x3, TAO long x3, POL long x3, HBAR long x3, STRK long x3 : le prix a déjà commencé à se retourné au moment de l'entrée.
+- Stop trop serré pour SHIB long x3, ZRO long x3, DOGE long x3, TAO long x3, POL long x3, HBAR long x3, STRK long x3 : le prix a rebondi après la sortie.
+- Gain laissé filer pour NEAR long x3 : le prix a continué à monter après la sortie, mais le stop a été activé trop tôt.
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 23 (28/12 00:44), force relative, levier x3
 
 Résultat avec ces règles : 3 trades, 2 gagnants, moyenne +1.63% par trade, total +2.45$.
@@ -506,6 +527,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 66 trades, 29 gagnants, moyenne -0.82% par trade, total -27.12$
 
 ## Analyse de chaque trade
+
+**28/12 01:10, STRK : estimé +2.5 %, obtenu -6.4 % (-3.20 $) ; JUP : estimé +2.5 %, obtenu +2.6 % (+1.28 $) ; PUMP : estimé +3.5 %, obtenu +8.7 % (+4.37 $)**
+
+- Bilan : 104 trades, 44 gagnants, moyenne -0.88% par trade, total -45.65$
+- Ce qui marche : Force relative : ZEC long x3, ARB short x3, JUP short x3, ZRO short x3, NIGHT short x3
+- Problème : Mauvais sens par rapport à la tendance pour ZRO long x3, DOGE long x3, TAO long x3, POL long x3, HBAR long x3, STRK long x3 : le sens du marché était contre la仗
+- Problème : Entrée trop tardive pour SHIB long x3, TAO long x3, POL long x3, HBAR long x3, STRK long x3 : le prix a déjà commencé à se retourné au moment de l'entrée.
+- Problème : Stop trop serré pour SHIB long x3, ZRO long x3, DOGE long x3, TAO long x3, POL long x3, HBAR long x3, STRK long x3 : le prix a rebondi après la sortie.
+- Problème : Gain laissé filer pour NEAR long x3 : le prix a continué à monter après la sortie, mais le stop a été activé trop tôt.
+- Décision : règles corrigées
 
 **28/12 00:44, POL : estimé +2.5 %, obtenu -6.8 % (-3.42 $) ; HBAR : estimé +2.5 %, obtenu -6.4 % (-3.20 $) ; ARB : estimé -0.5 %, obtenu +9.2 % (+4.62 $) ; NEAR : estimé +2.5 %, obtenu -6.4 % (-3.20 $) ; NIGHT : estimé +10.2 %, obtenu +0.5 % (+0.27 $) ; ZRO : estimé -3.2 %, obtenu +4.2 % (+2.09 $)**
 
