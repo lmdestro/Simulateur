@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 31 (28/12 04:24), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 48 gagnants sur 118 trades, moyenne -0.84% par trade, total -49.55$
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive dans les tendances
+- Stop trop serré
+- Gain laissé filer
+- Levier trop gros
+
+Ses nouvelles règles :
+
+- Entrer dans le sens de la tendance 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 30 (28/12 04:08), suivi d'élan, levier x3
 
 Résultat avec ces règles : 2 trades, 0 gagnants, moyenne -0.54% par trade, total -0.54$.
@@ -656,6 +677,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 77 trades, 31 gagnants, moyenne -0.94% par trade, total -36.22$
 
 ## Analyse de chaque trade
+
+**28/12 04:24, BTC : estimé +8.7 %, obtenu -0.3 % (-0.15 $) ; SKY : estimé -2 %, obtenu -0.8 % (-0.39 $)**
+
+- Bilan : 48 gagnants sur 118 trades, moyenne -0.84% par trade, total -49.55$
+- Ce qui marche : Suivi d'élan avec un volume supérieur à la normale et un levier de 3 à 10
+- Problème : Entrée trop tardive dans les tendances
+- Problème : Stop trop serré
+- Problème : Gain laissé filer
+- Problème : Levier trop gros
+- Décision : règles corrigées
 
 **28/12 04:08, ARB : estimé +2.5 %, obtenu -5.9 % (-2.97 $)**
 
