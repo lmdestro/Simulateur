@@ -10,7 +10,7 @@ Résultat cumulé, toutes remises comprises : **+35.76 $** en 19 trades, dont 15
 - **B8** : ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.647 %, objectif 0.121 %, suiveur 0.088 %, 246 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.070 % du prix par trade. Note 3.95. Sur prix inédits : 0 trades, +0.000 % en moyenne.
 - **B9** : jouer contre le croisement des moyennes sur 120 s (force 2.41), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1, sort si flux 120 s se retourne de 2.2 ; stop 0.355 %, objectif 0.179 %, suiveur 0.109 %, 301 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.029 % du prix par trade. Note 0.95. Sur prix inédits : 10 trades, +0.030 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 6687966 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 6696160 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
 
 ## Banc d'essai
 
@@ -91,5 +91,5 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 
 Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0318 %, XRP 0.0278 %, BNB 0.0367 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 14520 relevés, 0 erreurs. Labo : 1078828 essais réels, 1078671 sur faux marché. 
+Technique : 14640 relevés, 0 erreurs. Labo : 1087022 essais réels, 1086864 sur faux marché. 
 
