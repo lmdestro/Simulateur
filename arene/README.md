@@ -1,6 +1,6 @@
 # Solde : 1036.55 $
 
-Argent libre : **1036.55 $**. Remis à 1000 $ : **0 fois**. Relais entre deux sessions : les trades ouverts sont gardés.
+Argent libre : **1036.55 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 21:32.
 
 ✅ Trades gagnants : **25** &nbsp; ❌ Trades perdants : **12**
 
@@ -10,7 +10,7 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **+0.00 $** en 0 trades
 
 ## Trades ouverts
 
-Aucun trade ouvert.
+Aucun trade ouvert. 1 stratégies guettent.
 
 ## Derniers trades fermés
 
@@ -27,6 +27,11 @@ Aucun trade ouvert.
 | 07:39 | **XRP** Long x50 | 🟢 **+1.39 $** (+3 %) |
 | 06:47 | **BTC** Short x50 | 🟢 **+1.79 $** (+4 %) |
 
-🧠 [Sa conscience](conscience.md) : 10 échecs expliqués, 0 règles apprises.
+## Entraînement sans argent
+
+4 apprenties, 0 trades d'essai ouverts. Terminés : 0 gagnants, 0 perdants, résultat s'ils avaient été joués : +0.00 $.
+
+
+🧠 [Sa conscience](conscience.md) : 10 échecs expliqués, 0 règles apprises, confiance en lui 60 %.
 
 [Détails : historique, stratégies, corrections](details.md)
