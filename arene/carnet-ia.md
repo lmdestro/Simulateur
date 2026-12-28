@@ -889,6 +889,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 08:59, ZRO : estimé -4.5 %, obtenu -2.0 % (-0.98 $) ; ARB : estimé +4.5 %, obtenu -1.9 % (-0.93 $)**
+
+- Bilan : 140 trades, 61 gagnants, moyenne -0.43% par trade, total -30.42$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Problème : Entrée trop tardive : dans plusieurs trades perdus, l'entrée a été trop tardive, ce qui a entraîné une perte plus importante.
+- Problème : Stop trop serré : dans certains trades perdus, le stop a été placé trop serré, ce qui a entraîné une sortie prématurée et une perte.
+- Problème : Gain laissé filer : dans certains trades, le gain a été laissé filer, ce qui a entraîné une perte plus importante.
+- Problème : Levier trop gros : dans certains trades perdus, le levier a été trop gros, ce qui a amplifié les pertes.
+- Décision : règles gardées
+
 **28/12 08:51, ETH : estimé -1.1 %, obtenu -8.3 % (-4.14 $) ; NEAR : estimé -2.5 %, obtenu +4.8 % (+2.40 $)**
 
 - Bilan : 138 trades, 61 gagnants, moyenne -0.41% par trade, total -28.51$
@@ -1469,14 +1479,4 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Stop trop serré pour ZRO, UNI, STRK, PUMP, TAO, ICP et SHIB. Le prix a repris la direction du trade après la sortie, entraînant une perte.
 - Problème : Gain laissé filer pour STRK, PUMP, TAO, ICP, ZRO, UNI et SHIB. Les gains ont été laissés filer, ce qui a entraîné des pertes.
 - Décision : règles corrigées
-
-**27/12 08:02, STRK : estimé +4.1 %, obtenu +86.2 % (+43.11 $)**
-
-- Bilan : 1 à 6 règles courtes et chiffrées qui corrigent ces causes (sens, entrée, levier 3 à 10, stop, objectif ; la mise est fixe à 50$). Explique aussi l'écart entre estimé et obtenu.
-- Ce qui marche : STRK long x10 : Gagné 86.22% de la mise (+43.11$), sortie à l'objectif
-- Problème : PERDU GRAM long x10 : Entrée trop tardive, stop trop serré (le prix est reparti dans ton sens après la sortie)
-- Problème : PERDU ZRO short x10 : Stop trop serré (le prix est reparti dans ton sens après la sortie)
-- Problème : PERDU UNI short x10 : Stop trop serré (le prix est reparti dans ton sens après la sortie)
-- Problème : PERDU STRK short x10 : Stop trop serré (le prix est reparti dans ton sens après la sortie), Gain laissé filer (au mieux positif, fini perdant), Levier trop gros
-- Décision : règles gardées
 
