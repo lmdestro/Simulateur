@@ -889,6 +889,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 08:51, ETH : estimé -1.1 %, obtenu -8.3 % (-4.14 $) ; NEAR : estimé -2.5 %, obtenu +4.8 % (+2.40 $)**
+
+- Bilan : 138 trades, 61 gagnants, moyenne -0.41% par trade, total -28.51$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Problème : Pertes dues au mauvais sens par rapport à la tendance :
+- Problème : - ETH long x3 : l'entrée était dans le mauvais sens par rapport à la tendance 24h (estimé -1.1%, obtenu -8.3%)
+- Problème : - ONDO long x3 : l'entrée était dans le mauvais sens par rapport à la tendance 24h (estimé +2.5%, obtenu -7.9%)
+- Problème : - HYPE long x3 : l'entrée était dans le mauvais sens par rapport à la tendance 24h (estimé +2.5%, obtenu -7.8%)
+- Décision : règles gardées
+
 **28/12 08:43, PUMP : estimé +10 %, obtenu +1.0 % (+0.49 $) ; SUI : estimé -1.1 %, obtenu +8.7 % (+4.37 $)**
 
 - Bilan : 135 trades, 59 gagnants, moyenne -0.46% par trade, total -31.15$
@@ -1468,15 +1478,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : PERDU ZRO short x10 : Stop trop serré (le prix est reparti dans ton sens après la sortie)
 - Problème : PERDU UNI short x10 : Stop trop serré (le prix est reparti dans ton sens après la sortie)
 - Problème : PERDU STRK short x10 : Stop trop serré (le prix est reparti dans ton sens après la sortie), Gain laissé filer (au mieux positif, fini perdant), Levier trop gros
-- Décision : règles gardées
-
-**27/12 02:06, STRK : estimé -6.6 %, obtenu -4.1 % (-2.06 $) ; SHIB : estimé +1.9 %, obtenu -4.2 % (-2.09 $)**
-
-- Bilan : Les règles doivent être ajustées pour mieux gérer les sorties prématurées et les entrées tardives.
-- Ce qui marche : Le trade moins de 15 min a été très performant (+4.35$), indiquant que les opportunités rapides peuvent être rentables.
-- Problème : Mauvais sens par rapport à la tendance : Le trade ZRO short x10 a été mal orienté par rapport à la tendance, malgré l'élan baissier sur 1h et 4h.
-- Problème : Entrée trop tardive : Les trades UNI short x10, STRK short x10, PUMP short x10 ont été entrés trop tard, le prix a continué à se déplacer dans le sens inverse.
-- Problème : Stop trop serré : Les trades ZRO short x10, UNI short x10, STRK short x10, PUMP short x10 ont été sortis prématurément, laissant filer les gains.
-- Problème : Gain laissé filer : Le trade ICP long x10 a été sorti trop tôt, laissant filer un gain potentiellement plus important.
 - Décision : règles gardées
 
