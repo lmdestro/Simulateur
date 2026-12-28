@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 27 (28/12 02:59), force relative, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : -49.27$
+
+Causes des pertes, selon elle :
+
+- Le sens de la tendance était mauvais dans 2 trades perdus (ZRO long x3 et ZRO short x3).
+- L'entrée était trop tardive dans 3 trades perdus (STRK long x3, PUMP long x3, SKY long x3).
+- Le stop était trop serré dans 2 trades perdus (PUMP long x3, ZRO short x3).
+- Le gain a été laissé filer dans 2 trades perdus (STRK long x3, SKY long x3).
+
+Ses nouvelles règles :
+
+- Entrer dans le sens de la tendance 1h et 4h avec un volume supérieur à la normale (levier 3).
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment.
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains.
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens.
+
 ## Version 26 (28/12 02:39), force relative, levier x3
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -1.30% par trade, total -0.65$.
@@ -571,6 +592,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 73 trades, 31 gagnants, moyenne -0.87% par trade, total -31.59$
 
 ## Analyse de chaque trade
+
+**28/12 02:59, SKY : estimé +2.5 %, obtenu -1.3 % (-0.65 $)**
+
+- Bilan : -49.27$
+- Ce qui marche : La sélection des coins qui montent quand les autres baissent (long) et les coins qui baissent quand les autres montent (short) avec un volume supérieur à la moyenne.
+- Problème : Le sens de la tendance était mauvais dans 2 trades perdus (ZRO long x3 et ZRO short x3).
+- Problème : L'entrée était trop tardive dans 3 trades perdus (STRK long x3, PUMP long x3, SKY long x3).
+- Problème : Le stop était trop serré dans 2 trades perdus (PUMP long x3, ZRO short x3).
+- Problème : Le gain a été laissé filer dans 2 trades perdus (STRK long x3, SKY long x3).
+- Décision : règles corrigées
 
 **28/12 02:39, STRK : estimé +2.5 %, obtenu -2.4 % (-1.19 $) ; PUMP : estimé +10 %, obtenu -2.6 % (-1.32 $) ; ZRO : estimé -3 %, obtenu -1.9 % (-0.94 $) ; HYPE : estimé -1.5 %, obtenu +0.7 % (+0.37 $)**
 
