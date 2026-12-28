@@ -889,6 +889,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 09:11, HYPE : estimé +2.2 %, obtenu +0.7 % (+0.34 $)**
+
+- Bilan : 50$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10), fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain, ne pas attendre trop longtemps avant d'ent
+- Problème : Entrée trop tardive dans les tendances 1h et 4h
+- Problème : Stop trop serré, le prix repart dans le sens du trade après la sortie
+- Problème : Gain laissé filer, au mieux positif mais fini perdant
+- Problème : Levier trop gros, augmentant les pertes
+- Décision : règles gardées
+
 **28/12 08:59, ZRO : estimé -4.5 %, obtenu -2.0 % (-0.98 $) ; ARB : estimé +4.5 %, obtenu -1.9 % (-0.93 $)**
 
 - Bilan : 140 trades, 61 gagnants, moyenne -0.43% par trade, total -30.42$
@@ -1468,15 +1478,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Entrée trop tardive : Pour STRK short, STRK long, le signal d'entrée n'a pas été pris à temps.
 - Problème : Stop trop serré : Pour ICP long, STRK short, STRK long, le stop a été atteint trop rapidement.
 - Problème : Gain laissé filer : Pour PUMP short, TAO long, ICP long, le gain a été laissé filer.
-- Décision : règles corrigées
-
-**27/12 08:19, TAO : estimé +4.3 %, obtenu -15.2 % (-7.59 $) ; STRK : estimé +10 %, obtenu -26.8 % (-13.40 $)**
-
-- Bilan : Il est nécessaire de réviser les règles pour améliorer les performances.
-- Ce qui marche : La stratégie de suivre l'élan 1h et 4h avec un volume supérieur à la normale a fonctionné pour certaines trades (ex: STRK long x10, TAO short x10, SHIB short x10).
-- Problème : Mauvais sens par rapport à la tendance pour ZRO, UNI, STRK, PUMP, TAO, ICP et SHIB. Le sens de la tendance n'a pas été suivi correctement.
-- Problème : Entrée trop tardive pour STRK, PUMP, TAO, ICP, ZRO et UNI. Les entrées ont été effectuées après que le prix ait commencé à se retourner.
-- Problème : Stop trop serré pour ZRO, UNI, STRK, PUMP, TAO, ICP et SHIB. Le prix a repris la direction du trade après la sortie, entraînant une perte.
-- Problème : Gain laissé filer pour STRK, PUMP, TAO, ICP, ZRO, UNI et SHIB. Les gains ont été laissés filer, ce qui a entraîné des pertes.
 - Décision : règles corrigées
 
