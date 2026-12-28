@@ -14,10 +14,11 @@ DIRECTION = {
     "rsi": "RSI", "bollinger": "Bollinger", "meche": "mèches", "absorption": "absorption", "compression": "sortie de calme", "place": "support et résistance",
     "macd": "MACD", "stochastique": "stochastique", "mfi": "MFI", "obv": "OBV", "chaikin": "Chaikin", "dmi": "DMI", "keltner": "Keltner", "ichimoku": "Ichimoku",
     "bougies": "suite de bougies", "pente": "pente de régression", "acceleration": "accélération", "repli": "repli dans la tendance",
-    "englobante": "bougie englobante", "rond": "chiffre rond", "peloton": "écart aux autres cryptos", "delta": "accélération du flux", "divergence": "divergence prix et volume"}
+    "englobante": "bougie englobante", "rond": "chiffre rond", "peloton": "écart aux autres cryptos", "delta": "accélération du flux", "divergence": "divergence prix et volume",
+    "btc": "élan du Bitcoin", "foule": "élan de tout le marché"}
 # Indicateurs qui décrivent l'ambiance, sans direction : ils servent de filtre.
-AMBIANCE = {"volume": "volume", "agitation": "volatilité (ATR)", "efficacite": "efficacité de Kaufman", "memoire": "mémoire du prix", "adx": "force de tendance (ADX)"}
-SEUILS = {"volume": (0.7, 1.2, 1.8, 3), "agitation": (0.7, 1, 1.4), "efficacite": (0.8, 1.3, 2), "memoire": (-0.7, 0, 0.7), "adx": (0.8, 1.3, 2)}
+AMBIANCE = {"volume": "volume", "agitation": "volatilité (ATR)", "efficacite": "efficacité de Kaufman", "memoire": "mémoire du prix", "adx": "force de tendance (ADX)", "heure": "heure de la journée (UTC, divisée par 2)"}
+SEUILS = {"volume": (0.7, 1.2, 1.8, 3), "agitation": (0.7, 1, 1.4), "efficacite": (0.8, 1.3, 2), "memoire": (-0.7, 0, 0.7), "adx": (0.8, 1.3, 2), "heure": (3.5, 6.5, 10)}
 OPS = ("+", "-", "et", "ou", "x", "puis")
 # Grandes stratégies connues, adaptées à la seconde : des points de départ que le labo teste, déforme et mélange.
 CLASSIQUES = {
@@ -40,6 +41,8 @@ CLASSIQUES = {
     "Fausse cassure de Wyckoff": ["puis", ["meche", 20], ["divergence", 60], 20],
     "Rebond sur chiffre rond": ["et", ["rond", 60], ["delta", 60]],
     "Régression et retour": ["-", ["pente", 600], ["bollinger", 30]],
+    "Suivi du marché": ["et", ["foule", 120], ["repli", 60]],
+    "Séance américaine": ["si", ["cassure", 120], ["heure", 60], 6.5, 1],
     "Rattrapage du Bitcoin": ["et", ["meneur", 30], ["flux", 30]],
 }
 
@@ -188,6 +191,8 @@ def indicateur(nom, w, X, sigma, somme, avant, ema, mesure, autres):
         pas = 10 ** np.floor(np.log10(p)) / 100
         d = (p - np.round(p / pas) * pas) / p / ech
         return np.where(np.abs(d) < 1.5, np.sign(d) * (3 - 2 * np.abs(d)), 0)
+    if nom == "foule":
+        return (sum(autres("elan", w)) + mesure("elan", w)) / (len(autres("elan", w)) + 1) * 1.3
     if nom == "peloton":
         return (sum(autres("elan", w)) / max(1, len(autres("elan", w))) - mesure("elan", w)) * 1.2
     if nom == "delta":

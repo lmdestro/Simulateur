@@ -18,6 +18,7 @@ FEN = (5, 10, 20, 30, 60, 120, 300, 600)
 MEMOIRE = 900                       # minutes servant à mesurer l'agitation normale
 ANALYSE = 15                        # minutes entre deux recherches d'ouverture, calées sur l'horloge (h00, h15, h30, h45)
 RETARD = 1                          # entrée à l'ouverture de la minute qui suit le signal
+CACHE = 2600                        # indicateurs gardés en mémoire, environ 0,5 Mo chacun
 EXAMEN = 0.2                        # part la plus récente des prix, jamais montrée à la recherche
 ACTIVATION = 0.0001
 GLISSEMENT = 0.0001                 # un stop est exécuté un peu moins bien que son niveau
@@ -81,7 +82,7 @@ class Donnees:
     def __init__(self, X, fin=0, meneur="BTC"):
         self.X, self.coins, self.meneur, self.cache, self.verrou = X, list(X), meneur, {}, threading.Lock()
         self.recentes = collections.deque()
-        self.n = min(x.shape[1] for x in X.values())
+        self.n, self.fin = min(x.shape[1] for x in X.values()), fin
         # première bougie, après l'échauffement, qui se termine sur un quart d'heure
         self.debut = 1500 + (-(fin // 60 + 1 - (self.n - 1) + 1500)) % ANALYSE
         self.sigma = {}
@@ -98,6 +99,9 @@ class Donnees:
             else:
                 m = self._calcul(c, nom, w)
             m = self.cache[k] = np.ascontiguousarray(np.clip(np.nan_to_num(m), -12, 12).astype(np.float32))
+            if not nom.startswith("f:") and len(self.cache) > CACHE:                  # mémoire bornée : les indicateurs les plus anciens seront recalculés au besoin
+                for v in list(self.cache)[:CACHE // 4]:
+                    self.cache.pop(v, None)
             if nom.startswith("f:"):                       # les formules sont innombrables : seules les dernières restent en mémoire
                 self.recentes.append(k)
                 while len(self.recentes) > 100:
@@ -119,6 +123,13 @@ class Donnees:
             return np.log(p / (somme((h + l + p) / 3 * v, w) / np.maximum(somme(v, w), 1e-9)).clip(l.min(), h.max())) / ech * 1.5
         if nom == "moyennes":
             return np.log(ema(p, max(2, w // 4)) / ema(p, w)) / ech * 3
+        if nom == "btc":
+            return self.mesure(self.meneur, "elan", w)
+        if nom == "heure":
+            return ((self.fin // 60 - (self.n - 1) + np.arange(len(p))) % 1440) / 120
+        if nom == "agit24":                                # agitation comparée à celle des dernières 24 h
+            s = self.sigma[c]
+            return s / np.maximum(somme(s, 1440) / np.minimum(np.arange(len(s)) + 1, 1440), 1e-9)
         if nom == "meneur":
             return self.mesure(self.meneur, "elan", w) - self.mesure(c, "elan", w)
         if nom == "rsi":
@@ -308,8 +319,20 @@ def P(x, t=ctypes.c_double):
     return x.ctypes.data_as(ctypes.POINTER(t))
 
 
+def situations(tendance, agitation, volume):
+    """Les mêmes mots au labo et en direct, pour que les souvenirs se comparent."""
+    T = np.where(tendance < -0.5, "contre la tendance", np.where(tendance > 0.5, "avec la tendance", "sans tendance"))
+    A_ = np.where(agitation > 1.25, "marché agité", np.where(agitation < 0.8, "marché calme", "marché normal"))
+    V = np.where(volume > 1.5, "volume fort", np.where(volume < 0.6, "volume faible", "volume normal"))
+    return list(zip(T.tolist(), A_.tolist(), V.tolist()))
+
+
 def rejouer(r, D, couts):
-    """Tous les trades de la stratégie : (minute, gain en fraction du prix, meilleur moment, raison)."""
+    return [np.concatenate(y) for y in zip(*par_coin(r, D, couts))]
+
+
+def par_coin(r, D, couts):
+    """Tous les trades de la stratégie, crypto par crypto : (minute, gain en fraction du prix, meilleur moment, raison)."""
     lots, d = [], ctypes.c_double
     for c in D.coins:
         if r["famille"] == "meneur" and c == D.meneur:
@@ -330,7 +353,7 @@ def rejouer(r, D, couts):
                     d(r["stop"] / 100), d(r["objectif"] / 100), d(r["suiveur"] / 100), d(couts[c] + ACTIVATION), r["duree"], d(couts[c]), d(1 / 50),
                     D.debut, ANALYSE, RETARD, M, P(q, ctypes.c_int), P(g), P(m), P(z, ctypes.c_int))
         lots.append((q[:k], g[:k], m[:k], z[:k]))
-    return [np.concatenate(y) for y in zip(*lots)]
+    return lots
 
 
 def evaluer(r, D, couts):
@@ -339,12 +362,13 @@ def evaluer(r, D, couts):
     long = D.n - 1500
     a, b = 1500 + long * 0.75 * (1 - EXAMEN), 1500 + long * (1 - EXAMEN)
     res = []
-    for masque, mini in ((q < a, 50), ((q >= a) & (q + r["duree"] < b), 16)):
+    for masque, mini in ((q < a, 70), ((q >= a) & (q + r["duree"] < b), 22)):
         x, y = g[masque] * 100, q[masque]
         if len(x) < mini:
             return None
         blocs = np.unique(y // max(15, r["duree"]), return_inverse=True)[1]    # trades simultanés = un seul avis
         moy = np.bincount(blocs, x) / np.bincount(blocs)
+        moy = np.append(moy, [-r["stop"] - 0.12] * 2)      # deux stops en plus : petits gains réguliers et grosse perte rare ne font plus illusion
         if len(moy) < mini * 0.6:
             return None
         res.append((float(moy.mean() / (moy.std() + 0.05) * math.sqrt(len(moy))), float(x.mean()), len(x), float((x > 0).mean() * 100)))
@@ -352,15 +376,16 @@ def evaluer(r, D, couts):
     note, pire = min(res[0][0], res[1][0]), min(res[0][1], res[1][1])
     if pire <= 0:                                          # perdante en moyenne : jamais bien notée
         note = min(note, 0) + pire * 5
-    return {"note": note - complexe, "appris": res[0], "controle": res[1], "par_jour": len(g) / max(1, long) * 1440, "idee": idee(r)}
+    six = [g[(q >= 1500 + (b - 1500) * i / 6) & (q < 1500 + (b - 1500) * (i + 1) / 6)] for i in range(6)]
+    return {"regulier": sum(len(x) > 3 and x.mean() > 0 for x in six), "note": note - complexe, "appris": res[0], "controle": res[1], "par_jour": len(g) / max(1, long) * 1440, "idee": idee(r)}
 
 
-def resume(x, y, duree):
+def resume(x, y, duree, stop):
     """(solidité, gain moyen en %, nombre) ; les trades simultanés ne comptent que pour un avis."""
     if len(x) < 2:
         return 0.0, float(x.mean()) if len(x) else 0.0, len(x)
     blocs = np.unique(y // max(15, duree), return_inverse=True)[1]
-    moy = np.bincount(blocs, x) / np.bincount(blocs)
+    moy = np.append(np.bincount(blocs, x) / np.bincount(blocs), [-stop - 0.12] * 2)
     return float(moy.mean() / (moy.std() + 0.05) * math.sqrt(len(moy))), float(x.mean()), len(x)
 
 
@@ -386,30 +411,70 @@ class Labo:
         self.vrais, self.faux = {}, {}
         self.tests, self.total, self.actif, self.verrou, self.erreur = [0, 0], 0, False, threading.RLock(), ""
 
-    def inedit(self, r, ne):
-        """Résultat sur les prix arrivés APRÈS la découverte de la stratégie : elle n'a pas pu les apprendre."""
-        q, g, _, _ = rejouer(r, self.D, self.couts)
-        masque = q > self.D.n - 1 - (self.fin - ne) / 60
-        return resume(g[masque] * 100, q[masque], r["duree"])
+    def inedit(self, r, ne, vrai=True):
+        """Examen : résultat sur des prix que la recherche n'a jamais vus."""
+        D = self.D if vrai else self.F
+        q, g, _, _ = rejouer(r, D, self.couts)
+        masque = q > D.n - 1 - (self.fin - ne) / 60
+        return resume(g[masque] * 100, q[masque], r["duree"], r["stop"])
 
-    def robuste(self, r):
+    def debut_examen(self):
+        return self.fin - (self.D.n - 1500) * 60 * EXAMEN
+
+    def empreinte(self, r):
+        """Les moments où la stratégie joue. Deux stratégies aux mêmes moments sont des clones, même si leurs formules diffèrent."""
+        res, D = set(), self.D
+        for i, (q, _, _, _) in enumerate(par_coin(r, D, self.couts)):
+            res.update((i, int(t) // 60) for t in q)
+        return res
+
+    @staticmethod
+    def clones(a, b):
+        return len(a & b) > 0.35 * max(1, min(len(a), len(b)))
+
+    def souvenirs(self, r):
+        """Ce que la stratégie a vécu selon l'ambiance : base, puis correction prudente pour chaque situation."""
+        D, G, S = self.D, [], []
+        lots = [(c, x) for c, x in zip([c for c in D.coins if not (r["famille"] == "meneur" and c == D.meneur)], par_coin(r, D, self.couts))]
+        for c, (q, g, _, _) in lots:
+            if not len(q):
+                continue
+            t = q - RETARD
+            f = D.mesure(c, r["famille"], r["w"])[t]
+            S += situations(D.mesure(c, "elan", 60)[t] * np.sign(f) * r["sens"], D.mesure(c, "agit24", 60)[t], D.mesure(c, "volume", 60)[t])
+            G += (g * 100).tolist()
+        if len(G) < 20:
+            return {"base": 0.0}
+        G = np.array(G)
+        base = float(G.mean())
+        res = {"base": base * len(G) / (len(G) + 60)}      # peu d'expérience : il se croit moins
+        for i in range(3):
+            noms = np.array([s[i] for s in S])
+            for nom in set(noms):
+                x = G[noms == nom]
+                res[str(nom)] = float((x.mean() - base) * len(x) / (len(x) + 60)) * 0.6
+        return res
+
+    def robuste(self, r, vrai=True):
         """Une vraie bonne idée reste bonne quand on change un peu ses réglages ; un coup de chance s'effondre."""
         notes = []
         for k in ("seuil", "stop", "objectif", "duree"):
             for f in (0.85, 1.18):
-                j = evaluer(borner({**r, k: r[k] * f}, max(self.couts.values())), self.D, self.couts)
+                j = evaluer(borner({**r, k: r[k] * f}, max(self.couts.values())), self.D if vrai else self.F, self.couts)
                 notes.append(j is not None and j["appris"][1] > 0 and j["controle"][1] > 0)
         return sum(notes) >= 6
 
-    def candidates(self, n, deja=()):
-        """Meilleures stratégies rentables partout, robustes, une seule par idée."""
+    def candidates(self, n, deja=(), vrai=True):
+        """Stratégies rentables partout, régulières et robustes, une seule par idée."""
+        with self.verrou:
+            t = sorted((self.vrais if vrai else self.faux).values(), key=lambda z: -z[1]["note"])
         vues, res = set(deja), []
-        for r, j in self.classement(1200):
+        for r, j in t:
             k = j["idee"]
-            if j["appris"][1] <= 0 or j["controle"][1] <= 0 or k in vues:
+            if j["appris"][1] <= 0 or j["controle"][1] <= 0 or j["regulier"] < 4 or k in vues:
                 continue
             vues.add(k)                                  # on ne juge que la meilleure version de chaque idée
-            if self.robuste(r):
+            if self.robuste(r, vrai):
                 res.append(dict(r))
             if len(res) >= n:
                 break

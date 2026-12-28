@@ -1,4 +1,4 @@
-"""La mémoire du bot : pourquoi chaque trade a échoué, et les règles qu'il en tire. Une règle peut aussi être abandonnée."""
+"""La mémoire du bot : pourquoi il perd, ce qui lui réussit, les règles qu'il en tire, et à quel point il se trompe sur lui-même."""
 import math
 
 MINI, PREUVES = 6, 6          # trades semblables avant d'écrire une règle ; trades évités suivis avant de la remettre en cause
@@ -8,7 +8,7 @@ def situations(x):
     """Les façons de décrire un trade : si l'une revient souvent dans les pertes, elle devient une règle."""
     f, sens = x["technique"], "long" if x["sens"] > 0 else "short"
     return [f"{f} sur {x['coin']}", f"{f} {x['tendance_nom']}", f"{f} en marché {x['agitation']}", f"{f} avec volume {x['volume']}",
-            f"{sens} {x['tendance_nom']}", f"{x['coin']} {sens}", f"{f} entre {x['tranche']}"]
+            f"{sens} {x['tendance_nom']}", f"{x['coin']} {sens}", f"marché {x['agitation']} {x['tendance_nom']}", f"volume {x['volume']} {x['tendance_nom']}", f"{f} entre {x['tranche']}"]
 
 
 class Conscience:
@@ -16,9 +16,33 @@ class Conscience:
         e = etat or {}
         self.vecu, self.regles, self.lecons = e.get("vecu", {}), e.get("regles", {}), e.get("lecons", [])
         self.histoire, self.vus = e.get("histoire", []), e.get("vus", 0)
+        self.previsions, self.entrainement = e.get("previsions", []), e.get("entrainement", False)
 
     def etat(self):
-        return {"vecu": self.vecu, "regles": self.regles, "lecons": self.lecons[-300:], "histoire": self.histoire[-150:], "vus": self.vus}
+        return {"vecu": self.vecu, "regles": self.regles, "lecons": self.lecons[-300:], "histoire": self.histoire[-150:], "vus": self.vus, "previsions": self.previsions[-200:], "entrainement": self.entrainement}
+
+    def lucidite(self):
+        """Part de ses promesses qu'il tient vraiment, sur ses 40 dernières prévisions. Il démarre à 60 % : on se croit toujours trop bon."""
+        P = self.previsions[-40:]
+        if not P:
+            return 0.6
+        prevu, obtenu = sum(p for p, _, _ in P), sum(o for _, o, _ in P)
+        moyen = prevu / len(P)
+        return min(1.0, max(0.0, (obtenu + 10 * 0.6 * moyen) / (prevu + 10 * moyen)))
+
+    def constater(self, prevu, obtenu, reel, quand):
+        """Il compare sa prévision au résultat, puis décide s'il mérite encore de jouer avec de l'argent."""
+        if prevu <= 0.01:
+            return None
+        self.previsions.append([prevu, obtenu, reel])
+        c, m = self.lucidite(), None
+        if not self.entrainement and c < 0.15:
+            self.entrainement, m = True, f"Je me trompe trop : mes promesses ne tiennent plus ({c * 100:.0f} %). Je continue sans argent jusqu'à redevenir fiable."
+        elif self.entrainement and c > 0.35:
+            self.entrainement, m = False, f"Mes prévisions sont redevenues fiables ({c * 100:.0f} %). Je rejoue avec de l'argent."
+        if m:
+            self.histoire.append(f"{quand} : {m}")
+        return m
 
     def interdit(self, contexte):
         """La première règle qui déconseille ce trade, ou rien."""
@@ -48,7 +72,7 @@ class Conscience:
             P.append("il est sorti parce que le marché se retournait")
         return " ; ".join(P)
 
-    def vivre(self, x, quand):
+    def vivre(self, x, quand, reel=True):
         """Chaque trade nourrit la mémoire. Renvoie les nouvelles règles."""
         self.vus += 1
         r, neuves, pistes = (x["var"] - x["cout"]) * 100, [], []
@@ -72,7 +96,7 @@ class Conscience:
             self.regles[s] = {"depuis": quand, "n": n, "moyenne": moy, "evites": 0, "evite_total": 0.0}
             neuves.append(f"Nouvelle règle : éviter « {s} ». {n} trades, {moy:+.3f} % en moyenne, frais déduits.")
         if x["gain"] <= 0:
-            self.lecons.append({"quand": quand, "t": x["t"], "trade": f"{x['coin']} {'Long' if x['sens'] > 0 else 'Short'}", "gain": x["gain"], "pourquoi": self.pourquoi(x), "suite": ""})
+            self.lecons.append({"quand": quand, "t": x["t"], "trade": f"{x['coin']} {'Long' if x['sens'] > 0 else 'Short'}{'' if reel else ' (sans argent)'}", "gain": x["gain"], "pourquoi": self.pourquoi(x), "suite": ""})
         self.histoire += [f"{quand} : {y}" for y in neuves]
         return neuves
 
@@ -97,10 +121,14 @@ class Conscience:
     def page(self):
         O = ["# Conscience du bot", "", f"{self.vus} trades vécus, {len(self.lecons)} échecs expliqués, {len(self.regles)} règles en vigueur.", "",
              "C'est sa mémoire : il note pourquoi il perd, en tire des règles, puis vérifie qu'elles étaient justes.", "", "## Ses règles", ""]
+        P = self.previsions[-40:]
+        O[4:4] = ["", "## Se connaît-il bien ?", ""] + ([f"Sur ses {len(P)} dernières prévisions, il promettait **{sum(p for p, _, _ in P) / len(P):+.3f} %** par trade et a obtenu **{sum(o for _, o, _ in P) / len(P):+.3f} %**."] if P else ["Pas encore de prévision vérifiée."]) + [
+            f"Confiance qu'il s'accorde : **{self.lucidite() * 100:.0f} %**. Il réduit toutes ses prévisions d'autant.", "", "Mode actuel : **" + ("entraînement sans argent, le temps de redevenir fiable" if self.entrainement else "il joue avec de l'argent") + "**.", ""]
         O += [f"- Éviter **{s}** : {g['moyenne']:+.3f} % en moyenne sur {g['n']} trades. Depuis : {g['evites']} trades évités, qui auraient fait {g['evite_total']:+.3f} % au total." for s, g in self.regles.items()] or [f"Aucune pour l'instant. Il faut au moins {MINI} expériences semblables, nettement perdantes."]
         O += ["", "## Pourquoi il a perdu", "", "| Quand | Trade | Résultat | Pourquoi | Après la sortie |", "|---|---|---|---|---|"]
         O += [f"| {y['quand']} | {y['trade']} | {y['gain']:+.2f} $ | {y['pourquoi']} | {y['suite']} |" for y in self.lecons[-100:][::-1]]
         O += ["", "## Ce qui a changé dans sa tête", ""] + ["- " + x for x in self.histoire[-60:][::-1]]
         douteux = sorted(((v[1] / v[0], v[0], s) for s, v in self.vecu.items() if v[0] >= 3 and s not in self.regles and s != "tout"))
-        O += ["", "## Ce qu'il surveille", "", "| Situation | Trades | Moyenne |", "|---|---|---|"] + [f"| {s} | {n} | {m:+.3f} % |" for m, n, s in douteux[:8] + douteux[8:][-5:]]
+        O += ["", "## Ce qui lui réussit", "", "| Situation | Trades | Moyenne |", "|---|---|---|"] + [f"| {s} | {n} | {m:+.3f} % |" for m, n, s in douteux[::-1][:8] if m > 0]
+        O += ["", "## Ce qu'il surveille", "", "| Situation | Trades | Moyenne |", "|---|---|---|"] + [f"| {s} | {n} | {m:+.3f} % |" for m, n, s in douteux[:8] if m <= 0]
         return "\n".join(O) + "\n"
