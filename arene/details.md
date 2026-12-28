@@ -8,11 +8,11 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 
 ✨ = stratégie qu'il a inventée, à partir de 34 indicateurs et 20 stratégies classiques.
 
-- **B18** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après accélération 600 min) si force de tendance (ADX) 5 min ≤ 2) (force 2.89), volume ≥ 1.2 fois la normale ; stop 1.117 %, objectif 1.875 %, suiveur 1.443 %, 207 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.762 % du prix par trade. Note 3.41. Sur prix inédits : 42 trades, +0.035 % en moyenne.
-- **B19** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après accélération 600 min) si volatilité (ATR) 10 min ≥ 0.7) (force 2.89), volume ≥ 1.2 fois la normale ; stop 1.118 %, objectif 1.875 %, suiveur 1.443 %, 207 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.762 % du prix par trade. Note 3.35. Sur prix inédits : 42 trades, +0.005 % en moyenne.
-- **B21** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min moins flux d'ordres 20 min)) (force 2.91), volume ≥ 1.2 fois la normale, confirmé par absorption 120 min ≥ -2 ; stop 1.04 %, objectif 1.105 %, suiveur 0.837 %, 214 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.535 % du prix par trade. Note 3.45. Sur prix inédits : 37 trades, +0.030 % en moyenne.
+- **B18** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après accélération 600 min) si force de tendance (ADX) 5 min ≤ 2) (force 2.89), volume ≥ 1.2 fois la normale ; stop 1.117 %, objectif 1.875 %, suiveur 1.443 %, 207 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.827 % du prix par trade. Note 3.17. Sur prix inédits : 42 trades, +0.035 % en moyenne.
+- **B19** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après accélération 600 min) si volatilité (ATR) 10 min ≥ 0.7) (force 2.89), volume ≥ 1.2 fois la normale ; stop 1.118 %, objectif 1.875 %, suiveur 1.443 %, 207 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.827 % du prix par trade. Note 3.17. Sur prix inédits : 42 trades, +0.005 % en moyenne.
+- **B21** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min moins flux d'ordres 20 min)) (force 2.91), volume ≥ 1.2 fois la normale, confirmé par absorption 120 min ≥ -2 ; stop 1.04 %, objectif 1.105 %, suiveur 0.837 %, 214 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.499 % du prix par trade. Note 4.05. Sur prix inédits : 37 trades, +0.030 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 6.48. 1480626 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 205, réussis : 12.
+🏆 = meilleure que la chance. Note à atteindre : 6.48. 1494805 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 216, réussis : 12.
 
 ## Banc d'essai
 
@@ -20,11 +20,9 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 | Règles | Note | Prix inédits |
 |---|---|---|
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après pente de régression 300 min)) (force 2.88), volume ≥ 1.2 fois la normale, confirmé par divergence 60 min ≥ 0 ; stop 1.117 %, objectif 1.077 %, suiveur 0.84 %, 241 min maximum | 3.32 | 48 trades, -0.108 % |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (sortie de calme 5 min 45 min après absorption 60 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.103 %, objectif 1.135 %, suiveur 0.83 %, 239 min maximum | 2.59 | 38 trades, +0.018 % |
 | ✨ suivre (flux d'ordres 30 min et Bollinger 5 min) (force 1.96), tendance 120 min ≥ 1, volume ≥ 1.2 fois la normale ; stop 0.713 %, objectif 2.494 %, suiveur 3 %, 410 min maximum | 0.53 | 30 trades, +0.357 % |
 | ✨ jouer contre ((bougie englobante 30 min 90 min après (chiffre rond 60 min et accélération du flux 60 min)) 10 min après élan 10 min) (force 2.41), volume ≥ 0.7 fois la normale ; stop 0.801 %, objectif 6 %, suiveur 1.821 %, 373 min maximum | 0.91 | 14 trades, +0.229 % |
-| ✨ suivre ((mèches 20 min 20 min après divergence prix et volume 60 min) plus Keltner 5 min) (force 1.8), volume ≥ 1.2 fois la normale, confirmé par macd 20 min ≥ 1.5 ; stop 1.029 %, objectif 0.939 %, suiveur 0.619 %, 53 min maximum | 0.69 | 21 trades, +0.175 % |
+| ✨ suivre ((mèches 20 min 20 min après divergence prix et volume 60 min) plus Keltner 5 min) (force 1.8), volume ≥ 1.2 fois la normale, confirmé par macd 20 min ≥ 1.5 ; stop 1.029 %, objectif 0.939 %, suiveur 0.619 %, 53 min maximum | 0.40 | 21 trades, +0.175 % |
 
 ## Meilleures au labo
 
@@ -33,11 +31,11 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 | ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 5 min après ((Chaikin 300 min ou élan 10 min) ou Ichimoku 5 min)) (force 2.95), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.187 %, objectif 0.668 %, suiveur 2.985 %, 480 min maximum | 7.19 | +0.199 % | +0.438 % | 3 |
 | ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 5 min après ((Chaikin 300 min ou élan 10 min) ou Ichimoku 5 min)) (force 2.95), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.187 %, objectif 0.668 %, suiveur 2.631 %, 480 min maximum | 7.19 | +0.199 % | +0.438 % | 3 |
 | ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 5 min après ((Chaikin 300 min ou élan 10 min) ou Ichimoku 5 min)) (force 2.95), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.187 %, objectif 0.668 %, suiveur 1.907 %, 480 min maximum | 7.19 | +0.199 % | +0.438 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 5 min après ((Chaikin 300 min ou bougie englobante 10 min) ou Ichimoku 5 min)) (force 2.95), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.187 %, objectif 0.668 %, suiveur 2.595 %, 480 min maximum | 7.18 | +0.194 % | +0.438 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 5 min après ((Chaikin 300 min ou bougie englobante 10 min) ou Ichimoku 5 min)) (force 2.95), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.187 %, objectif 0.668 %, suiveur 3 %, 480 min maximum | 7.18 | +0.194 % | +0.438 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 5 min après ((Chaikin 300 min ou bougie englobante 10 min) ou Ichimoku 5 min)) (force 2.95), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.187 %, objectif 0.668 %, suiveur 1.664 %, 480 min maximum | 7.18 | +0.194 % | +0.438 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 5 min après (Chaikin 300 min ou Ichimoku 5 min)) (force 2.95), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.187 %, objectif 0.668 %, suiveur 2.232 %, 480 min maximum | 7.15 | +0.193 % | +0.438 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 5 min après (Chaikin 300 min ou Ichimoku 5 min)) (force 2.95), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.187 %, objectif 0.668 %, suiveur 1.152 %, 480 min maximum | 7.15 | +0.193 % | +0.438 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 5 min après ((Chaikin 300 min ou élan 10 min) ou Ichimoku 5 min)) (force 2.95), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.187 %, objectif 0.668 %, suiveur 1.82 %, 480 min maximum | 7.19 | +0.199 % | +0.438 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 5 min après ((Chaikin 300 min ou élan 10 min) ou Ichimoku 5 min)) (force 2.95), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.187 %, objectif 0.668 %, suiveur 1.671 %, 480 min maximum | 7.19 | +0.199 % | +0.438 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 5 min après ((Chaikin 300 min ou élan 10 min) ou Ichimoku 5 min)) (force 2.95), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.187 %, objectif 0.668 %, suiveur 2.285 %, 480 min maximum | 7.19 | +0.199 % | +0.438 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 5 min après ((Chaikin 300 min ou élan 10 min) ou Ichimoku 5 min)) (force 2.95), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.187 %, objectif 0.668 %, suiveur 2.659 %, 480 min maximum | 7.19 | +0.199 % | +0.438 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 5 min après ((Chaikin 300 min ou élan 10 min) ou Ichimoku 5 min)) (force 2.95), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.187 %, objectif 0.668 %, suiveur 3 %, 480 min maximum | 7.19 | +0.199 % | +0.438 % | 3 |
 
 ## Pourquoi les trades se ferment
 
@@ -139,5 +137,5 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1170 %, XRP 0.1131 %, BNB 0.1218 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 11742 relevés, 0 erreurs. Labo : 1480626 essais réels, 1480297 sur faux marché. 
+Technique : 11862 relevés, 0 erreurs. Labo : 1494805 essais réels, 1494458 sur faux marché. 
 
