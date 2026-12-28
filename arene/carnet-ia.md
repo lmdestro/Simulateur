@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 32 (28/12 04:54), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 119 trades, 49 gagnants, moyenne -0.80% par trade, total -47.65$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance
+- Entrée trop tardive
+- Stop trop serré (le prix est reparti dans ton sens après la sortie)
+- Gain laissé filer (au mieux positif, fini perdant)
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 31 (28/12 04:24), suivi d'élan, levier x3
 
 Résultat avec ces règles : 1 trades, 1 gagnants, moyenne +3.81% par trade, total +1.90$.
@@ -677,6 +698,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 77 trades, 31 gagnants, moyenne -0.94% par trade, total -36.22$
 
 ## Analyse de chaque trade
+
+**28/12 04:54, ZEC : estimé -2.5 %, obtenu +3.8 % (+1.90 $)**
+
+- Bilan : 119 trades, 49 gagnants, moyenne -0.80% par trade, total -47.65$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Ne pas attendre trop longtemps avant d'è
+- Problème : Mauvais sens par rapport à la tendance
+- Problème : Entrée trop tardive
+- Problème : Stop trop serré (le prix est reparti dans ton sens après la sortie)
+- Problème : Gain laissé filer (au mieux positif, fini perdant)
+- Décision : règles corrigées
 
 **28/12 04:24, BTC : estimé +8.7 %, obtenu -0.3 % (-0.15 $) ; SKY : estimé -2 %, obtenu -0.8 % (-0.39 $)**
 
