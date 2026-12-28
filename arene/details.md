@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 19.6 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 19.7 h simulées.
 
 ## Stratégies en jeu
 
@@ -12,7 +12,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B19** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après accélération 600 min) si volatilité (ATR) 10 min ≥ 0.7) (force 2.89), volume ≥ 1.2 fois la normale ; stop 1.118 %, objectif 1.875 %, suiveur 1.443 %, 207 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.827 % du prix par trade. Note 3.17. Sur prix inédits : 42 trades, +0.005 % en moyenne.
 - **B21** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min moins flux d'ordres 20 min)) (force 2.91), volume ≥ 1.2 fois la normale, confirmé par absorption 120 min ≥ -2 ; stop 1.04 %, objectif 1.105 %, suiveur 0.837 %, 214 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.609 % du prix par trade. Note 3.90. Sur prix inédits : 37 trades, +0.030 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 11.04. 2667379 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 345, réussis : 13.
+🏆 = meilleure que la chance. Note à atteindre : 11.04. 2679692 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 357, réussis : 13.
 
 ## Banc d'essai
 
@@ -29,14 +29,14 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min ou écart au Bitcoin 60 min) renforcé par sortie de calme 300 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1, sort si rsi 30 min se retourne de 2.2 ; stop 1.187 %, objectif 0.664 %, suiveur 1.098 %, 389 min maximum | 8.15 | +0.195 % | +0.408 % | 4 |
-| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min ou écart au Bitcoin 60 min) renforcé par sortie de calme 300 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1, sort si rsi 30 min se retourne de 2.2 ; stop 1.187 %, objectif 0.664 %, suiveur 1.411 %, 389 min maximum | 8.15 | +0.195 % | +0.408 % | 4 |
-| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min ou écart au Bitcoin 60 min) renforcé par sortie de calme 300 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1, sort si rsi 30 min se retourne de 2.2 ; stop 1.187 %, objectif 0.664 %, suiveur 1.048 %, 389 min maximum | 8.15 | +0.195 % | +0.408 % | 4 |
-| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min ou écart au Bitcoin 60 min) renforcé par sortie de calme 300 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1, sort si rsi 30 min se retourne de 2.2 ; stop 1.187 %, objectif 0.664 %, suiveur 2.328 %, 389 min maximum | 8.15 | +0.195 % | +0.408 % | 4 |
-| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min ou écart au Bitcoin 60 min) renforcé par sortie de calme 300 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1, sort si rsi 30 min se retourne de 2.2 ; stop 1.187 %, objectif 0.664 %, suiveur 1.069 %, 389 min maximum | 8.15 | +0.195 % | +0.408 % | 4 |
-| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min ou écart au Bitcoin 60 min) renforcé par sortie de calme 300 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1, sort si rsi 30 min se retourne de 2.2 ; stop 1.187 %, objectif 0.664 %, suiveur 1.833 %, 389 min maximum | 8.15 | +0.195 % | +0.408 % | 4 |
-| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min ou écart au Bitcoin 60 min) renforcé par sortie de calme 300 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1, sort si rsi 30 min se retourne de 2.2 ; stop 1.187 %, objectif 0.664 %, suiveur 2.708 %, 389 min maximum | 8.15 | +0.195 % | +0.408 % | 4 |
-| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min ou écart au Bitcoin 60 min) renforcé par sortie de calme 300 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1, sort si rsi 30 min se retourne de 2.2 ; stop 1.187 %, objectif 0.664 %, suiveur 0.692 %, 389 min maximum | 8.15 | +0.195 % | +0.408 % | 4 |
+| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min plus accélération 10 min) renforcé par accélération du flux 20 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1 ; stop 1.189 %, objectif 0.664 %, suiveur 1.061 %, 353 min maximum | 7.54 | +0.197 % | +0.407 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min plus accélération 10 min) renforcé par stochastique 600 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1 ; stop 1.189 %, objectif 0.664 %, suiveur 1.061 %, 353 min maximum | 7.54 | +0.197 % | +0.407 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min plus accélération 10 min) renforcé par stochastique 600 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1 ; stop 1.189 %, objectif 0.664 %, suiveur 0.814 %, 353 min maximum | 7.54 | +0.197 % | +0.407 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min plus accélération 10 min) renforcé par stochastique 600 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1 ; stop 1.189 %, objectif 0.664 %, suiveur 0.648 %, 353 min maximum | 7.54 | +0.197 % | +0.407 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min plus accélération 10 min) renforcé par stochastique 600 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1 ; stop 1.189 %, objectif 0.664 %, suiveur 1.031 %, 353 min maximum | 7.54 | +0.197 % | +0.407 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min plus accélération 10 min) renforcé par accélération du flux 20 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1 ; stop 1.189 %, objectif 0.657 %, suiveur 1.061 %, 353 min maximum | 7.44 | +0.191 % | +0.400 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min plus accélération 10 min) renforcé par OBV 300 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1 ; stop 1.189 %, objectif 0.664 %, suiveur 1.27 %, 325 min maximum | 6.94 | +0.192 % | +0.411 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min ou sortie de calme 5 min) 10 min après ((Chaikin 300 min plus accélération 10 min) renforcé par moyennes mobiles 600 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par vwap 5 min ≥ -1 ; stop 1.2 %, objectif 0.664 %, suiveur 3 %, 325 min maximum | 6.90 | +0.190 % | +0.458 % | 3 |
 
 ## Pourquoi les trades se ferment
 
@@ -136,8 +136,8 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1169 %, XRP 0.1131 %, BNB 0.1218 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1169 %, XRP 0.1131 %, BNB 0.1217 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 5390 relevés, 1 erreurs. Labo : 567545 essais réels, 567346 sur faux marché. 
+Technique : 5510 relevés, 1 erreurs. Labo : 579858 essais réels, 579639 sur faux marché. 
 
 - 16:00 Binance : HTTP Error 500: Internal Server Error
