@@ -932,6 +932,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 10:56, STRK : estimé +2.5 %, obtenu +1.5 % (+0.74 $)**
+
+- Bilan : 66 gagnants sur 149 trades, moyenne -0.30% par trade, total -22.34$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Problème : Entrée trop tardive : Le trade ETH long x3 a été entré trop tard dans la tendance baissière, ce qui a limité le potentiel de gain.
+- Problème : Stop trop serré : Le trade ZRO short x3 a été sorti trop tôt, laissant le prix repartir dans le sens attendu.
+- Problème : Gain laissé filer : Le trade PUMP short x3 a été sorti trop tôt, laissant le prix repartir dans le sens attendu.
+- Problème : Levier trop gros : Le trade STRK long x3 a été sorti trop tôt malgré un levier élevé, limitant le gain potentiel.
+- Décision : règles gardées
+
 **28/12 10:37, ZRO : estimé -2 %, obtenu -3.0 % (-1.51 $)**
 
 - Bilan : 65 gagnants, moyenne -0.31% par trade, total -23.08$
@@ -1511,15 +1521,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Stop trop serré dans le trade PERDU JST short x3 : estimé -2.5%, obtenu -0.6% de la mise (-0.30$). Le prix a continué à baisser après la sortie.
 - Problème : Gain laissé filer dans le trade PERDU ICP short x10 : estimé -3.9%, obtenu -14.5% de la mise (-7.27$). Le prix a continué à baisser après la sortie.
 - Problème : Levier trop gros dans le trade PERDU JST long x3 : estimé +1.5%, obtenu -1.3% de la mise (-0.66$). Le levier a amplifié la perte.
-- Décision : règles gardées
-
-**27/12 13:32, STRK : estimé -2.5 %, obtenu +13.0 % (+6.51 $) ; UNI : estimé +6.9 %, obtenu -2.5 % (-1.24 $) ; TAO : estimé +2.5 %, obtenu +2.5 % (+1.23 $)**
-
-- Bilan : 21 trades, 12 gagnants, moyenne +0.38% par trade, total +3.96$
-- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
-- Problème : Mauvais sens par rapport à la tendance dans les trades perdus JST, ALGO et RENDER : les estimations étaient négatives mais le prix a fini par monter.
-- Problème : Entrée trop tardive dans les trades perdus JST et UNI : le prix a commencé à monter après l'entrée.
-- Problème : Stop trop serré dans les trades perdus JST, ALGO, RENDER et UNI : le prix a fini par revenir dans le sens inverse après la sortie.
-- Problème : Gain laissé filer dans les trades perdus JST, ALGO, RENDER et UNI : le prix a fini par monter après la sortie, mais la sortie a été prématurée.
 - Décision : règles gardées
 
