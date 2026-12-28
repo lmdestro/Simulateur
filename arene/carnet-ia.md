@@ -889,6 +889,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 09:22, NEAR : estimé +1.5 %, obtenu -0.3 % (-0.15 $) ; PUMP : estimé -8.6 %, obtenu -0.0 % (-0.00 $)**
+
+- Bilan : 50$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10), fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain, ne pas attendre trop longtemps avant d'ent
+- Problème : Entrée trop tardive dans les tendances 1h et 4h.
+- Problème : Stop trop serré, le prix repart dans le sens du trade après la sortie.
+- Problème : Gain laissé filer, au mieux positif mais fini perdant.
+- Problème : Levier trop gros pour certains trades.
+- Décision : règles gardées
+
 **28/12 09:11, HYPE : estimé +2.2 %, obtenu +0.7 % (+0.34 $)**
 
 - Bilan : 50$
@@ -1469,14 +1479,4 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Stop trop serré : TAO long x10, STRK short x10, SHIB short x10, TAO short x10, PUMP short x10, ZRO short x10, UNI short x10, STRK short x10, SHIB short x10
 - Problème : Gain laissé filer : ICP long x10, TAO long x10, STRK long x10, NEAR long x10
 - Décision : règles gardées
-
-**27/12 08:38, NEAR : estimé +2 %, obtenu -7.3 % (-3.66 $)**
-
-- Bilan : Le suivi d'élan semble être la meilleure approche, mais il faut ajuster le levier et la gestion des stops.
-- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
-- Problème : Mauvais sens par rapport à la tendance : Pour ZRO short, STRK short, SHIB short, TAO long, TAO long, STRK long, NEAR long, le sens de la tendance était mauvais.
-- Problème : Entrée trop tardive : Pour STRK short, STRK long, le signal d'entrée n'a pas été pris à temps.
-- Problème : Stop trop serré : Pour ICP long, STRK short, STRK long, le stop a été atteint trop rapidement.
-- Problème : Gain laissé filer : Pour PUMP short, TAO long, ICP long, le gain a été laissé filer.
-- Décision : règles corrigées
 
