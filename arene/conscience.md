@@ -30,16 +30,16 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| moyennes à contre-pied en marché normal | 3 | -0.083 % |
-| moyennes mobiles à contre-pied avec volume fort | 4 | -0.073 % |
-| moyennes mobiles à contre-pied contre la tendance | 4 | -0.073 % |
-| moyennes à contre-pied avec volume fort | 4 | -0.043 % |
-| moyennes à contre-pied contre la tendance | 4 | -0.043 % |
-| moyennes à contre-pied entre 20 h et 24 h | 4 | -0.043 % |
-| moyennes mobiles à contre-pied sur ETH | 3 | -0.026 % |
-| pente de régression à contre-pied entre 4 h et 8 h | 4 | -0.017 % |
-| création moyennes mobiles + support et résistance à contre-pied avec volume fort | 6 | +0.146 % |
-| création moyennes mobiles + support et résistance à contre-pied contre la tendance | 6 | +0.146 % |
-| pente de régression à contre-pied sur SOL | 3 | +0.190 % |
-| création moyennes mobiles + support et résistance à contre-pied entre 4 h et 8 h | 3 | +0.210 % |
-| création moyennes mobiles + support et résistance à contre-pied en marché agité | 3 | +0.299 % |
+| moyennes à contre-pied en marché normal | 3 | -0.168 % |
+| moyennes mobiles à contre-pied avec volume fort | 4 | -0.158 % |
+| moyennes mobiles à contre-pied contre la tendance | 4 | -0.158 % |
+| moyennes à contre-pied avec volume fort | 4 | -0.128 % |
+| moyennes à contre-pied contre la tendance | 4 | -0.128 % |
+| moyennes à contre-pied entre 20 h et 24 h | 4 | -0.128 % |
+| moyennes mobiles à contre-pied sur ETH | 3 | -0.111 % |
+| pente de régression à contre-pied entre 4 h et 8 h | 4 | -0.102 % |
+| création moyennes mobiles + support et résistance à contre-pied avec volume fort | 6 | +0.061 % |
+| création moyennes mobiles + support et résistance à contre-pied contre la tendance | 6 | +0.061 % |
+| pente de régression à contre-pied sur SOL | 3 | +0.105 % |
+| création moyennes mobiles + support et résistance à contre-pied entre 4 h et 8 h | 3 | +0.125 % |
+| création moyennes mobiles + support et résistance à contre-pied en marché agité | 3 | +0.214 % |
