@@ -1,6 +1,6 @@
 # Journal du labo
 
-524016 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 234, dont 12 retenues.
+524838 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 237, dont 12 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -24,10 +24,13 @@ Contrôle des mesures, valeur médiane : rsi 49.0, bollinger 46.9, acheteurs 49.
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons des stratégies antérieures suggèrent que les volumes élevés pendant le trade, les graphiques contre le sens initial et les petites marge de sécurité peuvent être des facteurs négatifs. Il est donc crucial de limiter ces risques dans les nouvelles stratégies.
+Les pertes et les abandons révèlent que les stratégies qui fonctionnent généralement mal lorsqu'elles sont entrées contre le graphique ou lorsqu'elles se heurtent à des conditions de volatilité élevées (par exemple, un volume important pendant le trade) sont plus susceptibles de perdre de l'argent. De plus, les conditions de marché qui n'arrivent pas souvent (comme le volume excessif à l'entrée) n
 
 ## Journal
 
+- 28/12 02:08 : Idée de l'IA « Stratégie de rejet et de volatilité » : rejetée par le labo. ma200 < -3.1 et meche > 0.025 et volume1h > 1.5 ; long seulement ; stop 0.65 %, objectif 4.5 %, suiveur 1.3 %, 360 min max
+- 28/12 02:08 : Idée de l'IA « Stratégie de foule et de force relative » : rejetée par le labo. force > -0.65 et foule > 59.5 et ma200 < -2.75 ; long seulement ; stop 0.6 %, objectif 4.8 %, suiveur 1.3 %, 240 min max
+- 28/12 02:08 : Idée de l'IA « Stratégie de compression avant explosion » : rejetée par le labo. btc1h < -0.325 et compression < 3.35 et ma200 < -3.25 ; long seulement ; stop 0.85 %, objectif 3.5 %, suiveur 1.3 %, 300 min max
 - 28/12 01:58 : Idée de l'IA « Bande de Bollinger + RSI Haussier + BTC1 » : rejetée par le labo. bollinger < 10 et btc1h < -0.2 et ma200 > -2 et rsi > 70 ; long seulement ; stop 0.7 %, objectif 5 %, suiveur 1.3 %, 360 min max
 - 28/12 01:58 : Idée de l'IA « Force Relative + Ma200 + Volume1h + Achè » : retenue par le labo (+0.02 % par trade). acheteurs < 45 et force < -0.5 et ma200 < -2 et volume1h < 1.23 ; long seulement ; stop 0.5 %, objectif 7.58 %, suiveur 1.55 %, 240 min max
 - 28/12 01:58 : Idée de l'IA « Mèche de Rejet + RSI Bas + BTC15 + Ma200 » : retenue par le labo (+0.01 % par trade). ma200 < -2 et meche < -10 et rsi < 30 ; long seulement ; stop 0.75 %, objectif 6 %, suiveur 1.3 %, 300 min max
@@ -125,9 +128,6 @@ Les pertes et les abandons des stratégies antérieures suggèrent que les volum
 - 27/12 20:52 : Idée de l'IA « Stratégie de la foule des investisseurs » : rejetée par le labo. btc1h < -0.25 et foule > 55 et ma200 > 0 et volume1h > 2 ; long seulement ; stop 0.8 %, objectif 7 %, suiveur 1.3 %, 240 min max
 - 27/12 20:52 : Idée de l'IA « Stratégie de mèches de rejet et de force » : rejetée par le labo. btc15 > 0.5 et force > 0.2 et meche > 80 et place24 > 66.7 ; long seulement ; stop 1 %, objectif 5 %, suiveur 1.3 %, 300 min max
 - 27/12 20:52 : Idée de l'IA « Stratégie de compression avant explosion » : rejetée par le labo. acheteurs < 40 et btc1h < -0.3 et compression < 20 et volume1h < 1.5 ; long seulement ; stop 1.5 %, objectif 6 %, suiveur 1.3 %, 120 min max
-- 27/12 20:42 : Idée de l'IA « Stratégie 3 Mèches de Rejet et Volume » : rejetée par le labo. btc1h < -0.25 et meche > 80 et volume1h > 1.8 ; long seulement ; stop 0.5 %, objectif 7 %, suiveur 1.3 %, 360 min max
-- 27/12 20:42 : Idée de l'IA « Stratégie 2 Part des Acheteurs et Réf » : rejetée par le labo. acheteurs < 39.2 et btc15 < -0.22 et btc1h < -0.32 ; long seulement ; stop 0.8 %, objectif 8 %, suiveur 1.3 %, 180 min max
-- 27/12 20:42 : Idée de l'IA « Stratégie 1 Compression avant Exploser » : rejetée par le labo. btc1h < -0.35 et compression < 0.7 et volume1h > 2.46 ; long seulement ; stop 0.7 %, objectif 6.38 %, suiveur 1.3 %, 240 min max
 
 ## Abandonnées
 
