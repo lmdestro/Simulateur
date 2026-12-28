@@ -889,6 +889,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 09:44, SKY : estimé -2 %, obtenu -0.6 % (-0.29 $)**
+
+- Bilan : 144 trades, 62 gagnants, moyenne -0.42% par trade, total -30.53$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Problème : Perte importante et risque de sortie prématurée
+- Problème : Gain laissé filer
+- Problème : Stop trop serré
+- Problème : Entrée trop tardive
+- Décision : règles gardées
+
 **28/12 09:22, NEAR : estimé +1.5 %, obtenu -0.3 % (-0.15 $) ; PUMP : estimé -8.6 %, obtenu -0.0 % (-0.00 $)**
 
 - Bilan : 50$
@@ -1469,14 +1479,4 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Stop trop serré : le stop a été déclenché trop tôt, laissant filer des gains potentiels, comme pour STRK et SHIB.
 - Problème : Gain laissé filer : le stop a été mis trop bas, laissant filer des gains, comme pour STRK et SHIB.
 - Décision : règles corrigées
-
-**27/12 09:08, STRK : estimé +10 %, obtenu +11.7 % (+5.87 $)**
-
-- Bilan : Version 8 -> 1 trades, 1 gagnants, moyenne +11.73% par trade, total +5.87$
-- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
-- Problème : Mauvais sens par rapport à la tendance : TAO long x10, STRK short x10, STRK long x10, NEAR long x10
-- Problème : Entrée trop tardive : ICP long x10, STRK long x10
-- Problème : Stop trop serré : TAO long x10, STRK short x10, SHIB short x10, TAO short x10, PUMP short x10, ZRO short x10, UNI short x10, STRK short x10, SHIB short x10
-- Problème : Gain laissé filer : ICP long x10, TAO long x10, STRK long x10, NEAR long x10
-- Décision : règles gardées
 
