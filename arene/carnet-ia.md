@@ -528,6 +528,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 01:52, ZRO : estimé +1.8 %, obtenu -7.0 % (-3.52 $) ; HYPE : estimé +5 %, obtenu +0.4 % (+0.19 $)**
+
+- Bilan : 61 trades, 26 gagnants, moyenne -0.06% par trade, total -1.90$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Problème : Mauvais sens par rapport à la tendance pour DOGE, TAO, SHIB, POL, HBAR, NEAR et ZRO.
+- Problème : Entrée trop tardive pour ZRO, STRK et ZRO.
+- Problème : Stop trop serré pour ZRO, STRK et ZRO, car le prix a repris dans le sens du trade après la sortie.
+- Problème : Gain laissé filer pour ZRO, STRK et ZRO, car le prix a repris dans le sens du trade après la sortie.
+- Décision : règles gardées
+
 **28/12 01:10, STRK : estimé +2.5 %, obtenu -6.4 % (-3.20 $) ; JUP : estimé +2.5 %, obtenu +2.6 % (+1.28 $) ; PUMP : estimé +3.5 %, obtenu +8.7 % (+4.37 $)**
 
 - Bilan : 104 trades, 44 gagnants, moyenne -0.88% par trade, total -45.65$
