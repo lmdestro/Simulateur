@@ -4,7 +4,7 @@ Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché
 
 ## Version 25 (28/12 02:09), force relative, levier x3
 
-Résultat avec ces règles : aucun trade.
+Résultat avec ces règles : 4 trades, 1 gagnants, moyenne -1.54% par trade, total -3.09$.
 
 Son bilan : 46 gagnants, moyenne -0.84% par trade, total -45.53$
 
@@ -529,24 +529,24 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Approches essayées
 
-- force relative : 18 trades, 10 gagnants, moyenne +0.43% par trade, total +3.91$
+- force relative : 22 trades, 11 gagnants, moyenne +0.07% par trade, total +0.82$
 - suivi d'élan : 36 trades, 16 gagnants, moyenne -0.37% par trade, total -6.72$
 - retour à la moyenne : 16 trades, 3 gagnants, moyenne -1.64% par trade, total -13.14$
 
 ## Ce qui gagne et ce qui perd
 
-- long : 61 trades, 26 gagnants, moyenne -0.06% par trade, total -1.90$
-- short : 47 trades, 20 gagnants, moyenne -1.86% par trade, total -43.63$
-- dans le sens de 1h et 4h : 45 trades, 16 gagnants, moyenne +0.50% par trade, total +11.22$
-- contre 1h ou 4h : 63 trades, 30 gagnants, moyenne -1.80% par trade, total -56.75$
-- levier 3 à 5 : 71 trades, 29 gagnants, moyenne -0.45% par trade, total -15.98$
+- long : 63 trades, 26 gagnants, moyenne -0.14% par trade, total -4.41$
+- short : 49 trades, 21 gagnants, moyenne -1.80% par trade, total -44.21$
+- dans le sens de 1h et 4h : 46 trades, 16 gagnants, moyenne +0.45% par trade, total +10.28$
+- contre 1h ou 4h : 66 trades, 31 gagnants, moyenne -1.78% par trade, total -58.90$
+- levier 3 à 5 : 75 trades, 30 gagnants, moyenne -0.51% par trade, total -19.07$
 - levier 6 à 10 : 37 trades, 17 gagnants, moyenne -1.60% par trade, total -29.55$
 - moins de 15 min : 3 trades, 1 gagnants, moyenne -8.38% par trade, total -12.56$
-- 15 min et plus : 105 trades, 45 gagnants, moyenne -0.63% par trade, total -32.96$
+- 15 min et plus : 109 trades, 46 gagnants, moyenne -0.66% par trade, total -36.05$
 - sortie au stop suiveur : 2 trades, 2 gagnants, moyenne +1.37% par trade, total +1.37$
 - sortie au stop : 17 trades, 0 gagnants, moyenne -10.16% par trade, total -86.38$
 - sortie à l'objectif : 6 trades, 6 gagnants, moyenne +23.64% par trade, total +70.93$
-- sortie décidée par toi : 68 trades, 30 gagnants, moyenne -0.82% par trade, total -27.85$
+- sortie décidée par toi : 72 trades, 31 gagnants, moyenne -0.86% par trade, total -30.94$
 
 ## Analyse de chaque trade
 
