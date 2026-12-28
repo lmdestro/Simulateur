@@ -4,30 +4,39 @@ Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25
 
 ## Stratégies en jeu
 
+Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveillés chaque seconde.
+
 ✨ = stratégie qu'il a inventée, à partir de 34 indicateurs et 20 stratégies classiques.
 
+- **B15** : ✨ suivre (((mèches 20 min 20 min après divergence prix et volume 60 min) plus Keltner 5 min) 10 min après absorption 120 min) (force 1.8), volume ≥ 1.2 fois la normale, confirmé par macd 20 min ≥ 1.5 ; stop 1.029 %, objectif 0.956 %, suiveur 0.619 %, 52 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.396 % du prix par trade. Note 2.01. Sur prix inédits : 17 trades, +0.241 % en moyenne.
+- **B16** : jouer contre accélération du flux 120 min (force 1.08), tendance 120 min ≥ 1, volume ≥ 1.8 fois la normale, sort si rsi 300 min se retourne de 1.5 ; stop 0.79 %, objectif 1.6 %, suiveur 1.235 %, 35 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.153 % du prix par trade. Note 1.55. Sur prix inédits : 37 trades, +0.156 % en moyenne.
+- **B17** : ✨ jouer contre (divergence prix et volume 5 min si efficacité de Kaufman 120 min ≥ 1.3 renforcé par accélération du flux 120 min) (force 1.37), confirmé par ichimoku 120 min ≥ -1 ; stop 1.152 %, objectif 1.816 %, suiveur 1.892 %, 461 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.464 % du prix par trade. Note 1.76. Sur prix inédits : 53 trades, +0.269 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 8866211 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.76. 40392 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 40, réussis : 4.
 
 ## Banc d'essai
 
-Stratégies suivies sans argent, sur des prix arrivés après leur découverte. Une invention ✨ doit y gagner sur au moins 8 trades avant de jouer avec de l'argent.
+Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la recherche, puis sur les nouveaux prix. Il faut y gagner nettement, sur au moins 10 trades, pour jouer avec de l'argent.
 
 | Règles | Note | Prix inédits |
 |---|---|---|
+| ✨ jouer contre (accélération du flux 120 min ou (bougie englobante 300 min renforcé par divergence prix et volume 600 min)) (force 1.14), tendance 120 min ≥ 1, volume ≥ 1.8 fois la normale ; stop 0.79 %, objectif 1.6 %, suiveur 1.235 %, 54 min maximum | 1.65 | 34 trades, +0.116 % |
+| ✨ suivre ((mèches 20 min 20 min après divergence prix et volume 60 min) plus Keltner 5 min) (force 1.8), volume ≥ 1.2 fois la normale, confirmé par macd 20 min ≥ 1.5 ; stop 1.029 %, objectif 0.939 %, suiveur 0.619 %, 53 min maximum | 2.39 | 21 trades, +0.184 % |
+| ✨ suivre (flux d'ordres 30 min et Bollinger 5 min) (force 1.96), tendance 120 min ≥ 1, volume ≥ 1.2 fois la normale ; stop 0.713 %, objectif 2.494 %, suiveur 3 %, 410 min maximum | 1.51 | 31 trades, +0.325 % |
+| ✨ jouer contre ((bougie englobante 30 min 90 min après (chiffre rond 60 min et accélération du flux 60 min)) 10 min après élan 10 min) (force 2.41), volume ≥ 0.7 fois la normale ; stop 0.801 %, objectif 6 %, suiveur 1.821 %, 373 min maximum | 1.40 | 15 trades, +0.162 % |
 
 ## Meilleures au labo
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.24), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.174 %, objectif 0.96 %, suiveur 0.362 %, 1800 s maximum | 0.53 | -0.034 % | -0.045 % | 92 |
-| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.25), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.174 %, objectif 0.96 %, suiveur 0.362 %, 1800 s maximum | 0.53 | -0.034 % | -0.045 % | 92 |
-| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.174 %, objectif 0.96 %, suiveur 0.362 %, 1800 s maximum | 0.53 | -0.034 % | -0.045 % | 92 |
-| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.174 %, objectif 0.96 %, suiveur 0.363 %, 1800 s maximum | 0.53 | -0.034 % | -0.045 % | 92 |
-| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.24), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.174 %, objectif 0.96 %, suiveur 0.363 %, 1800 s maximum | 0.53 | -0.034 % | -0.045 % | 92 |
-| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.25), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.174 %, objectif 0.96 %, suiveur 0.363 %, 1800 s maximum | 0.53 | -0.034 % | -0.045 % | 92 |
-| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.24), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.174 %, objectif 0.96 %, suiveur 0.364 %, 1800 s maximum | 0.53 | -0.034 % | -0.045 % | 92 |
-| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.25), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.174 %, objectif 0.96 %, suiveur 0.364 %, 1800 s maximum | 0.53 | -0.034 % | -0.045 % | 92 |
+| ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.728 %, objectif 0.582 %, suiveur 0.385 %, 35 min maximum | 3.69 | +0.213 % | +0.348 % | 2 |
+| ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.728 %, objectif 0.582 %, suiveur 0.387 %, 35 min maximum | 3.69 | +0.213 % | +0.348 % | 2 |
+| ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.735 %, objectif 0.645 %, suiveur 0.403 %, 35 min maximum | 3.68 | +0.233 % | +0.383 % | 2 |
+| ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.728 %, objectif 0.64 %, suiveur 0.418 %, 35 min maximum | 3.66 | +0.232 % | +0.380 % | 2 |
+| ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.728 %, objectif 0.582 %, suiveur 0.418 %, 35 min maximum | 3.66 | +0.211 % | +0.348 % | 2 |
+| ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.763 %, objectif 0.64 %, suiveur 0.418 %, 35 min maximum | 3.63 | +0.230 % | +0.380 % | 2 |
+| ✨ suivre (cassure (Donchian) 120 min si mémoire du prix 5 min ≥ -0.7 moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.735 %, objectif 0.605 %, suiveur 0.403 %, 35 min maximum | 3.61 | +0.224 % | +0.361 % | 2 |
+| ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.728 %, objectif 0.582 %, suiveur 0.465 %, 35 min maximum | 3.61 | +0.204 % | +0.348 % | 2 |
 
 ## Pourquoi les trades se ferment
 
@@ -41,6 +50,10 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 
 ## Journal
 
+- 12:03 : B17 entre en jeu : ✨ jouer contre (divergence prix et volume 5 min si efficacité de Kaufman 120 min ≥ 1.3 renforcé par accélération du flux 120 min) (force 1.37), confirmé par ichimoku 120 min ≥ -1 ; stop 1.152 %, objectif 1.816 %, suiveur 1.892 %, 461 min maximum. Labo : +0.179 % puis +0.464 % par trade au contrôle, frais déduits. Sur prix inédits : 53 trades, +0.269 %.
+- 12:03 : B16 entre en jeu : jouer contre accélération du flux 120 min (force 1.08), tendance 120 min ≥ 1, volume ≥ 1.8 fois la normale, sort si rsi 300 min se retourne de 1.5 ; stop 0.79 %, objectif 1.6 %, suiveur 1.235 %, 35 min maximum. Labo : +0.116 % puis +0.153 % par trade au contrôle, frais déduits. Sur prix inédits : 37 trades, +0.156 %.
+- 12:03 : B15 entre en jeu : ✨ suivre (((mèches 20 min 20 min après divergence prix et volume 60 min) plus Keltner 5 min) 10 min après absorption 120 min) (force 1.8), volume ≥ 1.2 fois la normale, confirmé par macd 20 min ≥ 1.5 ; stop 1.029 %, objectif 0.956 %, suiveur 0.619 %, 52 min maximum. Labo : +0.139 % puis +0.396 % par trade au contrôle, frais déduits. Sur prix inédits : 17 trades, +0.241 %.
+- 12:00 : Nouveau rythme : une recherche d'ouverture toutes les 15 minutes, 60 jours de prix, trades de 5 minutes à 8 heures, mouvements plus grands pour payer les frais.
 - 10:46 : B14 sort du jeu, +2.08 $ au total : le labo ne la trouve plus rentable avec les prix récents.
 - 10:46 : B13 sort du jeu, +0.00 $ au total : le labo ne la trouve plus rentable avec les prix récents.
 - 10:43 : Frais alignés sur les vraies plateformes : 0.10 % aller-retour, plus le spread.
@@ -77,45 +90,45 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
-| 10:27:19 | XRP Long x50 (B14) | 65 s | objectif | +1.62 $ | 🟢 +2.08 $ | sorti trop tôt |
-| 08:45:19 | ETH Long x50 (B11) | 8 s | objectif | +1.02 $ | 🟢 +8.36 $ | bonne sortie, ça a encore baissé contre lui |
-| 08:14:32 | XRP Long x50 (B11) | 106 s | objectif | +0.85 $ | 🟢 +8.05 $ | bonne sortie, ça a encore baissé contre lui |
-| 08:13:47 | SOL Long x50 (B12) | 53 s | objectif | +1.07 $ | 🟢 +2.00 $ | bonne sortie, ça a encore baissé contre lui |
-| 08:12:42 | SOL Long x50 (B11) | 154 s | stop | +1.27 $ | 🔴 -10.25 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu, à contre-tendance |
-| 08:12:42 | ETH Long x50 (B6) | 157 s | stop | +0.47 $ | 🔴 -9.85 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu, à contre-tendance |
-| 07:46:46 | ETH Long x50 (B11) | 179 s | durée | +1.07 $ | 🟢 +6.42 $ | bonne sortie, ça a encore baissé contre lui |
-| 07:46:29 | SOL Long x50 (B11) | 162 s | objectif | +1.07 $ | 🟢 +7.95 $ | bonne sortie, ça a encore baissé contre lui |
-| 07:39:18 | XRP Long x50 (B11) | 179 s | durée | +1.08 $ | 🟢 +1.39 $ | bonne sortie, ça a encore baissé contre lui |
-| 06:47:42 | BTC Short x50 (B6) | 180 s | durée | +0.47 $ | 🟢 +1.79 $ | sortie correcte |
-| 05:22:01 | XRP Long x50 (B9) | 303 s | durée | +0.55 $ | 🔴 -5.35 $ | sorti trop tôt ; jamais en gain : mauvaise entrée, à contre-tendance |
-| 05:22:01 | ETH Long x50 (B9) | 303 s | durée | +0.55 $ | 🔴 -4.63 $ | sorti trop tôt ; jamais en gain : mauvaise entrée, à contre-tendance |
-| 05:15:23 | ETH Long x50 (B6) | 180 s | durée | +0.58 $ | 🔴 -0.59 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu, à contre-tendance |
-| 05:10:21 | BTC Long x50 (B10) | 47 s | objectif | +1.74 $ | 🟢 +2.65 $ | bonne sortie, ça a encore baissé contre lui |
-| 04:49:53 | ETH Short x50 (B6) | 180 s | durée | +0.65 $ | 🔴 -0.97 $ | sorti trop tôt ; était en gain, gain rendu, à contre-tendance |
-| 04:49:53 | BTC Short x50 (B6) | 180 s | durée | +0.65 $ | 🔴 -1.89 $ | sorti trop tôt ; était en gain, gain rendu, à contre-tendance |
-| 03:49:11 | BTC Long x50 (B6) | 179 s | durée | +1.58 $ | 🔴 -7.06 $ | sorti trop tôt ; était en gain, gain rendu, à contre-tendance |
-| 03:48:51 | ETH Long x50 (B9) | 123 s | stop suiveur | +0.71 $ | 🟢 +0.70 $ | sorti trop tôt |
-| 03:28:19 | ETH Long x50 (B6) | 61 s | objectif | +1.42 $ | 🟢 +12.97 $ | bonne sortie, ça a encore baissé contre lui |
-| 02:36:53 | BTC Long x50 (B6) | 179 s | durée | +0.66 $ | 🟢 +3.30 $ | bonne sortie, ça a encore baissé contre lui |
-| 02:09:11 | ETH Short x50 (B6) | 180 s | durée | +0.60 $ | 🟢 +0.91 $ | sorti trop tôt |
-| 02:07:12 | SOL Short x50 (B6) | 58 s | objectif | +0.60 $ | 🟢 +5.96 $ | sortie correcte |
-| 01:23:01 | BTC Short x50 (B6) | 180 s | durée | +0.59 $ | 🟢 +2.36 $ | bonne sortie, ça a encore baissé contre lui |
-| 00:29:54 | SOL Short x50 (B6) | 179 s | durée | +0.52 $ | 🟢 +2.34 $ | sorti trop tôt |
-| 00:29:50 | BTC Short x50 (B6) | 179 s | durée | +0.52 $ | 🟢 +2.62 $ | sorti trop tôt |
-| 00:26:45 | SOL Long x50 (B6) | 22 s | objectif | +0.52 $ | 🟢 +5.95 $ | bonne sortie, ça a encore baissé contre lui |
-| 00:18:25 | ETH Long x50 (B6) | 179 s | durée | +0.49 $ | 🟢 +1.68 $ | bonne sortie, ça a encore baissé contre lui |
-| 00:14:52 | BTC Long x50 (B6) | 179 s | objectif | +0.49 $ | 🟢 +6.37 $ | sortie correcte |
-| 00:14:49 | XRP Long x50 (B6) | 179 s | durée | +0.49 $ | 🟢 +3.26 $ | bonne sortie, ça a encore baissé contre lui |
-| 00:09:12 | ETH Long x50 (B4) | 8 s | objectif | +0.18 $ | 🟢 +1.98 $ | bonne sortie, ça a encore baissé contre lui |
-| 23:30:37 | BTC Long x50 (B4) | 402 s | fin de session | +0.32 $ | 🔴 -5.41 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu, à contre-tendance |
-| 23:30:37 | XRP Long x50 (B4) | 404 s | fin de session | +0.32 $ | 🔴 -5.38 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu, à contre-tendance |
-| 23:22:28 | ETH Short x50 (B4) | 372 s | objectif | +0.32 $ | 🟢 +1.98 $ | sorti trop tôt |
-| 23:19:41 | BTC Short x50 (B4) | 207 s | objectif | +0.32 $ | 🟢 +2.00 $ | sorti trop tôt |
-| 23:14:54 | XRP Short x50 (B4) | 493 s | durée | +0.45 $ | 🔴 -3.66 $ | sortie correcte ; jamais en gain : mauvaise entrée, à contre-tendance |
-| 23:14:45 | BTC Short x50 (B4) | 493 s | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
-| 22:24:41 | ETH Short x50 (B5) | 90 s | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
+| 10:27:19 | XRP Long x50 (B14) | 1 min | objectif | +1.62 $ | 🟢 +2.08 $ | sorti trop tôt |
+| 08:45:19 | ETH Long x50 (B11) | 0 min | objectif | +1.02 $ | 🟢 +8.36 $ | bonne sortie, ça a encore baissé contre lui |
+| 08:14:32 | XRP Long x50 (B11) | 2 min | objectif | +0.85 $ | 🟢 +8.05 $ | bonne sortie, ça a encore baissé contre lui |
+| 08:13:47 | SOL Long x50 (B12) | 1 min | objectif | +1.07 $ | 🟢 +2.00 $ | bonne sortie, ça a encore baissé contre lui |
+| 08:12:42 | SOL Long x50 (B11) | 3 min | stop | +1.27 $ | 🔴 -10.25 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu, à contre-tendance |
+| 08:12:42 | ETH Long x50 (B6) | 3 min | stop | +0.47 $ | 🔴 -9.85 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu, à contre-tendance |
+| 07:46:46 | ETH Long x50 (B11) | 3 min | durée | +1.07 $ | 🟢 +6.42 $ | bonne sortie, ça a encore baissé contre lui |
+| 07:46:29 | SOL Long x50 (B11) | 3 min | objectif | +1.07 $ | 🟢 +7.95 $ | bonne sortie, ça a encore baissé contre lui |
+| 07:39:18 | XRP Long x50 (B11) | 3 min | durée | +1.08 $ | 🟢 +1.39 $ | bonne sortie, ça a encore baissé contre lui |
+| 06:47:42 | BTC Short x50 (B6) | 3 min | durée | +0.47 $ | 🟢 +1.79 $ | sortie correcte |
+| 05:22:01 | XRP Long x50 (B9) | 5 min | durée | +0.55 $ | 🔴 -5.35 $ | sorti trop tôt ; jamais en gain : mauvaise entrée, à contre-tendance |
+| 05:22:01 | ETH Long x50 (B9) | 5 min | durée | +0.55 $ | 🔴 -4.63 $ | sorti trop tôt ; jamais en gain : mauvaise entrée, à contre-tendance |
+| 05:15:23 | ETH Long x50 (B6) | 3 min | durée | +0.58 $ | 🔴 -0.59 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu, à contre-tendance |
+| 05:10:21 | BTC Long x50 (B10) | 1 min | objectif | +1.74 $ | 🟢 +2.65 $ | bonne sortie, ça a encore baissé contre lui |
+| 04:49:53 | ETH Short x50 (B6) | 3 min | durée | +0.65 $ | 🔴 -0.97 $ | sorti trop tôt ; était en gain, gain rendu, à contre-tendance |
+| 04:49:53 | BTC Short x50 (B6) | 3 min | durée | +0.65 $ | 🔴 -1.89 $ | sorti trop tôt ; était en gain, gain rendu, à contre-tendance |
+| 03:49:11 | BTC Long x50 (B6) | 3 min | durée | +1.58 $ | 🔴 -7.06 $ | sorti trop tôt ; était en gain, gain rendu, à contre-tendance |
+| 03:48:51 | ETH Long x50 (B9) | 2 min | stop suiveur | +0.71 $ | 🟢 +0.70 $ | sorti trop tôt |
+| 03:28:19 | ETH Long x50 (B6) | 1 min | objectif | +1.42 $ | 🟢 +12.97 $ | bonne sortie, ça a encore baissé contre lui |
+| 02:36:53 | BTC Long x50 (B6) | 3 min | durée | +0.66 $ | 🟢 +3.30 $ | bonne sortie, ça a encore baissé contre lui |
+| 02:09:11 | ETH Short x50 (B6) | 3 min | durée | +0.60 $ | 🟢 +0.91 $ | sorti trop tôt |
+| 02:07:12 | SOL Short x50 (B6) | 1 min | objectif | +0.60 $ | 🟢 +5.96 $ | sortie correcte |
+| 01:23:01 | BTC Short x50 (B6) | 3 min | durée | +0.59 $ | 🟢 +2.36 $ | bonne sortie, ça a encore baissé contre lui |
+| 00:29:54 | SOL Short x50 (B6) | 3 min | durée | +0.52 $ | 🟢 +2.34 $ | sorti trop tôt |
+| 00:29:50 | BTC Short x50 (B6) | 3 min | durée | +0.52 $ | 🟢 +2.62 $ | sorti trop tôt |
+| 00:26:45 | SOL Long x50 (B6) | 0 min | objectif | +0.52 $ | 🟢 +5.95 $ | bonne sortie, ça a encore baissé contre lui |
+| 00:18:25 | ETH Long x50 (B6) | 3 min | durée | +0.49 $ | 🟢 +1.68 $ | bonne sortie, ça a encore baissé contre lui |
+| 00:14:52 | BTC Long x50 (B6) | 3 min | objectif | +0.49 $ | 🟢 +6.37 $ | sortie correcte |
+| 00:14:49 | XRP Long x50 (B6) | 3 min | durée | +0.49 $ | 🟢 +3.26 $ | bonne sortie, ça a encore baissé contre lui |
+| 00:09:12 | ETH Long x50 (B4) | 0 min | objectif | +0.18 $ | 🟢 +1.98 $ | bonne sortie, ça a encore baissé contre lui |
+| 23:30:37 | BTC Long x50 (B4) | 7 min | fin de session | +0.32 $ | 🔴 -5.41 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu, à contre-tendance |
+| 23:30:37 | XRP Long x50 (B4) | 7 min | fin de session | +0.32 $ | 🔴 -5.38 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu, à contre-tendance |
+| 23:22:28 | ETH Short x50 (B4) | 6 min | objectif | +0.32 $ | 🟢 +1.98 $ | sorti trop tôt |
+| 23:19:41 | BTC Short x50 (B4) | 3 min | objectif | +0.32 $ | 🟢 +2.00 $ | sorti trop tôt |
+| 23:14:54 | XRP Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -3.66 $ | sortie correcte ; jamais en gain : mauvaise entrée, à contre-tendance |
+| 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
+| 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1007 %, SOL 0.1171 %, XRP 0.1130 %, BNB 0.1220 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1170 %, XRP 0.1130 %, BNB 0.1219 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 4347 relevés, 0 erreurs. Labo : 381584 essais réels, 381512 sur faux marché. 
+Technique : 230 relevés, 0 erreurs. Labo : 40392 essais réels, 40351 sur faux marché. 
 
