@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 25 (28/12 02:09), force relative, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 46 gagnants, moyenne -0.84% par trade, total -45.53$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance : TAO, SHIB, POL, HBAR, ZRO, STRK
+- Entrée trop tardive : TAO, SHIB, POL, HBAR, ZRO, STRK
+- Stop trop serré : ARB, NEAR, ZRO, ZRO, STRK
+- Gain laissé filer : PUMP, PUMP, ZRO, ZRO, ZRO, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK,
+
+Ses nouvelles règles :
+
+- Sélectionner les coins qui montent quand les autres baissent (long) et les coins qui baissent quand les autres montent (short) avec un volume supérieur à la moy
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+- Utiliser un levier de 3 à 10 pour augmenter les gains potentiels
+
 ## Version 24 (28/12 01:10), force relative, levier x3
 
 Résultat avec ces règles : 3 trades, 1 gagnants, moyenne -2.83% par trade, total -4.25$.
@@ -527,6 +549,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 68 trades, 30 gagnants, moyenne -0.82% par trade, total -27.85$
 
 ## Analyse de chaque trade
+
+**28/12 02:09, PUMP : estimé +3.5 %, obtenu -1.8 % (-0.92 $)**
+
+- Bilan : 46 gagnants, moyenne -0.84% par trade, total -45.53$
+- Ce qui marche : Suivi d'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10), sortie au stop suiveur, sortie à l'objectif
+- Problème : Mauvais sens par rapport à la tendance : TAO, SHIB, POL, HBAR, ZRO, STRK
+- Problème : Entrée trop tardive : TAO, SHIB, POL, HBAR, ZRO, STRK
+- Problème : Stop trop serré : ARB, NEAR, ZRO, ZRO, STRK
+- Problème : Gain laissé filer : PUMP, PUMP, ZRO, ZRO, ZRO, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK, STRK,
+- Décision : règles corrigées
 
 **28/12 01:52, ZRO : estimé +1.8 %, obtenu -7.0 % (-3.52 $) ; HYPE : estimé +5 %, obtenu +0.4 % (+0.19 $)**
 
