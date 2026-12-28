@@ -12,7 +12,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 03:49 | BTC Long | -7.06 $ | il était en gain (+0.07 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes |  |
+| 03:49 | BTC Long | -7.06 $ | il était en gain (+0.07 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | sorti trop tôt |
 | 23:14 | XRP Short | -3.66 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | sortie correcte |
 | 23:14 | BTC Short | -4.60 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
 
