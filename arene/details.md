@@ -10,7 +10,7 @@ Résultat cumulé, toutes remises comprises : **+26.52 $** en 23 trades, dont 16
 - **B9** : jouer contre le croisement des moyennes sur 120 s (force 2.41), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1, sort si flux 120 s se retourne de 2.2 ; stop 0.355 %, objectif 0.179 %, suiveur 0.109 %, 301 s maximum. Depuis son dernier réglage : 1 trades, +0.70 $. Corrections : 0. Attendu : +0.021 % du prix par trade. Note 0.28. Sur prix inédits : 7 trades, -0.075 % en moyenne.
 - **B10** : ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.52), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.688 %, objectif 0.121 %, suiveur 0.675 %, 275 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.070 % du prix par trade. Note 4.07. Sur prix inédits : 0 trades, +0.000 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 6986110 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 6994045 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
 
 ## Banc d'essai
 
@@ -72,8 +72,8 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
-| 04:49:53 | ETH Short x50 (B6) | 180 s | durée | +0.65 $ | 🔴 -0.97 $ |  |
-| 04:49:53 | BTC Short x50 (B6) | 180 s | durée | +0.65 $ | 🔴 -1.89 $ |  |
+| 04:49:53 | ETH Short x50 (B6) | 180 s | durée | +0.65 $ | 🔴 -0.97 $ | sorti trop tôt ; était en gain, gain rendu, à contre-tendance |
+| 04:49:53 | BTC Short x50 (B6) | 180 s | durée | +0.65 $ | 🔴 -1.89 $ | sorti trop tôt ; était en gain, gain rendu, à contre-tendance |
 | 03:49:11 | BTC Long x50 (B6) | 179 s | durée | +1.58 $ | 🔴 -7.06 $ | sorti trop tôt ; était en gain, gain rendu, à contre-tendance |
 | 03:48:51 | ETH Long x50 (B9) | 123 s | stop suiveur | +0.71 $ | 🟢 +0.70 $ | sorti trop tôt |
 | 03:28:19 | ETH Long x50 (B6) | 61 s | objectif | +1.42 $ | 🟢 +12.97 $ | bonne sortie, ça a encore baissé contre lui |
@@ -98,5 +98,5 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 
 Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0318 %, XRP 0.0278 %, BNB 0.0367 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 1564 relevés, 0 erreurs. Labo : 116316 essais réels, 116232 sur faux marché. 
+Technique : 1684 relevés, 0 erreurs. Labo : 124251 essais réels, 124167 sur faux marché. 
 
