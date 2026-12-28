@@ -1,6 +1,6 @@
 # Journal du labo
 
-499921 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 219, dont 10 retenues.
+501088 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 222, dont 10 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -24,10 +24,13 @@ Contrôle des mesures, valeur médiane : rsi 49.4, bollinger 48.2, acheteurs 49.
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons montrent que les conditions d'entrée dans les trades doivent être soigneusement choisies pour éviter les situations où l'agitation du marché ou le comportement de la foule est contre le trader. Les conditions de volume, de part des achats et de la variation de Bitcoin sont les plus décisives pour la détermination de l'échec des trades. Les stratégies doivent donc intégré
+Les pertes et les abandons suggèrent que les conditions trop spécifiques ou trop rares peuvent conduire à des pertes significatives. Par exemple, la condition de volume élevé pendant le trade est souvent un facteur déclencheur. Il est également important de noter que des entrées contre le graphique peuvent être particulièrement risquées, même avec des conditions favorables d'entrée.
 
 ## Journal
 
+- 28/12 01:17 : Idée de l'IA « Mèches de Rejet et Force Relative » : rejetée par le labo. btc1h > 0.3 et force < -1 et meche > 0.015 ; long seulement ; stop 0.7 %, objectif 6.2 %, suiveur 1.3 %, 180 min max
+- 28/12 01:17 : Idée de l'IA « Mèches de Rejet et Acheteurs Faibles » : rejetée par le labo. acheteurs < 40 et btc1h < -0.2 et meche > 0.02 ; long seulement ; stop 0.5 %, objectif 6 %, suiveur 1.3 %, 240 min max
+- 28/12 01:17 : Idée de l'IA « Foule et Compression avant Explosion » : rejetée par le labo. btc1h < -0.3 et compression < 15 et foule > 48 ; long seulement ; stop 0.6 %, objectif 6.5 %, suiveur 1.3 %, 360 min max
 - 28/12 01:06 : Idée de l'IA « Stratégie des fluctuations et de la boll » : rejetée par le labo. bollinger > 10 et btc1h < -0.3 et place24 > 25 ; long seulement ; stop 0.65 %, objectif 8 %, suiveur 1.3 %, 240 min max
 - 28/12 01:06 : Idée de l'IA « Stratégie de la force relative et de la » : rejetée par le labo. btc1h < -0.3 et force > -1.25 et ma200 < -2.5 ; long seulement ; stop 0.5 %, objectif 6.5 %, suiveur 1.3 %, 360 min max
 - 28/12 01:06 : Idée de l'IA « Stratégie des mèches de rejet et de la m » : rejetée par le labo. btc1h < -0.35 et ma200 < -3.01 et meche > 0.015 ; long seulement ; stop 0.75 %, objectif 7.5 %, suiveur 1.3 %, 240 min max
@@ -125,9 +128,6 @@ Les pertes et les abandons montrent que les conditions d'entrée dans les trades
 - 27/12 20:01 : Idée de l'IA « Stratégie de RSI et Force Relative » : rejetée par le labo. btc1h < -0.318 et ma200 < -2.64 et rsi < 34 ; long seulement ; stop 0.48 %, objectif 6.38 %, suiveur 1.3 %, 320 min max
 - 27/12 20:01 : Idée de l'IA « Stratégie de Volume et Compression » : retenue par le labo (+0.02 % par trade). compression < 3.31 et ma200 < -1.73 et volume1h < 2.46 ; long seulement ; stop 0.99 %, objectif 6.38 %, suiveur 1.3 %, 320 min max
 - 27/12 20:01 : Idée de l'IA « Stratégie de Comportement de la Foule et » : rejetée par le labo. acheteurs < 44.8 et btc1h < -0.318 et h1 < -0.932 et ma200 < -3.01 ; long seulement ; stop 0.62 %, objectif 6.65 %, suiveur 1.3 %, 465 min max
-- 27/12 19:50 : Idée de l'IA « Stratégie du MACD et du volume » : rejetée par le labo. h1 < -0.932 et macd < 0 et volume1h > 2.5 ; long seulement ; stop 0.62 %, objectif 8 %, suiveur 1.3 %, 415 min max
-- 27/12 19:50 : Idée de l'IA « Stratégie du RSI et de la compression » : rejetée par le labo. compression < 1.2 et ma200 < -2.64 et rsi < 34 ; long seulement ; stop 0.48 %, objectif 7.92 %, suiveur 1.3 %, 320 min max
-- 27/12 19:50 : Idée de l'IA « Stratégie des mèches de rejet et du fond » : rejetée par le labo. acheteurs < 44.8 et btc1h < -0.324 et foule > 50 et meche > 50 ; long seulement ; stop 0.61 %, objectif 6.66 %, suiveur 1.3 %, 375 min max
 
 ## Abandonnées
 
