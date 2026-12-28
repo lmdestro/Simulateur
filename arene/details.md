@@ -12,7 +12,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B19** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après accélération 600 min) si volatilité (ATR) 10 min ≥ 0.7) (force 2.89), volume ≥ 1.2 fois la normale ; stop 1.118 %, objectif 1.875 %, suiveur 1.443 %, 207 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.669 % du prix par trade. Note 1.50. Sur prix inédits : 42 trades, +0.005 % en moyenne.
 - **B21** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min moins flux d'ordres 20 min)) (force 2.91), volume ≥ 1.2 fois la normale, confirmé par absorption 120 min ≥ -2 ; stop 1.04 %, objectif 1.105 %, suiveur 0.837 %, 214 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.491 % du prix par trade. Note 3.88. Sur prix inédits : 37 trades, +0.030 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 6.48. 1176348 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 140, réussis : 12.
+🏆 = meilleure que la chance. Note à atteindre : 6.48. 1191302 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 140, réussis : 12.
 
 ## Banc d'essai
 
@@ -32,14 +32,14 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (absorption 60 min 45 min après RSI 30 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par rond 10 min ≥ -2, sort si rsi 120 min se retourne de 2.2 ; stop 1.117 %, objectif 0.601 %, suiveur 1.2 %, 450 min maximum | 6.28 | +0.094 % | +0.404 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (absorption 60 min 45 min après RSI 30 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par rond 10 min ≥ -2, sort si rsi 120 min se retourne de 2.2 ; stop 1.117 %, objectif 0.601 %, suiveur 2.054 %, 450 min maximum | 6.28 | +0.094 % | +0.404 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (absorption 60 min 45 min après RSI 30 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par rond 10 min ≥ -2, sort si rsi 120 min se retourne de 2.2 ; stop 1.117 %, objectif 0.601 %, suiveur 1.338 %, 450 min maximum | 6.28 | +0.094 % | +0.404 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (absorption 60 min 45 min après RSI 30 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par rond 10 min ≥ -2, sort si rsi 120 min se retourne de 2.2 ; stop 1.117 %, objectif 0.601 %, suiveur 1.51 %, 450 min maximum | 6.28 | +0.094 % | +0.404 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (absorption 60 min 45 min après RSI 30 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par rond 10 min ≥ -2, sort si rsi 120 min se retourne de 2.2 ; stop 1.117 %, objectif 0.601 %, suiveur 1.04 %, 450 min maximum | 6.28 | +0.094 % | +0.404 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (absorption 60 min 45 min après RSI 30 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par rond 10 min ≥ -2, sort si rsi 120 min se retourne de 2.2 ; stop 1.117 %, objectif 0.601 %, suiveur 1.699 %, 450 min maximum | 6.28 | +0.094 % | +0.404 % | 3 |
 | ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (absorption 60 min 45 min après RSI 30 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par rond 10 min ≥ -2, sort si rsi 120 min se retourne de 2.2 ; stop 1.117 %, objectif 0.615 %, suiveur 0.937 %, 450 min maximum | 6.23 | +0.101 % | +0.417 % | 3 |
 | ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (absorption 60 min 45 min après RSI 30 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par rond 10 min ≥ -2, sort si rsi 120 min se retourne de 2.2 ; stop 1.117 %, objectif 0.615 %, suiveur 1.2 %, 450 min maximum | 6.23 | +0.101 % | +0.417 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (absorption 60 min 45 min après RSI 30 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par rond 10 min ≥ -2, sort si rsi 120 min se retourne de 2.2 ; stop 1.117 %, objectif 0.615 %, suiveur 1.18 %, 450 min maximum | 6.23 | +0.101 % | +0.417 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (absorption 60 min 45 min après RSI 30 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par rond 10 min ≥ -2, sort si rsi 120 min se retourne de 2.2 ; stop 1.117 %, objectif 0.615 %, suiveur 0.827 %, 450 min maximum | 6.23 | +0.101 % | +0.417 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (absorption 60 min 45 min après RSI 30 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par rond 10 min ≥ -2, sort si rsi 120 min se retourne de 2.2 ; stop 1.117 %, objectif 0.615 %, suiveur 0.771 %, 450 min maximum | 6.23 | +0.101 % | +0.417 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (absorption 60 min 45 min après RSI 30 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par rond 10 min ≥ -2, sort si rsi 120 min se retourne de 2.2 ; stop 1.117 %, objectif 0.615 %, suiveur 0.847 %, 450 min maximum | 6.23 | +0.101 % | +0.417 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (absorption 60 min 45 min après RSI 30 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par rond 10 min ≥ -2, sort si rsi 120 min se retourne de 2.2 ; stop 1.117 %, objectif 0.615 %, suiveur 0.708 %, 450 min maximum | 6.23 | +0.101 % | +0.417 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (absorption 60 min 45 min après RSI 30 min)) (force 2.95), volume ≥ 1.2 fois la normale, confirmé par rond 10 min ≥ -2, sort si rsi 120 min se retourne de 2.2 ; stop 1.117 %, objectif 0.615 %, suiveur 2.357 %, 450 min maximum | 6.23 | +0.101 % | +0.417 % | 3 |
 
 ## Pourquoi les trades se ferment
 
@@ -139,7 +139,7 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1001 %, ETH 0.1006 %, SOL 0.1169 %, XRP 0.1130 %, BNB 0.1218 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1169 %, XRP 0.1130 %, BNB 0.1218 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 9223 relevés, 0 erreurs. Labo : 1176348 essais réels, 1176104 sur faux marché. 
+Technique : 9343 relevés, 0 erreurs. Labo : 1191302 essais réels, 1191059 sur faux marché. 
 
