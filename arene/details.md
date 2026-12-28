@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 22.7 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 22.8 h simulées.
 
 ## Stratégies en jeu
 
@@ -10,7 +10,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 
 - **B22** : jouer contre pente de régression 600 min (force 1.5), volume ≥ 1.2 fois la normale ; stop 0.886 %, objectif 5.704 %, suiveur 3 %, 299 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.107 % du prix par trade. Note 1.61. Sur prix inédits : 157 trades, +0.032 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 14550 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 12, réussis : 1 (8 %). Sur un faux marché, où tout est dû à la chance : 0 sur 11 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 19819 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 12, réussis : 1 (8 %). Sur un faux marché, où tout est dû à la chance : 0 sur 11 (0 %).
 
 ## Banc d'essai
 
@@ -31,13 +31,13 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
 | jouer le retour après un élan sur 600 min (force 1.5), volume ≥ 1.8 fois la normale ; stop 0.877 %, objectif 2.374 %, suiveur 2.039 %, 299 min maximum | 2.80 | +0.056 % | +0.166 % | 10 |
+| jouer le retour après un élan sur 600 min (force 1.5), volume ≥ 1.8 fois la normale ; stop 0.862 %, objectif 1.84 %, suiveur 2.039 %, 299 min maximum | 2.79 | +0.005 % | +0.091 % | 10 |
+| jouer le retour après un élan sur 600 min (force 1.5), volume ≥ 1.8 fois la normale ; stop 0.862 %, objectif 1.84 %, suiveur 2.449 %, 299 min maximum | 2.79 | +0.005 % | +0.091 % | 10 |
+| jouer le retour après un élan sur 600 min (force 1.5), volume ≥ 1.8 fois la normale ; stop 0.862 %, objectif 1.84 %, suiveur 2.665 %, 299 min maximum | 2.79 | +0.005 % | +0.091 % | 10 |
 | jouer le retour après un élan sur 600 min (force 1.5), volume ≥ 1.8 fois la normale ; stop 0.877 %, objectif 1.794 %, suiveur 2.028 %, 299 min maximum | 2.79 | +0.002 % | +0.084 % | 10 |
 | jouer le retour après un élan sur 600 min (force 1.5), volume ≥ 1.8 fois la normale ; stop 0.877 %, objectif 1.794 %, suiveur 2.689 %, 299 min maximum | 2.79 | +0.002 % | +0.084 % | 10 |
 | jouer le retour après un élan sur 600 min (force 1.5), volume ≥ 1.8 fois la normale ; stop 0.877 %, objectif 1.794 %, suiveur 1.819 %, 299 min maximum | 2.79 | +0.002 % | +0.084 % | 10 |
 | jouer le retour après un élan sur 600 min (force 1.5), volume ≥ 1.8 fois la normale ; stop 0.877 %, objectif 2.122 %, suiveur 2.028 %, 299 min maximum | 2.78 | +0.035 % | +0.141 % | 10 |
-| jouer le retour après un élan sur 600 min (force 1.5), volume ≥ 1.8 fois la normale ; stop 0.877 %, objectif 2.122 %, suiveur 2.039 %, 299 min maximum | 2.78 | +0.035 % | +0.141 % | 10 |
-| jouer le retour après un élan sur 600 min (force 1.5), volume ≥ 1.8 fois la normale ; stop 0.877 %, objectif 2.122 %, suiveur 2.63 %, 299 min maximum | 2.78 | +0.035 % | +0.141 % | 10 |
-| jouer le retour après un élan sur 600 min (force 1.5), volume ≥ 1.8 fois la normale ; stop 0.877 %, objectif 2.374 %, suiveur 2.905 %, 299 min maximum | 2.75 | +0.058 % | +0.157 % | 10 |
 
 ## Pourquoi les trades se ferment
 
@@ -139,7 +139,7 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1168 %, XRP 0.1131 %, BNB 0.1217 %, DOGE 0.1212 %, ADA 0.1815 %, LINK 0.1134 %, AVAX 0.1179 %, LTC 0.1253 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1169 %, XRP 0.1131 %, BNB 0.1217 %, DOGE 0.1212 %, ADA 0.1815 %, LINK 0.1134 %, AVAX 0.1179 %, LTC 0.1253 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 221 relevés, 0 erreurs. Labo : 14550 essais réels, 14525 sur faux marché. 
+Technique : 340 relevés, 0 erreurs. Labo : 19819 essais réels, 19795 sur faux marché. 
 
