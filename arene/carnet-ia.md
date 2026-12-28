@@ -1,6 +1,6 @@
 # Journal du labo
 
-601548 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 279, dont 14 retenues.
+602546 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 282, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -21,14 +21,16 @@ Contrôle des mesures, valeur médiane : rsi 48.7, bollinger 46.2, acheteurs 48.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 44.9 et bollinger < 9.46 et ma200 < -1.99 et serie < 1.2 ; long seulement ; stop 0.62 %, objectif 6.65 %, suiveur 1.59 %, 315 min max | 1.14 | +0.17 % | 34 % | +0.19 % |
 
 ## Ce que l'IA retient
 
-Les stratégies abandonnées mettent en évidence des conditions d'entrée qui sont soit trop restrictives (comme les volumes élevés ou la part des achats), soit entrées contre le graphique. De plus, des stops trop faibles par rapport à l'agitation du marché ont également conduit à des pertes importantes.
+Les pertes et les abandons suggèrent que certaines entrées ont été prises contre le graphique et/ou en situation de forte agitation. Les entrées contre le graphique ou en forte volatilité augmentent les risques. Il faut donc être plus prudent sur ces conditions et privilégier les situations où le graphique est en faveur de l'entrée.
 
 ## Journal
 
+- 28/12 04:45 : Idée de l'IA « Volume et Acheteurs en Rétrogradation » : rejetée par le labo. acheteurs < 42 et volume1h > 2 ; long seulement ; stop 0.5 %, objectif 7 %, suiveur 1.3 %, 360 min max
+- 28/12 04:45 : Idée de l'IA « Mèches de Rejet et RSI Bas » : rejetée par le labo. meche > 0.2 et rsi < 30 ; long seulement ; stop 0.65 %, objectif 5 %, suiveur 1.3 %, 180 min max
+- 28/12 04:45 : Idée de l'IA « Foule et Force Relative avec Compression » : rejetée par le labo. compression > 0.35 et force < -0.5 et foule > 50 ; long seulement ; stop 0.7 %, objectif 6 %, suiveur 1.3 %, 240 min max
 - 28/12 04:36 : Idée de l'IA « Stratégie du RSI et de la Force » : rejetée par le labo. btc1h < -0.3 et force < -0.17 et ma200 < -3 et rsi > 80 ; long seulement ; stop 0.55 %, objectif 6.6 %, suiveur 1.3 %, 240 min max
 - 28/12 04:36 : Idée de l'IA « Stratégie de la Boulle Compressée et du » : rejetée par le labo. bollinger < 11 et compression > 0.4 et serie > 1.5 et volume1h < 1.6 ; long seulement ; stop 0.7 %, objectif 6.5 %, suiveur 1.3 %, 300 min max
 - 28/12 04:36 : Idée de l'IA « Stratégie des Mèches et de la Force » : rejetée par le labo. btc1h < -0.3 et ma200 < -3 et meche > 0.015 et place24 > -5 ; long seulement ; stop 0.65 %, objectif 6.65 %, suiveur 1.3 %, 360 min max
@@ -126,9 +128,6 @@ Les stratégies abandonnées mettent en évidence des conditions d'entrée qui s
 - 27/12 23:43 : Idée de l'IA « Stratégie des mèches de rejet » : rejetée par le labo. btc1h > 0.2 et ma200 < -3 et meche < -30 ; long seulement ; stop 0.5 %, objectif 4.5 %, suiveur 1.3 %, 300 min max
 - 27/12 23:43 : Idée de l'IA « Stratégie de la compression avant l'expé » : rejetée par le labo. btc1h < -0.2 et compression < 20 et meche > 70 ; long seulement ; stop 0.7 %, objectif 5.5 %, suiveur 1.3 %, 240 min max
 - 27/12 23:43 : Idée de l'IA « Stratégie des désaccords » : rejetée par le labo. btc1h > 0.3 et foule < 30 et m15 > 0.2 ; long seulement ; stop 0.6 %, objectif 3.5 %, suiveur 1.3 %, 120 min max
-- 27/12 23:40 : S32 entre en direct (à l'essai) : acheteurs < 44.8 et ma200 < -1.96 et serie < -1.32 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.69 %, 315 min max
-- 27/12 23:33 : Idée de l'IA « Stratégie de miroir entre les coins » : rejetée par le labo. btc1h < -0.4 et ma200 < -2.5 et place24 > 35 et serie > 1 ; long seulement ; stop 0.6 %, objectif 6 %, suiveur 1.3 %, 240 min max
-- 27/12 23:33 : Idée de l'IA « Stratégie de meche de rejet et épuisemem » : rejetée par le labo. btc15 < -0.3 et foule > 55 et meche > 70 et volume > 1.5 ; long seulement ; stop 0.5 %, objectif 3.5 %, suiveur 1.3 %, 300 min max
 
 ## Abandonnées
 
