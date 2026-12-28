@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 28 (28/12 03:30), force relative, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 114 trades, 48 gagnants, moyenne -0.79% par trade, total -44.92$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance
+- Entrée trop tardive
+- Stop trop serré
+- Gain laissé filer
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 27 (28/12 02:59), force relative, levier x3
 
 Résultat avec ces règles : 1 trades, 1 gagnants, moyenne +8.70% par trade, total +4.35$.
@@ -592,6 +613,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 73 trades, 31 gagnants, moyenne -0.87% par trade, total -31.59$
 
 ## Analyse de chaque trade
+
+**28/12 03:30, BTC : estimé -2.5 %, obtenu +8.7 % (+4.35 $)**
+
+- Bilan : 114 trades, 48 gagnants, moyenne -0.79% par trade, total -44.92$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Ne pas attendre trop longtemps avant d'œ
+- Problème : Mauvais sens par rapport à la tendance
+- Problème : Entrée trop tardive
+- Problème : Stop trop serré
+- Problème : Gain laissé filer
+- Décision : règles corrigées
 
 **28/12 02:59, SKY : estimé +2.5 %, obtenu -1.3 % (-0.65 $)**
 
