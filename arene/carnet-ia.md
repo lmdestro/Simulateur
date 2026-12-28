@@ -1,14 +1,14 @@
 # Journal du labo
 
-702515 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 336, dont 14 retenues.
+703880 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 336, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 47.8, bollinger 44.3, acheteurs 48.9, place24 46.3 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 47.8, bollinger 44.1, acheteurs 48.9, place24 46.3 (attendu : vers 50).
 
 ## Stratégies en direct
 
-- **S30** (labo, « croisement ») : acheteurs < 41.6 et btc15 < 0.24 et ma200 < -2.38 et rsi < 85.7 ; long seulement ; stop 0.86 %, objectif 8 %, suiveur 2 %, 320 min max. En direct : 5 trades, -25.81 $. Attendu au labo : +0.26 % du prix par trade.
+- **S30** (labo, « croisement ») : acheteurs < 41.6 et btc15 < 0.24 et ma200 < -2.38 et rsi < 85.7 ; long seulement ; stop 0.86 %, objectif 8 %, suiveur 2 %, 320 min max. En direct : 6 trades, -30.67 $. Attendu au labo : +0.26 % du prix par trade.
 - **S33** (labo, « croisement ») : acheteurs < 44.9 et bollinger < 7.91 et h4 < -1.41 ; long seulement ; stop 0.61 %, objectif 2.67 %, suiveur 2.3 %, 430 min max. En direct : 9 trades, -34.31 $. Attendu au labo : +0.05 % du prix par trade.
 - **S34** (labo, « croisement ») : bollinger < 11.3 et btc1h < -0.32 et ma200 < -2.42 et meche > 0.0175 ; long seulement ; stop 0.59 %, objectif 3.33 %, suiveur 3.53 %, 260 min max. En direct : 3 trades, -11.31 $. Attendu au labo : +0.24 % du prix par trade.
 - **S35** (labo, « croisement ») : acheteurs < 44.9 et m15 < -0.0591 et ma200 < -2.26 et volume1h < 1.68 ; long seulement ; stop 0.57 %, objectif 6.65 %, suiveur 1.84 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.16 % du prix par trade.
@@ -21,9 +21,7 @@ Contrôle des mesures, valeur médiane : rsi 47.8, bollinger 44.3, acheteurs 48.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 44.9 et btc15 < -0.029 et ma200 < -2.35 et macd < 0.0345 ; long seulement ; stop 0.66 %, objectif 2.48 %, suiveur 1.69 %, 440 min max | 0.95 | +0.01 % | 32 % | +0.18 % |
-| acheteurs < 44.9 et bollinger < 9.4 et foule < 84.8 et ma200 < -2.44 ; long seulement ; stop 0.73 %, objectif 2.37 %, suiveur 1.69 %, 480 min max | 0.84 | +0.14 % | 38 % | +0.16 % |
-| acheteurs < 44.9 et bollinger < 9.4 et h4 < 0.796 et ma200 < -2.23 ; long seulement ; stop 0.89 %, objectif 2.48 %, suiveur 1.69 %, 440 min max | 0.58 | +0.11 % | 43 % | +0.29 % |
+| acheteurs < 44.9 et ma200 < -2.2 et place24 > 1.75 ; long seulement ; stop 0.73 %, objectif 2.33 %, suiveur 1.69 %, 440 min max | 1.03 | +0.02 % | 35 % | +0.18 % |
 
 ## Ce que l'IA retient
 
@@ -146,6 +144,7 @@ Les pertes et les abandons révèlent plusieurs points importants. La plupart de
 
 ## Enquêtes sur les dernières pertes
 
+- ONDO (S30, -4.87 $) : volume pendant le trade : x0.9 la normale (x0.8 à l'entrée) ; part des achats pendant le trade : 33% ; Bitcoin a fait -0.12% pendant le trade ; résistance à 0.94% du prix d'entrée, avant ton objectif de 8% ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - ETH (S32, -4.49 $) : volume pendant le trade : x1.0 la normale (x1.8 à l'entrée) ; part des achats pendant le trade : 44% ; Bitcoin a fait -0.46% pendant le trade : le marché entier est allé contre toi ; résistance à 1.47% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.61% plus petit que l'agitation normale sur 1h (0.6%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - QNT (S32, -3.82 $) : volume pendant le trade : x3.4 la normale (x1.0 à l'entrée) ; part des achats pendant le trade : 44% ; Bitcoin a fait -0.29% pendant le trade : le marché entier est allé contre toi ; résistance à 1.09% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.61% plus petit que l'agitation normale sur 1h (0.7%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - ZRO (S27, -9.48 $) : volume pendant le trade : x1.3 la normale (x1.8 à l'entrée) ; part des achats pendant le trade : 53% ; Bitcoin a fait -0.45% pendant le trade : le marché entier est allé contre toi ; résistance à 2.87% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (1.8%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
@@ -160,4 +159,3 @@ Les pertes et les abandons révèlent plusieurs points importants. La plupart de
 - QNT (S32, -3.98 $) : volume pendant le trade : x1.7 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 16% ; Bitcoin a fait +0.25% pendant le trade ; résistance à 0.63% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.61% plus petit que l'agitation normale sur 1h (0.7%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - HBAR (S34, -3.47 $) : volume pendant le trade : x0.9 la normale (x1.0 à l'entrée) ; part des achats pendant le trade : 45% ; Bitcoin a fait -0.23% pendant le trade : le marché entier est allé contre toi ; résistance à 1.25% du prix d'entrée, avant ton objectif de 3.33% ; stop de 0.59% plus petit que l'agitation normale sur 1h (0.9%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : No Merry Christmas for crypto as holiday hacks hit record high ; Bitcoin slips to $48.5K as Christmas rally loses steam again
 - DASH (S27, -2.94 $) : volume pendant le trade : x0.9 la normale (x1.6 à l'entrée) ; part des achats pendant le trade : 48% ; Bitcoin a fait -0.22% pendant le trade : le marché entier est allé contre toi ; résistance à 1.97% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : No Merry Christmas for crypto as holiday hacks hit record high ; Bitcoin slips to $48.5K as Christmas rally loses steam again
-- NEAR (S32, -3.76 $) : volume pendant le trade : x2.6 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 36% ; Bitcoin a fait +0.02% pendant le trade ; résistance à 2.04% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.61% plus petit que l'agitation normale sur 1h (1.1%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : No Merry Christmas for crypto as holiday hacks hit record high ; Bitcoin slips to $48.5K as Christmas rally loses steam again
