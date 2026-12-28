@@ -1,10 +1,10 @@
 # Journal du labo
 
-511180 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 228, dont 10 retenues.
+512439 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 228, dont 10 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 49.2, bollinger 47.6, acheteurs 49.1, place24 52.1 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 49.2, bollinger 47.3, acheteurs 49.1, place24 52.0 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -21,6 +21,7 @@ Contrôle des mesures, valeur médiane : rsi 49.2, bollinger 47.6, acheteurs 49.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
+| acheteurs < 44.9 et btc1h < -0.321 et ma200 < -1.91 ; long seulement ; stop 0.61 %, objectif 6.62 %, suiveur 1.69 %, 415 min max | 1.86 | +0.22 % | 34 % | +0.23 % |
 
 ## Ce que l'IA retient
 
@@ -138,6 +139,7 @@ Les pertes et les abandons suggèrent que les entrées contre le graphique, le m
 
 ## Enquêtes sur les dernières pertes
 
+- WLD (S24, -4.16 $) : volume pendant le trade : x1.9 la normale (x2.3 à l'entrée) ; part des achats pendant le trade : 36% ; Bitcoin a fait +0.10% pendant le trade ; résistance à 2.68% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.66% plus petit que l'agitation normale sur 1h (1.0%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - ZRO (S26, -4.00 $) : volume pendant le trade : x10.1 la normale (x10.0 à l'entrée) ; part des achats pendant le trade : 48% ; Bitcoin a fait +0.04% pendant le trade ; résistance à 4.37% du prix d'entrée, avant ton objectif de 7.92% ; stop de 0.48% plus petit que l'agitation normale sur 1h (1.7%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - ZRO (S26, -4.84 $) : volume pendant le trade : x17.1 la normale (x0.4 à l'entrée) ; part des achats pendant le trade : 69% ; Bitcoin a fait +0.09% pendant le trade ; résistance à 5.03% du prix d'entrée, avant ton objectif de 7.92% ; stop de 0.48% plus petit que l'agitation normale sur 1h (1.7%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - STRK (S25, -7.62 $) : volume pendant le trade : x4.1 la normale (x2.0 à l'entrée) ; part des achats pendant le trade : 48% ; Bitcoin a fait -0.24% pendant le trade : le marché entier est allé contre toi ; résistance à 3.64% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.79% plus petit que l'agitation normale sur 1h (1.3%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
@@ -152,4 +154,3 @@ Les pertes et les abandons suggèrent que les entrées contre le graphique, le m
 - STRK (S25, -3.73 $) : volume pendant le trade : x3.2 la normale (x0.4 à l'entrée) ; part des achats pendant le trade : 53% ; Bitcoin a fait +0.11% pendant le trade ; résistance à 2.44% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.5% plus petit que l'agitation normale sur 1h (1.3%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - ALGO (S25, -4.89 $) : volume pendant le trade : x2.6 la normale (x0.8 à l'entrée) ; part des achats pendant le trade : 18% ; Bitcoin a fait -0.06% pendant le trade ; résistance à 1.95% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.5% plus petit que l'agitation normale sur 1h (0.9%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - ENA (S30, -4.85 $) : volume pendant le trade : x1.6 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 57% ; Bitcoin a fait -0.01% pendant le trade ; résistance à 1.50% du prix d'entrée, avant ton objectif de 8% ; stop de 0.86% plus petit que l'agitation normale sur 1h (1.0%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
-- ATOM (S29, -3.22 $) : volume pendant le trade : x2.6 la normale (x3.2 à l'entrée) ; part des achats pendant le trade : 51% ; Bitcoin a fait -0.58% pendant le trade : le marché entier est allé contre toi ; résistance à 1.63% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (0.6%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
