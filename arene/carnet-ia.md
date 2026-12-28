@@ -1,10 +1,10 @@
 # Journal du labo
 
-494069 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 216, dont 10 retenues.
+494882 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 216, dont 10 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 48.7, acheteurs 49.1, place24 52.6 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 48.6, acheteurs 49.1, place24 52.5 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -21,6 +21,7 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 48.7, acheteurs 49.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
+| acheteurs < 44.8 et bollinger < 9.53 et btc15 < 0.944 et ma200 < -1.98 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.89 %, 480 min max | 1.91 | +0.22 % | 33 % | +0.41 % |
 
 ## Ce que l'IA retient
 
@@ -138,6 +139,7 @@ Les pertes et les abandons montrent que les entrées contre le graphique et les 
 
 ## Enquêtes sur les dernières pertes
 
+- STRK (S25, -3.75 $) : volume pendant le trade : x1.9 la normale (x1.0 à l'entrée) ; part des achats pendant le trade : 51% ; Bitcoin a fait +0.12% pendant le trade ; résistance à 3.21% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.5% plus petit que l'agitation normale sur 1h (1.3%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - ENA (S25, -3.28 $) : volume pendant le trade : x3.5 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 34% ; Bitcoin a fait -0.13% pendant le trade ; résistance à 2.07% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.5% plus petit que l'agitation normale sur 1h (1.1%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - XLM (S29, -3.15 $) : volume pendant le trade : x5.6 la normale (x1.9 à l'entrée) ; part des achats pendant le trade : 65% ; Bitcoin a fait -0.20% pendant le trade : le marché entier est allé contre toi ; résistance à 1.33% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (0.6%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - ZRO (S26, -3.03 $) : volume pendant le trade : x0.4 la normale (x1.2 à l'entrée) ; part des achats pendant le trade : 62% ; Bitcoin a fait -0.20% pendant le trade : le marché entier est allé contre toi ; résistance à 3.88% du prix d'entrée, avant ton objectif de 7.92% ; stop de 0.48% plus petit que l'agitation normale sur 1h (1.3%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
@@ -152,4 +154,3 @@ Les pertes et les abandons montrent que les entrées contre le graphique et les 
 - UNI (S24, -3.81 $) : volume pendant le trade : x0.7 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 45% ; Bitcoin a fait -0.74% pendant le trade : le marché entier est allé contre toi ; résistance à 0.51% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.66% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - FIL (S25, -3.55 $) : volume pendant le trade : x2.6 la normale (x1.0 à l'entrée) ; part des achats pendant le trade : 38% ; Bitcoin a fait -0.85% pendant le trade : le marché entier est allé contre toi ; résistance à 2.30% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.5% plus petit que l'agitation normale sur 1h (0.9%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - TAO (S29, -3.81 $) : volume pendant le trade : x0.6 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 35% ; Bitcoin a fait -0.25% pendant le trade : le marché entier est allé contre toi ; résistance à 0.28% du prix d'entrée : entrée collée à l'obstacle, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (0.9%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
-- INJ (S29, -3.17 $) : volume pendant le trade : x1.5 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 24% ; Bitcoin a fait -0.78% pendant le trade : le marché entier est allé contre toi ; résistance à 1.70% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
