@@ -1,6 +1,6 @@
 # Journal du labo
 
-727248 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 348, dont 14 retenues.
+728282 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 351, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -9,9 +9,9 @@ Contrôle des mesures, valeur médiane : rsi 46.7, bollinger 41.7, acheteurs 48.
 ## Stratégies en direct
 
 - **S33** (labo, « croisement ») : acheteurs < 34 et bollinger < 7.91 et h4 < -1.41 ; long seulement ; stop 0.76 %, objectif 2.67 %, suiveur 2.3 %, 430 min max. En direct : 17 trades, -66.16 $. Attendu au labo : +0.10 % du prix par trade.
-- **S35** (labo, « croisement ») : acheteurs < 44.9 et m15 < -0.0591 et ma200 < -2.26 et volume1h < 1.68 ; long seulement ; stop 0.57 %, objectif 6.65 %, suiveur 1.84 %, 320 min max. En direct : 7 trades, -28.39 $. Attendu au labo : +0.16 % du prix par trade.
+- **S35** (labo, « croisement ») : acheteurs < 44.9 et m15 < -0.0891 et ma200 < -2.26 et volume1h < 1.68 ; long seulement ; stop 0.57 %, objectif 6.65 %, suiveur 1.84 %, 415 min max. En direct : 8 trades, -31.74 $. Attendu au labo : +0.16 % du prix par trade.
 - **S36** (labo, « croisement ») : acheteurs < 44.9 et compression > 0.502 et ma200 < -2.32 ; long seulement ; stop 0.61 %, objectif 6.41 %, suiveur 1.69 %, 295 min max. En direct : 5 trades, -19.31 $. Attendu au labo : +0.04 % du prix par trade.
-- **S37** (labo, « croisement ») : acheteurs < 44.9 et btc1h < -0.328 et ma20 < -0.547 et ma200 < -1.98 ; long seulement ; stop 0.61 %, objectif 8 %, suiveur 1.69 %, 430 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.45 % du prix par trade.
+- **S37** (labo, « croisement ») : acheteurs < 44.9 et btc1h < -0.328 et ma20 < -0.547 et ma200 < -1.98 ; long seulement ; stop 0.61 %, objectif 8 %, suiveur 1.69 %, 430 min max. En direct : 2 trades, -7.29 $. Attendu au labo : +0.45 % du prix par trade.
 - **S38** (labo, « croisement ») : acheteurs < 44.9 et ma200 < -2.31 et meche > 0.0174 ; long seulement ; stop 1.04 %, objectif 2.35 %, suiveur 1.69 %, 440 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.14 % du prix par trade.
 - **S39** (labo, « croisement ») : acheteurs < 44.9 et h4 < 0.602 et ma200 < -2.44 et macd < 0.0454 ; long seulement ; stop 0.72 %, objectif 2.35 %, suiveur 2.67 %, 440 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.05 % du prix par trade.
 
@@ -19,9 +19,18 @@ Contrôle des mesures, valeur médiane : rsi 46.7, bollinger 41.7, acheteurs 48.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
+| acheteurs < 44.9 et m15 < -0.0891 et ma200 < -2.26 et volume1h < 1.68 ; long seulement ; stop 0.57 %, objectif 6.65 %, suiveur 1.84 %, 415 min max | 2.31 | +0.16 % | 29 % | +0.05 % |
+
+## Ce que l'IA retient
+
+Les stratégies abandonnées et les pertes récentes suggèrent que des entrées contre le graphique ou des conditions de volatilité élevée ne sont pas favorables. Il est crucial de respecter le sens du marché et d'éviter des situations de forte agitation. Cela dit, nous pouvons inventer des stratégies qui incorporent des mesures uniques et innovantes.
 
 ## Journal
 
+- 28/12 08:42 : S35 perd -31.74 $ : ajustement 1/3 -> acheteurs < 44.9 et m15 < -0.0891 et ma200 < -2.26 et volume1h < 1.68 ; long seulement ; stop 0.57 %, objectif 6.65 %, suiveur 1.84 %, 415 min max
+- 28/12 08:41 : Idée de l'IA « Stratégie des mèches de rejet et du RSI » : rejetée par le labo. btc1h < -0.3 et ma200 > -2.5 et meche > 0.1 et rsi < 30 ; long seulement ; stop 0.6 %, objectif 2 %, suiveur 1.3 %, 180 min max
+- 28/12 08:41 : Idée de l'IA « Stratégie de compression avant explosion » : rejetée par le labo. btc1h > 0.15 et compression < 0.3 et ma200 < -1.5 et place24 > 0.5 ; long seulement ; stop 0.4 %, objectif 4 %, suiveur 1.3 %, 240 min max
+- 28/12 08:41 : Idée de l'IA « Stratégie du comportement de la foule et » : rejetée par le labo. btc1h > 0.2 et foule > 70 et ma200 < -2 et meche > 0 ; long seulement ; stop 0.5 %, objectif 3 %, suiveur 1.3 %, 300 min max
 - 28/12 08:27 : Idée de l'IA « Strategy C Mèches de rejet et Acheteurs » : rejetée par le labo. acheteurs > 40 et meche > 0.02 ; long seulement ; stop 0.7 %, objectif 6 %, suiveur 1.3 %, 240 min max
 - 28/12 08:27 : Idée de l'IA « Strategy B Compression et Volume » : rejetée par le labo. compression > 0.7 et volume1h > 1.5 ; long seulement ; stop 0.5 %, objectif 5 %, suiveur 1.3 %, 300 min max
 - 28/12 08:27 : Idée de l'IA « Strategy A Comportement de la foule et圧 » : rejetée par le labo. btc1h < -0.4 et foule < 30 ; long seulement ; stop 0.6 %, objectif 4 %, suiveur 1.3 %, 120 min max
@@ -118,10 +127,6 @@ Contrôle des mesures, valeur médiane : rsi 46.7, bollinger 41.7, acheteurs 48.
 - 28/12 04:06 : Idée de l'IA « Comportement de la foule et épuisement à » : rejetée par le labo. acheteurs < 44.9 et btc1h < -0.25 et place24 > 75 et volume1h > 1.3 ; long seulement ; stop 0.65 %, objectif 6.5 %, suiveur 1.3 %, 300 min max
 - 28/12 03:56 : Idée de l'IA « Combinaison foule et ma50 » : rejetée par le labo. btc15 > 0.2 et foule > 55 et ma50 > 0.5 ; long seulement ; stop 0.6 %, objectif 5 %, suiveur 1.3 %, 300 min max
 - 28/12 03:56 : Idée de l'IA « Combinaison compression et ma200 » : rejetée par le labo. btc1h < -0.3 et compression < 0.5 et ma200 < -3.5 ; long seulement ; stop 0.5 %, objectif 6 %, suiveur 1.3 %, 240 min max
-- 28/12 03:56 : Idée de l'IA « Combinaison volume et rejet » : rejetée par le labo. btc15 < -0.5 et meche > 0.05 et volume1h > 2 ; long seulement ; stop 0.8 %, objectif 4 %, suiveur 1.3 %, 180 min max
-- 28/12 03:47 : Idée de l'IA « Stratégie des foules haussières avec ba » : rejetée par le labo. btc1h < -0.3 et foule > 50 et ma200 < -3.5 et volume1h > 1.8 ; long seulement ; stop 0.55 %, objectif 6.3 %, suiveur 1.3 %, 360 min max
-- 28/12 03:47 : Idée de l'IA « Stratégie des mèches de rejet avec press » : rejetée par le labo. btc1h > 0.5 et ma200 > -2 et meche > 20 et place24 > 15 ; long seulement ; stop 0.6 %, objectif 8 %, suiveur 1.3 %, 240 min max
-- 28/12 03:47 : Idée de l'IA « Stratégie du prix comprimé avec forte ré » : rejetée par le labo. btc1h > -0.25 et compression < 0.5 et ma200 < -2.5 et volume1h > 1.7 ; long seulement ; stop 0.5 %, objectif 6.5 %, suiveur 1.3 %, 180 min max
 
 ## Abandonnées
 
@@ -139,6 +144,8 @@ Contrôle des mesures, valeur médiane : rsi 46.7, bollinger 41.7, acheteurs 48.
 
 ## Enquêtes sur les dernières pertes
 
+- DOGE (S37, -3.69 $) : volume pendant le trade : x2.1 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 44% ; Bitcoin a fait -0.26% pendant le trade : le marché entier est allé contre toi ; résistance à 1.36% du prix d'entrée, avant ton objectif de 8% ; graphique à l'entrée : score -2/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
+- SUI (S37, -3.60 $) : volume pendant le trade : x4.2 la normale (x1.3 à l'entrée) ; part des achats pendant le trade : 30% ; Bitcoin a fait -0.15% pendant le trade ; résistance à 1.97% du prix d'entrée, avant ton objectif de 8% ; stop de 0.61% plus petit que l'agitation normale sur 1h (0.6%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - QNT (S36, -3.65 $) : volume pendant le trade : x2.5 la normale (x1.8 à l'entrée) ; part des achats pendant le trade : 29% ; Bitcoin a fait -0.47% pendant le trade : le marché entier est allé contre toi ; résistance à 2.16% du prix d'entrée, avant ton objectif de 6.41% ; stop de 0.61% plus petit que l'agitation normale sur 1h (0.7%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - XRP (S36, -3.62 $) : volume pendant le trade : x9.5 la normale (x1.8 à l'entrée) ; part des achats pendant le trade : 50% ; Bitcoin a fait -0.44% pendant le trade : le marché entier est allé contre toi ; résistance à 1.46% du prix d'entrée, avant ton objectif de 6.41% ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - UNI (S35, -3.90 $) : volume pendant le trade : x3.4 la normale (x1.2 à l'entrée) ; part des achats pendant le trade : 15% ; Bitcoin a fait -0.40% pendant le trade : le marché entier est allé contre toi ; résistance à 3.08% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.57% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
@@ -152,5 +159,3 @@ Contrôle des mesures, valeur médiane : rsi 46.7, bollinger 41.7, acheteurs 48.
 - BCH (S33, -3.82 $) : volume pendant le trade : x19.3 la normale (x1.6 à l'entrée) ; part des achats pendant le trade : 32% ; Bitcoin a fait -0.51% pendant le trade : le marché entier est allé contre toi ; résistance à 1.55% du prix d'entrée, avant ton objectif de 2.67% ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - LTC (S35, -3.45 $) : volume pendant le trade : x2.7 la normale (x1.3 à l'entrée) ; part des achats pendant le trade : 37% ; Bitcoin a fait -1.03% pendant le trade : le marché entier est allé contre toi ; résistance à 2.65% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.57% plus petit que l'agitation normale sur 1h (0.7%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - NEAR (S25, -4.51 $) : volume pendant le trade : x2.7 la normale (x3.8 à l'entrée) ; part des achats pendant le trade : 38% ; Bitcoin a fait -1.01% pendant le trade : le marché entier est allé contre toi ; résistance à 2.87% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.79% plus petit que l'agitation normale sur 1h (1.1%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
-- UNI (S33, -3.66 $) : volume pendant le trade : x1.6 la normale (x1.5 à l'entrée) ; part des achats pendant le trade : 35% ; Bitcoin a fait -0.71% pendant le trade : le marché entier est allé contre toi ; résistance à 2.29% du prix d'entrée, avant ton objectif de 2.67% ; stop de 0.61% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
-- XLM (S30, -5.00 $) : volume pendant le trade : x1.6 la normale (x4.1 à l'entrée) ; part des achats pendant le trade : 42% ; Bitcoin a fait -1.33% pendant le trade : le marché entier est allé contre toi ; résistance à 1.43% du prix d'entrée, avant ton objectif de 8% ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
