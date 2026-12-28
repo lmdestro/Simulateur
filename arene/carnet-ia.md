@@ -1,6 +1,6 @@
 # Journal du labo
 
-693746 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 330, dont 14 retenues.
+694742 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 330, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -19,8 +19,6 @@ Contrôle des mesures, valeur médiane : rsi 48.1, bollinger 44.8, acheteurs 49.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 44.9 et ma20 < -0.482 et ma200 < -2.27 et meche > -1.42e-11 ; long seulement ; stop 0.73 %, objectif 2.35 %, suiveur 1.82 %, 440 min max | 1.37 | +0.09 % | 35 % | +0.15 % |
-| acheteurs < 44.9 et btc1h < -0.328 et m15 < -0.0286 et ma200 < -1.84 ; long seulement ; stop 0.62 %, objectif 6.65 %, suiveur 1.77 %, 420 min max | 1.23 | +0.23 % | 33 % | +0.03 % |
 
 ## Ce que l'IA retient
 
@@ -143,6 +141,7 @@ Les analyses précédentes ont démontré qu'entrer dans une position contre le 
 
 ## Enquêtes sur les dernières pertes
 
+- ENA (S25, -4.57 $) : volume pendant le trade : x0.7 la normale (x0.8 à l'entrée) ; part des achats pendant le trade : 19% ; Bitcoin a fait +0.23% pendant le trade ; résistance à 1.87% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.79% plus petit que l'agitation normale sur 1h (0.9%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - LTC (S31, -2.35 $) : volume pendant le trade : x0.7 la normale (x2.4 à l'entrée) ; part des achats pendant le trade : 47% ; Bitcoin a fait -1.33% pendant le trade : le marché entier est allé contre toi ; résistance à 1.23% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.62% plus petit que l'agitation normale sur 1h (0.7%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - UNI (S32, -3.74 $) : volume pendant le trade : x1.8 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 33% ; Bitcoin a fait +0.01% pendant le trade ; résistance à 1.54% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.61% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score -2/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - ARB (S25, -4.57 $) : volume pendant le trade : x1.0 la normale (x1.9 à l'entrée) ; part des achats pendant le trade : 61% ; Bitcoin a fait +0.23% pendant le trade ; résistance à 1.22% du prix d'entrée, avant ton objectif de 6.38% ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
@@ -157,4 +156,3 @@ Les analyses précédentes ont démontré qu'entrer dans une position contre le 
 - STRK (S34, -4.11 $) : volume pendant le trade : x0.6 la normale (x0.2 à l'entrée) ; part des achats pendant le trade : 49% ; Bitcoin a fait -0.61% pendant le trade : le marché entier est allé contre toi ; résistance à 1.60% du prix d'entrée, avant ton objectif de 3.33% ; stop de 0.59% plus petit que l'agitation normale sur 1h (1.2%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : No Merry Christmas for crypto as holiday hacks hit record high ; Bitcoin slips to $48.5K as Christmas rally loses steam again
 - MORPHO (S30, -5.46 $) : volume pendant le trade : x0.7 la normale (x0.6 à l'entrée) ; part des achats pendant le trade : 73% ; Bitcoin a fait -0.51% pendant le trade : le marché entier est allé contre toi ; résistance à 1.12% du prix d'entrée, avant ton objectif de 8% ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : No Merry Christmas for crypto as holiday hacks hit record high ; Bitcoin slips to $48.5K as Christmas rally loses steam again
 - ENA (S25, -4.55 $) : volume pendant le trade : x0.9 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 26% ; Bitcoin a fait -0.69% pendant le trade : le marché entier est allé contre toi ; résistance à 2.34% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.79% plus petit que l'agitation normale sur 1h (1.1%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : No Merry Christmas for crypto as holiday hacks hit record high ; Bitcoin slips to $48.5K as Christmas rally loses steam again
-- ARB (S31, -4.04 $) : volume pendant le trade : x1.0 la normale (x1.2 à l'entrée) ; part des achats pendant le trade : 56% ; Bitcoin a fait -0.44% pendant le trade : le marché entier est allé contre toi ; résistance à 1.52% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.62% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
