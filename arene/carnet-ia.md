@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 48 (28/12 12:22), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 159 trades, 71 gagnants, moyenne -0.33% par trade, total -26.02$
+
+Causes des pertes, selon elle :
+
+- Perte importante et position récente
+- Sortie prématurée
+- Stop trop serré
+- Gain laissé filer
+
+Ses nouvelles règles :
+
+- Sélectionnez les coins avec une tendance 1h et 4h positive et un volume supérieur à la normale (levier 3 à 10)
+- Fixez le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne laissez pas trop de temps s'écouler avant d'entrer dans les tendances et assurez-vous d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmentez la vigilance sur les sorties prématurées, et ne laissez pas filer les gains
+- Gardez plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 47 (28/12 12:14), suivi d'élan, levier x3
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -9.68% par trade, total -4.84$.
@@ -1018,6 +1039,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 12:22, ZRO : estimé -2.5 %, obtenu -9.7 % (-4.84 $)**
+
+- Bilan : 159 trades, 71 gagnants, moyenne -0.33% par trade, total -26.02$
+- Ce qui marche : Suivez l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixez le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Ne laissez pas trop de temps s'écouler
+- Problème : Perte importante et position récente
+- Problème : Sortie prématurée
+- Problème : Stop trop serré
+- Problème : Gain laissé filer
+- Décision : règles corrigées
+
 **28/12 12:14, NEAR : estimé +2.5 %, obtenu +1.3 % (+0.64 $)**
 
 - Bilan : 71 gagnants, 87 trades, 33 gagnants, 45 gagnants, 54 gagnants, 17 gagnants, 4 gagnants, 19 gagnants, 31 gagnants, 15 gagnants, 45 gagnants
@@ -1600,15 +1631,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Stop trop serré
 - Problème : Gain laissé filer
 - Problème : Levier trop gros
-- Décision : règles corrigées
-
-**27/12 16:12, STRK : estimé +2.5 %, obtenu -6.3 % (-3.17 $)**
-
-- Bilan : 26 gagnants, 33 perdants, moyenne -1.04% par trade, total -30.63$
-- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale, fixer le stop à -2.5% et l'objectif à +4%, garder plusieurs positions ouvertes sur des coins différents, ne pas attendre trop longtemps d'
-- Problème : Entrée trop tardive dans certaines tendances
-- Problème : Stop trop serré, le prix repart parfois dans le sens du trade après la sortie
-- Problème : Gain laissé filer dans certains trades
-- Problème : Levier trop gros dans certains trades, amplifiant les pertes
 - Décision : règles corrigées
 
