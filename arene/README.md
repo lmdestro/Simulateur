@@ -1,6 +1,6 @@
-# Solde : 1018.83 $
+# Solde : 1023.43 $
 
-Argent libre : **969.49 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 02:34.
+Argent libre : **969.49 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 02:36.
 
 ✅ Trades gagnants : **13** &nbsp; ❌ Trades perdants : **4**
 
@@ -10,7 +10,7 @@ Gain ou perte depuis le début, remises comprises : **+19.49 $**
 
 | Trade | Entrée → actuel | Misé | PNL |
 |---|---|---|---|
-| **BTC** Long x50 | 48 913.76 $ → 48 908.37 $ | 50 $ | 🔴 **-0.65 $** (-1 %) |
+| **BTC** Long x50 | 48 913.76 $ → 48 998.24 $ | 50 $ | 🟢 **+3.94 $** (+8 %) |
 
 ## Derniers trades fermés
 
