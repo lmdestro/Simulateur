@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 22.9 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 23.0 h simulées.
 
 ## Stratégies en jeu
 
@@ -8,9 +8,9 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 
 ✨ = stratégie qu'il a inventée, à partir de 37 indicateurs et 22 stratégies classiques.
 
-- **B22** : jouer contre pente de régression 600 min (force 1.5), volume ≥ 1.2 fois la normale ; stop 0.886 %, objectif 5.704 %, suiveur 3 %, 299 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.107 % du prix par trade. Note 1.61. Sur prix inédits : 157 trades, +0.032 % en moyenne.
+- **B22** : jouer contre pente de régression 600 min (force 1.5), volume ≥ 1.2 fois la normale ; stop 0.886 %, objectif 5.704 %, suiveur 3 %, 299 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.093 % du prix par trade. Note 1.51. Sur prix inédits : 157 trades, +0.015 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.11. 45289 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 12, réussis : 1 (8 %). Sur un faux marché, où tout est dû à la chance : 0 sur 11 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.11. 50143 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 24, réussis : 1 (4 %). Sur un faux marché, où tout est dû à la chance : 0 sur 11 (0 %).
 
 ## Banc d'essai
 
@@ -21,23 +21,23 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 ## Apprenties (sans argent)
 
-- **A5** : jouer le retour après un élan sur 600 min (force 1.5), volume ≥ 3 fois la normale ; stop 0.877 %, objectif 2.122 %, suiveur 2.028 %, 299 min maximum. Examen : 107 trades, -0.074 %.
-- **A6** : ✨ jouer contre (pente de régression 600 min et (élan 600 min moins VWAP 60 min)) (force 1.89), tendance 120 min ≥ 0.5, volume ≥ 1.2 fois la normale ; stop 0.883 %, objectif 3.48 %, suiveur 2.974 %, 480 min maximum. Examen : 33 trades, +0.594 %.
-- **A7** : ✨ suivre cassure (Donchian) 120 min (force 1.84), tendance 120 min ≥ 0.5 ; stop 0.882 %, objectif 1.669 %, suiveur 1.996 %, 60 min maximum. Examen : 38 trades, -0.371 %.
-- **A8** : ✨ jouer contre ((RSI 600 min renforcé par cassure (Donchian) 10 min) et pente de régression 600 min) (force 1.87), volume ≥ 1.2 fois la normale ; stop 0.813 %, objectif 6 %, suiveur 1.298 %, 265 min maximum. Examen : 96 trades, +0.134 %.
+- **A5** : jouer le retour après un élan sur 600 min (force 1.5), volume ≥ 3 fois la normale ; stop 0.877 %, objectif 2.122 %, suiveur 2.028 %, 299 min maximum. Examen : 107 trades, -0.089 %.
+- **A6** : ✨ jouer contre (pente de régression 600 min et (élan 600 min moins VWAP 60 min)) (force 1.89), tendance 120 min ≥ 0.5, volume ≥ 1.2 fois la normale ; stop 0.883 %, objectif 3.48 %, suiveur 2.974 %, 480 min maximum. Examen : 33 trades, +0.580 %.
+- **A7** : ✨ suivre cassure (Donchian) 120 min (force 1.84), tendance 120 min ≥ 0.5 ; stop 0.882 %, objectif 1.669 %, suiveur 1.996 %, 60 min maximum. Examen : 38 trades, -0.389 %.
+- **A8** : ✨ jouer contre ((RSI 600 min renforcé par cassure (Donchian) 10 min) et pente de régression 600 min) (force 1.87), volume ≥ 1.2 fois la normale ; stop 0.813 %, objectif 6 %, suiveur 1.298 %, 265 min maximum. Examen : 96 trades, +0.109 %.
 
 ## Meilleures au labo
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.92) ; stop 0.835 %, objectif 5.036 %, suiveur 2.312 %, 299 min maximum | 3.60 | +0.161 % | +0.407 % | 12 |
-| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.92) ; stop 0.835 %, objectif 4.961 %, suiveur 2.312 %, 299 min maximum | 3.60 | +0.159 % | +0.399 % | 12 |
-| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.92) ; stop 0.835 %, objectif 4.961 %, suiveur 2.889 %, 299 min maximum | 3.59 | +0.160 % | +0.436 % | 12 |
-| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.92) ; stop 0.835 %, objectif 5.036 %, suiveur 3 %, 299 min maximum | 3.59 | +0.163 % | +0.442 % | 12 |
-| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.92) ; stop 0.835 %, objectif 4.873 %, suiveur 3 %, 299 min maximum | 3.58 | +0.159 % | +0.422 % | 12 |
-| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.92) ; stop 0.862 %, objectif 5.036 %, suiveur 3 %, 299 min maximum | 3.58 | +0.163 % | +0.460 % | 12 |
-| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.92) ; stop 0.835 %, objectif 4.542 %, suiveur 2.312 %, 299 min maximum | 3.57 | +0.149 % | +0.373 % | 12 |
-| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.92) ; stop 0.835 %, objectif 6 %, suiveur 2.312 %, 299 min maximum | 3.56 | +0.174 % | +0.384 % | 12 |
+| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.92) ; stop 0.835 %, objectif 4.961 %, suiveur 2.889 %, 299 min maximum | 3.11 | +0.141 % | +0.418 % | 12 |
+| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.92) ; stop 0.835 %, objectif 5.036 %, suiveur 3 %, 299 min maximum | 3.10 | +0.144 % | +0.426 % | 12 |
+| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.92) ; stop 0.835 %, objectif 5.036 %, suiveur 2.312 %, 299 min maximum | 3.09 | +0.142 % | +0.389 % | 12 |
+| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.92) ; stop 0.835 %, objectif 4.961 %, suiveur 2.312 %, 299 min maximum | 3.09 | +0.140 % | +0.382 % | 12 |
+| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.92) ; stop 0.835 %, objectif 5.036 %, suiveur 2.229 %, 299 min maximum | 3.05 | +0.142 % | +0.349 % | 12 |
+| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.92) ; stop 0.835 %, objectif 5.911 %, suiveur 2.889 %, 299 min maximum | 3.05 | +0.155 % | +0.412 % | 12 |
+| ✨ jouer contre ((OBV 60 min et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.9) ; stop 0.862 %, objectif 5.092 %, suiveur 3 %, 299 min maximum | 3.05 | +0.151 % | +0.421 % | 12 |
+| ✨ jouer contre ((OBV 60 min et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.9) ; stop 0.862 %, objectif 5.092 %, suiveur 2.486 %, 299 min maximum | 3.04 | +0.147 % | +0.395 % | 12 |
 
 ## Pourquoi les trades se ferment
 
@@ -141,5 +141,5 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1169 %, XRP 0.1131 %, BNB 0.1218 %, DOGE 0.1213 %, ADA 0.1816 %, LINK 0.1134 %, AVAX 0.1179 %, LTC 0.1253 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 938 relevés, 0 erreurs. Labo : 45289 essais réels, 45264 sur faux marché. 
+Technique : 1057 relevés, 0 erreurs. Labo : 50143 essais réels, 50102 sur faux marché. 
 
