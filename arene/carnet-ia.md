@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 39 (28/12 08:00), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 127 trades, 53 gagnants, moyenne -0.72% par trade, total -45.89$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance : 3 trades perdus (ARB, ZEC, NEAR) ont été entrés dans le mauvais sens par rapport à la tendance à court terme.
+- Entrée trop tardive : 2 trades perdus (SKY, STRK) ont été entrés trop tard, après que la tendance ait commencé à se confirmer.
+- Stop trop serré : 2 trades perdus (STRK, ZEC) ont été sortis trop tôt, laissant le prix repartir dans le sens du trade.
+- Gain laissé filer : 1 trade gagné (PUMP) a été sorti trop tôt, laissant le gain potentiel se transformer en perte.
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 38 (28/12 07:50), suivi d'élan, levier x3
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -8.55% par trade, total -4.28$.
@@ -826,6 +847,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 08:00, PUMP : estimé +5 %, obtenu -8.6 % (-4.28 $)**
+
+- Bilan : 127 trades, 53 gagnants, moyenne -0.72% par trade, total -45.89$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4%.
+- Problème : Mauvais sens par rapport à la tendance : 3 trades perdus (ARB, ZEC, NEAR) ont été entrés dans le mauvais sens par rapport à la tendance à court terme.
+- Problème : Entrée trop tardive : 2 trades perdus (SKY, STRK) ont été entrés trop tard, après que la tendance ait commencé à se confirmer.
+- Problème : Stop trop serré : 2 trades perdus (STRK, ZEC) ont été sortis trop tôt, laissant le prix repartir dans le sens du trade.
+- Problème : Gain laissé filer : 1 trade gagné (PUMP) a été sorti trop tôt, laissant le gain potentiel se transformer en perte.
+- Décision : règles corrigées
+
 **28/12 07:50, ZEC : estimé +2.5 %, obtenu -8.2 % (-4.09 $)**
 
 - Bilan : Gagner plus de temps avant l'entrée, ajuster le stop et l'objectif, limiter le levier
@@ -1404,14 +1435,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Le levier trop gros a été une cause majeure de pertes, notamment dans le trade GRAM long x10 où un levier de 10 a conduit à une perte de 21.5%.
 - Problème : L'entrée trop tardive a également été un facteur, comme dans le trade GRAM long x10 où le prix a continué à baisser après la sortie.
 - Problème : Le stop trop serré a également été un facteur de perte, comme dans le trade GRAM long x10 où le prix a rebondi après la sortie.
-- Décision : règles gardées
-
-**26/12 23:33, STRK : estimé +2.4 %, obtenu +4.5 % (+2.23 $) ; PUMP : estimé +2.5 %, obtenu +5.1 % (+2.56 $)**
-
-- Bilan : La version 3 semble être la plus performante avec une moyenne de +4.79% par trade.
-- Ce qui marche : Les règles de suivi de l'élan et de prise des excès fonctionnent bien, surtout avec un levier de 3 à 10. Les sorties prises par l'IA sont également efficaces.
-- Problème : Le levier était trop élevé dans le trade GRAM, ce qui a amplifié la perte.
-- Problème : Le stop a été atteint trop tôt dans le trade GRAM, ce qui a coupé la position trop tôt.
-- Problème : Le trade GRAM a été ouvert trop tardivement, manquant peut-être de l'élan initial de la tendance.
 - Décision : règles gardées
 
