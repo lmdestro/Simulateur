@@ -12,7 +12,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B19** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après accélération 600 min) si volatilité (ATR) 10 min ≥ 0.7) (force 2.89), volume ≥ 1.2 fois la normale ; stop 1.118 %, objectif 1.875 %, suiveur 1.443 %, 207 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.669 % du prix par trade. Note 2.92. Sur prix inédits : 42 trades, +0.005 % en moyenne.
 - **B20** : ✨ jouer contre (accélération du flux 120 min ou (bougie englobante 300 min renforcé par divergence prix et volume 600 min)) (force 1.14), tendance 120 min ≥ 1, volume ≥ 1.8 fois la normale ; stop 0.79 %, objectif 1.6 %, suiveur 1.235 %, 54 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.245 % du prix par trade. Note 1.62. Sur prix inédits : 34 trades, +0.108 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 6.48. 383839 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 80, réussis : 6.
+🏆 = meilleure que la chance. Note à atteindre : 6.48. 399958 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 80, réussis : 6.
 
 ## Banc d'essai
 
@@ -30,14 +30,14 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (stochastique 600 min moins bougie englobante 30 min) si volatilité (ATR) 5 min ≤ 0.7) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par pente 5 min ≥ -1 ; stop 1.053 %, objectif 1.091 %, suiveur 0.837 %, 214 min maximum | 4.87 | +0.172 % | +0.568 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (stochastique 600 min moins bougie englobante 30 min) si volatilité (ATR) 5 min ≤ 0.7) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par pente 5 min ≥ -1 ; stop 1.053 %, objectif 1.136 %, suiveur 0.837 %, 214 min maximum | 4.87 | +0.172 % | +0.563 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (stochastique 600 min moins bougie englobante 30 min) si volatilité (ATR) 5 min ≤ 0.7) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par pente 5 min ≥ -1 ; stop 1.053 %, objectif 1.091 %, suiveur 0.838 %, 214 min maximum | 4.87 | +0.172 % | +0.568 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (stochastique 600 min moins bougie englobante 30 min) si volatilité (ATR) 5 min ≤ 0.7) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par pente 5 min ≥ -1 ; stop 1.067 %, objectif 1.136 %, suiveur 0.837 %, 214 min maximum | 4.86 | +0.176 % | +0.561 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (stochastique 600 min moins bougie englobante 30 min) si volatilité (ATR) 5 min ≤ 0.7) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par pente 5 min ≥ -1 ; stop 1.067 %, objectif 1.136 %, suiveur 0.838 %, 214 min maximum | 4.86 | +0.176 % | +0.561 % | 3 |
-| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.81), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1, sort si moyennes 300 min se retourne de 2.2 ; stop 1.039 %, objectif 0.406 %, suiveur 1.716 %, 480 min maximum | 4.81 | +0.100 % | +0.170 % | 4 |
-| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.81), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1, sort si moyennes 300 min se retourne de 2.2 ; stop 1.039 %, objectif 0.406 %, suiveur 2.465 %, 480 min maximum | 4.81 | +0.100 % | +0.170 % | 4 |
-| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.81), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1, sort si moyennes 300 min se retourne de 2.2 ; stop 1.039 %, objectif 0.406 %, suiveur 0.837 %, 480 min maximum | 4.81 | +0.100 % | +0.170 % | 4 |
+| ✨ jouer contre (Chaikin 300 min plus accélération 600 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 1.369 %, 214 min maximum | 5.00 | +0.193 % | +0.488 % | 3 |
+| ✨ jouer contre (Chaikin 300 min plus accélération 600 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 0.968 %, 214 min maximum | 5.00 | +0.193 % | +0.525 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou DMI 120 min si volatilité (ATR) 60 min ≤ 1) (force 2.9), volume ≥ 1.2 fois la normale, confirmé par absorption 120 min ≥ -1, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 0.968 %, 214 min maximum | 4.98 | +0.168 % | +0.465 % | 4 |
+| ✨ jouer contre (Chaikin 300 min plus accélération 600 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.172 %, objectif 1.115 %, suiveur 0.968 %, 214 min maximum | 4.95 | +0.186 % | +0.516 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou DMI 120 min si volatilité (ATR) 60 min ≤ 1) (force 2.9), volume ≥ 1.2 fois la normale, confirmé par absorption 120 min ≥ -1, sort si vwap 30 min se retourne de 2.2 ; stop 1.185 %, objectif 1.115 %, suiveur 0.968 %, 214 min maximum | 4.94 | +0.164 % | +0.452 % | 4 |
+| ✨ jouer contre (Chaikin 300 min plus accélération 600 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.185 %, objectif 1.115 %, suiveur 0.968 %, 214 min maximum | 4.94 | +0.185 % | +0.515 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (stochastique 600 min moins bougie englobante 30 min) si volatilité (ATR) 5 min ≤ 0.7) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par pente 5 min ≥ -1 ; stop 1.053 %, objectif 1.115 %, suiveur 0.837 %, 214 min maximum | 4.93 | +0.177 % | +0.549 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou DMI 120 min si volatilité (ATR) 60 min ≤ 1) (force 2.9), volume ≥ 1.2 fois la normale, confirmé par absorption 120 min ≥ -1, sort si vwap 30 min se retourne de 2.2 ; stop 1.2 %, objectif 1.115 %, suiveur 0.968 %, 214 min maximum | 4.93 | +0.162 % | +0.450 % | 4 |
 
 ## Pourquoi les trades se ferment
 
@@ -137,5 +137,5 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1007 %, SOL 0.1171 %, XRP 0.1131 %, BNB 0.1220 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 2868 relevés, 0 erreurs. Labo : 383839 essais réels, 383730 sur faux marché. 
+Technique : 2988 relevés, 0 erreurs. Labo : 399958 essais réels, 399848 sur faux marché. 
 
