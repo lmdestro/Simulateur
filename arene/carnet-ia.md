@@ -1,6 +1,6 @@
 # Journal du labo
 
-673211 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 318, dont 14 retenues.
+674139 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 318, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -8,13 +8,14 @@ Contrôle des mesures, valeur médiane : rsi 48.0, bollinger 44.8, acheteurs 49.
 
 ## Stratégies en direct
 
-- **S25** (labo, « croisement ») : bollinger < 12.8 et ma200 < -2.64 ; long seulement ; stop 0.79 %, objectif 6.38 %, suiveur 3 %, 430 min max. En direct : 21 trades, -69.06 $. Attendu au labo : +0.11 % du prix par trade.
+- **S25** (labo, « croisement ») : bollinger < 12.8 et ma200 < -2.64 ; long seulement ; stop 0.79 %, objectif 6.38 %, suiveur 3 %, 430 min max. En direct : 22 trades, -77.53 $. Attendu au labo : +0.11 % du prix par trade.
 - **S30** (labo, « croisement ») : acheteurs < 41.6 et btc15 < 0.24 et ma200 < -2.38 et rsi < 85.7 ; long seulement ; stop 0.86 %, objectif 8 %, suiveur 2 %, 320 min max. En direct : 5 trades, -25.81 $. Attendu au labo : +0.26 % du prix par trade.
 - **S32** (labo, « croisement ») : acheteurs < 44.8 et ma200 < -1.96 et serie < -1.32 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.69 %, 315 min max. En direct : 5 trades, -13.57 $. Attendu au labo : +0.10 % du prix par trade.
 - **S33** (labo, « croisement ») : acheteurs < 44.9 et bollinger < 7.91 et h4 < -1.41 ; long seulement ; stop 0.61 %, objectif 2.67 %, suiveur 2.3 %, 430 min max. En direct : 9 trades, -34.31 $. Attendu au labo : +0.05 % du prix par trade.
 - **S34** (labo, « croisement ») : bollinger < 11.3 et btc1h < -0.32 et ma200 < -2.42 et meche > 0.0175 ; long seulement ; stop 0.59 %, objectif 3.33 %, suiveur 3.53 %, 260 min max. En direct : 1 trades, -4.11 $. Attendu au labo : +0.24 % du prix par trade.
 - **S35** (labo, « croisement ») : acheteurs < 44.9 et m15 < -0.0591 et ma200 < -2.26 et volume1h < 1.68 ; long seulement ; stop 0.57 %, objectif 6.65 %, suiveur 1.84 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.16 % du prix par trade.
 - **S36** (labo, « croisement ») : acheteurs < 44.9 et compression > 0.502 et ma200 < -2.32 ; long seulement ; stop 0.61 %, objectif 6.41 %, suiveur 1.69 %, 295 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.04 % du prix par trade.
+- **S37** (labo, « croisement ») : acheteurs < 44.9 et btc1h < -0.328 et ma20 < -0.547 et ma200 < -1.98 ; long seulement ; stop 0.61 %, objectif 8 %, suiveur 1.69 %, 430 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.45 % du prix par trade.
 
 ## Meilleures au labo
 
@@ -27,6 +28,7 @@ Les pertes et les abandons indiquent que les entrées contre le graphique, les v
 
 ## Journal
 
+- 28/12 06:55 : S37 entre en direct (à l'essai) : acheteurs < 44.9 et btc1h < -0.328 et ma20 < -0.547 et ma200 < -1.98 ; long seulement ; stop 0.61 %, objectif 8 %, suiveur 1.69 %, 430 min max
 - 28/12 06:53 : S31 abandonnée après 8 trades (-32.74 $), place à une autre
 - 28/12 06:46 : Idée de l'IA « Strategy 3 Force Relative et Ma50 » : rejetée par le labo. btc1h < -0.2 et force > 5 et ma50 > -1 ; long seulement ; stop 0.61 %, objectif 5.65 %, suiveur 1.3 %, 415 min max
 - 28/12 06:46 : Idée de l'IA « Strategy 2 Compression et Mèches » : rejetée par le labo. btc1h < -0.1 et compression < 0.5 et meche > 0.02 ; long seulement ; stop 0.6 %, objectif 5.26 %, suiveur 1.3 %, 350 min max
@@ -126,7 +128,6 @@ Les pertes et les abandons indiquent que les entrées contre le graphique, les v
 - 28/12 01:48 : Idée de l'IA « Stratégie de long terme basée sur la fou » : rejetée par le labo. force < -0.7 et foule < 44.9 et ma200 < -3.31 et volume1h > 2.5 ; long seulement ; stop 0.55 %, objectif 6.8 %, suiveur 1.3 %, 350 min max
 - 28/12 01:37 : Idée de l'IA « Combinaison Acheteurs et Compression » : rejetée par le labo. acheteurs < 44.5 et compression < 0.5 ; long seulement ; stop 0.6 %, objectif 6.5 %, suiveur 1.3 %, 240 min max
 - 28/12 01:37 : Idée de l'IA « Combinaison Bollinger et Volume » : rejetée par le labo. bollinger < 13 et volume > 0.8 ; long seulement ; stop 0.55 %, objectif 6 %, suiveur 1.3 %, 300 min max
-- 28/12 01:37 : Idée de l'IA « Combinaison Force Relative et Mèches de拒 » : rejetée par le labo. force < -0.25 et meche > 0.02 ; long seulement ; stop 0.7 %, objectif 4 %, suiveur 1.3 %, 180 min max
 
 ## Abandonnées
 
