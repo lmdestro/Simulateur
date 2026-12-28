@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 43 (28/12 10:37), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 65 gagnants, moyenne -0.31% par trade, total -23.08$
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive dans les tendances
+- Stop trop serré
+- Gain laissé filer
+- Levier trop gros
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 42 (28/12 09:51), suivi d'élan, levier x3
 
 Résultat avec ces règles : 3 trades, 2 gagnants, moyenne +4.16% par trade, total +6.24$.
@@ -911,6 +932,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 10:37, ZRO : estimé -2 %, obtenu -3.0 % (-1.51 $)**
+
+- Bilan : 65 gagnants, moyenne -0.31% par trade, total -23.08$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale, fixer le stop à -2.5% et l'objectif à +4%, ne pas attendre trop longtemps avant d'entrer dans les tendances, s'assurer d'entrer dans les趋势
+- Problème : Entrée trop tardive dans les tendances
+- Problème : Stop trop serré
+- Problème : Gain laissé filer
+- Problème : Levier trop gros
+- Décision : règles corrigées
+
 **28/12 10:29, ALGO : estimé +2.5 %, obtenu +6.6 % (+3.32 $)**
 
 - Bilan : 65 gagnants, moyenne -0.29% par trade, total -21.57$
@@ -1490,15 +1521,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Entrée trop tardive dans les trades perdus JST et UNI : le prix a commencé à monter après l'entrée.
 - Problème : Stop trop serré dans les trades perdus JST, ALGO, RENDER et UNI : le prix a fini par revenir dans le sens inverse après la sortie.
 - Problème : Gain laissé filer dans les trades perdus JST, ALGO, RENDER et UNI : le prix a fini par monter après la sortie, mais la sortie a été prématurée.
-- Décision : règles gardées
-
-**27/12 13:09, ALGO : estimé +2.5 %, obtenu +3.3 % (+1.63 $) ; ZRO : estimé +2.5 %, obtenu +0.2 % (+0.09 $) ; JST : estimé +1.5 %, obtenu -1.3 % (-0.66 $)**
-
-- Bilan : 100%
-- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
-- Problème : Entrée trop tardive dans le sens de la tendance : dans plusieurs trades perdus, l'entrée a été trop tardive, ce qui a entraîné une perte significative.
-- Problème : Stop trop serré : dans certains trades, le stop a été placé trop serré, ce qui a entraîné des pertes inutiles lorsque le prix a rebondi.
-- Problème : Gain laissé filer : dans plusieurs trades, le gain a été laissé filer, ce qui a entraîné une perte finale.
-- Problème : Levier trop gros : dans certains trades, le levier a été trop important, amplifiant les pertes.
 - Décision : règles gardées
 
