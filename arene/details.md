@@ -8,7 +8,7 @@ Résultat cumulé, toutes remises comprises : **+19.49 $** en 17 trades, dont 13
 
 - **B6** : jouer contre pente de régression 30 s (force 3.49), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 0.7 ; stop 0.378 %, objectif 0.27 %, suiveur 0.42 %, 177 s maximum. Depuis son dernier réglage : 9 trades, +31.46 $. Corrections : 0. Attendu : +0.024 % du prix par trade. Note 0.41. Sur prix inédits : 12 trades, +0.063 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 6309232 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 6317871 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
 
 ## Banc d'essai
 
@@ -66,7 +66,7 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
 | 02:09:11 | ETH Short x50 (B6) | 180 s | durée | +0.60 $ | 🟢 +0.91 $ |  |
-| 02:07:12 | SOL Short x50 (B6) | 58 s | objectif | +0.60 $ | 🟢 +5.96 $ |  |
+| 02:07:12 | SOL Short x50 (B6) | 58 s | objectif | +0.60 $ | 🟢 +5.96 $ | sortie correcte |
 | 01:23:01 | BTC Short x50 (B6) | 180 s | durée | +0.59 $ | 🟢 +2.36 $ | bonne sortie, ça a encore baissé contre lui |
 | 00:29:54 | SOL Short x50 (B6) | 179 s | durée | +0.52 $ | 🟢 +2.34 $ | sorti trop tôt |
 | 00:29:50 | BTC Short x50 (B6) | 179 s | durée | +0.52 $ | 🟢 +2.62 $ | sorti trop tôt |
@@ -85,5 +85,5 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 
 Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0317 %, XRP 0.0276 %, BNB 0.0365 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 9240 relevés, 0 erreurs. Labo : 700094 essais réels, 699975 sur faux marché. 
+Technique : 9360 relevés, 0 erreurs. Labo : 708733 essais réels, 708613 sur faux marché. 
 
