@@ -1,13 +1,13 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 13.1 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 13.2 h simulées.
 
 ## Stratégies en jeu
 
 ✨ = stratégie qu'il a inventée, à partir de 34 indicateurs et 20 stratégies classiques.
 
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 8789849 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 8799488 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
 
 ## Banc d'essai
 
@@ -20,14 +20,14 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.187 %, objectif 1.047 %, suiveur 0.362 %, 1729 s maximum | 0.55 | -0.039 % | -0.033 % | 89 |
+| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.187 %, objectif 1.047 %, suiveur 0.365 %, 1729 s maximum | 0.55 | -0.039 % | -0.033 % | 89 |
+| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.187 %, objectif 1.047 %, suiveur 0.367 %, 1729 s maximum | 0.55 | -0.039 % | -0.033 % | 89 |
 | ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.187 %, objectif 1.047 %, suiveur 0.369 %, 1729 s maximum | 0.55 | -0.038 % | -0.034 % | 89 |
-| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.187 %, objectif 1.047 %, suiveur 0.531 %, 1729 s maximum | 0.54 | -0.039 % | -0.034 % | 89 |
-| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.187 %, objectif 1.047 %, suiveur 0.591 %, 1729 s maximum | 0.54 | -0.040 % | -0.034 % | 89 |
-| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.187 %, objectif 1.047 %, suiveur 0.6 %, 1729 s maximum | 0.54 | -0.040 % | -0.034 % | 89 |
-| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.187 %, objectif 1.047 %, suiveur 0.49 %, 1729 s maximum | 0.54 | -0.039 % | -0.036 % | 89 |
-| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.187 %, objectif 1.728 %, suiveur 0.74 %, 1729 s maximum | 0.53 | -0.038 % | -0.028 % | 88 |
-| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.187 %, objectif 1.052 %, suiveur 0.617 %, 1729 s maximum | 0.53 | -0.040 % | -0.035 % | 89 |
-| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.187 %, objectif 1.713 %, suiveur 0.837 %, 1729 s maximum | 0.53 | -0.038 % | -0.028 % | 88 |
+| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.187 %, objectif 1.047 %, suiveur 0.37 %, 1729 s maximum | 0.55 | -0.038 % | -0.034 % | 89 |
+| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.187 %, objectif 1.047 %, suiveur 0.371 %, 1729 s maximum | 0.55 | -0.038 % | -0.034 % | 89 |
+| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.187 %, objectif 1.047 %, suiveur 0.372 %, 1729 s maximum | 0.55 | -0.038 % | -0.034 % | 89 |
+| ✨ jouer contre ((MFI 20 s et support et résistance 600 s) plus OBV 120 s) (force 5.26), volume ≥ 1.8 fois la normale, confirmé par meche 20 s ≥ 1.5 ; stop 0.187 %, objectif 1.047 %, suiveur 0.377 %, 1729 s maximum | 0.55 | -0.040 % | -0.034 % | 89 |
 
 ## Pourquoi les trades se ferment
 
@@ -117,5 +117,5 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 
 Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1007 %, SOL 0.1171 %, XRP 0.1130 %, BNB 0.1220 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 3365 relevés, 0 erreurs. Labo : 305222 essais réels, 305151 sur faux marché. 
+Technique : 3484 relevés, 0 erreurs. Labo : 314861 essais réels, 314790 sur faux marché. 
 
