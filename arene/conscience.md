@@ -1,6 +1,6 @@
 # Conscience du bot
 
-17 trades vécus, 2 échecs expliqués, 0 règles en vigueur.
+19 trades vécus, 3 échecs expliqués, 0 règles en vigueur.
 
 C'est sa mémoire : il note pourquoi il perd, en tire des règles, puis vérifie qu'elles étaient justes.
 
@@ -12,6 +12,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 03:49 | BTC Long | -7.06 $ | il était en gain (+0.07 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes |  |
 | 23:14 | XRP Short | -3.66 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | sortie correcte |
 | 23:14 | BTC Short | -4.60 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
 
@@ -29,9 +30,9 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | BTC short | 4 | +0.024 % |
 | short contre la tendance | 7 | +0.028 % |
 | ETH short | 3 | +0.053 % |
-| pente de régression à contre-pied sur ETH | 3 | +0.119 % |
-| pente de régression à contre-pied entre 0 h et 4 h | 11 | +0.150 % |
-| pente de régression à contre-pied contre la tendance | 9 | +0.161 % |
-| pente de régression à contre-pied en marché normal | 5 | +0.161 % |
-| long contre la tendance | 7 | +0.165 % |
+| BTC long | 3 | +0.084 % |
+| pente de régression à contre-pied avec volume fort | 12 | +0.126 % |
+| pente de régression à contre-pied entre 0 h et 4 h | 12 | +0.126 % |
+| pente de régression à contre-pied contre la tendance | 10 | +0.131 % |
+| pente de régression à contre-pied en marché agité | 6 | +0.140 % |
 | pente de régression à contre-pied sur SOL | 3 | +0.190 % |
