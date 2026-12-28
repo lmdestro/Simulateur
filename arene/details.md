@@ -10,7 +10,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 
 - **B22** : jouer contre pente de régression 600 min (force 1.5), volume ≥ 1.2 fois la normale ; stop 0.886 %, objectif 5.704 %, suiveur 3 %, 299 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.093 % du prix par trade. Note 1.45. Sur prix inédits : 157 trades, +0.015 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.11. 86448 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 36, réussis : 1 (3 %). Sur un faux marché, où tout est dû à la chance : 0 sur 11 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.11. 91571 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 36, réussis : 1 (3 %). Sur un faux marché, où tout est dû à la chance : 0 sur 11 (0 %).
 
 ## Banc d'essai
 
@@ -30,14 +30,14 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ jouer contre (((OBV 60 min 5 min après suite de bougies 60 min) et OBV 20 min) et élan 600 min) (force 1.92), volume ≥ 1.2 fois la normale ; stop 0.855 %, objectif 5.194 %, suiveur 2.86 %, 283 min maximum | 3.17 | +0.153 % | +0.413 % | 12 |
-| jouer le retour après un élan sur 600 min (force 1.53), volume ≥ 1.8 fois la normale, sort si flux 30 min se retourne de 2.2 ; stop 0.846 %, objectif 3.112 %, suiveur 2.409 %, 415 min maximum | 3.16 | +0.020 % | +0.188 % | 10 |
-| ✨ jouer contre ((RSI 600 min ou stochastique 120 min) et élan 600 min) (force 2.19), volume ≥ 1.8 fois la normale, sort si flux 300 min se retourne de 2.2 ; stop 0.846 %, objectif 2.393 %, suiveur 2.801 %, 415 min maximum | 3.16 | +0.022 % | +0.136 % | 11 |
-| ✨ jouer contre ((RSI 600 min ou stochastique 120 min) et élan 600 min) (force 2.19), volume ≥ 1.8 fois la normale, sort si flux 300 min se retourne de 2.2 ; stop 0.846 %, objectif 2.393 %, suiveur 3 %, 415 min maximum | 3.16 | +0.022 % | +0.136 % | 11 |
-| ✨ jouer contre ((RSI 600 min ou stochastique 120 min) et élan 600 min) (force 2.19), volume ≥ 1.8 fois la normale, sort si flux 300 min se retourne de 2.2 ; stop 0.846 %, objectif 2.393 %, suiveur 2.165 %, 415 min maximum | 3.14 | +0.016 % | +0.136 % | 11 |
-| ✨ jouer contre ((RSI 600 min ou sortie de calme 10 min) et élan 600 min) (force 2.19), volume ≥ 1.8 fois la normale ; stop 0.846 %, objectif 5.039 %, suiveur 2.763 %, 415 min maximum | 3.14 | +0.156 % | +0.386 % | 10 |
-| ✨ jouer contre ((RSI 600 min ou sortie de calme 10 min) et élan 600 min) (force 2.19), volume ≥ 1.8 fois la normale ; stop 0.846 %, objectif 5.043 %, suiveur 2.777 %, 415 min maximum | 3.14 | +0.156 % | +0.401 % | 10 |
-| ✨ jouer contre ((RSI 600 min ou sortie de calme 10 min) et élan 600 min) (force 2.19), volume ≥ 1.8 fois la normale ; stop 0.846 %, objectif 5.039 %, suiveur 2.768 %, 415 min maximum | 3.14 | +0.156 % | +0.385 % | 10 |
+| ✨ jouer contre (((OBV 60 min ou bougie englobante 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 2.05), volume ≥ 1.2 fois la normale, sort si flux 30 min se retourne de 2.2 ; stop 0.837 %, objectif 6 %, suiveur 2.62 %, 253 min maximum | 3.25 | +0.123 % | +0.438 % | 10 |
+| ✨ jouer contre ((RSI 600 min ou sortie de calme 10 min) et élan 600 min) (force 2.19), volume ≥ 1.8 fois la normale, sort si flux 30 min se retourne de 2.2 ; stop 0.846 %, objectif 5.039 %, suiveur 2.584 %, 415 min maximum | 3.24 | +0.139 % | +0.336 % | 10 |
+| ✨ jouer contre ((RSI 600 min ou DMI 600 min) et élan 600 min) (force 2.16), volume ≥ 1.8 fois la normale ; stop 0.796 %, objectif 3.112 %, suiveur 3 %, 415 min maximum | 3.24 | +0.038 % | +0.237 % | 10 |
+| ✨ jouer contre (((OBV 60 min ou bougie englobante 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 2.05), volume ≥ 1.2 fois la normale ; stop 0.837 %, objectif 6 %, suiveur 1.957 %, 253 min maximum | 3.22 | +0.137 % | +0.328 % | 10 |
+| ✨ jouer contre (((OBV 60 min ou bougie englobante 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 2.05), volume ≥ 1.2 fois la normale ; stop 0.837 %, objectif 6 %, suiveur 2.166 %, 253 min maximum | 3.21 | +0.133 % | +0.356 % | 10 |
+| ✨ jouer contre (((OBV 60 min ou bougie englobante 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 2.05), volume ≥ 1.2 fois la normale ; stop 0.837 %, objectif 6 %, suiveur 2.456 %, 253 min maximum | 3.20 | +0.151 % | +0.408 % | 10 |
+| ✨ jouer contre (((élan de tout le marché 600 min ou élan du Bitcoin 120 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.92), volume ≥ 1.2 fois la normale ; stop 0.78 %, objectif 6 %, suiveur 2.485 %, 226 min maximum | 3.20 | +0.097 % | +0.257 % | 12 |
+| ✨ jouer contre (((OBV 60 min ou bougie englobante 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 2.05), volume ≥ 1.2 fois la normale ; stop 0.837 %, objectif 6 %, suiveur 2.088 %, 253 min maximum | 3.19 | +0.128 % | +0.357 % | 10 |
 
 ## Pourquoi les trades se ferment
 
@@ -139,7 +139,7 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1169 %, XRP 0.1131 %, BNB 0.1217 %, DOGE 0.1213 %, ADA 0.1818 %, LINK 0.1134 %, AVAX 0.1180 %, LTC 0.1252 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1169 %, XRP 0.1131 %, BNB 0.1217 %, DOGE 0.1213 %, ADA 0.1820 %, LINK 0.1134 %, AVAX 0.1180 %, LTC 0.1253 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 1893 relevés, 0 erreurs. Labo : 86448 essais réels, 86390 sur faux marché. 
+Technique : 2013 relevés, 0 erreurs. Labo : 91571 essais réels, 91512 sur faux marché. 
 
