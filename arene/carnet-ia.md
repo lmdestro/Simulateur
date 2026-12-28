@@ -911,6 +911,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 10:06, STRK : estimé -2.5 %, obtenu +8.8 % (+4.42 $)**
+
+- Bilan : 64 gagnants, moyenne -0.34% par trade, total -24.89$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale, fixer le stop à -2.5% et l'objectif à +4%, ne pas attendre trop longtemps avant d'entrer dans les tendances, garder plusieurs positions ou
+- Problème : Entrée trop tardive dans la tendance
+- Problème : Stop trop serré
+- Problème : Gain laissé filer
+- Problème : Levier trop gros
+- Décision : règles gardées
+
 **28/12 09:51, ZRO : estimé +0 %, obtenu +2.4 % (+1.22 $)**
 
 - Bilan : 63 gagnants, moyenne -0.40% par trade, total -29.32$
@@ -1490,15 +1500,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Entrée trop tardive
 - Problème : Stop trop serré
 - Problème : Gain laissé filer (au mieux positif, fini perdant)
-- Décision : règles corrigées
-
-**27/12 10:11, STRK : estimé +10 %, obtenu -1.6 % (-0.78 $)**
-
-- Bilan : Le suivi d'élan semble être une approche prometteuse, mais il faut ajuster les règles pour éviter les pertes importantes.
-- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
-- Problème : Mauvais sens par rapport à la tendance : plusieurs trades ont été ouverts dans le mauvais sens, comme pour ICP et STRK.
-- Problème : Entrée trop tardive : certains trades ont été ouverts trop tard, comme pour STRK et TAO.
-- Problème : Stop trop serré : le stop a été mis trop serré, ce qui a entraîné des pertes importantes, comme pour STRK et UNI.
-- Problème : Gain laissé filer : certains trades ont été fermés trop tôt, laissant filer le gain, comme pour STRK et TAO.
 - Décision : règles corrigées
 
