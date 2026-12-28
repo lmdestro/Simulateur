@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 36 (28/12 07:02), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 124 trades, 52 gagnants, moyenne -0.67% par trade, total -41.77$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance
+- Entrée trop tardive
+- Stop trop serré (le prix est reparti dans ton sens après la sortie)
+- Gain laissé filer (au mieux positif, fini perdant)
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 35 (28/12 06:18), suivi d'élan, levier x3
 
 Résultat avec ces règles : 1 trades, 1 gagnants, moyenne +9.11% par trade, total +4.56$.
@@ -762,6 +783,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 07:02, PUMP : estimé -2.5 %, obtenu +9.1 % (+4.56 $)**
+
+- Bilan : 124 trades, 52 gagnants, moyenne -0.67% par trade, total -41.77$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Ne pas attendre trop longtemps avant d'œ
+- Problème : Mauvais sens par rapport à la tendance
+- Problème : Entrée trop tardive
+- Problème : Stop trop serré (le prix est reparti dans ton sens après la sortie)
+- Problème : Gain laissé filer (au mieux positif, fini perdant)
+- Décision : règles corrigées
+
 **28/12 06:18, NEAR : estimé +2 %, obtenu -1.3 % (-0.64 $)**
 
 - Bilan : 123 trades, 51 gagnants, moyenne -0.75% par trade, total -46.33$
@@ -1338,11 +1369,4 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Le stop -2% a été trop serré, car le prix a rebondi dans le sens attendu après la sortie.
 - Problème : Le levier de 10 était trop élevé, ce qui a amplifié la perte.
 - Décision : règles corrigées
-
-**26/12 21:58, NIGHT : estimé -1.5 %, obtenu +2.8 % (+1.38 $)**
-
-- Bilan : La stratégie semble efficace avec un taux de gain de 100% et une moyenne de +5.74% par trade. Les règles de trading sont bien appliquées et produisent des résultats positifs.
-- Ce qui marche : Les règles de trading sont efficaces avec des gains constatés sur tous les trades. Il faut poursuivre cette stratégie.
-- Problème : Pas de perdants dans ce cas, donc pas de causes à analyser.
-- Décision : règles gardées
 
