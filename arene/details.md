@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 13.4 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 13.5 h simulées.
 
 ## Stratégies en jeu
 
@@ -12,7 +12,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B16** : jouer contre accélération du flux 120 min (force 1.08), tendance 120 min ≥ 1, volume ≥ 1.8 fois la normale, sort si rsi 300 min se retourne de 1.5 ; stop 0.79 %, objectif 1.6 %, suiveur 1.235 %, 35 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.153 % du prix par trade. Note 1.55. Sur prix inédits : 37 trades, +0.156 % en moyenne.
 - **B17** : ✨ jouer contre (divergence prix et volume 5 min si efficacité de Kaufman 120 min ≥ 1.3 renforcé par accélération du flux 120 min) (force 1.37), confirmé par ichimoku 120 min ≥ -1 ; stop 1.152 %, objectif 1.816 %, suiveur 1.892 %, 461 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.464 % du prix par trade. Note 1.76. Sur prix inédits : 53 trades, +0.269 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.76. 40392 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 40, réussis : 4.
+🏆 = meilleure que la chance. Note à atteindre : 4.85. 55813 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 40, réussis : 4.
 
 ## Banc d'essai
 
@@ -29,14 +29,14 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou MACD 10 min))) (force 0.8), volume ≥ 3 fois la normale ; stop 1.192 %, objectif 0.4 %, suiveur 3 %, 480 min maximum | 3.74 | +0.052 % | +0.148 % | 5 |
 | ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.728 %, objectif 0.582 %, suiveur 0.385 %, 35 min maximum | 3.69 | +0.213 % | +0.348 % | 2 |
 | ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.728 %, objectif 0.582 %, suiveur 0.387 %, 35 min maximum | 3.69 | +0.213 % | +0.348 % | 2 |
+| ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.736 %, objectif 0.582 %, suiveur 0.387 %, 35 min maximum | 3.69 | +0.213 % | +0.348 % | 2 |
+| ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.735 %, objectif 0.582 %, suiveur 0.385 %, 35 min maximum | 3.69 | +0.213 % | +0.348 % | 2 |
+| ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.728 %, objectif 0.605 %, suiveur 0.385 %, 35 min maximum | 3.69 | +0.226 % | +0.361 % | 2 |
+| ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.728 %, objectif 0.629 %, suiveur 0.387 %, 35 min maximum | 3.69 | +0.229 % | +0.374 % | 2 |
 | ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.735 %, objectif 0.645 %, suiveur 0.403 %, 35 min maximum | 3.68 | +0.233 % | +0.383 % | 2 |
-| ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.728 %, objectif 0.64 %, suiveur 0.418 %, 35 min maximum | 3.66 | +0.232 % | +0.380 % | 2 |
-| ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.728 %, objectif 0.582 %, suiveur 0.418 %, 35 min maximum | 3.66 | +0.211 % | +0.348 % | 2 |
-| ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.763 %, objectif 0.64 %, suiveur 0.418 %, 35 min maximum | 3.63 | +0.230 % | +0.380 % | 2 |
-| ✨ suivre (cassure (Donchian) 120 min si mémoire du prix 5 min ≥ -0.7 moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.735 %, objectif 0.605 %, suiveur 0.403 %, 35 min maximum | 3.61 | +0.224 % | +0.361 % | 2 |
-| ✨ suivre (cassure (Donchian) 120 min moins (repli dans la tendance 30 min renforcé par VWAP 120 min)) (force 1.52), volume ≥ 0.7 fois la normale, confirmé par mfi 300 min ≥ 0 ; stop 0.728 %, objectif 0.582 %, suiveur 0.465 %, 35 min maximum | 3.61 | +0.204 % | +0.348 % | 2 |
 
 ## Pourquoi les trades se ferment
 
@@ -128,7 +128,7 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1170 %, XRP 0.1130 %, BNB 0.1219 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1007 %, SOL 0.1171 %, XRP 0.1130 %, BNB 0.1219 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 230 relevés, 0 erreurs. Labo : 40392 essais réels, 40351 sur faux marché. 
+Technique : 350 relevés, 0 erreurs. Labo : 55813 essais réels, 55773 sur faux marché. 
 
