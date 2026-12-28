@@ -1,6 +1,6 @@
 # Journal du labo
 
-728282 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 351, dont 14 retenues.
+729571 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 351, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -19,7 +19,6 @@ Contrôle des mesures, valeur médiane : rsi 46.7, bollinger 41.7, acheteurs 48.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 44.9 et m15 < -0.0891 et ma200 < -2.26 et volume1h < 1.68 ; long seulement ; stop 0.57 %, objectif 6.65 %, suiveur 1.84 %, 415 min max | 2.31 | +0.16 % | 29 % | +0.05 % |
 
 ## Ce que l'IA retient
 
@@ -144,6 +143,7 @@ Les stratégies abandonnées et les pertes récentes suggèrent que des entrées
 
 ## Enquêtes sur les dernières pertes
 
+- TAO (S35, -3.35 $) : volume pendant le trade : x1.5 la normale (x1.0 à l'entrée) ; part des achats pendant le trade : 51% ; Bitcoin a fait -0.28% pendant le trade : le marché entier est allé contre toi ; résistance à 2.33% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.57% plus petit que l'agitation normale sur 1h (0.9%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - DOGE (S37, -3.69 $) : volume pendant le trade : x2.1 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 44% ; Bitcoin a fait -0.26% pendant le trade : le marché entier est allé contre toi ; résistance à 1.36% du prix d'entrée, avant ton objectif de 8% ; graphique à l'entrée : score -2/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - SUI (S37, -3.60 $) : volume pendant le trade : x4.2 la normale (x1.3 à l'entrée) ; part des achats pendant le trade : 30% ; Bitcoin a fait -0.15% pendant le trade ; résistance à 1.97% du prix d'entrée, avant ton objectif de 8% ; stop de 0.61% plus petit que l'agitation normale sur 1h (0.6%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - QNT (S36, -3.65 $) : volume pendant le trade : x2.5 la normale (x1.8 à l'entrée) ; part des achats pendant le trade : 29% ; Bitcoin a fait -0.47% pendant le trade : le marché entier est allé contre toi ; résistance à 2.16% du prix d'entrée, avant ton objectif de 6.41% ; stop de 0.61% plus petit que l'agitation normale sur 1h (0.7%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
@@ -158,4 +158,3 @@ Les stratégies abandonnées et les pertes récentes suggèrent que des entrées
 - SUI (S33, -4.14 $) : volume pendant le trade : x14.7 la normale (x1.6 à l'entrée) ; part des achats pendant le trade : 34% ; Bitcoin a fait -0.51% pendant le trade : le marché entier est allé contre toi ; résistance à 1.60% du prix d'entrée, avant ton objectif de 2.67% ; stop de 0.61% plus petit que l'agitation normale sur 1h (0.6%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - BCH (S33, -3.82 $) : volume pendant le trade : x19.3 la normale (x1.6 à l'entrée) ; part des achats pendant le trade : 32% ; Bitcoin a fait -0.51% pendant le trade : le marché entier est allé contre toi ; résistance à 1.55% du prix d'entrée, avant ton objectif de 2.67% ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
 - LTC (S35, -3.45 $) : volume pendant le trade : x2.7 la normale (x1.3 à l'entrée) ; part des achats pendant le trade : 37% ; Bitcoin a fait -1.03% pendant le trade : le marché entier est allé contre toi ; résistance à 2.65% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.57% plus petit que l'agitation normale sur 1h (0.7%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
-- NEAR (S25, -4.51 $) : volume pendant le trade : x2.7 la normale (x3.8 à l'entrée) ; part des achats pendant le trade : 38% ; Bitcoin a fait -1.01% pendant le trade : le marché entier est allé contre toi ; résistance à 2.87% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.79% plus petit que l'agitation normale sur 1h (1.1%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Here s what happened in crypto today ; No Merry Christmas for crypto as holiday hacks hit record high
