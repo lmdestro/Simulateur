@@ -11,7 +11,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B18** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après accélération 600 min) si force de tendance (ADX) 5 min ≤ 2) (force 2.89), volume ≥ 1.2 fois la normale ; stop 1.117 %, objectif 1.875 %, suiveur 1.443 %, 207 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.669 % du prix par trade. Note 3.03. Sur prix inédits : 42 trades, +0.035 % en moyenne.
 - **B19** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après accélération 600 min) si volatilité (ATR) 10 min ≥ 0.7) (force 2.89), volume ≥ 1.2 fois la normale ; stop 1.118 %, objectif 1.875 %, suiveur 1.443 %, 207 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.669 % du prix par trade. Note 3.03. Sur prix inédits : 42 trades, +0.005 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 5.81. 194981 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 48, réussis : 6.
+🏆 = meilleure que la chance. Note à atteindre : 5.82. 210133 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 48, réussis : 6.
 
 ## Banc d'essai
 
@@ -135,5 +135,5 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1170 %, XRP 0.1130 %, BNB 0.1219 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 1429 relevés, 0 erreurs. Labo : 194981 essais réels, 194926 sur faux marché. 
+Technique : 1549 relevés, 0 erreurs. Labo : 210133 essais réels, 210078 sur faux marché. 
 
