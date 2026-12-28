@@ -1,15 +1,15 @@
 # Journal du labo
 
-568269 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 261, dont 14 retenues.
+568960 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 261, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 49.2, bollinger 47.0, acheteurs 49.0, place24 50.0 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 49.2, bollinger 47.1, acheteurs 49.0, place24 50.0 (attendu : vers 50).
 
 ## Stratégies en direct
 
 - **S25** (labo, « croisement ») : bollinger < 12.8 et h24 < 20.9 et ma200 < -2.64 ; long seulement ; stop 0.79 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 13 trades, -50.98 $. Attendu au labo : +0.09 % du prix par trade.
-- **S27** (labo, « croisement ») : ma200 < -2.64 et rsi < 34 ; long seulement ; stop 0.48 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 5 trades, -15.42 $. Attendu au labo : +0.01 % du prix par trade.
+- **S27** (labo, « croisement ») : ma200 < -2.64 et rsi < 34 ; long seulement ; stop 0.48 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 6 trades, -20.32 $. Attendu au labo : +0.01 % du prix par trade.
 - **S30** (labo, « croisement ») : acheteurs < 41.6 et btc15 < 0.24 et ma200 < -2.38 et rsi < 85.7 ; long seulement ; stop 0.86 %, objectif 8 %, suiveur 2 %, 320 min max. En direct : 1 trades, -4.85 $. Attendu au labo : +0.26 % du prix par trade.
 - **S31** (labo, « croisement ») : acheteurs < 44.8 et btc1h < -0.318 et ma200 < -2.17 ; long seulement ; stop 0.62 %, objectif 6.65 %, suiveur 1.64 %, 415 min max. En direct : 1 trades, -3.81 $. Attendu au labo : +0.27 % du prix par trade.
 - **S32** (labo, « croisement ») : acheteurs < 44.8 et ma200 < -1.96 et serie < -1.32 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.69 %, 315 min max. En direct : 1 trades, -3.73 $. Attendu au labo : +0.10 % du prix par trade.
@@ -21,10 +21,8 @@ Contrôle des mesures, valeur médiane : rsi 49.2, bollinger 47.0, acheteurs 49.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-
-## Ce que l'IA retient
-
-Les pertes et les abandons des stratégies antérieures suggèrent qu'entrer contre le graphique et avoir un stop plus faible que l'agitation normale sur 1h peuvent être des facteurs déclencheurs. Il est également important d'éviter des conditions trop rares pour garantir suffisamment de signaux.
+| acheteurs < 44.9 et btc1h < -0.335 et ma200 < -1.85 ; long seulement ; stop 0.61 %, objectif 6.77 %, suiveur 1.69 %, 390 min max | 1.76 | +0.22 % | 33 % | +0.23 % |
+| btc1h < -0.431 et ma200 < -2.29 et volume > 1.21 ; long seulement ; stop 0.61 %, objectif 5.36 %, suiveur 2.56 %, 390 min max | 1.01 | +0.04 % | 25 % | +0.03 % |
 
 ## Journal
 
@@ -139,6 +137,7 @@ Les pertes et les abandons des stratégies antérieures suggèrent qu'entrer con
 
 ## Enquêtes sur les dernières pertes
 
+- ZRO (S27, -4.90 $) : volume pendant le trade : x2.1 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 40% ; Bitcoin a fait +0.13% pendant le trade ; résistance à 2.11% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (1.7%) ; graphique à l'entrée : score -2/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
 - DASH (S25, -3.09 $) : volume pendant le trade : x1.0 la normale (x1.8 à l'entrée) ; part des achats pendant le trade : 43% ; Bitcoin a fait -0.90% pendant le trade : le marché entier est allé contre toi ; résistance à 1.81% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.5% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
 - ZRO (S27, -3.13 $) : volume pendant le trade : x0.3 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 51% ; Bitcoin a fait -0.11% pendant le trade ; résistance à 1.93% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (1.7%) ; graphique à l'entrée : score -2/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
 - ZRO (S27, -3.13 $) : volume pendant le trade : x0.5 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 45% ; Bitcoin a fait -0.27% pendant le trade : le marché entier est allé contre toi ; résistance à 1.93% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (1.7%) ; graphique à l'entrée : score -2/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
@@ -153,4 +152,3 @@ Les pertes et les abandons des stratégies antérieures suggèrent qu'entrer con
 - ZRO (S27, -3.10 $) : volume pendant le trade : x3.9 la normale (x8.6 à l'entrée) ; part des achats pendant le trade : 57% ; Bitcoin a fait -0.03% pendant le trade ; résistance à 3.83% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (1.7%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - ZRO (S26, -4.00 $) : volume pendant le trade : x14.2 la normale (x10.1 à l'entrée) ; part des achats pendant le trade : 22% ; Bitcoin a fait -0.12% pendant le trade ; résistance à 4.55% du prix d'entrée, avant ton objectif de 7.92% ; stop de 0.48% plus petit que l'agitation normale sur 1h (1.7%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - STRK (S25, -5.09 $) : volume pendant le trade : x1.1 la normale (x2.7 à l'entrée) ; part des achats pendant le trade : 39% ; Bitcoin a fait -0.14% pendant le trade ; résistance à 4.48% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.79% plus petit que l'agitation normale sur 1h (1.3%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
-- WLD (S24, -4.16 $) : volume pendant le trade : x1.9 la normale (x2.3 à l'entrée) ; part des achats pendant le trade : 36% ; Bitcoin a fait +0.10% pendant le trade ; résistance à 2.68% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.66% plus petit que l'agitation normale sur 1h (1.0%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
