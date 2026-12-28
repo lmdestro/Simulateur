@@ -911,6 +911,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 10:29, ALGO : estimé +2.5 %, obtenu +6.6 % (+3.32 $)**
+
+- Bilan : 65 gagnants, moyenne -0.29% par trade, total -21.57$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale, fixer le stop à -2.5% et l'objectif à +4%, ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les
+- Problème : Entrée trop tardive dans certaines tendances
+- Problème : Stop trop serré dans certains trades
+- Problème : Gain laissé filer dans certains trades
+- Problème : Levier trop gros dans certains trades
+- Décision : règles gardées
+
 **28/12 10:06, STRK : estimé -2.5 %, obtenu +8.8 % (+4.42 $)**
 
 - Bilan : 64 gagnants, moyenne -0.34% par trade, total -24.89$
@@ -1491,14 +1501,4 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Gain laissé filer : dans plusieurs trades, le gain a été laissé filer, ce qui a entraîné une perte finale.
 - Problème : Levier trop gros : dans certains trades, le levier a été trop important, amplifiant les pertes.
 - Décision : règles gardées
-
-**27/12 11:07, TAO : estimé -15 %, obtenu -17.5 % (-8.77 $)**
-
-- Bilan : Total -25.06$
-- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
-- Problème : Mauvais sens par rapport à la tendance
-- Problème : Entrée trop tardive
-- Problème : Stop trop serré
-- Problème : Gain laissé filer (au mieux positif, fini perdant)
-- Décision : règles corrigées
 
