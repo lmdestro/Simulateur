@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 33 (28/12 05:03), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 50 gagnants, 70 perdants, moyenne -0.79% par trade, total -47.22$
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive : plusieurs trades ont été ouverts après que le prix ait déjà commencé à bouger dans le sens contraire, ce qui a entraîné des pertes.
+- Stop trop serré : le stop a été activé trop tôt dans certains trades, laissant filer des gains potentiels.
+- Gain laissé filer : dans certains trades, le prix a rebondi après la sortie, ce qui aurait permis de réaliser un gain plus important.
+- Levier trop gros : dans certains trades, le levier a été utilisé de manière excessive, augmentant la volatilité et les pertes potentielles.
+
+Ses nouvelles règles :
+
+- Sélectionner les coins qui montent quand les autres baissent (long) et les coins qui baissent quand les autres montent (short) avec un volume supérieur à la moy
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 32 (28/12 04:54), suivi d'élan, levier x3
 
 Résultat avec ces règles : 1 trades, 1 gagnants, moyenne +0.85% par trade, total +0.42$.
@@ -698,6 +719,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 78 trades, 32 gagnants, moyenne -0.92% par trade, total -35.80$
 
 ## Analyse de chaque trade
+
+**28/12 05:03, SKY : estimé +1.1 %, obtenu +0.8 % (+0.42 $)**
+
+- Bilan : 50 gagnants, 70 perdants, moyenne -0.79% par trade, total -47.22$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Ne pas attendre trop longtemps avant d'œ
+- Problème : Entrée trop tardive : plusieurs trades ont été ouverts après que le prix ait déjà commencé à bouger dans le sens contraire, ce qui a entraîné des pertes.
+- Problème : Stop trop serré : le stop a été activé trop tôt dans certains trades, laissant filer des gains potentiels.
+- Problème : Gain laissé filer : dans certains trades, le prix a rebondi après la sortie, ce qui aurait permis de réaliser un gain plus important.
+- Problème : Levier trop gros : dans certains trades, le levier a été utilisé de manière excessive, augmentant la volatilité et les pertes potentielles.
+- Décision : règles corrigées
 
 **28/12 04:54, ZEC : estimé -2.5 %, obtenu +3.8 % (+1.90 $)**
 
