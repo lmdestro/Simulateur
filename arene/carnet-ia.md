@@ -741,6 +741,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 06:01, STRK : estimé +2.5 %, obtenu -0.3 % (-0.15 $)**
+
+- Bilan : 122 trades, 51 gagnants, moyenne -0.75% par trade, total -45.69$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Ne pas attendre trop longtemps avant d'œ
+- Problème : Entrée trop tardive dans les tendances
+- Problème : Stop trop serré, le prix repart dans le sens du trade après la sortie
+- Problème : Gain laissé filer
+- Problème : Levier trop gros
+- Décision : règles gardées
+
 **28/12 05:29, STRK : estimé -2.5 %, obtenu +3.4 % (+1.68 $)**
 
 - Bilan : 51 gagnants, moyenne -0.75% par trade, total -45.54$
