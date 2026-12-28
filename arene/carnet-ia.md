@@ -889,6 +889,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 08:32, TAO : estimé -8.1 %, obtenu +8.8 % (+4.41 $)**
+
+- Bilan : 58 gagnants, moyenne -0.47% par trade, total -31.64$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Problème : Entrée trop tardive : les trades perdus comme ZEC, PUMP, ONDO ont été entrés trop tard dans les tendances, ce qui a limité les gains potentiels.
+- Problème : Stop trop serré : le stop a été trop serré sur certains trades perdus, comme ZEC, PUMP, ONDO, ce qui a entraîné des sorties prématurées.
+- Problème : Gain laissé filer : sur certains trades perdus, comme ZEC, PUMP, ONDO, le gain a été laissé filer, ce qui a entraîné des pertes.
+- Problème : Mauvais sens par rapport à la tendance : le sens de la tendance n'a pas été suivi correctement, comme sur ZEC et ONDO.
+- Décision : règles gardées
+
 **28/12 08:25, HYPE : estimé +2.5 %, obtenu -7.8 % (-3.91 $)**
 
 - Bilan : 133 trades, 57 gagnants, moyenne -0.54% par trade, total -36.04$
@@ -1468,15 +1478,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Entrée trop tardive
 - Problème : Stop trop serré (le prix est reparti dans ton sens après la sortie)
 - Problème : Gain laissé filer (au mieux positif, fini perdant)
-- Décision : règles corrigées
-
-**27/12 01:27, TAO : estimé +2.2 %, obtenu -6.4 % (-3.18 $)**
-
-- Bilan : 13 trades, 7 gagnants, moyenne -2.24% par trade, total -14.55$.
-- Ce qui marche : GAGNÉ TAO short x10 : estimé -1.5%, obtenu +3.2% de la mise (+1.62$), prix +0.43% (au mieux +2.99%), frais et spread 1.6% de la mise, 132 min, sortie : IA, TAO
-- Problème : GAGNÉ TAO long x10 : estimé +2.5%, obtenu +8.7% de la mise (+4.35$), prix +0.97% (au mieux +1.24%), frais et spread 1.5% de la mise, 13 min, sortie : IA, ordre逆
-- Problème : GAGNÉ NIGHT short x7 : estimé -1.5%, obtenu +2.8% de la mise (+1.38$), prix +0.50% (au mieux +0.70%), frais et spread 0.9% de la mise, 26 min, sortie : IA, ord
-- Problème : PERDU GRAM long x10 : estimé +0.5%, obtenu -21.5% de la mise (-10.77$), prix -2.05% (au mieux +0.14%), frais et spread 2.4% de la mise, 61 min, sortie : stop à
-- Problème : PERDU ZRO short x10 : estimé -2.5%, obtenu -10.8% de la mise (-5.38$), prix -0.97% (au mieux +0.16%), frais et spread 4.2% de la mise, 124 min, sortie : IA, ZRO
 - Décision : règles corrigées
 
