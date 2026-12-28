@@ -1,6 +1,6 @@
 # Journal du labo
 
-494882 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 216, dont 10 retenues.
+496086 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 219, dont 10 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -21,14 +21,16 @@ Contrôle des mesures, valeur médiane : rsi 50.0, bollinger 48.6, acheteurs 49.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 44.8 et bollinger < 9.53 et btc15 < 0.944 et ma200 < -1.98 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.89 %, 480 min max | 1.91 | +0.22 % | 33 % | +0.41 % |
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons montrent que les entrées contre le graphique et les agitations de volume importantes sont des facteurs négatifs. Les stops de trading doivent être ajustés pour tenir compte de l'agitation normale du marché. Les conditions de trading doivent être ajustées pour favoriser les entrées dans la tendance majoritaire.
+Les pertes et les abandons montrent que les conditions d'entrée dans les trades doivent être soigneusement choisies pour éviter les situations où l'agitation du marché ou le comportement de la foule est contre le trader. Les conditions de volume, de part des achats et de la variation de Bitcoin sont les plus décisives pour la détermination de l'échec des trades. Les stratégies doivent donc intégré
 
 ## Journal
 
+- 28/12 01:06 : Idée de l'IA « Stratégie des fluctuations et de la boll » : rejetée par le labo. bollinger > 10 et btc1h < -0.3 et place24 > 25 ; long seulement ; stop 0.65 %, objectif 8 %, suiveur 1.3 %, 240 min max
+- 28/12 01:06 : Idée de l'IA « Stratégie de la force relative et de la » : rejetée par le labo. btc1h < -0.3 et force > -1.25 et ma200 < -2.5 ; long seulement ; stop 0.5 %, objectif 6.5 %, suiveur 1.3 %, 360 min max
+- 28/12 01:06 : Idée de l'IA « Stratégie des mèches de rejet et de la m » : rejetée par le labo. btc1h < -0.35 et ma200 < -3.01 et meche > 0.015 ; long seulement ; stop 0.75 %, objectif 7.5 %, suiveur 1.3 %, 240 min max
 - 28/12 00:56 : Idée de l'IA « Acheteurs et Ma200 » : retenue par le labo (+0.09 % par trade). acheteurs < 65.5 et btc1h < -0.32 et ma200 < -2.64 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 1.3 %, 320 min max
 - 28/12 00:56 : Idée de l'IA « Volume et Meche » : rejetée par le labo. btc15 < -0.159 et meche > 0.0175 et volume1h > 3 ; long seulement ; stop 0.59 %, objectif 3.33 %, suiveur 1.3 %, 260 min max
 - 28/12 00:56 : Idée de l'IA « Bollinger et RSI » : rejetée par le labo. bollinger < 12.8 et btc1h < -0.335 et rsi < 34 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.3 %, 320 min max
@@ -126,9 +128,6 @@ Les pertes et les abandons montrent que les entrées contre le graphique et les 
 - 27/12 19:50 : Idée de l'IA « Stratégie du MACD et du volume » : rejetée par le labo. h1 < -0.932 et macd < 0 et volume1h > 2.5 ; long seulement ; stop 0.62 %, objectif 8 %, suiveur 1.3 %, 415 min max
 - 27/12 19:50 : Idée de l'IA « Stratégie du RSI et de la compression » : rejetée par le labo. compression < 1.2 et ma200 < -2.64 et rsi < 34 ; long seulement ; stop 0.48 %, objectif 7.92 %, suiveur 1.3 %, 320 min max
 - 27/12 19:50 : Idée de l'IA « Stratégie des mèches de rejet et du fond » : rejetée par le labo. acheteurs < 44.8 et btc1h < -0.324 et foule > 50 et meche > 50 ; long seulement ; stop 0.61 %, objectif 6.66 %, suiveur 1.3 %, 375 min max
-- 27/12 19:40 : Idée de l'IA « Stratégie du Ralentissement Bollinger » : rejetée par le labo. compression < 3.5 et volume1h > 1.5 ; long seulement ; stop 0.6 %, objectif 6.65 %, suiveur 1.3 %, 240 min max
-- 27/12 19:40 : Idée de l'IA « Stratégie du Volume Élastique » : rejetée par le labo. ma200 < -2.5 et volume1h < 1 ; long seulement ; stop 0.62 %, objectif 8 %, suiveur 1.3 %, 300 min max
-- 27/12 19:40 : Idée de l'IA « Stratégie du Rejet de Foule » : rejetée par le labo. meche > 75 et rsi > 80 ; long seulement ; stop 0.5 %, objectif 6.38 %, suiveur 1.3 %, 240 min max
 
 ## Abandonnées
 
