@@ -1,10 +1,10 @@
-# Solde : 1022.78 $
+# Solde : 1035.76 $
 
-Argent libre : **1022.78 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 03:26.
+Argent libre : **1035.76 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 03:28.
 
-✅ Trades gagnants : **14** &nbsp; ❌ Trades perdants : **4**
+✅ Trades gagnants : **15** &nbsp; ❌ Trades perdants : **4**
 
-Gain ou perte depuis le début, remises comprises : **+22.78 $**
+Gain ou perte depuis le début, remises comprises : **+35.76 $**
 
 ## Trades ouverts
 
@@ -14,6 +14,7 @@ Aucun trade ouvert.
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 03:28 | **ETH** Long x50 | 🟢 **+12.97 $** (+13 %) |
 | 02:36 | **BTC** Long x50 | 🟢 **+3.30 $** (+7 %) |
 | 02:09 | **ETH** Short x50 | 🟢 **+0.91 $** (+2 %) |
 | 02:07 | **SOL** Short x50 | 🟢 **+5.96 $** (+12 %) |
@@ -23,7 +24,6 @@ Aucun trade ouvert.
 | 00:26 | **SOL** Long x50 | 🟢 **+5.95 $** (+12 %) |
 | 00:18 | **ETH** Long x50 | 🟢 **+1.68 $** (+3 %) |
 | 00:14 | **BTC** Long x50 | 🟢 **+6.37 $** (+13 %) |
-| 00:14 | **XRP** Long x50 | 🟢 **+3.26 $** (+7 %) |
 
 🧠 [Sa conscience](conscience.md) : 2 échecs expliqués, 0 règles apprises.
 

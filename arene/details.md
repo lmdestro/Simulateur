@@ -1,16 +1,16 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+22.78 $** en 18 trades, dont 14 gagnants. 5.2 h simulées.
+Résultat cumulé, toutes remises comprises : **+35.76 $** en 19 trades, dont 15 gagnants. 5.2 h simulées.
 
 ## Stratégies en jeu
 
 ✨ = stratégie qu'il a inventée, à partir de 34 indicateurs et 20 stratégies classiques.
 
-- **B6** : jouer contre pente de régression 30 s (force 3.49), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 0.7 ; stop 0.378 %, objectif 0.27 %, suiveur 0.42 %, 177 s maximum. Depuis son dernier réglage : 10 trades, +34.76 $. Corrections : 0. Attendu : +0.028 % du prix par trade. Note 0.08. Sur prix inédits : 13 trades, +0.086 % en moyenne.
+- **B6** : jouer contre pente de régression 30 s (force 3.49), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 0.7 ; stop 0.378 %, objectif 0.27 %, suiveur 0.42 %, 177 s maximum. Depuis son dernier réglage : 11 trades, +47.73 $. Corrections : 0. Attendu : +0.028 % du prix par trade. Note 0.08. Sur prix inédits : 13 trades, +0.086 % en moyenne.
 - **B8** : ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.647 %, objectif 0.121 %, suiveur 0.088 %, 246 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.070 % du prix par trade. Note 4.10. Sur prix inédits : 0 trades, +0.000 % en moyenne.
 - **B9** : jouer contre le croisement des moyennes sur 120 s (force 2.41), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1, sort si flux 120 s se retourne de 2.2 ; stop 0.355 %, objectif 0.179 %, suiveur 0.109 %, 301 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.027 % du prix par trade. Note 0.81. Sur prix inédits : 9 trades, +0.015 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 6636318 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 6645107 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
 
 ## Banc d'essai
 
@@ -42,7 +42,7 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 |---|---|---|
 | stop suiveur | 1 | +1.10 $ |
 | durée | 9 | +8.22 $ |
-| objectif | 6 | +24.26 $ |
+| objectif | 7 | +37.23 $ |
 | fin de session | 2 | -10.79 $ |
 
 ## Journal
@@ -69,6 +69,7 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
+| 03:28:19 | ETH Long x50 (B6) | 61 s | objectif | +1.42 $ | 🟢 +12.97 $ |  |
 | 02:36:53 | BTC Long x50 (B6) | 179 s | durée | +0.66 $ | 🟢 +3.30 $ | bonne sortie, ça a encore baissé contre lui |
 | 02:09:11 | ETH Short x50 (B6) | 180 s | durée | +0.60 $ | 🟢 +0.91 $ | sorti trop tôt |
 | 02:07:12 | SOL Short x50 (B6) | 58 s | objectif | +0.60 $ | 🟢 +5.96 $ | sortie correcte |
@@ -88,7 +89,7 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 | 23:14:45 | BTC Short x50 (B4) | 493 s | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 90 s | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0318 %, XRP 0.0278 %, BNB 0.0367 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
+Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0318 %, XRP 0.0277 %, BNB 0.0366 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 13800 relevés, 0 erreurs. Labo : 1027180 essais réels, 1027029 sur faux marché. 
+Technique : 13920 relevés, 0 erreurs. Labo : 1035969 essais réels, 1035819 sur faux marché. 
 
