@@ -1,6 +1,6 @@
 # Journal du labo
 
-892315 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 426, dont 14 retenues.
+893580 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 429, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -22,10 +22,13 @@ Contrôle des mesures, valeur médiane : rsi 46.2, bollinger 39.7, acheteurs 48.
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons des stratégies précédentes suggèrent plusieurs tendances. Premièrement, le marché a tendance à aller contre les signaux de trading, ce qui se manifeste dans des volumes atypiques et des graphiques à l'entrée décevants. Deuxièmement, la présence de Bitcoin influence négativement les performances. Troisièmement, les stops sont souvent trop petits par rapport à l'agitation,
+Les pertes et les abandons mettent en évidence des problèmes de confiance dans les graphiques et les conditions d'entrée. Les traders ont souvent fait des entrées contre les graphiques et ont eu des stop-loss trop petits par rapport à l'agitation normale. Les conditions de volume excessif et la part des achats peuvent également être des facteurs importants à surveiller.
 
 ## Journal
 
+- 28/12 13:08 : Idée de l'IA « Stratégie de la compression et de la MAC » : rejetée par le labo. btc1h < -0.25 et compression < 2.5 et macd > 0.1 ; long seulement ; stop 0.7 %, objectif 3.2 %, suiveur 1.3 %, 280 min max
+- 28/12 13:08 : Idée de l'IA « Stratégie de la foule et de la force » : rejetée par le labo. force < -0.5 et foule > 45 et ma200 < -2.5 ; long seulement ; stop 0.75 %, objectif 5 %, suiveur 1.3 %, 240 min max
+- 28/12 13:08 : Idée de l'IA « Stratégie des mèches de rejet inversées » : rejetée par le labo. btc1h > 0.25 et macd < 0.03 et meche < -50 ; long seulement ; stop 0.65 %, objectif 3.5 %, suiveur 1.3 %, 300 min max
 - 28/12 12:58 : Idée de l'IA « Stratégie de la compression et de l'épu » : rejetée par le labo. compression > 0.8 et foule < 45 et ma200 < -2 et meche > 0.1 ; long seulement ; stop 0.6 %, objectif 4 %, suiveur 1.3 %, 240 min max
 - 28/12 12:58 : Idée de l'IA « Stratégie de la force relative et de laB » : rejetée par le labo. bollinger < 10 et force > 0.2 et ma200 < -2 et meche > 0.1 ; long seulement ; stop 0.8 %, objectif 3 %, suiveur 1.3 %, 360 min max
 - 28/12 12:58 : Idée de l'IA « Stratégie de la foule et du volume » : rejetée par le labo. btc1h < -0.25 et foule > 55 et place24 > 0.05 et volume < 1.2 ; long seulement ; stop 0.5 %, objectif 5 %, suiveur 1.3 %, 240 min max
@@ -123,9 +126,6 @@ Les pertes et les abandons des stratégies précédentes suggèrent plusieurs te
 - 28/12 07:56 : Idée de l'IA « Stratégie de Volume Explosif » : rejetée par le labo. btc1h < -0.32 et foule < 48 et ma200 < -2.2 et volume1h > 3 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.3 %, 320 min max
 - 28/12 07:56 : Idée de l'IA « Stratégie de Compression avant Explosion » : rejetée par le labo. bollinger < 10 et btc1h < -0.335 et compression > 0.5 et ma200 < -2.5 ; long seulement ; stop 0.59 %, objectif 3.33 %, suiveur 1.3 %, 260 min max
 - 28/12 07:47 : Idée de l'IA « Stratégie de la mèche de rejet » : rejetée par le labo. btc1h < -0.1 et meche > 50 et rsi < 50 ; long seulement ; stop 0.4 %, objectif 3 %, suiveur 1.3 %, 240 min max
-- 28/12 07:47 : Idée de l'IA « Stratégie de l'épuisement des acheteurs » : rejetée par le labo. acheteurs < 45 et btc1h < -0.2 et place24 > 1.5 et volume1h < 1.5 ; long seulement ; stop 0.5 %, objectif 4 %, suiveur 1.3 %, 180 min max
-- 28/12 07:47 : Idée de l'IA « Stratégie de l'épuisement du volume » : rejetée par le labo. acheteurs < 25 et btc1h > -0.1 et rsi < 50 et volume1h < 1.5 ; long seulement ; stop 0.4 %, objectif 5 %, suiveur 1.3 %, 120 min max
-- 28/12 07:45 : S39 entre en direct (à l'essai) : acheteurs < 44.9 et h4 < 0.602 et ma200 < -2.44 et macd < 0.0454 ; long seulement ; stop 0.72 %, objectif 2.35 %, suiveur 2.67 %, 440 min max
 
 ## Abandonnées
 
