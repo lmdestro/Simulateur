@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 30 (28/12 04:08), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 48 trades, 26 gagnants, moyenne -0.28% par trade, total -9.15$
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive dans les tendances
+- Stop trop serré, le prix repart dans le sens du trade après la sortie
+- Gain laissé filer
+- Levier trop gros
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 29 (28/12 03:44), suivi d'élan, levier x3
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -5.95% par trade, total -2.97$.
@@ -635,6 +656,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - sortie décidée par toi : 75 trades, 31 gagnants, moyenne -0.95% par trade, total -35.68$
 
 ## Analyse de chaque trade
+
+**28/12 04:08, ARB : estimé +2.5 %, obtenu -5.9 % (-2.97 $)**
+
+- Bilan : 48 trades, 26 gagnants, moyenne -0.28% par trade, total -9.15$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale, fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain, ne pas attendre trop longtemps avant d'entrer dans les趋势跟随
+- Problème : Entrée trop tardive dans les tendances
+- Problème : Stop trop serré, le prix repart dans le sens du trade après la sortie
+- Problème : Gain laissé filer
+- Problème : Levier trop gros
+- Décision : règles corrigées
 
 **28/12 03:44, PUMP : estimé +5 %, obtenu -2.2 % (-1.12 $)**
 
