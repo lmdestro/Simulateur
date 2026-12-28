@@ -1,10 +1,10 @@
 # Journal du labo
 
-725182 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 348, dont 14 retenues.
+726014 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 348, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 47.1, bollinger 42.6, acheteurs 48.8, place24 45.5 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 47.0, bollinger 42.1, acheteurs 48.7, place24 45.1 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -19,10 +19,6 @@ Contrôle des mesures, valeur médiane : rsi 47.1, bollinger 42.6, acheteurs 48.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-
-## Ce que l'IA retient
-
-Les stratégies abandonnées ont souvent échoué en raison d'entrée contre le graphique, d'une agitation importante pendant le trade, d'un Bitcoin négatif ou d'une part des achats faible. Cela suggère que des conditions de marché favorables et une entrée en phase avec le graphique sont cruciales. Pour éviter ces erreurs, nous chercherons des conditions qui montrent une forte concordance entre le mouv
 
 ## Journal
 
