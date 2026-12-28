@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 42 (28/12 09:51), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 63 gagnants, moyenne -0.40% par trade, total -29.32$
+
+Causes des pertes, selon elle :
+
+- HYPE long x3 : Entrée trop tardive, le prix a continué à baisser après la sortie.
+- ETH long x3 : Stop trop serré, le prix a rebondi dans son sens après la sortie.
+- ZRO short x3 : Gain laissé filer, le prix a rebondi dans le sens attendu après la sortie.
+- ARB long x3 : Stop trop serré, le prix a rebondi dans son sens après la sortie.
+
+Ses nouvelles règles :
+
+- Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+- Utiliser un levier de 3 à 10 pour maximiser les gains et limiter les pertes
+
 ## Version 41 (28/12 08:25), suivi d'élan, levier x3
 
 Résultat avec ces règles : 12 trades, 6 gagnants, moyenne +1.12% par trade, total +6.73$.
@@ -889,6 +911,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 09:51, ZRO : estimé +0 %, obtenu +2.4 % (+1.22 $)**
+
+- Bilan : 63 gagnants, moyenne -0.40% par trade, total -29.32$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4%.
+- Problème : HYPE long x3 : Entrée trop tardive, le prix a continué à baisser après la sortie.
+- Problème : ETH long x3 : Stop trop serré, le prix a rebondi dans son sens après la sortie.
+- Problème : ZRO short x3 : Gain laissé filer, le prix a rebondi dans le sens attendu après la sortie.
+- Problème : ARB long x3 : Stop trop serré, le prix a rebondi dans son sens après la sortie.
+- Décision : règles corrigées
+
 **28/12 09:44, SKY : estimé -2 %, obtenu -0.6 % (-0.29 $)**
 
 - Bilan : 144 trades, 62 gagnants, moyenne -0.42% par trade, total -30.53$
@@ -1468,15 +1500,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Entrée trop tardive : certains trades ont été ouverts trop tard, comme pour STRK et TAO.
 - Problème : Stop trop serré : le stop a été mis trop serré, ce qui a entraîné des pertes importantes, comme pour STRK et UNI.
 - Problème : Gain laissé filer : certains trades ont été fermés trop tôt, laissant filer le gain, comme pour STRK et TAO.
-- Décision : règles corrigées
-
-**27/12 09:40, UNI : estimé -5.9 %, obtenu -28.0 % (-14.01 $) ; STRK : estimé -10 %, obtenu +3.4 % (+1.71 $)**
-
-- Bilan : 23 trades, 10 gagnants, moyenne -1.35% par trade, total -15.51$
-- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
-- Problème : Mauvais sens par rapport à la tendance : plusieurs trades ont été ouverts dans le mauvais sens, comme pour ICP, TAO et STRK.
-- Problème : Entrée trop tardive : certains trades ont été ouverts trop tard, comme pour STRK, SHIB et NEAR.
-- Problème : Stop trop serré : le stop a été déclenché trop tôt, laissant filer des gains potentiels, comme pour STRK et SHIB.
-- Problème : Gain laissé filer : le stop a été mis trop bas, laissant filer des gains, comme pour STRK et SHIB.
 - Décision : règles corrigées
 
