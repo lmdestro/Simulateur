@@ -10,7 +10,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 
 - **B22** : jouer contre pente de régression 600 min (force 1.5), volume ≥ 1.2 fois la normale ; stop 0.886 %, objectif 5.704 %, suiveur 3 %, 299 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.093 % du prix par trade. Note 1.38. Sur prix inédits : 157 trades, +0.015 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.11. 191459 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 60, réussis : 1 (2 %). Sur un faux marché, où tout est dû à la chance : 0 sur 12 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.11. 196651 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 60, réussis : 1 (2 %). Sur un faux marché, où tout est dû à la chance : 0 sur 12 (0 %).
 
 ## Banc d'essai
 
@@ -31,13 +31,13 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
 | ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale ; stop 0.751 %, objectif 2.573 %, suiveur 3 %, 415 min maximum | 3.72 | +0.055 % | +0.232 % | 9 |
+| ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale ; stop 0.751 %, objectif 2.573 %, suiveur 2.719 %, 415 min maximum | 3.72 | +0.055 % | +0.232 % | 9 |
+| ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale ; stop 0.751 %, objectif 2.573 %, suiveur 2.862 %, 415 min maximum | 3.72 | +0.055 % | +0.232 % | 9 |
+| ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale ; stop 0.751 %, objectif 2.573 %, suiveur 2.691 %, 415 min maximum | 3.72 | +0.055 % | +0.232 % | 9 |
 | ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale ; stop 0.755 %, objectif 2.574 %, suiveur 3 %, 415 min maximum | 3.71 | +0.058 % | +0.230 % | 9 |
 | ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale ; stop 0.755 %, objectif 2.574 %, suiveur 2.563 %, 415 min maximum | 3.71 | +0.058 % | +0.230 % | 9 |
 | ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale ; stop 0.755 %, objectif 2.573 %, suiveur 3 %, 415 min maximum | 3.71 | +0.058 % | +0.230 % | 9 |
 | ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale ; stop 0.755 %, objectif 2.558 %, suiveur 3 %, 415 min maximum | 3.70 | +0.056 % | +0.225 % | 9 |
-| ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale ; stop 0.803 %, objectif 2.574 %, suiveur 3 %, 415 min maximum | 3.69 | +0.076 % | +0.213 % | 9 |
-| ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale ; stop 0.743 %, objectif 2.479 %, suiveur 3 %, 415 min maximum | 3.67 | +0.056 % | +0.209 % | 9 |
-| ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale ; stop 0.77 %, objectif 2.573 %, suiveur 3 %, 415 min maximum | 3.67 | +0.057 % | +0.215 % | 9 |
 
 ## Pourquoi les trades se ferment
 
@@ -139,7 +139,7 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1168 %, XRP 0.1130 %, BNB 0.1217 %, DOGE 0.1213 %, ADA 0.1815 %, LINK 0.1134 %, AVAX 0.1179 %, LTC 0.1252 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1168 %, XRP 0.1130 %, BNB 0.1217 %, DOGE 0.1212 %, ADA 0.1814 %, LINK 0.1134 %, AVAX 0.1179 %, LTC 0.1252 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 4284 relevés, 0 erreurs. Labo : 191459 essais réels, 191367 sur faux marché. 
+Technique : 4404 relevés, 0 erreurs. Labo : 196651 essais réels, 196558 sur faux marché. 
 
