@@ -10,7 +10,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 
 - **B22** : jouer contre pente de régression 600 min (force 1.5), volume ≥ 1.2 fois la normale ; stop 0.886 %, objectif 5.704 %, suiveur 3 %, 299 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.093 % du prix par trade. Note 0.80. Sur prix inédits : 157 trades, +0.015 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.45. 243148 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 82, réussis : 1 (1 %). Sur un faux marché, où tout est dû à la chance : 0 sur 12 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.45. 248601 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 82, réussis : 1 (1 %). Sur un faux marché, où tout est dû à la chance : 0 sur 12 (0 %).
 
 ## Banc d'essai
 
@@ -30,14 +30,14 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre ((Keltner 300 min 5 min après (moyennes mobiles 30 min et élan du Bitcoin 600 min)) et élan 600 min) (force 2.34), volume ≥ 1.8 fois la normale, sort si flux 30 min se retourne de 2.2 ; stop 0.93 %, objectif 1.983 %, suiveur 1.736 %, 415 min maximum | 3.82 | +0.020 % | +0.174 % | 8 |
 | ✨ jouer contre ((Keltner 300 min 5 min après (moyennes mobiles 30 min et élan du Bitcoin 600 min)) et élan 600 min) (force 2.34), volume ≥ 1.8 fois la normale, sort si flux 30 min se retourne de 2.2 ; stop 0.932 %, objectif 1.983 %, suiveur 1.736 %, 415 min maximum | 3.81 | +0.022 % | +0.173 % | 8 |
+| ✨ jouer contre ((Keltner 300 min 5 min après (moyennes mobiles 30 min et élan du Bitcoin 600 min)) et élan 600 min) (force 2.34), volume ≥ 1.8 fois la normale, sort si flux 30 min se retourne de 2.2 ; stop 0.889 %, objectif 2.434 %, suiveur 1.736 %, 415 min maximum | 3.75 | +0.028 % | +0.233 % | 8 |
 | ✨ jouer contre ((Keltner 300 min 5 min après (moyennes mobiles 30 min et élan du Bitcoin 600 min)) et élan 600 min) (force 2.34), volume ≥ 1.8 fois la normale, sort si flux 30 min se retourne de 2.2 ; stop 0.889 %, objectif 1.983 %, suiveur 1.736 %, 415 min maximum | 3.74 | +0.018 % | +0.189 % | 8 |
+| ✨ jouer contre ((Keltner 300 min 5 min après (moyennes mobiles 30 min et élan du Bitcoin 600 min)) et élan 600 min) (force 2.34), volume ≥ 1.8 fois la normale, sort si flux 30 min se retourne de 2.2 ; stop 0.889 %, objectif 1.983 %, suiveur 1.757 %, 415 min maximum | 3.74 | +0.018 % | +0.198 % | 8 |
 | ✨ jouer contre ((Keltner 300 min 5 min après (moyennes mobiles 30 min et élan du Bitcoin 600 min)) et élan 600 min) (force 2.34), volume ≥ 1.8 fois la normale, sort si flux 30 min se retourne de 2.2 ; stop 0.889 %, objectif 2.004 %, suiveur 1.736 %, 415 min maximum | 3.71 | +0.017 % | +0.193 % | 8 |
-| ✨ jouer contre (élan 600 min 10 min après (élan du Bitcoin 600 min et élan 30 min)) (force 1.53), volume ≥ 1.8 fois la normale, confirmé par meche 120 min ≥ -2, sort si flux 30 min se retourne de 2.2 ; stop 0.895 %, objectif 1.983 %, suiveur 1.736 %, 415 min maximum | 3.60 | +0.065 % | +0.164 % | 9 |
-| ✨ jouer contre (élan 600 min 10 min après (élan du Bitcoin 600 min et élan 30 min)) (force 1.53), volume ≥ 1.8 fois la normale, confirmé par meche 120 min ≥ -2, sort si flux 30 min se retourne de 2.2 ; stop 0.895 %, objectif 1.983 %, suiveur 1.74 %, 415 min maximum | 3.60 | +0.065 % | +0.164 % | 9 |
-| ✨ jouer contre (élan 600 min 10 min après (élan du Bitcoin 600 min et élan 30 min)) (force 1.53), volume ≥ 1.8 fois la normale, confirmé par meche 120 min ≥ -2, sort si flux 30 min se retourne de 2.2 ; stop 0.895 %, objectif 1.983 %, suiveur 1.757 %, 415 min maximum | 3.60 | +0.065 % | +0.173 % | 9 |
-| ✨ jouer contre (((RSI 600 min ou DMI 600 min) et élan 600 min) 20 min après élan du Bitcoin 600 min) (force 2.16), volume ≥ 1.8 fois la normale, confirmé par flux 300 min ≥ -2 ; stop 0.83 %, objectif 2.013 %, suiveur 2.023 %, 415 min maximum | 3.57 | +0.049 % | +0.180 % | 9 |
-| ✨ jouer contre ((Keltner 300 min 5 min après (moyennes mobiles 30 min et élan du Bitcoin 600 min)) et élan 600 min) (force 2.31), volume ≥ 1.8 fois la normale, sort si flux 30 min se retourne de 2.2 ; stop 0.895 %, objectif 1.983 %, suiveur 1.757 %, 415 min maximum | 3.56 | +0.024 % | +0.192 % | 9 |
+| ✨ jouer contre ((Keltner 300 min 5 min après (moyennes mobiles 30 min et élan du Bitcoin 600 min)) et élan 600 min) (force 2.34), volume ≥ 1.8 fois la normale, sort si flux 30 min se retourne de 2.2 ; stop 0.879 %, objectif 2.427 %, suiveur 1.736 %, 415 min maximum | 3.66 | +0.036 % | +0.236 % | 8 |
+| ✨ jouer contre (élan 600 min 10 min après (élan du Bitcoin 600 min et élan 30 min)) (force 1.53), volume ≥ 1.8 fois la normale, confirmé par meche 120 min ≥ -2, sort si flux 30 min se retourne de 2.2 ; stop 0.948 %, objectif 1.983 %, suiveur 1.736 %, 415 min maximum | 3.64 | +0.088 % | +0.127 % | 8 |
 
 ## Pourquoi les trades se ferment
 
@@ -139,7 +139,7 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1169 %, XRP 0.1131 %, BNB 0.1217 %, DOGE 0.1213 %, ADA 0.1817 %, LINK 0.1134 %, AVAX 0.1180 %, LTC 0.1252 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1169 %, XRP 0.1131 %, BNB 0.1217 %, DOGE 0.1213 %, ADA 0.1818 %, LINK 0.1134 %, AVAX 0.1184 %, LTC 0.1253 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 5477 relevés, 0 erreurs. Labo : 243148 essais réels, 243023 sur faux marché. 
+Technique : 5597 relevés, 0 erreurs. Labo : 248601 essais réels, 248477 sur faux marché. 
 
