@@ -1,6 +1,6 @@
 # Journal du labo
 
-537218 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 243, dont 13 retenues.
+538246 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 243, dont 13 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -9,7 +9,6 @@ Contrôle des mesures, valeur médiane : rsi 49.0, bollinger 46.8, acheteurs 49.
 ## Stratégies en direct
 
 - **S25** (labo, « croisement ») : bollinger < 12.8 et h24 < 20.9 et ma200 < -2.64 ; long seulement ; stop 0.79 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 11 trades, -44.39 $. Attendu au labo : +0.09 % du prix par trade.
-- **S26** (labo, « croisement ») : h4 < -1.28 et m15 < -0.159 et ma200 < -2.64 ; long seulement ; stop 0.48 %, objectif 7.92 %, suiveur 3 %, 320 min max. En direct : 7 trades, -27.75 $. Attendu au labo : +0.02 % du prix par trade.
 - **S27** (labo, « croisement ») : ma200 < -2.64 et rsi < 34 ; long seulement ; stop 0.48 %, objectif 6.38 %, suiveur 3 %, 320 min max. En direct : 2 trades, -6.21 $. Attendu au labo : +0.01 % du prix par trade.
 - **S30** (labo, « croisement ») : acheteurs < 41.6 et btc15 < 0.24 et ma200 < -2.38 et rsi < 85.7 ; long seulement ; stop 0.86 %, objectif 8 %, suiveur 2 %, 320 min max. En direct : 1 trades, -4.85 $. Attendu au labo : +0.26 % du prix par trade.
 - **S31** (labo, « croisement ») : acheteurs < 44.8 et btc1h < -0.318 et ma200 < -2.17 ; long seulement ; stop 0.62 %, objectif 6.65 %, suiveur 1.64 %, 415 min max. En direct : 1 trades, -3.81 $. Attendu au labo : +0.27 % du prix par trade.
@@ -21,8 +20,6 @@ Contrôle des mesures, valeur médiane : rsi 49.0, bollinger 46.8, acheteurs 49.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 44.9 et btc1h < -0.335 et ma200 < -2.09 et meche > -43.6 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.69 %, 410 min max | 1.85 | +0.29 % | 36 % | +0.23 % |
-| acheteurs < 44.9 et bollinger < 8.45 et ma20 < -0.0871 et ma200 < -2.29 ; long seulement ; stop 0.61 %, objectif 3.54 %, suiveur 3.85 %, 480 min max | 1.71 | +0.11 % | 27 % | +0.47 % |
 
 ## Ce que l'IA retient
 
@@ -30,6 +27,7 @@ Les analyses des perdants révèlent plusieurs leçons importantes. Les volumes 
 
 ## Journal
 
+- 28/12 02:33 : S26 abandonnée après 8 trades (-30.87 $), place à une autre
 - 28/12 02:28 : Idée de l'IA « Acheteurs faibles et forte force » : rejetée par le labo. acheteurs < 45 et force > 15 ; long seulement ; stop 0.3 %, objectif 5 %, suiveur 1.3 %, 300 min max
 - 28/12 02:28 : Idée de l'IA « Compression avant explosion et forte vol » : rejetée par le labo. compression < 0.5 et h1 > 2 ; long seulement ; stop 0.4 %, objectif 7 %, suiveur 1.3 %, 240 min max
 - 28/12 02:28 : Idée de l'IA « Combinaison de mèches et de volume » : rejetée par le labo. meche > 0.05 et volume1h > 2.5 ; long seulement ; stop 0.5 %, objectif 6 %, suiveur 1.3 %, 180 min max
@@ -129,10 +127,10 @@ Les analyses des perdants révèlent plusieurs leçons importantes. Les volumes 
 - 27/12 21:22 : Idée de l'IA « Compression avant explosion et rejet » : rejetée par le labo. btc1h < -0.25 et compression < 0.2 et meche > 50 ; long seulement ; stop 0.8 %, objectif 7 %, suiveur 1.3 %, 180 min max
 - 27/12 21:12 : Idée de l'IA « Stratégie des forces asymétriques » : rejetée par le labo. btc15 > 0.2 et btc1h > 0.4 et force < -0.2 et meche < 20 ; long seulement ; stop 0.5 %, objectif 6 %, suiveur 1.3 %, 300 min max
 - 27/12 21:12 : Idée de l'IA « Stratégie des foules en contre-marche » : rejetée par le labo. btc1h > 0.5 et foule < 33 et ma200 < -2.5 et volume1h > 2 ; long seulement ; stop 0.5 %, objectif 7 %, suiveur 1.3 %, 180 min max
-- 27/12 21:12 : Idée de l'IA « Stratégie du miroitement des bandes de B » : rejetée par le labo. bollinger < 10 et ma200 < -2 et meche > 80 et volume1h > 2.4 ; long seulement ; stop 0.6 %, objectif 6.5 %, suiveur 1.3 %, 240 min max
 
 ## Abandonnées
 
+- S26 : -30.87 $ en 8 trades. h4 < -1.28 et m15 < -0.159 et ma200 < -2.64 ; long seulement ; stop 0.48 %, objectif 7.92 %, suiveur 3 %, 320 min max
 - S29 : -27.95 $ en 8 trades. ma20 < -0.159 et ma200 < -1.8 et rsi < 34.9 et volume1h < 2.7 ; long seulement ; stop 0.48 %, objectif 6.38 %, suiveur 3 %, 320 min max
 - S24 : -10.22 $ en 9 trades. ma200 < -1.7 et meche < 0 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 2 %, 320 min max
 - S23 : -26.03 $ en 8 trades. ma200 < -1.73 et volume1h < 2.46 ; long seulement ; stop 0.66 %, objectif 6.38 %, suiveur 3 %, 320 min max
@@ -140,6 +138,7 @@ Les analyses des perdants révèlent plusieurs leçons importantes. Les volumes 
 
 ## Enquêtes sur les dernières pertes
 
+- ZRO (S26, -3.12 $) : volume pendant le trade : x0.9 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 48% ; Bitcoin a fait -0.26% pendant le trade : le marché entier est allé contre toi ; résistance à 4.37% du prix d'entrée, avant ton objectif de 7.92% ; stop de 0.48% plus petit que l'agitation normale sur 1h (1.7%) ; graphique à l'entrée : score -2/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - ZRO (S27, -3.12 $) : volume pendant le trade : x0.7 la normale (x10.1 à l'entrée) ; part des achats pendant le trade : 52% ; Bitcoin a fait -0.32% pendant le trade : le marché entier est allé contre toi ; résistance à 3.65% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (1.7%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - ZRO (S27, -3.10 $) : volume pendant le trade : x3.9 la normale (x8.6 à l'entrée) ; part des achats pendant le trade : 57% ; Bitcoin a fait -0.03% pendant le trade ; résistance à 3.83% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (1.7%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - ZRO (S26, -4.00 $) : volume pendant le trade : x14.2 la normale (x10.1 à l'entrée) ; part des achats pendant le trade : 22% ; Bitcoin a fait -0.12% pendant le trade ; résistance à 4.55% du prix d'entrée, avant ton objectif de 7.92% ; stop de 0.48% plus petit que l'agitation normale sur 1h (1.7%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
@@ -154,4 +153,3 @@ Les analyses des perdants révèlent plusieurs leçons importantes. Les volumes 
 - ENA (S25, -3.28 $) : volume pendant le trade : x3.5 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 34% ; Bitcoin a fait -0.13% pendant le trade ; résistance à 2.07% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.5% plus petit que l'agitation normale sur 1h (1.1%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - XLM (S29, -3.15 $) : volume pendant le trade : x5.6 la normale (x1.9 à l'entrée) ; part des achats pendant le trade : 65% ; Bitcoin a fait -0.20% pendant le trade : le marché entier est allé contre toi ; résistance à 1.33% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (0.6%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
 - ZRO (S26, -3.03 $) : volume pendant le trade : x0.4 la normale (x1.2 à l'entrée) ; part des achats pendant le trade : 62% ; Bitcoin a fait -0.20% pendant le trade : le marché entier est allé contre toi ; résistance à 3.88% du prix d'entrée, avant ton objectif de 7.92% ; stop de 0.48% plus petit que l'agitation normale sur 1h (1.3%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
-- ZEC (S29, -3.21 $) : volume pendant le trade : x6.5 la normale (x1.0 à l'entrée) ; part des achats pendant le trade : 45% ; Bitcoin a fait -0.14% pendant le trade ; résistance à 1.26% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (1.2%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée
