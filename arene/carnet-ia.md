@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 47 (28/12 12:14), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 71 gagnants, 87 trades, 33 gagnants, 45 gagnants, 54 gagnants, 17 gagnants, 4 gagnants, 19 gagnants, 31 gagnants, 15 gagnants, 45 gagnants
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive : plusieurs trades ont été perdants car l'entrée a été trop tardive, comme pour ZRO long x3 et ZRO long x3 (entrée après la confirmation de
+- 
+- tendance baissière).
+- Stop trop serré : le stop a été mis trop serré dans plusieurs trades, comme pour ZRO short x3 (stop à -2.5% alors que le gain était estimé à -2%). Cela a entraî
+
+Ses nouvelles règles :
+
+- Suivez l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixez le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne laissez pas trop de temps s'écouler avant d'entrer dans les tendances et assurez-vous d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmentez la vigilance sur les sorties prématurées, et ne laissez pas filer les gains
+- Gardez plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 46 (28/12 11:38), suivi d'élan, levier x3
 
 Résultat avec ces règles : 4 trades, 3 gagnants, moyenne +2.22% par trade, total +4.44$.
@@ -997,6 +1018,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 12:14, NEAR : estimé +2.5 %, obtenu +1.3 % (+0.64 $)**
+
+- Bilan : 71 gagnants, 87 trades, 33 gagnants, 45 gagnants, 54 gagnants, 17 gagnants, 4 gagnants, 19 gagnants, 31 gagnants, 15 gagnants, 45 gagnants
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Problème : Entrée trop tardive : plusieurs trades ont été perdants car l'entrée a été trop tardive, comme pour ZRO long x3 et ZRO long x3 (entrée après la confirmation de
+- Problème : 
+- Problème : tendance baissière).
+- Problème : Stop trop serré : le stop a été mis trop serré dans plusieurs trades, comme pour ZRO short x3 (stop à -2.5% alors que le gain était estimé à -2%). Cela a entraî
+- Décision : règles corrigées
+
 **28/12 12:00, LINK : estimé -6.5 %, obtenu +7.6 % (+3.82 $) ; DOGE : estimé -6.5 %, obtenu +5.1 % (+2.55 $) ; NIGHT : estimé +2.7 %, obtenu -5.1 % (-2.57 $)**
 
 - Bilan : 3.80$
@@ -1580,14 +1611,4 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Gain laissé filer dans certains trades
 - Problème : Levier trop gros dans certains trades, amplifiant les pertes
 - Décision : règles corrigées
-
-**27/12 15:36, STRK : estimé +2 %, obtenu -4.0 % (-2.00 $) ; UNI : estimé +5 %, obtenu -3.8 % (-1.89 $) ; ALGO : estimé +10 %, obtenu +1.7 % (+0.85 $)**
-
-- Bilan : 26 gagnants, 32 perdants, moyenne -0.95% par trade, total -27.47$
-- Ce qui marche : La stratégie de suivi d'élan 1h et 4h avec un volume supérieur à la normale a montré des résultats positifs, avec des gains importants dans certains trades.
-- Problème : Mauvais sens par rapport à la tendance : certains trades étaient entrés dans le mauvais sens, ce qui a entraîné des pertes importantes.
-- Problème : Entrée trop tardive : certains trades ont été ouverts trop tard, ce qui a limité les gains potentiels.
-- Problème : Stop trop serré : le stop a été déclenché trop tôt dans certains cas, laissant filer des gains potentiels.
-- Problème : Gain laissé filer : dans certains trades, le gain a été laissé filer, ce qui a entraîné des pertes finales.
-- Décision : règles gardées
 
