@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 15.4 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 15.5 h simulées.
 
 ## Stratégies en jeu
 
@@ -12,7 +12,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B19** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après accélération 600 min) si volatilité (ATR) 10 min ≥ 0.7) (force 2.89), volume ≥ 1.2 fois la normale ; stop 1.118 %, objectif 1.875 %, suiveur 1.443 %, 207 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.669 % du prix par trade. Note 1.50. Sur prix inédits : 42 trades, +0.005 % en moyenne.
 - **B21** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min moins flux d'ordres 20 min)) (force 2.91), volume ≥ 1.2 fois la normale, confirmé par absorption 120 min ≥ -2 ; stop 1.04 %, objectif 1.105 %, suiveur 0.837 %, 214 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.491 % du prix par trade. Note 3.88. Sur prix inédits : 37 trades, +0.030 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 6.48. 955354 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 123, réussis : 9.
+🏆 = meilleure que la chance. Note à atteindre : 6.48. 970168 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 123, réussis : 9.
 
 ## Banc d'essai
 
@@ -35,14 +35,14 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.086 %, objectif 0.808 %, suiveur 1.213 %, 440 min maximum | 6.56 | +0.175 % | +0.507 % | 3 |
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.086 %, objectif 0.808 %, suiveur 1.802 %, 440 min maximum | 6.56 | +0.175 % | +0.507 % | 3 |
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.086 %, objectif 0.808 %, suiveur 1.47 %, 440 min maximum | 6.56 | +0.175 % | +0.507 % | 3 |
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.086 %, objectif 0.808 %, suiveur 0.821 %, 440 min maximum | 6.56 | +0.175 % | +0.507 % | 3 |
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.086 %, objectif 0.808 %, suiveur 1.924 %, 440 min maximum | 6.56 | +0.175 % | +0.507 % | 3 |
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.086 %, objectif 0.808 %, suiveur 1.156 %, 440 min maximum | 6.56 | +0.175 % | +0.507 % | 3 |
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.086 %, objectif 0.808 %, suiveur 2.162 %, 440 min maximum | 6.56 | +0.175 % | +0.507 % | 3 |
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.086 %, objectif 0.808 %, suiveur 1.709 %, 440 min maximum | 6.56 | +0.175 % | +0.507 % | 3 |
+| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.075 %, objectif 0.808 %, suiveur 2.582 %, 430 min maximum | 6.78 | +0.178 % | +0.508 % | 3 |
+| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.075 %, objectif 0.808 %, suiveur 3 %, 430 min maximum | 6.78 | +0.178 % | +0.508 % | 3 |
+| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.075 %, objectif 0.808 %, suiveur 2.468 %, 430 min maximum | 6.78 | +0.178 % | +0.508 % | 3 |
+| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.086 %, objectif 0.808 %, suiveur 2.582 %, 430 min maximum | 6.74 | +0.177 % | +0.507 % | 3 |
+| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.086 %, objectif 0.808 %, suiveur 2.009 %, 430 min maximum | 6.74 | +0.177 % | +0.507 % | 3 |
+| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.086 %, objectif 0.808 %, suiveur 2.357 %, 430 min maximum | 6.74 | +0.177 % | +0.507 % | 3 |
+| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.086 %, objectif 0.808 %, suiveur 1.989 %, 430 min maximum | 6.74 | +0.177 % | +0.507 % | 3 |
+| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.086 %, objectif 0.808 %, suiveur 2.009 %, 430 min maximum | 6.64 | +0.162 % | +0.561 % | 3 |
 
 ## Pourquoi les trades se ferment
 
@@ -142,7 +142,7 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1007 %, SOL 0.1170 %, XRP 0.1131 %, BNB 0.1219 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1007 %, SOL 0.1170 %, XRP 0.1130 %, BNB 0.1219 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 7424 relevés, 0 erreurs. Labo : 955354 essais réels, 955157 sur faux marché. 
+Technique : 7544 relevés, 0 erreurs. Labo : 970168 essais réels, 969972 sur faux marché. 
 
