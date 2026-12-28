@@ -1,10 +1,10 @@
 # Journal du labo
 
-731893 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 351, dont 14 retenues.
+733034 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 351, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 46.7, bollinger 41.4, acheteurs 48.6, place24 44.3 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 46.6, bollinger 41.0, acheteurs 48.6, place24 44.0 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -13,7 +13,7 @@ Contrôle des mesures, valeur médiane : rsi 46.7, bollinger 41.4, acheteurs 48.
 - **S36** (labo, « croisement ») : acheteurs < 44.9 et compression > 0.502 et ma200 < -2.32 ; long seulement ; stop 0.61 %, objectif 6.41 %, suiveur 1.69 %, 295 min max. En direct : 7 trades, -27.19 $. Attendu au labo : +0.04 % du prix par trade.
 - **S37** (labo, « croisement ») : acheteurs < 44.9 et btc1h < -0.328 et ma20 < -0.547 et ma200 < -1.98 ; long seulement ; stop 0.61 %, objectif 8 %, suiveur 1.69 %, 430 min max. En direct : 3 trades, -10.89 $. Attendu au labo : +0.45 % du prix par trade.
 - **S38** (labo, « croisement ») : acheteurs < 44.9 et ma200 < -2.31 et meche > 0.0174 ; long seulement ; stop 1.04 %, objectif 2.35 %, suiveur 1.69 %, 440 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.14 % du prix par trade.
-- **S39** (labo, « croisement ») : acheteurs < 44.9 et h4 < 0.602 et ma200 < -2.44 et macd < 0.0454 ; long seulement ; stop 0.72 %, objectif 2.35 %, suiveur 2.67 %, 440 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.05 % du prix par trade.
+- **S39** (labo, « croisement ») : acheteurs < 44.9 et h4 < 0.602 et ma200 < -2.44 et macd < 0.0454 ; long seulement ; stop 0.72 %, objectif 2.35 %, suiveur 2.67 %, 440 min max. En direct : 1 trades, -4.23 $. Attendu au labo : +0.05 % du prix par trade.
 
 ## Meilleures au labo
 
