@@ -1,6 +1,6 @@
 # Journal du labo
 
-858385 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 411, dont 14 retenues.
+859338 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 411, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -13,13 +13,12 @@ Contrôle des mesures, valeur médiane : rsi 45.5, bollinger 38.6, acheteurs 48.
 - **S37** (labo, « croisement ») : acheteurs < 44.9 et btc1h < -0.328 et ma20 < -0.547 et ma200 < -1.98 ; long seulement ; stop 0.61 %, objectif 8 %, suiveur 1.69 %, 430 min max. En direct : 4 trades, -14.61 $. Attendu au labo : +0.45 % du prix par trade.
 - **S38** (labo, « croisement ») : acheteurs < 44.9 et ma200 < -2.31 et meche > 0.0174 ; long seulement ; stop 1.04 %, objectif 2.35 %, suiveur 1.69 %, 440 min max. En direct : 1 trades, -6.00 $. Attendu au labo : +0.14 % du prix par trade.
 - **S39** (labo, « croisement ») : acheteurs < 44.9 et h4 < 0.602 et ma200 < -2.44 et macd < 0.0454 ; long seulement ; stop 0.72 %, objectif 2.35 %, suiveur 2.67 %, 440 min max. En direct : 1 trades, -4.23 $. Attendu au labo : +0.05 % du prix par trade.
-- **S40** (labo, « croisement ») : acheteurs < 51 et bollinger < 12.7 et ma200 < -3.59 ; long seulement ; stop 0.85 %, objectif 1.34 %, suiveur 1.85 %, 235 min max. En direct : 1 trades, -6.53 $. Attendu au labo : +0.13 % du prix par trade.
+- **S40** (labo, « croisement ») : acheteurs < 51 et bollinger < 12.7 et ma200 < -3.59 ; long seulement ; stop 0.85 %, objectif 1.34 %, suiveur 1.85 %, 235 min max. En direct : 2 trades, -0.32 $. Attendu au labo : +0.13 % du prix par trade.
 
 ## Meilleures au labo
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| m15 < -0.249 et ma200 < 0.177 et macd > 0.0158 ; short seulement ; stop 0.8 %, objectif 3 %, suiveur 3 %, 480 min max | 0.57 | +0.14 % | 35 % | +0.49 % |
 
 ## Ce que l'IA retient
 
