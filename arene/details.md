@@ -9,7 +9,7 @@ Résultat cumulé, toutes remises comprises : **+19.49 $** en 17 trades, dont 13
 - **B6** : jouer contre pente de régression 30 s (force 3.49), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 0.7 ; stop 0.378 %, objectif 0.27 %, suiveur 0.42 %, 177 s maximum. Depuis son dernier réglage : 9 trades, +31.46 $. Corrections : 0. Attendu : +0.027 % du prix par trade. Note 0.53. Sur prix inédits : 12 trades, +0.082 % en moyenne.
 - **B8** : ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.647 %, objectif 0.121 %, suiveur 0.088 %, 246 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.070 % du prix par trade. Note 4.19. Sur prix inédits : 0 trades, +0.000 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 6359653 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 6368510 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
 
 ## Banc d'essai
 
@@ -84,7 +84,7 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 | 23:14:45 | BTC Short x50 (B4) | 493 s | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 90 s | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0318 %, XRP 0.0277 %, BNB 0.0366 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
+Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0318 %, XRP 0.0277 %, BNB 0.0365 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 9960 relevés, 0 erreurs. Labo : 750515 essais réels, 750391 sur faux marché. 
+Technique : 10080 relevés, 0 erreurs. Labo : 759372 essais réels, 759247 sur faux marché. 
 
