@@ -997,6 +997,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 12:00, LINK : estimé -6.5 %, obtenu +7.6 % (+3.82 $) ; DOGE : estimé -6.5 %, obtenu +5.1 % (+2.55 $) ; NIGHT : estimé +2.7 %, obtenu -5.1 % (-2.57 $)**
+
+- Bilan : 3.80$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Problème : Mauvais sens par rapport à la tendance : 3 trades perdus ont été entrés dans le mauvais sens (ZRO long x3, ZRO long x3, ALGO long x3).
+- Problème : Entrée trop tardive : 2 trades (ZRO long x3, NIGHT long x3) ont été entrés trop tard, la tendance n'a pas été confirmée.
+- Problème : Stop trop serré : 2 trades (ZRO short x3, ZRO long x3) ont été sortis prématurément, la tendance a repris dans le sens du trade.
+- Problème : Gain laissé filer : 1 trade (STRK short x3) a été sorti prématurément, la tendance a repris dans le sens du trade.
+- Décision : règles gardées
+
 **28/12 11:38, STRK : estimé -2 %, obtenu +1.5 % (+0.76 $) ; ALGO : estimé +2 %, obtenu -0.0 % (-0.01 $) ; ZRO : estimé +1.2 %, obtenu -7.8 % (-3.91 $)**
 
 - Bilan : 68 gagnants, moyenne -0.28% par trade, total -21.71$
@@ -1579,15 +1589,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Entrée trop tardive : certains trades ont été ouverts trop tard, ce qui a limité les gains potentiels.
 - Problème : Stop trop serré : le stop a été déclenché trop tôt dans certains cas, laissant filer des gains potentiels.
 - Problème : Gain laissé filer : dans certains trades, le gain a été laissé filer, ce qui a entraîné des pertes finales.
-- Décision : règles gardées
-
-**27/12 15:15, DOGE : estimé +1.2 %, obtenu -2.3 % (-1.17 $) ; JUP : estimé +1.5 %, obtenu -1.2 % (-0.61 $) ; ZRO : estimé -2.5 %, obtenu +0.2 % (+0.09 $)**
-
-- Bilan : 24 gagnants, 30 pertes, moyenne -0.91% par trade, total -24.51$
-- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
-- Problème : Entrée trop tardive dans les tendances : plusieurs trades ont été ouverts après que la tendance a commencé à se confirmer, ce qui a limité les gains potentiels.
-- Problème : Stop trop serré : le stop a été déclenché trop rapidement dans certains trades, entraînant des pertes inutiles.
-- Problème : Gain laissé filer : dans plusieurs trades, le prix a rebondi après la sortie, ce qui aurait permis de réaliser un gain plus important.
-- Problème : Levier trop gros : certains trades ont été ouverts avec un levier trop élevé, amplifiant les pertes.
 - Décision : règles gardées
 
