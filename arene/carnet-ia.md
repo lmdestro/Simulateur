@@ -889,6 +889,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 08:43, PUMP : estimé +10 %, obtenu +1.0 % (+0.49 $) ; SUI : estimé -1.1 %, obtenu +8.7 % (+4.37 $)**
+
+- Bilan : 135 trades, 59 gagnants, moyenne -0.46% par trade, total -31.15$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) et fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain.
+- Problème : Entrée trop tardive dans les tendances : plusieurs trades ont été perdants car l'entrée a été trop tardive dans les tendances confirmées, ce qui a entraîné unep
+- Problème : Entrée trop tardive dans les tendances : plusieurs trades ont été perdants car l'entrée a été trop tardive dans les tendances confirmées, ce qui a entraîné unep
+- Problème : Stop trop serré : certains trades ont été perdants car le stop a été fixé trop serré, permettant au prix de rebondir dans le sens contraire après la sortie.
+- Problème : Gain laissé filer : certains trades qui auraient pu être gagnants ont été laissés filer car la sortie a été prématurée, conduisant à des pertes.
+- Décision : règles gardées
+
 **28/12 08:32, TAO : estimé -8.1 %, obtenu +8.8 % (+4.41 $)**
 
 - Bilan : 58 gagnants, moyenne -0.47% par trade, total -31.64$
@@ -1469,14 +1479,4 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Stop trop serré : Les trades ZRO short x10, UNI short x10, STRK short x10, PUMP short x10 ont été sortis prématurément, laissant filer les gains.
 - Problème : Gain laissé filer : Le trade ICP long x10 a été sorti trop tôt, laissant filer un gain potentiellement plus important.
 - Décision : règles gardées
-
-**27/12 01:48, ICP : estimé +2 %, obtenu -17.7 % (-8.86 $)**
-
-- Bilan : 1 à 6 règles courtes et chiffrées qui corrigent ces causes (sens, entrée, levier 3 à 10, stop, objectif ; la mise est fixe à 50$). Explique aussi l'écart entre estimé et obtenu.
-- Ce qui marche : Suivre l'élan : long si 1h et 4h montent, short si 1h et 4h baissent, avec un volume supérieur à la normale (levier 3 à 10).
-- Problème : Mauvais sens par rapport à la tendance
-- Problème : Entrée trop tardive
-- Problème : Stop trop serré (le prix est reparti dans ton sens après la sortie)
-- Problème : Gain laissé filer (au mieux positif, fini perdant)
-- Décision : règles corrigées
 
