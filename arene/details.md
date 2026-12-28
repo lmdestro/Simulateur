@@ -1,22 +1,22 @@
-# Labo de stratégies, solde : 8949.43 $
+# Labo de stratégies, solde : 8946.06 $
 
-**-1050.57 $ (-10.51 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 10:52.
+**-1053.94 $ (-10.54 %)** depuis le départ à 10000.00 $ fictifs. Mis à jour à 10:54.
 
-Depuis le passage au labo (27/12 08:28) : **-678.01 $**, 227 trades fermés.
+Depuis le passage au labo (27/12 08:28) : **-681.38 $**, 227 trades fermés.
 
 | | |
 |---|---|
 | Argent libre | 7226.03 $ |
-| Valeur des coins détenus | 1723.40 $ |
-| **Solde total** | **8949.43 $** |
+| Valeur des coins détenus | 1720.03 $ |
+| **Solde total** | **8946.06 $** |
 | Gains et pertes encaissés | -1123.97 $ |
-| Frais, spread et financement (déjà déduits) | -344.50 $ |
+| Frais, spread et financement (déjà déduits) | -344.64 $ |
 
 | Comparaison | Solde |
 |---|---|
-| Garder du Bitcoin | 9823.00 $ |
-| Hasard | 9751.83 $ |
-| IA | 8949.43 $ |
+| Garder du Bitcoin | 9825.25 $ |
+| Hasard | 9754.05 $ |
+| IA | 8946.06 $ |
 
 Progression régulière : **pas encore** (2 heure(s) en hausse sur les 6 dernières).
 
@@ -31,45 +31,45 @@ Progression régulière : **pas encore** (2 heure(s) en hausse sur les 6 derniè
 | S35 | labo | 10 | 🔴 -39.42 $ | 1/3 | à l'essai |
 | S33 | labo | 17 | 🔴 -66.16 $ | 2/3 | à l'essai |
 
-[Leurs règles et le journal du labo](carnet-ia.md). 807861 stratégies testées, 12 abandonnées en direct.
+[Leurs règles et le journal du labo](carnet-ia.md). 808952 stratégies testées, 12 abandonnées en direct.
 
 ## Trades en cours
 
 | Coin | Stratégie | Sens | Résultat | Prix d'entrée | Prix actuel | Stop / objectif |
 |---|---|---|---|---|---|---|
-| NIGHT | S33 | Long x10 | 🟢 +0.11 $ (+0.2 %) | 0.03865 $ | 0.0387 $ | -0.61 % / +2.67 % |
-| ENA | S35 | Long x10 | 🔴 -0.93 $ (-1.9 %) | 0.1208 $ | 0.1207 $ | -0.57 % / +6.65 % |
+| NIGHT | S33 | Long x10 | 🔴 -0.54 $ (-1.1 %) | 0.03865 $ | 0.03865 $ | -0.61 % / +2.67 % |
+| ENA | S35 | Long x10 | 🔴 -0.52 $ (-1.0 %) | 0.1208 $ | 0.1208 $ | -0.57 % / +6.65 % |
 | RENDER | S36 | Long x10 | 🟢 +2.04 $ (+4.1 %) | 0.977 $ | 0.982 $ | -0.61 % / +6.41 % |
-| FIL | S33 | Long x10 | 🔴 -0.16 $ (-0.3 %) | 0.4168 $ | 0.4171 $ | -0.76 % / +2.67 % |
-| BTC | S35 | Long x10 | 🟢 +3.54 $ (+7.1 %) | 47 959.25 $ | 48 348.05 $ | -0.57 % / +6.65 % |
+| FIL | S33 | Long x10 | 🔴 -0.64 $ (-1.3 %) | 0.4168 $ | 0.4167 $ | -0.76 % / +2.67 % |
+| BTC | S35 | Long x10 | 🟢 +3.65 $ (+7.3 %) | 47 959.25 $ | 48 359.12 $ | -0.57 % / +6.65 % |
 | MORPHO | S37 | Long x10 | 🔴 -0.85 $ (-1.7 %) | 1.479 $ | 1.478 $ | -0.61 % / +8 % |
-| ASTER | S37 | Long x10 | 🟢 +1.54 $ (+3.1 %) | 0.3887 $ | 0.3903 $ | -0.61 % / +8 % |
+| ASTER | S37 | Long x10 | 🟢 +2.18 $ (+4.4 %) | 0.3887 $ | 0.3908 $ | -0.61 % / +8 % |
 | DOT | S38 | Long x10 | 🔴 -0.52 $ (-1.0 %) | 0.514 $ | 0.514 $ | -1.04 % / +2.35 % |
-| UNI | S33 | Long x10 | 🟢 +3.94 $ (+7.9 %) | 4.381 $ | 4.42 $ | -0.76 % / +2.67 % |
-| INJ | S35 | Long x10 | 🟢 +1.13 $ (+2.3 %) | 4.864 $ | 4.88 $ | -0.57 % / +6.65 % |
-| ETH | S36 | Long x10 | 🟢 +2.58 $ (+5.2 %) | 1 527.44 $ | 1 536.91 $ | -0.61 % / +6.41 % |
-| BNB | S36 | Long x10 | 🟢 +2.91 $ (+5.8 %) | 452.80 $ | 455.90 $ | -0.61 % / +6.41 % |
-| AAVE | S38 | Long x10 | 🟢 +0.85 $ (+1.7 %) | 91.41 $ | 91.66 $ | -1.04 % / +2.35 % |
+| UNI | S33 | Long x10 | 🟢 +3.48 $ (+7.0 %) | 4.381 $ | 4.416 $ | -0.76 % / +2.67 % |
+| INJ | S35 | Long x10 | 🟢 +1.33 $ (+2.7 %) | 4.864 $ | 4.882 $ | -0.57 % / +6.65 % |
+| ETH | S36 | Long x10 | 🟢 +2.83 $ (+5.7 %) | 1 527.44 $ | 1 537.65 $ | -0.61 % / +6.41 % |
+| BNB | S36 | Long x10 | 🟢 +3.02 $ (+6.0 %) | 452.80 $ | 456.00 $ | -0.61 % / +6.41 % |
+| AAVE | S38 | Long x10 | 🟢 +0.52 $ (+1.0 %) | 91.41 $ | 91.6 $ | -1.04 % / +2.35 % |
 | XLM | S35 | Long x10 | 🔴 -0.06 $ (-0.1 %) | 0.1105 $ | 0.1106 $ | -0.57 % / +6.65 % |
-| TAO | S35 | Long x10 | 🟢 +4.64 $ (+9.3 %) | 174.50 $ | 176.30 $ | -0.57 % / +6.65 % |
-| DOGE | S36 | Long x10 | 🟢 +2.05 $ (+4.1 %) | 0.04682 $ | 0.04706 $ | -0.61 % / +6.41 % |
-| LINK | S36 | Long x10 | 🟢 +2.18 $ (+4.4 %) | 7.44 $ | 7.48 $ | -0.61 % / +6.41 % |
+| TAO | S35 | Long x10 | 🟢 +3.78 $ (+7.6 %) | 174.50 $ | 176.00 $ | -0.57 % / +6.65 % |
+| DOGE | S36 | Long x10 | 🟢 +2.16 $ (+4.3 %) | 0.04682 $ | 0.04707 $ | -0.61 % / +6.41 % |
+| LINK | S36 | Long x10 | 🟢 +2.11 $ (+4.2 %) | 7.44 $ | 7.479 $ | -0.61 % / +6.41 % |
 | ADA | S37 | Long x10 | 🟢 +4.00 $ (+8.0 %) | 0.1219 $ | 0.123 $ | -0.61 % / +8 % |
-| BCH | S37 | Long x10 | 🟢 +5.07 $ (+10.1 %) | 179.10 $ | 181.10 $ | -0.61 % / +8 % |
-| SUI | S37 | Long x10 | 🟢 +3.07 $ (+6.1 %) | 0.5439 $ | 0.5478 $ | -0.61 % / +8 % |
-| POL | S38 | Long x10 | 🟢 +0.94 $ (+1.9 %) | 0.05487 $ | 0.05503 $ | -1.04 % / +2.35 % |
-| HBAR | S39 | Long x10 | 🟢 +0.61 $ (+1.2 %) | 0.04471 $ | 0.04481 $ | -0.72 % / +2.35 % |
-| QNT | S39 | Long x10 | 🟢 +6.45 $ (+12.9 %) | 112.68 $ | 114.25 $ | -0.72 % / +2.35 % |
+| BCH | S37 | Long x10 | 🟢 +4.79 $ (+9.6 %) | 179.10 $ | 181.00 $ | -0.61 % / +8 % |
+| SUI | S37 | Long x10 | 🟢 +3.16 $ (+6.3 %) | 0.5439 $ | 0.5479 $ | -0.61 % / +8 % |
+| POL | S38 | Long x10 | 🟢 +0.31 $ (+0.6 %) | 0.05487 $ | 0.05496 $ | -1.04 % / +2.35 % |
+| HBAR | S39 | Long x10 | 🟢 +0.49 $ (+1.0 %) | 0.04471 $ | 0.0448 $ | -0.72 % / +2.35 % |
+| QNT | S39 | Long x10 | 🟢 +6.54 $ (+13.1 %) | 112.68 $ | 114.27 $ | -0.72 % / +2.35 % |
 | NEXO | S33 | Long x10 | 🟢 +2.46 $ (+4.9 %) | 0.504 $ | 0.507 $ | -0.76 % / +2.67 % |
-| HYPE | S38 | Long x10 | 🟢 +2.44 $ (+4.9 %) | 67.66 $ | 68.06 $ | -1.04 % / +2.35 % |
-| ATOM | S39 | Long x10 | 🟢 +4.52 $ (+9.0 %) | 0.895 $ | 0.904 $ | -0.72 % / +2.35 % |
-| WLD | S38 | Long x10 | 🔴 -0.72 $ (-1.4 %) | 0.2401 $ | 0.24 $ | -1.04 % / +2.35 % |
-| LTC | S39 | Long x10 | 🟢 +6.44 $ (+12.9 %) | 40.27 $ | 40.83 $ | -0.72 % / +2.35 % |
-| JUP | S35 | Long x10 | 🟢 +3.28 $ (+6.6 %) | 0.1847 $ | 0.1861 $ | -0.57 % / +6.65 % |
-| ONDO | S38 | Long x10 | 🟢 +6.09 $ (+12.2 %) | 0.1439 $ | 0.1458 $ | -1.04 % / +2.35 % |
+| HYPE | S38 | Long x10 | 🟢 +2.81 $ (+5.6 %) | 67.66 $ | 68.11 $ | -1.04 % / +2.35 % |
+| ATOM | S39 | Long x10 | 🟢 +3.96 $ (+7.9 %) | 0.895 $ | 0.903 $ | -0.72 % / +2.35 % |
+| WLD | S38 | Long x10 | 🔴 -0.51 $ (-1.0 %) | 0.2401 $ | 0.2401 $ | -1.04 % / +2.35 % |
+| LTC | S39 | Long x10 | 🟢 +6.32 $ (+12.6 %) | 40.27 $ | 40.82 $ | -0.72 % / +2.35 % |
+| JUP | S35 | Long x10 | 🟢 +3.01 $ (+6.0 %) | 0.1847 $ | 0.186 $ | -0.57 % / +6.65 % |
+| ONDO | S38 | Long x10 | 🟢 +4.70 $ (+9.4 %) | 0.1439 $ | 0.1454 $ | -1.04 % / +2.35 % |
 | ICP | S39 | Long x10 | 🟢 +1.32 $ (+2.6 %) | 1.365 $ | 1.37 $ | -0.72 % / +2.35 % |
-| STRK | S40 | Long x10 | 🟢 +3.09 $ (+6.2 %) | 0.05564 $ | 0.05604 $ | -0.85 % / +1.34 % |
-| PUMP | S39 | Long x10 | 🔴 -0.66 $ (-1.3 %) | 0.003049 $ | 0.003048 $ | -0.72 % / +2.35 % |
+| STRK | S40 | Long x10 | 🟢 +3.18 $ (+6.4 %) | 0.05564 $ | 0.05605 $ | -0.85 % / +1.34 % |
+| PUMP | S39 | Long x10 | 🔴 -0.50 $ (-1.0 %) | 0.003049 $ | 0.003049 $ | -0.72 % / +2.35 % |
 
 33 trades ouverts, 314 fermés dont 44 gagnants. Mise fixe : 50 $ par trade, avant levier.
 
@@ -230,10 +230,13 @@ Progression régulière : **pas encore** (2 heure(s) en hausse sur les 6 derniè
 
 Labo : 46 cryptos. Écartées, prix douteux ou figés : TRX, SHIB, PEPE, ETC.
 
-Technique : 14 appels à l'IA, 0 ratés ; 413 relevés, 14 erreurs ; 34.8 h simulées au total. Actualité : Cointelegraph, Decrypt.
+Technique : 14 appels à l'IA, 0 ratés ; 419 relevés, 14 erreurs ; 34.8 h simulées au total. Actualité : Cointelegraph, Decrypt.
 
 ## Messages techniques (heure UTC)
 
+- 09:54 10:54  Idée de l'IA « Stratégie de la force relative et du RSI » : rejetée par le labo. btc1h < -0.3 et force < -10 et rsi > 80 ; long seulement ; stop 0.75 %, objectif 2.7 %, suiveur 1.3 %, 300 min m
+- 09:54 10:54  Idée de l'IA « Stratégie de la foule et de l'agitation » : rejetée par le labo. compression > 0.5 et foule < 45 et m15 > 0.1 et ma200 < -2.2 ; long seulement ; stop 0.6 %, objectif 3 %, suiveur
+- 09:54 10:54  Idée de l'IA « Stratégie des volumes et du rejet » : rejetée par le labo. bollinger < 8.5 et meche > 0.035 et volume > 1.8 ; long seulement ; stop 0.75 %, objectif 2.5 %, suiveur 1.3 %, 240 min
 - 09:50 10:50  LONG x10  PUMP        -50.00 $
 - 09:49 Actualité CoinDesk indisponible : HTTP Error 429: Too Many Requests
 - 09:45 10:45  S36 abandonnée après 8 trades (-25.56 $), place à une autre
@@ -271,6 +274,3 @@ Technique : 14 appels à l'IA, 0 ratés ; 413 relevés, 14 erreurs ; 34.8 h simu
 - 08:37 Actualité CoinDesk indisponible : HTTP Error 429: Too Many Requests
 - 08:35 09:35  S40 entre en direct (à l'essai) : acheteurs < 51 et bollinger < 12.7 et ma200 < -3.59 ; long seulement ; stop 0.85 %, objectif 1.34 %, suiveur 1.85 %, 235 min max
 - 08:32 09:32  Idée de l'IA « Stratégie de Foule en Chiffres » : rejetée par le labo. btc1h < -0.25 et foule > 40 et ma200 < -3 ; long seulement ; stop 0.8 %, objectif 5 %, suiveur 1.3 %, 240 min max
-- 08:32 09:32  Idée de l'IA « Stratégie de Compression et de Force » : rejetée par le labo. compression > 0.5 et force > 5 et ma200 < -3 ; long seulement ; stop 1 %, objectif 8 %, suiveur 1.3 %, 360 min max
-- 08:32 09:32  Idée de l'IA « Stratégie des Acheteurs Faibles et Mèche » : rejetée par le labo. acheteurs < 35 et btc15 < -0.1 et meche > 0.01 ; long seulement ; stop 0.75 %, objectif 4 %, suiveur 1.3 %, 220 
-- 08:30 09:30  LONG x10  ONDO        -50.00 $
