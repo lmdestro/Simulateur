@@ -1,10 +1,10 @@
 # Journal du labo
 
-591104 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 273, dont 14 retenues.
+592349 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 276, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 48.8, bollinger 46.2, acheteurs 48.9, place24 50.0 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 48.7, bollinger 46.2, acheteurs 48.9, place24 50.0 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -23,10 +23,13 @@ Contrôle des mesures, valeur médiane : rsi 48.8, bollinger 46.2, acheteurs 48.
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons des stratégies précédentes indiquent plusieurs points à améliorer. Les volumes abordés et la part des achats pendant le trade ont tendance à être éloignés de la normale, ce qui peut indiquer une entrée contre le flux des acheteurs et des vendeurs. De plus, le fait que Bitcoin ait souvent une performance négative lors des trades perdants suggère une corrélation négative à
+Les pertes et les abandons révèlent que les stratégies basées sur des signaux trop rares ou sur des conditions extrêmement spécifiques (comme le volume1h, la part des achats, etc.) peuvent être problématiques. De plus, des stop loss trop petits par rapport à l'agitation du marché peuvent conduire à des pertes importantes. Il est crucial de trouver un équilibre entre sensibilité et robustesse des é
 
 ## Journal
 
+- 28/12 04:26 : Idée de l'IA « RSI et Force relative » : rejetée par le labo. btc1h < -0.3 et force < -0.2 et ma200 < -2.75 et rsi < 30 ; long seulement ; stop 0.55 %, objectif 6.25 %, suiveur 1.3 %, 360 min max
+- 28/12 04:26 : Idée de l'IA « Foule et Mèches de Rejet » : rejetée par le labo. btc1h < -0.2 et foule > 60 et ma50 < -1.5 et meche > 0.05 ; long seulement ; stop 0.6 %, objectif 8 %, suiveur 1.3 %, 240 min max
+- 28/12 04:26 : Idée de l'IA « Bollinger et Compression avant Explosion » : rejetée par le labo. btc15 > -0.5 et compression < 0.8 et h24 < -0.5 et ma200 < -2.5 ; long seulement ; stop 0.65 %, objectif 6.5 %, suiveur 1.3 %, 300 min max
 - 28/12 04:20 : S27 abandonnée après 8 trades (-26.36 $), place à une autre
 - 28/12 04:16 : Idée de l'IA « Stratégie de fonds de Bollinger et de ma » : rejetée par le labo. bollinger < 10 et h24 < 0 et ma200 > -2 et place24 > 0 ; long seulement ; stop 0.5 %, objectif 5 %, suiveur 1.3 %, 360 min max
 - 28/12 04:16 : Idée de l'IA « Stratégie de mèche de rejet et de volume » : rejetée par le labo. meche > 0.5 et volume1h > 1 ; long seulement ; stop 0.4 %, objectif 4 %, suiveur 1.3 %, 180 min max
@@ -124,9 +127,6 @@ Les pertes et les abandons des stratégies précédentes indiquent plusieurs poi
 - 27/12 23:33 : S23 abandonnée après 8 trades (-26.03 $), place à une autre
 - 27/12 23:23 : Idée de l'IA « Stratégie de force relative et de volume » : rejetée par le labo. btc1h < -0.25 et force > 10 et ma200 < -2 et volume1h > 2 ; long seulement ; stop 0.6 %, objectif 4 %, suiveur 1.3 %, 300 min max
 - 27/12 23:23 : Idée de l'IA « Stratégie de compression et de rejet » : rejetée par le labo. compression < 2 et ma200 < -2.5 et meche > 50 et volume1h > 2.5 ; long seulement ; stop 0.5 %, objectif 7 %, suiveur 1.3 %, 360 min max
-- 27/12 23:23 : Idée de l'IA « Stratégie de pression de foule » : rejetée par le labo. btc1h < -0.35 et foule > 52 et ma200 < -3 et volume1h > 3 ; long seulement ; stop 0.7 %, objectif 5 %, suiveur 1.3 %, 240 min max
-- 27/12 23:13 : Idée de l'IA « Force relative forte et agglomération de » : rejetée par le labo. force > 5 et foule < 30 et ma200 < -2 et macd > 10 ; long seulement ; stop 0.5 %, objectif 8 %, suiveur 1.3 %, 360 min max
-- 27/12 23:13 : Idée de l'IA « Volume accru avec rejet bas » : rejetée par le labo. btc1h < -0.2 et ma50 < -1 et meche < -50 et volume > 2 ; long seulement ; stop 1 %, objectif 7 %, suiveur 1.3 %, 120 min max
 
 ## Abandonnées
 
