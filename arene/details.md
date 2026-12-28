@@ -1,14 +1,14 @@
-# Top 50 crypto avec levier, solde : 973.85 $
+# Top 50 crypto avec levier, solde : 972.67 $
 
-**-26.15 $ (-2.61 %)** depuis le départ à 1000.00 $ fictifs. Mis à jour à 09:03.
+**-27.33 $ (-2.73 %)** depuis le départ à 1000.00 $ fictifs. Mis à jour à 09:06.
 
 | | |
 |---|---|
-| Argent libre | 119.58 $ |
-| Valeur des coins détenus | 854.28 $ |
-| **Solde total** | **973.85 $** |
-| Gains et pertes encaissés | -30.42 $ |
-| Gains et pertes en cours | +4.28 $ |
+| Argent libre | 69.92 $ |
+| Valeur des coins détenus | 902.75 $ |
+| **Solde total** | **972.67 $** |
+| Gains et pertes encaissés | -30.08 $ |
+| Gains et pertes en cours | +2.75 $ |
 
 ## Ce que coûtent les trades
 
@@ -16,44 +16,45 @@ Déjà déduit du solde.
 
 | | |
 |---|---|
-| Frais d'ordres | -36.30 $ |
-| Spread (écart achat/vente) | -27.02 $ |
+| Frais d'ordres | -36.60 $ |
+| Spread (écart achat/vente) | -27.22 $ |
 | Financement du levier | -1.89 $ |
-| **Total** | **-65.21 $** |
+| **Total** | **-65.71 $** |
 
 ## L'IA fait-elle mieux ?
 
 | | Solde |
 |---|---|
-| Hasard | 977.99 $ |
-| IA | 973.85 $ |
-| Garder du Bitcoin | 970.24 $ |
+| Hasard | 976.55 $ |
+| IA | 972.67 $ |
+| Garder du Bitcoin | 970.79 $ |
 
 « Hasard » ouvre et ferme en même temps que l'IA, même mise et même levier, mais coin et sens tirés au sort. « Garder du Bitcoin » est sans levier.
 
-Approche en cours : **suivi d'élan**, levier x3. Dernière décision de l'IA : 09:02, long TAO, long SUI, short ETH ; prochaine décision vers 09:03.
+Approche en cours : **suivi d'élan**, levier x3. Dernière décision de l'IA : 09:05, short HYPE, long ARB ; prochaine décision vers 09:08.
 
 ## Trades en cours
 
 | Coin | Sens | Misé | Vaut | Résultat | Estimé | Prix d'entrée | Prix actuel | Stop / objectif |
 |---|---|---|---|---|---|---|---|---|
-| LINK | Short x3 | 50.00 $ | 53.63 $ | 🟢 +3.63 $ (+7.3 %) | -6.5 % | 7.662 $ | 7.468 $ | -2.5 % / +3 % |
-| DOGE | Short x3 | 50.00 $ | 52.62 $ | 🟢 +2.62 $ (+5.2 %) | -6.5 % | 0.04791 $ | 0.04702 $ | -2.5 % / +3 % |
-| NIGHT | Long x3 | 50.00 $ | 48.27 $ | 🔴 -1.73 $ (-3.5 %) | +2.7 % | 0.03933 $ | 0.03892 $ | -2.5 % / +4.5 % |
-| BTC | Short x3 | 50.00 $ | 51.54 $ | 🟢 +1.54 $ (+3.1 %) | -1.9 % | 48 510.93 $ | 47 960.01 $ | -2.5 % / +3 % |
-| SKY | Short x3 | 50.00 $ | 49.81 $ | 🔴 -0.19 $ (-0.4 %) | -2 % | 0.04458 $ | 0.04459 $ | -2.5 % / +3 % |
+| LINK | Short x3 | 50.00 $ | 53.69 $ | 🟢 +3.69 $ (+7.4 %) | -6.5 % | 7.662 $ | 7.465 $ | -2.5 % / +3 % |
+| DOGE | Short x3 | 50.00 $ | 52.59 $ | 🟢 +2.59 $ (+5.2 %) | -6.5 % | 0.04791 $ | 0.04703 $ | -2.5 % / +3 % |
+| NIGHT | Long x3 | 50.00 $ | 47.97 $ | 🔴 -2.03 $ (-4.1 %) | +2.7 % | 0.03933 $ | 0.03884 $ | -2.5 % / +4.5 % |
+| BTC | Short x3 | 50.00 $ | 51.46 $ | 🟢 +1.46 $ (+2.9 %) | -1.9 % | 48 510.93 $ | 47 987.09 $ | -2.5 % / +3 % |
+| SKY | Short x3 | 50.00 $ | 49.77 $ | 🔴 -0.23 $ (-0.5 %) | -2 % | 0.04458 $ | 0.0446 $ | -2.5 % / +3 % |
 | ALGO | Long x3 | 50.00 $ | 48.68 $ | 🔴 -1.32 $ (-2.6 %) | +2.5 % | 0.1034 $ | 0.1026 $ | -2.5 % / +4 % |
-| STRK | Short x3 | 50.00 $ | 52.88 $ | 🟢 +2.88 $ (+5.8 %) | -2.5 % | 0.0573 $ | 0.05614 $ | -2.5 % / +3 % |
-| ZEC | Long x3 | 50.00 $ | 49.48 $ | 🔴 -0.52 $ (-1.0 %) | +4 % | 776.30 $ | 774.40 $ | -2.5 % / +4 % |
-| ONDO | Short x3 | 50.00 $ | 49.13 $ | 🔴 -0.87 $ (-1.7 %) | -4.5 % | 0.1453 $ | 0.146 $ | -2.5 % / +3 % |
+| STRK | Short x3 | 50.00 $ | 53.01 $ | 🟢 +3.01 $ (+6.0 %) | -2.5 % | 0.0573 $ | 0.05609 $ | -2.5 % / +3 % |
+| ZEC | Long x3 | 50.00 $ | 49.44 $ | 🔴 -0.56 $ (-1.1 %) | +4 % | 776.30 $ | 774.20 $ | -2.5 % / +4 % |
+| ONDO | Short x3 | 50.00 $ | 49.44 $ | 🔴 -0.56 $ (-1.1 %) | -4.5 % | 0.1453 $ | 0.1457 $ | -2.5 % / +3 % |
 | SHIB | Short x3 | 50.00 $ | 49.36 $ | 🔴 -0.64 $ (-1.3 %) | -4.5 % | 0.00000304 $ | 0.00000305 $ | -2.5 % / +3 % |
-| HYPE | Long x3 | 50.00 $ | 50.43 $ | 🟢 +0.43 $ (+0.9 %) | +2.2 % | 67.5 $ | 67.76 $ | -2.5 % / +4.5 % |
-| AAVE | Long x3 | 50.00 $ | 48.53 $ | 🔴 -1.47 $ (-2.9 %) | +2.5 % | 92.1 $ | 91.29 $ | -2.5 % / +4 % |
-| PUMP | Short x3 | 50.00 $ | 49.80 $ | 🔴 -0.20 $ (-0.4 %) | -8.6 % | 0.003052 $ | 0.003053 $ | -2.5 % / +3 % |
-| NEAR | Long x3 | 50.00 $ | 50.14 $ | 🟢 +0.14 $ (+0.3 %) | +1.5 % | 2.084 $ | 2.088 $ | -2.5 % / +4.5 % |
-| SUI | Long x3 | 50.00 $ | 50.32 $ | 🟢 +0.32 $ (+0.6 %) | +8.7 % | 0.545 $ | 0.5467 $ | -2.5 % / +4.5 % |
-| ETH | Short x3 | 50.00 $ | 49.73 $ | 🔴 -0.27 $ (-0.5 %) | -8.3 % | 1 527.70 $ | 1 528.95 $ | -2.5 % / +3 % |
+| AAVE | Long x3 | 50.00 $ | 48.20 $ | 🔴 -1.80 $ (-3.6 %) | +2.5 % | 92.1 $ | 91.09 $ | -2.5 % / +4 % |
+| PUMP | Short x3 | 50.00 $ | 49.75 $ | 🔴 -0.25 $ (-0.5 %) | -8.6 % | 0.003052 $ | 0.003054 $ | -2.5 % / +3 % |
+| NEAR | Long x3 | 50.00 $ | 50.21 $ | 🟢 +0.21 $ (+0.4 %) | +1.5 % | 2.084 $ | 2.089 $ | -2.5 % / +4.5 % |
+| SUI | Long x3 | 50.00 $ | 50.21 $ | 🟢 +0.21 $ (+0.4 %) | +8.7 % | 0.545 $ | 0.5463 $ | -2.5 % / +4.5 % |
+| ETH | Short x3 | 50.00 $ | 49.56 $ | 🔴 -0.44 $ (-0.9 %) | -8.3 % | 1 527.70 $ | 1 530.66 $ | -2.5 % / +3 % |
 | TAO | Long x3 | 50.00 $ | 49.94 $ | 🔴 -0.06 $ (-0.1 %) | +10.4 % | 175.80 $ | 175.90 $ | -2.5 % / +4.5 % |
+| HYPE | Short x3 | 50.00 $ | 49.78 $ | 🔴 -0.22 $ (-0.4 %) | -1.2 % | 67.72 $ | 67.75 $ | -2.5 % / +3 % |
+| ARB | Long x3 | 50.00 $ | 49.69 $ | 🔴 -0.31 $ (-0.6 %) | +0.8 % | 0.0961 $ | 0.096 $ | -2.5 % / +4 % |
 
 Mise fixe : 50 $ par trade, avant levier. Il faut 50 $ libres pour en ouvrir un.
 
@@ -61,6 +62,9 @@ Mise fixe : 50 $ par trade, avant levier. Il faut 50 $ libres pour en ouvrir un.
 
 | Quand | | Coin | Montant | Résultat |
 |---|---|---|---|---|
+| 28/12 09:05 | Long x3 | ARB | -50.00 $ |  |
+| 28/12 09:05 | Short x3 | HYPE | -50.00 $ |  |
+| 28/12 09:05 | Fermé | HYPE | +50.34 $ | 🟢 +0.34 $ |
 | 28/12 09:02 | Long x3 | TAO | -50.00 $ |  |
 | 28/12 08:54 | Short x3 | ETH | -50.00 $ |  |
 | 28/12 08:54 | Long x3 | SUI | -50.00 $ |  |
@@ -258,18 +262,19 @@ Mise fixe : 50 $ par trade, avant levier. Il faut 50 $ libres pour en ouvrir un.
 | 27/12 13:20 | Fermé | STRK | +56.51 $ | 🟢 +6.51 $ |
 | 27/12 13:14 | Short x3 | AAVE | -50.00 $ |  |
 | 27/12 13:14 | Long x3 | POL | -50.00 $ |  |
-| 27/12 13:14 | Long x3 | HBAR | -50.00 $ |  |
-| 27/12 13:01 | Short x3 | JST | -50.00 $ |  |
-| 27/12 13:01 | Fermé | JST | +49.34 $ | 🔴 -0.66 $ |
 
 Long = pari sur la hausse, short = pari sur la baisse. Frais (0.05% de la position par ordre), financement et écart achat/vente déjà déduits. [Ce que l'IA apprend](carnet-ia.md)
 
 50 cryptos suivies, choisies par capitalisation : BTC, ETH, BNB, XRP, SOL, TRX, HYPE, ZEC, DOGE, LINK, ADA, XLM, BCH, LTC, NEAR, UNI, AVAX, SUI, GRAM, TAO, HBAR, SHIB, ENA, QNT, PEPE, AAVE, JST, MORPHO, PUMP, SKY, ASTER, ALGO, WLD, DOT, ICP, ETC, ONDO, ARB, NIGHT, JUP, POL, CAKE, RENDER, NEXO, ATOM, INJ, STRK, DASH, FIL, ZRO.
 
-Technique : 14 appels à l'IA, 0 ratés ; 135 relevés, 0 erreurs ; 29.8 h simulées au total.
+Technique : 14 appels à l'IA, 0 ratés ; 141 relevés, 0 erreurs ; 29.9 h simulées au total.
 
 ## Messages techniques (heure UTC)
 
+- 08:05 09:05  LONG x3  ARB         -50.00 $
+- 08:05 09:05  SHORT x3  HYPE        -50.00 $
+- 08:05 09:05  FERMÉ  HYPE        +50.34 $   résultat +0.34 $
+- 08:05 09:05  IA : 09:05, short HYPE, long ARB ; prochaine décision vers 09:08
 - 08:02 09:02  LONG x3  TAO         -50.00 $
 - 08:02 09:02  IA : 09:02, long TAO, long SUI, short ETH ; prochaine décision vers 09:03
 - 07:59 08:59  Bilan fait, règles gardées
