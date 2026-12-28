@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 15.1 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 15.2 h simulées.
 
 ## Stratégies en jeu
 
@@ -12,7 +12,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B19** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après accélération 600 min) si volatilité (ATR) 10 min ≥ 0.7) (force 2.89), volume ≥ 1.2 fois la normale ; stop 1.118 %, objectif 1.875 %, suiveur 1.443 %, 207 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.669 % du prix par trade. Note 1.50. Sur prix inédits : 42 trades, +0.005 % en moyenne.
 - **B21** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min moins flux d'ordres 20 min)) (force 2.91), volume ≥ 1.2 fois la normale, confirmé par absorption 120 min ≥ -2 ; stop 1.04 %, objectif 1.105 %, suiveur 0.837 %, 214 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.491 % du prix par trade. Note 3.88. Sur prix inédits : 37 trades, +0.030 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 6.48. 822214 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 92, réussis : 6.
+🏆 = meilleure que la chance. Note à atteindre : 6.48. 837425 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 117, réussis : 7.
 
 ## Banc d'essai
 
@@ -20,23 +20,26 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 | Règles | Note | Prix inédits |
 |---|---|---|
-| ✨ suivre (flux d'ordres 30 min et Bollinger 5 min) (force 1.96), tendance 120 min ≥ 1, volume ≥ 1.2 fois la normale ; stop 0.713 %, objectif 2.494 %, suiveur 3 %, 410 min maximum | 1.15 | 31 trades, +0.319 % |
-| ✨ jouer contre ((bougie englobante 30 min 90 min après (chiffre rond 60 min et accélération du flux 60 min)) 10 min après élan 10 min) (force 2.41), volume ≥ 0.7 fois la normale ; stop 0.801 %, objectif 6 %, suiveur 1.821 %, 373 min maximum | 1.29 | 15 trades, +0.153 % |
-| ✨ suivre ((mèches 20 min 20 min après divergence prix et volume 60 min) plus Keltner 5 min) (force 1.8), volume ≥ 1.2 fois la normale, confirmé par macd 20 min ≥ 1.5 ; stop 1.029 %, objectif 0.939 %, suiveur 0.619 %, 53 min maximum | 1.03 | 21 trades, +0.175 % |
-| ✨ jouer contre ((Chaikin 300 min plus Keltner 5 min) ou (RSI 120 min moins MFI 5 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.13 %, objectif 1.104 %, suiveur 1.181 %, 203 min maximum | -0.10 | 11 trades, +0.220 % |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (accélération du flux 300 min 45 min après OBV 10 min)) (force 2.81), volume ≥ 1.2 fois la normale, confirmé par stochastique 20 min ≥ -1 ; stop 1.095 %, objectif 1.108 %, suiveur 3 %, 351 min maximum | 4.58 | 28 trades, +0.040 % |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (sortie de calme 5 min 45 min après absorption 60 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.103 %, objectif 1.135 %, suiveur 0.83 %, 239 min maximum | 3.56 | 38 trades, +0.018 % |
+| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou sortie de calme 5 min) ou (écart au Bitcoin 60 min plus Keltner 5 min)) (force 2.92), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.095 %, objectif 1.135 %, suiveur 0.83 %, 239 min maximum | 3.23 | 31 trades, -0.016 % |
+| ✨ suivre ((mèches 20 min 20 min après divergence prix et volume 60 min) plus Keltner 5 min) (force 1.8), volume ≥ 1.2 fois la normale, confirmé par macd 20 min ≥ 1.5 ; stop 1.029 %, objectif 0.939 %, suiveur 0.619 %, 53 min maximum | 0.97 | 21 trades, +0.175 % |
+| ✨ jouer contre ((bougie englobante 30 min 90 min après (chiffre rond 60 min et accélération du flux 60 min)) 10 min après élan 10 min) (force 2.41), volume ≥ 0.7 fois la normale ; stop 0.801 %, objectif 6 %, suiveur 1.821 %, 373 min maximum | 1.12 | 15 trades, +0.153 % |
+| ✨ suivre (flux d'ordres 30 min et Bollinger 5 min) (force 1.96), tendance 120 min ≥ 1, volume ≥ 1.2 fois la normale ; stop 0.713 %, objectif 2.494 %, suiveur 3 %, 410 min maximum | 0.58 | 30 trades, +0.357 % |
+| ✨ jouer contre ((Chaikin 300 min plus Keltner 5 min) ou (RSI 120 min moins MFI 5 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.13 %, objectif 1.104 %, suiveur 1.181 %, 203 min maximum | -0.40 | 11 trades, +0.220 % |
 
 ## Meilleures au labo
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.096 %, objectif 1.135 %, suiveur 0.842 %, 239 min maximum | 5.70 | +0.206 % | +0.735 % | 3 |
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.103 %, objectif 1.135 %, suiveur 0.842 %, 239 min maximum | 5.68 | +0.214 % | +0.735 % | 3 |
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.117 %, objectif 1.135 %, suiveur 0.842 %, 239 min maximum | 5.64 | +0.205 % | +0.733 % | 3 |
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après RSI 600 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.095 %, objectif 1.135 %, suiveur 0.83 %, 239 min maximum | 5.64 | +0.210 % | +0.645 % | 4 |
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après RSI 600 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.096 %, objectif 1.135 %, suiveur 0.83 %, 239 min maximum | 5.64 | +0.210 % | +0.645 % | 4 |
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.103 %, objectif 1.138 %, suiveur 0.842 %, 239 min maximum | 5.64 | +0.204 % | +0.737 % | 3 |
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.096 %, objectif 1.135 %, suiveur 0.898 %, 239 min maximum | 5.63 | +0.186 % | +0.759 % | 3 |
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) ou (divergence prix et volume 10 min 45 min après Ichimoku 300 min)) ou VWAP 20 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par acceleration 5 min ≥ -1 ; stop 1.096 %, objectif 1.135 %, suiveur 0.83 %, 239 min maximum | 5.63 | +0.206 % | +0.733 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou VWAP 20 min) (force 2.92), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.152 %, objectif 1.104 %, suiveur 0.842 %, 205 min maximum | 5.54 | +0.206 % | +0.642 % | 3 |
+| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) 20 min après MFI 10 min) ou (divergence prix et volume 60 min renforcé par écart au Bitcoin 30 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 120 min ≥ -2 ; stop 1.103 %, objectif 1.135 %, suiveur 1.159 %, 239 min maximum | 5.52 | +0.173 % | +0.658 % | 3 |
+| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) 20 min après MFI 10 min) ou (divergence prix et volume 60 min renforcé par écart au Bitcoin 30 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 120 min ≥ -2 ; stop 1.103 %, objectif 1.135 %, suiveur 1.093 %, 239 min maximum | 5.52 | +0.173 % | +0.658 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou VWAP 20 min) (force 2.92), volume ≥ 1.8 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.152 %, objectif 1.095 %, suiveur 0.842 %, 205 min maximum | 5.50 | +0.201 % | +0.636 % | 3 |
+| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) 20 min après MFI 10 min) ou (divergence prix et volume 60 min renforcé par écart au Bitcoin 30 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 120 min ≥ -2 ; stop 1.005 %, objectif 1.135 %, suiveur 1.159 %, 239 min maximum | 5.50 | +0.164 % | +0.673 % | 3 |
+| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) 20 min après MFI 10 min) ou (divergence prix et volume 60 min renforcé par écart au Bitcoin 30 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 120 min ≥ -2 ; stop 1.005 %, objectif 1.135 %, suiveur 1.7 %, 239 min maximum | 5.50 | +0.164 % | +0.673 % | 3 |
+| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) 20 min après MFI 10 min) ou (divergence prix et volume 60 min renforcé par écart au Bitcoin 30 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 120 min ≥ -2 ; stop 1.005 %, objectif 1.135 %, suiveur 2.357 %, 239 min maximum | 5.50 | +0.164 % | +0.673 % | 3 |
+| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) 20 min après MFI 10 min) ou (divergence prix et volume 60 min renforcé par écart au Bitcoin 30 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 120 min ≥ -2 ; stop 1.005 %, objectif 1.135 %, suiveur 1.978 %, 239 min maximum | 5.50 | +0.164 % | +0.673 % | 3 |
 
 ## Pourquoi les trades se ferment
 
@@ -138,5 +141,5 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1007 %, SOL 0.1170 %, XRP 0.1131 %, BNB 0.1219 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 6345 relevés, 0 erreurs. Labo : 822214 essais réels, 822065 sur faux marché. 
+Technique : 6465 relevés, 0 erreurs. Labo : 837425 essais réels, 837244 sur faux marché. 
 
