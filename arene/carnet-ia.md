@@ -1,6 +1,6 @@
 # Journal du labo
 
-761135 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 366, dont 14 retenues.
+762341 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 366, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -20,7 +20,6 @@ Contrôle des mesures, valeur médiane : rsi 45.8, bollinger 39.0, acheteurs 48.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 51 et bollinger < 12.7 et ma200 < -3.59 ; long seulement ; stop 0.85 %, objectif 1.34 %, suiveur 1.85 %, 235 min max | 1.96 | +0.13 % | 53 % | +0.06 % |
 
 ## Ce que l'IA retient
 
