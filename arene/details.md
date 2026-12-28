@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 22.8 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 22.9 h simulées.
 
 ## Stratégies en jeu
 
@@ -10,7 +10,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 
 - **B22** : jouer contre pente de régression 600 min (force 1.5), volume ≥ 1.2 fois la normale ; stop 0.886 %, objectif 5.704 %, suiveur 3 %, 299 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.107 % du prix par trade. Note 1.61. Sur prix inédits : 157 trades, +0.032 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.11. 30211 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 12, réussis : 1 (8 %). Sur un faux marché, où tout est dû à la chance : 0 sur 11 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.11. 35223 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 12, réussis : 1 (8 %). Sur un faux marché, où tout est dû à la chance : 0 sur 11 (0 %).
 
 ## Banc d'essai
 
@@ -30,14 +30,14 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| jouer le retour après un élan sur 600 min (force 1.5), volume ≥ 1.8 fois la normale ; stop 0.88 %, objectif 1.977 %, suiveur 2.039 %, 299 min maximum | 2.91 | +0.021 % | +0.134 % | 10 |
-| ✨ jouer contre ((((OBV 60 min ou suite de bougies 60 min) et OBV 20 min) et pente de régression 600 min) renforcé par élan 600 min) (force 2), volume ≥ 1.8 fois la normale, confirmé par divergence 10 min ≥ -2 ; stop 0.803 %, objectif 3.705 %, suiveur 2.486 %, 443 min maximum | 2.89 | +0.132 % | +0.422 % | 7 |
-| ✨ jouer contre ((((OBV 60 min ou suite de bougies 60 min) et OBV 20 min) et pente de régression 600 min) renforcé par élan 600 min) (force 2), volume ≥ 1.8 fois la normale, confirmé par divergence 10 min ≥ -2 ; stop 0.803 %, objectif 3.705 %, suiveur 2.641 %, 443 min maximum | 2.88 | +0.131 % | +0.415 % | 7 |
-| ✨ jouer contre ((((OBV 60 min ou suite de bougies 60 min) et OBV 20 min) et pente de régression 600 min) renforcé par élan 600 min) (force 2), volume ≥ 1.8 fois la normale, confirmé par divergence 10 min ≥ -2 ; stop 0.803 %, objectif 3.705 %, suiveur 2.643 %, 443 min maximum | 2.88 | +0.131 % | +0.415 % | 7 |
-| ✨ jouer contre ((((OBV 60 min ou suite de bougies 60 min) et OBV 20 min) et pente de régression 600 min) renforcé par élan 600 min) (force 2), volume ≥ 1.8 fois la normale, confirmé par divergence 10 min ≥ -2 ; stop 0.803 %, objectif 3.705 %, suiveur 2.874 %, 443 min maximum | 2.88 | +0.140 % | +0.407 % | 7 |
-| ✨ jouer contre ((((OBV 60 min ou suite de bougies 60 min) et OBV 20 min) et pente de régression 600 min) renforcé par élan 600 min) (force 2), volume ≥ 1.8 fois la normale, confirmé par divergence 10 min ≥ -2 ; stop 0.803 %, objectif 3.705 %, suiveur 2.959 %, 443 min maximum | 2.87 | +0.137 % | +0.405 % | 7 |
-| ✨ jouer contre ((((OBV 60 min ou suite de bougies 60 min) et OBV 20 min) et pente de régression 600 min) renforcé par élan 600 min) (force 2), volume ≥ 1.8 fois la normale, confirmé par divergence 10 min ≥ -2 ; stop 0.803 %, objectif 3.705 %, suiveur 3 %, 443 min maximum | 2.86 | +0.134 % | +0.405 % | 7 |
-| ✨ jouer contre ((((OBV 60 min ou suite de bougies 60 min) et OBV 20 min) et pente de régression 600 min) renforcé par élan 600 min) (force 2), volume ≥ 1.8 fois la normale, confirmé par divergence 10 min ≥ -2 ; stop 0.803 %, objectif 3.798 %, suiveur 2.486 %, 443 min maximum | 2.86 | +0.133 % | +0.428 % | 7 |
+| ✨ jouer contre ((RSI 600 min ou sortie de calme 10 min) et élan 600 min) (force 2.19), volume ≥ 1.8 fois la normale, confirmé par delta 30 min ≥ -2 ; stop 0.862 %, objectif 5.036 %, suiveur 3 %, 299 min maximum | 3.12 | +0.181 % | +0.406 % | 9 |
+| ✨ jouer contre (((OBV 60 min ou élan du Bitcoin 120 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.94), volume ≥ 1.2 fois la normale ; stop 0.88 %, objectif 4.258 %, suiveur 2.449 %, 299 min maximum | 3.09 | +0.156 % | +0.330 % | 11 |
+| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.94), volume ≥ 1.2 fois la normale ; stop 0.88 %, objectif 4.258 %, suiveur 2.449 %, 299 min maximum | 3.08 | +0.165 % | +0.388 % | 11 |
+| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.94), volume ≥ 1.2 fois la normale ; stop 0.88 %, objectif 4.258 %, suiveur 2.455 %, 299 min maximum | 3.08 | +0.165 % | +0.388 % | 11 |
+| ✨ jouer contre ((RSI 600 min ou sortie de calme 10 min) et élan 600 min) (force 2.19), volume ≥ 1.8 fois la normale, confirmé par delta 30 min ≥ -2 ; stop 0.888 %, objectif 5.036 %, suiveur 3 %, 299 min maximum | 3.06 | +0.174 % | +0.433 % | 9 |
+| ✨ jouer contre ((OBV 60 min et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 2.08), volume ≥ 1.2 fois la normale ; stop 0.765 %, objectif 5.173 %, suiveur 2.387 %, 257 min maximum | 3.06 | +0.165 % | +0.448 % | 10 |
+| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.94), volume ≥ 1.2 fois la normale ; stop 0.88 %, objectif 4.258 %, suiveur 3 %, 299 min maximum | 3.05 | +0.160 % | +0.420 % | 11 |
+| ✨ jouer contre (((OBV 60 min ou suite de bougies 60 min) et OBV 20 min si force de tendance (ADX) 300 min ≥ 1.3) et élan 600 min) (force 1.99), volume ≥ 1.2 fois la normale, sort si flux 30 min se retourne de 2.2 ; stop 0.88 %, objectif 4.258 %, suiveur 2.449 %, 299 min maximum | 2.99 | +0.157 % | +0.356 % | 10 |
 
 ## Pourquoi les trades se ferment
 
@@ -139,7 +139,7 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1168 %, XRP 0.1131 %, BNB 0.1217 %, DOGE 0.1212 %, ADA 0.1814 %, LINK 0.1134 %, AVAX 0.1179 %, LTC 0.1253 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1169 %, XRP 0.1131 %, BNB 0.1218 %, DOGE 0.1212 %, ADA 0.1815 %, LINK 0.1134 %, AVAX 0.1179 %, LTC 0.1253 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 579 relevés, 0 erreurs. Labo : 30211 essais réels, 30186 sur faux marché. 
+Technique : 698 relevés, 0 erreurs. Labo : 35223 essais réels, 35199 sur faux marché. 
 
