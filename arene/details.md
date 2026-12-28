@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 14.3 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 14.4 h simulées.
 
 ## Stratégies en jeu
 
@@ -12,7 +12,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B19** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après accélération 600 min) si volatilité (ATR) 10 min ≥ 0.7) (force 2.89), volume ≥ 1.2 fois la normale ; stop 1.118 %, objectif 1.875 %, suiveur 1.443 %, 207 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.669 % du prix par trade. Note 2.92. Sur prix inédits : 42 trades, +0.005 % en moyenne.
 - **B20** : ✨ jouer contre (accélération du flux 120 min ou (bougie englobante 300 min renforcé par divergence prix et volume 600 min)) (force 1.14), tendance 120 min ≥ 1, volume ≥ 1.8 fois la normale ; stop 0.79 %, objectif 1.6 %, suiveur 1.235 %, 54 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.245 % du prix par trade. Note 1.62. Sur prix inédits : 34 trades, +0.108 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 6.48. 462008 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 80, réussis : 6.
+🏆 = meilleure que la chance. Note à atteindre : 6.48. 477601 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 80, réussis : 6.
 
 ## Banc d'essai
 
@@ -30,14 +30,14 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 1.787 %, 214 min maximum | 5.59 | +0.243 % | +0.687 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 2.426 %, 214 min maximum | 5.59 | +0.243 % | +0.687 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 0.968 %, 214 min maximum | 5.59 | +0.243 % | +0.687 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 0.964 %, 214 min maximum | 5.59 | +0.243 % | +0.687 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 2.182 %, 214 min maximum | 5.59 | +0.243 % | +0.687 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 3 %, 214 min maximum | 5.59 | +0.243 % | +0.687 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 2.818 %, 214 min maximum | 5.59 | +0.243 % | +0.687 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 10 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 2.265 %, 214 min maximum | 5.59 | +0.243 % | +0.687 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 5 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 1.787 %, 214 min maximum | 5.83 | +0.247 % | +0.593 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 5 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 1.796 %, 214 min maximum | 5.83 | +0.247 % | +0.593 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 5 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 2.519 %, 214 min maximum | 5.83 | +0.247 % | +0.593 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 5 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 2.423 %, 214 min maximum | 5.83 | +0.247 % | +0.593 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 5 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 1.333 %, 214 min maximum | 5.83 | +0.247 % | +0.593 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 5 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 1.288 %, 214 min maximum | 5.83 | +0.247 % | +0.593 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 5 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 1.239 %, 214 min maximum | 5.83 | +0.247 % | +0.593 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 5 min après (VWAP 30 min 10 min après Keltner 300 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.115 %, suiveur 1.143 %, 214 min maximum | 5.83 | +0.247 % | +0.593 % | 3 |
 
 ## Pourquoi les trades se ferment
 
@@ -137,5 +137,5 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1007 %, SOL 0.1171 %, XRP 0.1131 %, BNB 0.1220 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 3468 relevés, 0 erreurs. Labo : 462008 essais réels, 461898 sur faux marché. 
+Technique : 3587 relevés, 0 erreurs. Labo : 477601 essais réels, 477492 sur faux marché. 
 
