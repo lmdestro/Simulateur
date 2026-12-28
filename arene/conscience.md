@@ -1,6 +1,6 @@
 # Conscience du bot
 
-26 trades vécus, 8 échecs expliqués, 0 règles en vigueur.
+27 trades vécus, 8 échecs expliqués, 0 règles en vigueur.
 
 C'est sa mémoire : il note pourquoi il perd, en tire des règles, puis vérifie qu'elles étaient justes.
 
