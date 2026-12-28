@@ -12,7 +12,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B19** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min 10 min après accélération 600 min) si volatilité (ATR) 10 min ≥ 0.7) (force 2.89), volume ≥ 1.2 fois la normale ; stop 1.118 %, objectif 1.875 %, suiveur 1.443 %, 207 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.669 % du prix par trade. Note 2.61. Sur prix inédits : 42 trades, +0.005 % en moyenne.
 - **B21** : ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) ou (bougie englobante 300 min moins flux d'ordres 20 min)) (force 2.91), volume ≥ 1.2 fois la normale, confirmé par absorption 120 min ≥ -2 ; stop 1.04 %, objectif 1.105 %, suiveur 0.837 %, 214 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.491 % du prix par trade. Note 3.88. Sur prix inédits : 37 trades, +0.030 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 6.48. 492697 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 82, réussis : 6.
+🏆 = meilleure que la chance. Note à atteindre : 6.48. 508495 stratégies testées sur 60 jours de vrais prix, minute par minute. Examens passés : 82, réussis : 6.
 
 ## Banc d'essai
 
@@ -28,14 +28,14 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 20 min après Keltner 300 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.095 %, objectif 1.115 %, suiveur 0.968 %, 214 min maximum | 5.00 | +0.212 % | +0.564 % | 3 |
-| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 20 min après Keltner 300 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.095 %, objectif 1.077 %, suiveur 0.968 %, 214 min maximum | 4.91 | +0.178 % | +0.568 % | 3 |
-| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.81), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1 ; stop 1.039 %, objectif 0.408 %, suiveur 2.465 %, 480 min maximum | 4.79 | +0.091 % | +0.171 % | 4 |
-| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.81), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1 ; stop 1.039 %, objectif 0.408 %, suiveur 1.294 %, 480 min maximum | 4.79 | +0.091 % | +0.171 % | 4 |
-| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.81), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1 ; stop 1.039 %, objectif 0.408 %, suiveur 3 %, 480 min maximum | 4.79 | +0.091 % | +0.171 % | 4 |
-| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.81), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1 ; stop 1.039 %, objectif 0.408 %, suiveur 1.748 %, 480 min maximum | 4.79 | +0.091 % | +0.171 % | 4 |
-| ✨ jouer contre (stochastique 60 min plus ((Chaikin 10 min 10 min après mèches 60 min) et (mèches 30 min ou support et résistance 5 min))) (force 0.81), volume ≥ 3 fois la normale, confirmé par dmi 300 min ≥ -1 ; stop 1.039 %, objectif 0.408 %, suiveur 0.914 %, 480 min maximum | 4.79 | +0.091 % | +0.171 % | 4 |
-| ✨ jouer contre (((Chaikin 300 min plus accélération 600 min) 10 min après MFI 120 min) 20 min après (Chaikin 300 min plus accélération 600 min)) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2, sort si vwap 30 min se retourne de 2.2 ; stop 1.095 %, objectif 1.136 %, suiveur 0.963 %, 278 min maximum | 4.72 | +0.187 % | +0.581 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 20 min après Keltner 300 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.103 %, objectif 1.104 %, suiveur 0.964 %, 278 min maximum | 5.37 | +0.211 % | +0.582 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 20 min après Keltner 300 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.103 %, objectif 1.104 %, suiveur 0.964 %, 278 min maximum | 5.37 | +0.211 % | +0.582 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 20 min après Keltner 300 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.103 %, objectif 1.104 %, suiveur 1.533 %, 278 min maximum | 5.37 | +0.211 % | +0.582 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 20 min après Keltner 300 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.104 %, objectif 1.104 %, suiveur 0.964 %, 278 min maximum | 5.36 | +0.210 % | +0.582 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 20 min après Keltner 300 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.095 %, objectif 1.104 %, suiveur 0.964 %, 278 min maximum | 5.36 | +0.202 % | +0.583 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 20 min après Keltner 300 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.095 %, objectif 1.104 %, suiveur 1.371 %, 278 min maximum | 5.36 | +0.202 % | +0.583 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 20 min après Keltner 300 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.095 %, objectif 1.104 %, suiveur 0.964 %, 278 min maximum | 5.36 | +0.202 % | +0.583 % | 3 |
+| ✨ jouer contre ((Chaikin 300 min plus accélération 600 min) 20 min après Keltner 300 min) (force 2.92), volume ≥ 1.2 fois la normale, confirmé par cassure 5 min ≥ -2 ; stop 1.095 %, objectif 1.104 %, suiveur 0.963 %, 278 min maximum | 5.36 | +0.202 % | +0.583 % | 3 |
 
 ## Pourquoi les trades se ferment
 
@@ -137,5 +137,5 @@ Stratégies suivies sans argent, jugées sur 12 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1007 %, SOL 0.1171 %, XRP 0.1131 %, BNB 0.1220 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 3707 relevés, 0 erreurs. Labo : 492697 essais réels, 492577 sur faux marché. 
+Technique : 3827 relevés, 0 erreurs. Labo : 508495 essais réels, 508376 sur faux marché. 
 
