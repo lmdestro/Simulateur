@@ -1,14 +1,14 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+12.61 $** en 15 trades, dont 11 gagnants. 3.8 h simulées.
+Résultat cumulé, toutes remises comprises : **+18.57 $** en 16 trades, dont 12 gagnants. 3.9 h simulées.
 
 ## Stratégies en jeu
 
 ✨ = stratégie qu'il a inventée, à partir de 34 indicateurs et 20 stratégies classiques.
 
-- **B6** : jouer contre pente de régression 30 s (force 3.49), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 0.7 ; stop 0.378 %, objectif 0.27 %, suiveur 0.42 %, 177 s maximum. Depuis son dernier réglage : 7 trades, +24.59 $. Corrections : 0. Attendu : +0.024 % du prix par trade. Note 0.35. Sur prix inédits : 10 trades, +0.070 % en moyenne.
+- **B6** : jouer contre pente de régression 30 s (force 3.49), volume ≥ 3 fois la normale, confirmé par meche 5 s ≥ 0.7 ; stop 0.378 %, objectif 0.27 %, suiveur 0.42 %, 177 s maximum. Depuis son dernier réglage : 8 trades, +30.55 $. Corrections : 0. Attendu : +0.024 % du prix par trade. Note 0.41. Sur prix inédits : 12 trades, +0.063 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 6293188 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 6300672 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
 
 ## Banc d'essai
 
@@ -16,22 +16,23 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 
 | Règles | Note | Prix inédits |
 |---|---|---|
-| ✨ jouer contre (moyennes mobiles 60 s ou support et résistance 600 s) (force 3.49), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 0.7 ; stop 0.378 %, objectif 0.35 %, suiveur 0.628 %, 177 s maximum | 2.23 | 2 trades, +0.198 % |
-| jouer contre le croisement des moyennes sur 120 s (force 2.41), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1, sort si flux 120 s se retourne de 2.2 ; stop 0.355 %, objectif 0.179 %, suiveur 0.109 %, 301 s maximum | 0.93 | 6 trades, +0.049 % |
+| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.647 %, objectif 0.121 %, suiveur 0.088 %, 246 s maximum | 4.15 | 0 trades, +0.000 % |
+| ✨ jouer contre (moyennes mobiles 60 s ou support et résistance 600 s) (force 3.49), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 0.7 ; stop 0.378 %, objectif 0.35 %, suiveur 0.628 %, 177 s maximum | 1.90 | 3 trades, +0.088 % |
 | ✨ jouer contre (moyennes mobiles 60 s 90 s après sortie de calme 5 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 30 s ≥ 0.7 ; stop 0.7 %, objectif 0.118 %, suiveur 0.898 %, 275 s maximum | 1.16 | 0 trades, +0.000 % |
+| jouer contre le croisement des moyennes sur 120 s (force 2.41), volume ≥ 3 fois la normale, confirmé par flux 60 s ≥ -1, sort si flux 120 s se retourne de 2.2 ; stop 0.355 %, objectif 0.179 %, suiveur 0.109 %, 301 s maximum | 0.75 | 9 trades, -0.025 % |
 
 ## Meilleures au labo
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.683 %, objectif 0.121 %, suiveur 0.085 %, 282 s maximum | 4.92 | +0.065 % | +0.071 % | 42 |
-| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.7 %, objectif 0.121 %, suiveur 0.085 %, 282 s maximum | 4.92 | +0.065 % | +0.071 % | 42 |
-| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.697 %, objectif 0.121 %, suiveur 0.085 %, 282 s maximum | 4.92 | +0.065 % | +0.071 % | 42 |
-| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.665 %, objectif 0.121 %, suiveur 0.085 %, 282 s maximum | 4.92 | +0.065 % | +0.071 % | 42 |
-| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.631 %, objectif 0.121 %, suiveur 0.085 %, 282 s maximum | 4.92 | +0.065 % | +0.071 % | 42 |
-| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.653 %, objectif 0.121 %, suiveur 0.085 %, 282 s maximum | 4.92 | +0.065 % | +0.071 % | 42 |
-| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.696 %, objectif 0.121 %, suiveur 0.085 %, 282 s maximum | 4.92 | +0.065 % | +0.071 % | 42 |
-| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.646 %, objectif 0.121 %, suiveur 0.085 %, 282 s maximum | 4.92 | +0.065 % | +0.071 % | 42 |
+| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.665 %, objectif 0.121 %, suiveur 0.109 %, 286 s maximum | 4.93 | +0.063 % | +0.071 % | 42 |
+| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.627 %, objectif 0.121 %, suiveur 0.087 %, 286 s maximum | 4.93 | +0.065 % | +0.071 % | 42 |
+| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.665 %, objectif 0.121 %, suiveur 0.085 %, 286 s maximum | 4.93 | +0.065 % | +0.071 % | 42 |
+| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.63 %, objectif 0.121 %, suiveur 0.109 %, 286 s maximum | 4.93 | +0.063 % | +0.071 % | 42 |
+| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.7 %, objectif 0.121 %, suiveur 0.109 %, 286 s maximum | 4.93 | +0.063 % | +0.071 % | 42 |
+| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.699 %, objectif 0.121 %, suiveur 0.085 %, 286 s maximum | 4.93 | +0.065 % | +0.071 % | 42 |
+| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.699 %, objectif 0.121 %, suiveur 0.109 %, 286 s maximum | 4.93 | +0.063 % | +0.071 % | 42 |
+| ✨ jouer contre (moyennes mobiles 60 s 90 s après accélération 30 s) (force 3.55), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 1.5 ; stop 0.665 %, objectif 0.121 %, suiveur 0.104 %, 286 s maximum | 4.93 | +0.063 % | +0.071 % | 42 |
 
 ## Pourquoi les trades se ferment
 
@@ -39,7 +40,7 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 |---|---|---|
 | stop suiveur | 1 | +1.10 $ |
 | durée | 7 | +4.01 $ |
-| objectif | 5 | +18.30 $ |
+| objectif | 6 | +24.26 $ |
 | fin de session | 2 | -10.79 $ |
 
 ## Journal
@@ -64,6 +65,7 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
+| 02:07:12 | SOL Short x50 (B6) | 58 s | objectif | +0.60 $ | 🟢 +5.96 $ |  |
 | 01:23:01 | BTC Short x50 (B6) | 180 s | durée | +0.59 $ | 🟢 +2.36 $ | bonne sortie, ça a encore baissé contre lui |
 | 00:29:54 | SOL Short x50 (B6) | 179 s | durée | +0.52 $ | 🟢 +2.34 $ | sorti trop tôt |
 | 00:29:50 | BTC Short x50 (B6) | 179 s | durée | +0.52 $ | 🟢 +2.62 $ | sorti trop tôt |
@@ -80,7 +82,7 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 | 23:14:45 | BTC Short x50 (B4) | 493 s | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 90 s | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.0150 %, ETH 0.0156 %, SOL 0.0317 %, XRP 0.0276 %, BNB 0.0365 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
+Coût compté par trade, aller-retour : BTC 0.0151 %, ETH 0.0156 %, SOL 0.0317 %, XRP 0.0276 %, BNB 0.0365 % de la position (vrai écart achat/vente + 0,015 % de marge du courtier).
 
-Technique : 9000 relevés, 0 erreurs. Labo : 684050 essais réels, 683935 sur faux marché. 
+Technique : 9120 relevés, 0 erreurs. Labo : 691534 essais réels, 691415 sur faux marché. 
 

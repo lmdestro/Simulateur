@@ -1,6 +1,6 @@
 # Conscience du bot
 
-13 trades vécus, 2 échecs expliqués, 0 règles en vigueur.
+14 trades vécus, 2 échecs expliqués, 0 règles en vigueur.
 
 C'est sa mémoire : il note pourquoi il perd, en tire des règles, puis vérifie qu'elles étaient justes.
 
@@ -26,12 +26,12 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | moyennes à contre-pied avec volume fort | 4 | -0.043 % |
 | moyennes à contre-pied contre la tendance | 4 | -0.043 % |
 | moyennes à contre-pied entre 20 h et 24 h | 4 | -0.043 % |
-| short contre la tendance | 5 | -0.015 % |
 | BTC short | 4 | +0.024 % |
+| short contre la tendance | 6 | +0.027 % |
 | pente de régression à contre-pied en marché agité | 4 | +0.137 % |
-| pente de régression à contre-pied avec volume fort | 7 | +0.141 % |
-| pente de régression à contre-pied entre 0 h et 4 h | 7 | +0.141 % |
-| pente de régression à contre-pied en marché normal | 3 | +0.146 % |
 | pente de régression à contre-pied sur BTC | 3 | +0.151 % |
+| pente de régression à contre-pied entre 0 h et 4 h | 8 | +0.153 % |
 | long contre la tendance | 5 | +0.154 % |
-| pente de régression à contre-pied contre la tendance | 5 | +0.157 % |
+| pente de régression à contre-pied en marché normal | 4 | +0.169 % |
+| pente de régression à contre-pied contre la tendance | 6 | +0.171 % |
+| pente de régression à contre-pied sur SOL | 3 | +0.190 % |
