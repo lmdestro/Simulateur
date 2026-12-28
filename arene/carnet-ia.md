@@ -1,10 +1,10 @@
 # Journal du labo
 
-661589 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 312, dont 14 retenues.
+662772 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 315, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 48.0, bollinger 44.7, acheteurs 48.9, place24 47.7 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 48.0, bollinger 44.6, acheteurs 48.9, place24 47.7 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -13,7 +13,7 @@ Contrôle des mesures, valeur médiane : rsi 48.0, bollinger 44.7, acheteurs 48.
 - **S31** (labo, « croisement ») : acheteurs < 44.8 et btc1h < -0.318 et ma200 < -2.17 ; long seulement ; stop 0.62 %, objectif 6.65 %, suiveur 1.64 %, 415 min max. En direct : 7 trades, -28.56 $. Attendu au labo : +0.27 % du prix par trade.
 - **S32** (labo, « croisement ») : acheteurs < 44.8 et ma200 < -1.96 et serie < -1.32 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.69 %, 315 min max. En direct : 5 trades, -13.57 $. Attendu au labo : +0.10 % du prix par trade.
 - **S33** (labo, « croisement ») : acheteurs < 44.9 et bollinger < 7.91 et h4 < -1.41 ; long seulement ; stop 0.61 %, objectif 2.67 %, suiveur 2.3 %, 430 min max. En direct : 9 trades, -34.31 $. Attendu au labo : +0.05 % du prix par trade.
-- **S34** (labo, « croisement ») : bollinger < 11.3 et btc1h < -0.32 et ma200 < -2.42 et meche > 0.0175 ; long seulement ; stop 0.59 %, objectif 3.33 %, suiveur 3.53 %, 260 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.24 % du prix par trade.
+- **S34** (labo, « croisement ») : bollinger < 11.3 et btc1h < -0.32 et ma200 < -2.42 et meche > 0.0175 ; long seulement ; stop 0.59 %, objectif 3.33 %, suiveur 3.53 %, 260 min max. En direct : 1 trades, -4.11 $. Attendu au labo : +0.24 % du prix par trade.
 - **S35** (labo, « croisement ») : acheteurs < 44.9 et m15 < -0.0591 et ma200 < -2.26 et volume1h < 1.68 ; long seulement ; stop 0.57 %, objectif 6.65 %, suiveur 1.84 %, 320 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.16 % du prix par trade.
 - **S36** (labo, « croisement ») : acheteurs < 44.9 et compression > 0.502 et ma200 < -2.32 ; long seulement ; stop 0.61 %, objectif 6.41 %, suiveur 1.69 %, 295 min max. En direct : 0 trades, +0.00 $. Attendu au labo : +0.04 % du prix par trade.
 
@@ -24,10 +24,13 @@ Contrôle des mesures, valeur médiane : rsi 48.0, bollinger 44.7, acheteurs 48.
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons montrent des erreurs de jugement lors de l'entrée en position, soit en entrant contre le graphique, soit en ne tenant pas compte de l'agitation du marché. Des conditions plus strictes sur le volume et la part des achats pendant le trade pourraient être bénéfiques.
+Les pertes et les abandons mettent en lumière les dangers d'entrer contre le graphique et les faibles stop-loss par rapport à la volatilité du marché. Ces erreurs ont conduit à des pertes significatives. Il est crucial d'avoir des stops plus larges et de respecter la direction du marché pour éviter de telles pertes.
 
 ## Journal
 
+- 28/12 06:35 : Idée de l'IA « Stratégie de compression et mèches en mè » : rejetée par le labo. bollinger < 12.8 et btc1h < -0.32 et compression > 0.502 et ma200 < -2.32 ; long seulement ; stop 0.59 %, objectif 3.33 %, suiveur 1.3 %, 260 min max
+- 28/12 06:35 : Idée de l'IA « Stratégie de pression en foule et mèches » : rejetée par le labo. btc1h < -0.332 et foule < 83.8 et ma200 < -3.01 et meche > 0.02 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.3 %, 350 min max
+- 28/12 06:35 : Idée de l'IA « Stratégie du volume amplifié et RSI bas » : rejetée par le labo. bollinger < 12.8 et ma200 < -2.64 et rsi < 20 et volume1h > 1.6 ; long seulement ; stop 0.8 %, objectif 7 %, suiveur 1.3 %, 320 min max
 - 28/12 06:25 : Idée de l'IA « Stratégie du RSI et de la force relative » : rejetée par le labo. btc1h > 0.3 et force > 1 et rsi > 75 ; long seulement ; stop 0.4 %, objectif 3 %, suiveur 1.3 %, 180 min max
 - 28/12 06:25 : Idée de l'IA « Stratégie de compression et rejet » : rejetée par le labo. compression < 0.4 et foule < 65 et meche > 1.5 ; long seulement ; stop 0.7 %, objectif 5 %, suiveur 1.3 %, 240 min max
 - 28/12 06:25 : Idée de l'IA « Stratégie des mèches de rejet » : rejetée par le labo. btc1h < -0.3 et foule < 70 et meche > 1.25 ; long seulement ; stop 0.5 %, objectif 4 %, suiveur 1.3 %, 120 min max
@@ -125,9 +128,6 @@ Les pertes et les abandons montrent des erreurs de jugement lors de l'entrée en
 - 28/12 01:27 : Idée de l'IA « Mèches de Rejet et Compression » : rejetée par le labo. bollinger < 15 et compression < 5 et ma200 < -3.5 et meche > 100 ; long seulement ; stop 0.6 %, objectif 8 %, suiveur 1.3 %, 300 min max
 - 28/12 01:27 : Idée de l'IA « Foule et Force » : rejetée par le labo. btc1h > 0.3 et foule > 50 et place24 > 10 et volume1h > 1.2 ; long seulement ; stop 0.5 %, objectif 6.5 %, suiveur 1.3 %, 240 min max
 - 28/12 01:17 : Idée de l'IA « Mèches de Rejet et Force Relative » : rejetée par le labo. btc1h > 0.3 et force < -1 et meche > 0.015 ; long seulement ; stop 0.7 %, objectif 6.2 %, suiveur 1.3 %, 180 min max
-- 28/12 01:17 : Idée de l'IA « Mèches de Rejet et Acheteurs Faibles » : rejetée par le labo. acheteurs < 40 et btc1h < -0.2 et meche > 0.02 ; long seulement ; stop 0.5 %, objectif 6 %, suiveur 1.3 %, 240 min max
-- 28/12 01:17 : Idée de l'IA « Foule et Compression avant Explosion » : rejetée par le labo. btc1h < -0.3 et compression < 15 et foule > 48 ; long seulement ; stop 0.6 %, objectif 6.5 %, suiveur 1.3 %, 360 min max
-- 28/12 01:06 : Idée de l'IA « Stratégie des fluctuations et de la boll » : rejetée par le labo. bollinger > 10 et btc1h < -0.3 et place24 > 25 ; long seulement ; stop 0.65 %, objectif 8 %, suiveur 1.3 %, 240 min max
 
 ## Abandonnées
 
@@ -140,6 +140,7 @@ Les pertes et les abandons montrent des erreurs de jugement lors de l'entrée en
 
 ## Enquêtes sur les dernières pertes
 
+- STRK (S34, -4.11 $) : volume pendant le trade : x0.6 la normale (x0.2 à l'entrée) ; part des achats pendant le trade : 49% ; Bitcoin a fait -0.61% pendant le trade : le marché entier est allé contre toi ; résistance à 1.60% du prix d'entrée, avant ton objectif de 3.33% ; stop de 0.59% plus petit que l'agitation normale sur 1h (1.2%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : No Merry Christmas for crypto as holiday hacks hit record high ; Bitcoin slips to $48.5K as Christmas rally loses steam again
 - MORPHO (S30, -5.46 $) : volume pendant le trade : x0.7 la normale (x0.6 à l'entrée) ; part des achats pendant le trade : 73% ; Bitcoin a fait -0.51% pendant le trade : le marché entier est allé contre toi ; résistance à 1.12% du prix d'entrée, avant ton objectif de 8% ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : No Merry Christmas for crypto as holiday hacks hit record high ; Bitcoin slips to $48.5K as Christmas rally loses steam again
 - ENA (S25, -4.55 $) : volume pendant le trade : x0.9 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 26% ; Bitcoin a fait -0.69% pendant le trade : le marché entier est allé contre toi ; résistance à 2.34% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.79% plus petit que l'agitation normale sur 1h (1.1%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : No Merry Christmas for crypto as holiday hacks hit record high ; Bitcoin slips to $48.5K as Christmas rally loses steam again
 - ARB (S31, -4.04 $) : volume pendant le trade : x1.0 la normale (x1.2 à l'entrée) ; part des achats pendant le trade : 56% ; Bitcoin a fait -0.44% pendant le trade : le marché entier est allé contre toi ; résistance à 1.52% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.62% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
@@ -154,4 +155,3 @@ Les pertes et les abandons montrent des erreurs de jugement lors de l'entrée en
 - RENDER (S31, -4.02 $) : volume pendant le trade : x1.1 la normale (x0.7 à l'entrée) ; part des achats pendant le trade : 53% ; Bitcoin a fait -0.42% pendant le trade : le marché entier est allé contre toi ; résistance à 1.00% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.62% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
 - ATOM (S31, -3.80 $) : volume pendant le trade : x1.1 la normale (x0.5 à l'entrée) ; part des achats pendant le trade : 51% ; Bitcoin a fait -1.34% pendant le trade : le marché entier est allé contre toi ; résistance à 0.55% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.62% plus petit que l'agitation normale sur 1h (0.7%) ; graphique à l'entrée : score -2/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
 - JUP (S25, -4.96 $) : volume pendant le trade : x0.5 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 44% ; Bitcoin a fait -0.97% pendant le trade : le marché entier est allé contre toi ; résistance à 1.57% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.79% plus petit que l'agitation normale sur 1h (1.0%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
-- GRAM (S30, -5.45 $) : volume pendant le trade : x1.9 la normale (x2.0 à l'entrée) ; part des achats pendant le trade : 56% ; Bitcoin a fait -1.45% pendant le trade : le marché entier est allé contre toi ; résistance à 1.27% du prix d'entrée, avant ton objectif de 8% ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
