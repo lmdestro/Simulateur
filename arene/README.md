@@ -1,22 +1,21 @@
-# Solde : 1022.78 $
+# Solde : 1018.61 $
 
-Argent libre : **928.58 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 05:21.
+Argent libre : **1018.61 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 05:23.
 
-✅ Trades gagnants : **17** &nbsp; ❌ Trades perdants : **8**
+✅ Trades gagnants : **17** &nbsp; ❌ Trades perdants : **10**
 
-Gain ou perte depuis le début, remises comprises : **+28.58 $**
+Gain ou perte depuis le début, remises comprises : **+18.61 $**
 
 ## Trades ouverts
 
-| Trade | Entrée → actuel | Misé | PNL |
-|---|---|---|---|
-| **ETH** Long x50 | 1 555.80 $ → 1 554.66 $ | 50 $ | 🔴 **-2.22 $** (-4 %) |
-| **XRP** Long x50 | 0.77935 $ → 0.77845 $ | 50 $ | 🔴 **-3.58 $** (-7 %) |
+Aucun trade ouvert.
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 05:22 | **XRP** Long x50 | 🔴 **-5.35 $** (-11 %) |
+| 05:22 | **ETH** Long x50 | 🔴 **-4.63 $** (-9 %) |
 | 05:15 | **ETH** Long x50 | 🔴 **-0.59 $** (-1 %) |
 | 05:10 | **BTC** Long x50 | 🟢 **+2.65 $** (+5 %) |
 | 04:49 | **ETH** Short x50 | 🔴 **-0.97 $** (-2 %) |
@@ -25,9 +24,7 @@ Gain ou perte depuis le début, remises comprises : **+28.58 $**
 | 03:48 | **ETH** Long x50 | 🟢 **+0.70 $** (+1 %) |
 | 03:28 | **ETH** Long x50 | 🟢 **+12.97 $** (+13 %) |
 | 02:36 | **BTC** Long x50 | 🟢 **+3.30 $** (+7 %) |
-| 02:09 | **ETH** Short x50 | 🟢 **+0.91 $** (+2 %) |
-| 02:07 | **SOL** Short x50 | 🟢 **+5.96 $** (+12 %) |
 
-🧠 [Sa conscience](conscience.md) : 6 échecs expliqués, 0 règles apprises.
+🧠 [Sa conscience](conscience.md) : 8 échecs expliqués, 0 règles apprises.
 
 [Détails : historique, stratégies, corrections](details.md)
