@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 45 (28/12 11:15), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 67 gagnants, 83 trades long, 68 trades short, 151 trades total
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive dans les tendances
+- Stop trop serré
+- Gain laissé filer
+- Levier trop gros
+
+Ses nouvelles règles :
+
+- Suivez l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixez le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne laissez pas trop de temps s'écouler avant d'entrer dans les tendances et assurez-vous d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmentez la vigilance sur les sorties prématurées, et ne laissez pas filer les gains
+- Gardez plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 44 (28/12 11:03), suivi d'élan, levier x3
 
 Résultat avec ces règles : 1 trades, 0 gagnants, moyenne -1.92% par trade, total -0.96$.
@@ -954,6 +975,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 11:15, ZRO : estimé +4.5 %, obtenu -1.9 % (-0.96 $)**
+
+- Bilan : 67 gagnants, 83 trades long, 68 trades short, 151 trades total
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Problème : Entrée trop tardive dans les tendances
+- Problème : Stop trop serré
+- Problème : Gain laissé filer
+- Problème : Levier trop gros
+- Décision : règles corrigées
+
 **28/12 11:03, ALGO : estimé -2 %, obtenu +1.7 % (+0.84 $)**
 
 - Bilan : 67 gagnants, moyenne -0.29% par trade, total -21.50$
@@ -1536,12 +1567,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Problème : Entrée trop tardive : ENA long x3 et NEAR long x3
 - Problème : Stop trop serré : JST short x3
 - Problème : Gain laissé filer : UNI long x3 et NEAR short x3
-- Décision : règles gardées
-
-**27/12 14:23, STRK : estimé -2 %, obtenu -0.3 % (-0.15 $) ; UNI : estimé -2 %, obtenu +2.3 % (+1.16 $) ; ALGO : estimé -2.5 %, obtenu +8.4 % (+4.18 $)**
-
-- Bilan : 24 gagnants, 26 perdants, total -16.21$
-- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
-- Problème : Entrée trop tardive : certains trades ont été ouverts trop tard, ce qui a entraîné des pertes. Par exemple, JST long x3 et STRK short x3 ont été ouverts trop tâ
 - Décision : règles gardées
 
