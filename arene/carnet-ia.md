@@ -2,6 +2,27 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 35 (28/12 06:18), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 123 trades, 51 gagnants, moyenne -0.75% par trade, total -46.33$
+
+Causes des pertes, selon elle :
+
+- Mauvais sens par rapport à la tendance
+- Entrée trop tardive
+- Stop trop serré
+- Gain laissé filer (au mieux positif, fini perdant)
+
+Ses nouvelles règles :
+
+- Sélectionner les coins qui montent quand les autres baissent (long) et les coins qui baissent quand les autres montent (short) avec un volume supérieur à la moy
+- Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne pas attendre trop longtemps avant d'entrer dans les tendances et s'assurer d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmenter la vigilance sur les sorties prématurées, et ne pas laisser filer les gains
+- Garder plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+
 ## Version 34 (28/12 05:29), suivi d'élan, levier x3
 
 Résultat avec ces règles : 2 trades, 0 gagnants, moyenne -0.79% par trade, total -0.79$.
@@ -741,6 +762,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 06:18, NEAR : estimé +2 %, obtenu -1.3 % (-0.64 $)**
+
+- Bilan : 123 trades, 51 gagnants, moyenne -0.75% par trade, total -46.33$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10) / Fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain / Ne pas attendre trop longtemps avant d'ę
+- Problème : Mauvais sens par rapport à la tendance
+- Problème : Entrée trop tardive
+- Problème : Stop trop serré
+- Problème : Gain laissé filer (au mieux positif, fini perdant)
+- Décision : règles corrigées
+
 **28/12 06:01, STRK : estimé +2.5 %, obtenu -0.3 % (-0.15 $)**
 
 - Bilan : 122 trades, 51 gagnants, moyenne -0.75% par trade, total -45.69$
@@ -1313,12 +1344,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Bilan : La stratégie semble efficace avec un taux de gain de 100% et une moyenne de +5.74% par trade. Les règles de trading sont bien appliquées et produisent des résultats positifs.
 - Ce qui marche : Les règles de trading sont efficaces avec des gains constatés sur tous les trades. Il faut poursuivre cette stratégie.
 - Problème : Pas de perdants dans ce cas, donc pas de causes à analyser.
-- Décision : règles gardées
-
-**26/12 21:43, TAO : estimé +2.5 %, obtenu +8.7 % (+4.35 $)**
-
-- Bilan : La stratégie actuelle semble performante avec un seul trade gagnant de +8.71% sur 50$, soit +4.35$ de bénéfice total. Les critères d'entrée et de sortie semblent être efficaces, mais il est toujours bon de rester vigilant sur les frais et le levier.
-- Ce qui marche : La stratégie semble efficace avec un seul trade gagnant et une moyenne de +8.71% par trade. Les critères utilisés (élan, RSI, volume, agitation) semblent fonctionner bien ensemble.
-- Problème : Il n'y a pas de trades perdus dans ce bilan, donc aucune cause de perte à analyser.
 - Décision : règles gardées
 
