@@ -1,10 +1,10 @@
 # Journal du labo
 
-639925 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 300, dont 14 retenues.
+640903 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 303, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 48.5, bollinger 45.4, acheteurs 48.9, place24 48.7 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 48.4, bollinger 45.2, acheteurs 48.9, place24 48.6 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -21,15 +21,17 @@ Contrôle des mesures, valeur médiane : rsi 48.5, bollinger 45.4, acheteurs 48.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 44.9 et btc1h < -0.332 et foule < 83.8 et ma200 < -2.36 ; long seulement ; stop 0.61 %, objectif 5.26 %, suiveur 1.69 %, 350 min max | 2.24 | +0.27 % | 37 % | +0.14 % |
-| acheteurs < 44.9 et btc1h < -0.332 et ma200 < -2.19 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.69 %, 465 min max | 1.86 | +0.31 % | 35 % | +0.23 % |
+| acheteurs < 44.9 et ma200 < -2.63 et place24 < 87.9 ; long seulement ; stop 0.61 %, objectif 6.67 %, suiveur 1.69 %, 445 min max | 1.01 | +0.12 % | 30 % | +0.22 % |
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons révèlent que les conditions trop restrictives et les entrées contre le graphique sont les principaux facteurs de pertes. Il est important d'élaborer des conditions moins strictes et d'entrer en phase avec les tendances plutôt que contre elles.
+Les analyses des pertes et abandons révèlent plusieurs points importants à prendre en compte pour l'invention de nouvelles stratégies. Premièrement, l'entrée contre le graphique est un facteur crucial de pertes. Deuxièmement, un volume qui augmente pendant le trade est souvent un mauvais signe. Troisièmement, les variations de Bitcoin pendant le trade sont souvent en désaccord avec le mouvement du
 
 ## Journal
 
+- 28/12 05:56 : Idée de l'IA « Stratégie RSI et Régression des Acheteux » : rejetée par le labo. acheteurs < 40 et btc1h < -0.3 et rsi < 30 ; long seulement ; stop 0.5 %, objectif 6 %, suiveur 1.3 %, 240 min max
+- 28/12 05:56 : Idée de l'IA « Stratégie Compression et Volume Explosif » : rejetée par le labo. compression < 0.45 et ma200 < -2.5 et volume1h > 1.5 ; long seulement ; stop 0.65 %, objectif 8 %, suiveur 1.3 %, 360 min max
+- 28/12 05:56 : Idée de l'IA « Stratégie Mèche et Réfraction de la Foue » : rejetée par le labo. btc1h < -0.5 et foule < 70 et meche > 50 ; long seulement ; stop 0.55 %, objectif 7 %, suiveur 1.3 %, 300 min max
 - 28/12 05:46 : Idée de l'IA « Stratégie Foule-Btc » : rejetée par le labo. btc1h > 0.1 et foule > 50 ; long seulement ; stop 0.5 %, objectif 6 %, suiveur 1.3 %, 250 min max
 - 28/12 05:46 : Idée de l'IA « Stratégie Volume-Volume1h » : rejetée par le labo. btc1h < -0.3 et volume > 1.8 et volume1h < 1.5 ; long seulement ; stop 0.6 %, objectif 6.75 %, suiveur 1.3 %, 350 min max
 - 28/12 05:46 : Idée de l'IA « Stratégie Compressio-Bande » : rejetée par le labo. bollinger < 10 et compression > 0.65 et ma200 < -2.2 ; long seulement ; stop 0.65 %, objectif 6.25 %, suiveur 1.3 %, 300 min max
@@ -127,9 +129,6 @@ Les pertes et les abandons révèlent que les conditions trop restrictives et le
 - 28/12 00:45 : Idée de l'IA « Stratégie de foule et RSI » : rejetée par le labo. foule > 0.6 et rsi < 35 ; long seulement ; stop 0.4 %, objectif 5.5 %, suiveur 1.3 %, 300 min max
 - 28/12 00:45 : Idée de l'IA « Stratégie de force relative et mèche » : rejetée par le labo. btc1h > 0.2 et force > 0.5 et meche > 80 ; long seulement ; stop 0.7 %, objectif 7 %, suiveur 1.3 %, 180 min max
 - 28/12 00:45 : Idée de l'IA « Stratégie de compression avec rejet et é » : rejetée par le labo. btc1h < -0.5 et compression < 2.5 et ma200 < -2.5 et meche > 60 ; long seulement ; stop 0.5 %, objectif 6 %, suiveur 1.3 %, 240 min max
-- 28/12 00:36 : Idée de l'IA « Stratégie de consolidation et explosion » : rejetée par le labo. bollinger > 12.8 et btc1h < -0.15 et foule < 45 et place24 > 33.3 ; long seulement ; stop 0.61 %, objectif 6.8 %, suiveur 1.3 %, 320 min max
-- 28/12 00:36 : Idée de l'IA « Stratégie de tendance forte et pression » : rejetée par le labo. acheteurs > 45 et btc1h > 0.335 et force > 0.2 et ma200 < -2.97 ; long seulement ; stop 0.62 %, objectif 7.5 %, suiveur 1.3 %, 350 min max
-- 28/12 00:36 : Idée de l'IA « Stratégie du marché général et volume fa » : rejetée par le labo. acheteurs > 44.9 et btc1h < 0.21 et volume1h < 2.5 et volume1h > 1.5 ; long seulement ; stop 0.61 %, objectif 6.65 %, suiveur 1.3 %, 280 min max
 
 ## Abandonnées
 
@@ -142,6 +141,7 @@ Les pertes et les abandons révèlent que les conditions trop restrictives et le
 
 ## Enquêtes sur les dernières pertes
 
+- ARB (S31, -4.04 $) : volume pendant le trade : x1.0 la normale (x1.2 à l'entrée) ; part des achats pendant le trade : 56% ; Bitcoin a fait -0.44% pendant le trade : le marché entier est allé contre toi ; résistance à 1.52% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.62% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
 - ADA (S25, -0.13 $) : volume pendant le trade : x1.1 la normale (x2.2 à l'entrée) ; part des achats pendant le trade : 52% ; Bitcoin a fait -1.45% pendant le trade : le marché entier est allé contre toi ; résistance à 1.95% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.5% plus petit que l'agitation normale sur 1h (0.7%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
 - NEAR (S33, -4.42 $) : volume pendant le trade : x1.6 la normale (x1.6 à l'entrée) ; part des achats pendant le trade : 49% ; Bitcoin a fait +0.05% pendant le trade ; résistance à 1.34% du prix d'entrée, avant ton objectif de 2.67% ; stop de 0.61% plus petit que l'agitation normale sur 1h (1.1%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
 - TAO (S25, -5.24 $) : volume pendant le trade : x0.5 la normale (x1.9 à l'entrée) ; part des achats pendant le trade : 37% ; Bitcoin a fait -0.52% pendant le trade : le marché entier est allé contre toi ; résistance à 1.11% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.79% plus petit que l'agitation normale sur 1h (1.1%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
@@ -156,4 +156,3 @@ Les pertes et les abandons révèlent que les conditions trop restrictives et le
 - GRAM (S30, -5.45 $) : volume pendant le trade : x1.9 la normale (x2.0 à l'entrée) ; part des achats pendant le trade : 56% ; Bitcoin a fait -1.45% pendant le trade : le marché entier est allé contre toi ; résistance à 1.27% du prix d'entrée, avant ton objectif de 8% ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
 - INJ (S30, -5.10 $) : volume pendant le trade : x1.8 la normale (x2.0 à l'entrée) ; part des achats pendant le trade : 41% ; Bitcoin a fait -1.25% pendant le trade : le marché entier est allé contre toi ; résistance à 2.29% du prix d'entrée, avant ton objectif de 8% ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
 - ARB (S27, -3.02 $) : volume pendant le trade : x1.3 la normale (x1.2 à l'entrée) ; part des achats pendant le trade : 20% ; Bitcoin a fait -0.08% pendant le trade ; résistance à 1.41% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (0.9%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
-- NEAR (S33, -3.74 $) : volume pendant le trade : x1.3 la normale (x1.0 à l'entrée) ; part des achats pendant le trade : 39% ; Bitcoin a fait -1.28% pendant le trade : le marché entier est allé contre toi ; résistance à 1.10% du prix d'entrée, avant ton objectif de 2.67% ; stop de 0.61% plus petit que l'agitation normale sur 1h (1.0%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
