@@ -1,10 +1,10 @@
 # Journal du labo
 
-681017 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 324, dont 14 retenues.
+682366 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 324, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
-Contrôle des mesures, valeur médiane : rsi 48.1, bollinger 44.9, acheteurs 49.0, place24 47.2 (attendu : vers 50).
+Contrôle des mesures, valeur médiane : rsi 48.1, bollinger 44.9, acheteurs 49.0, place24 47.1 (attendu : vers 50).
 
 ## Stratégies en direct
 
@@ -21,7 +21,8 @@ Contrôle des mesures, valeur médiane : rsi 48.1, bollinger 44.9, acheteurs 49.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| acheteurs < 44.9 et m15 < -0.0124 et ma200 < -2.02 ; long seulement ; stop 0.62 %, objectif 6.65 %, suiveur 1.77 %, 420 min max | 0.94 | +0.02 % | 28 % | +0.17 % |
+| acheteurs < 44.9 et bollinger < 10 et foule < 91.5 et ma200 < -2.55 ; long seulement ; stop 0.75 %, objectif 3.07 %, suiveur 1.69 %, 430 min max | 1.14 | +0.22 % | 40 % | +0.18 % |
+| compression > 0.994 et force < -0.616 et ma50 > 0.0152 ; short seulement ; stop 1 %, objectif 0.8 %, suiveur 0.6 %, 120 min max | -1.78 | +0.03 % | 64 % | +0.35 % |
 
 ## Ce que l'IA retient
 
@@ -142,6 +143,7 @@ Les pertes et les abandons des stratégies anciennes montrent que plusieurs fact
 
 ## Enquêtes sur les dernières pertes
 
+- DASH (S27, -2.94 $) : volume pendant le trade : x0.9 la normale (x1.6 à l'entrée) ; part des achats pendant le trade : 48% ; Bitcoin a fait -0.22% pendant le trade : le marché entier est allé contre toi ; résistance à 1.97% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.48% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : No Merry Christmas for crypto as holiday hacks hit record high ; Bitcoin slips to $48.5K as Christmas rally loses steam again
 - NEAR (S32, -3.76 $) : volume pendant le trade : x2.6 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 36% ; Bitcoin a fait +0.02% pendant le trade ; résistance à 2.04% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.61% plus petit que l'agitation normale sur 1h (1.1%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : No Merry Christmas for crypto as holiday hacks hit record high ; Bitcoin slips to $48.5K as Christmas rally loses steam again
 - PUMP (S25, -8.48 $) : volume pendant le trade : x3.6 la normale (x0.3 à l'entrée) ; part des achats pendant le trade : 64% ; Bitcoin a fait +0.25% pendant le trade ; résistance à 0.91% du prix d'entrée, avant ton objectif de 6.38% ; stop de 0.79% plus petit que l'agitation normale sur 1h (1.0%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : No Merry Christmas for crypto as holiday hacks hit record high ; Bitcoin slips to $48.5K as Christmas rally loses steam again
 - ONDO (S31, -4.18 $) : volume pendant le trade : x1.0 la normale (x4.2 à l'entrée) ; part des achats pendant le trade : 42% ; Bitcoin a fait -0.35% pendant le trade : le marché entier est allé contre toi ; résistance à 1.20% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.62% plus petit que l'agitation normale sur 1h (1.1%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : No Merry Christmas for crypto as holiday hacks hit record high ; Bitcoin slips to $48.5K as Christmas rally loses steam again
@@ -156,4 +158,3 @@ Les pertes et les abandons des stratégies anciennes montrent que plusieurs fact
 - FIL (S26, -3.00 $) : volume pendant le trade : x0.7 la normale (x2.5 à l'entrée) ; part des achats pendant le trade : 56% ; Bitcoin a fait -1.74% pendant le trade : le marché entier est allé contre toi ; résistance à 2.61% du prix d'entrée, avant ton objectif de 7.92% ; stop de 0.48% plus petit que l'agitation normale sur 1h (0.9%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
 - ICP (S26, -4.12 $) : volume pendant le trade : x0.8 la normale (x3.3 à l'entrée) ; part des achats pendant le trade : 55% ; Bitcoin a fait -1.63% pendant le trade : le marché entier est allé contre toi ; résistance à 1.72% du prix d'entrée, avant ton objectif de 7.92% ; stop de 0.48% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
 - SUI (S32, -3.73 $) : volume pendant le trade : x0.8 la normale (x1.1 à l'entrée) ; part des achats pendant le trade : 41% ; Bitcoin a fait -0.54% pendant le trade : le marché entier est allé contre toi ; résistance à 1.20% du prix d'entrée, avant ton objectif de 6.65% ; stop de 0.61% plus petit que l'agitation normale sur 1h (0.8%) ; graphique à l'entrée : score -4/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
-- PUMP (S33, -3.75 $) : volume pendant le trade : x0.2 la normale (x0.3 à l'entrée) ; part des achats pendant le trade : 52% ; Bitcoin a fait -0.31% pendant le trade : le marché entier est allé contre toi ; résistance à 3.44% du prix d'entrée ; stop de 0.61% plus petit que l'agitation normale sur 1h (1.2%) ; graphique à l'entrée : score -2/5 dans ton sens : tu es entré contre le graphique ; actualité sur ce coin : aucune trouvée ; actualité générale : Bitcoin slips to $48.5K as Christmas rally loses steam again ; Coinbase s Christmas exploit, Bitcoin s Santa rally: Hodler s Digest
