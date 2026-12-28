@@ -1,6 +1,6 @@
 # Journal du labo
 
-795855 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 381, dont 14 retenues.
+797229 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 384, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -23,10 +23,13 @@ Contrôle des mesures, valeur médiane : rsi 45.7, bollinger 39.1, acheteurs 48.
 
 ## Ce que l'IA retient
 
-Les pertes et les abandons ont souvent été causées par des conditions d'entrée contre le graphique, un volume important pendant le trade, et une résistance à proximité du niveau cible. Cela suggère que les conditions d'entrée doivent être mieux choisies pour éviter de trader contre la tendance et que le volume doit être surveillé pour s'assurer qu'il ne devient pas trop élevé pendant le trade.
+Les pertes et les abandons des stratégies précédentes suggèrent que les entrées contre le graphique (score -4/5) et le volume de trading augmenté pendant les trades sont des indicateurs fiables de mauvaise performance. De plus, des conditions trop spécifiques ou rares peuvent conduire à une faible activité de trading et potentiellement à des pertes importantes. Les stratégies innovantes doivent év
 
 ## Journal
 
+- 28/12 10:33 : Idée de l'IA « Stratégie de la Compression et de la Meч » : rejetée par le labo. compression > 0.5 et ma200 < -2.5 et meche < 0.015 ; long seulement ; stop 0.5 %, objectif 7 %, suiveur 1.3 %, 200 min max
+- 28/12 10:33 : Idée de l'IA « Stratégie du Bollinger et du RSI » : rejetée par le labo. bollinger < 9.5 et rsi > 80 ; long seulement ; stop 0.4 %, objectif 6 %, suiveur 1.3 %, 240 min max
+- 28/12 10:33 : Idée de l'IA « Stratégie du Volume et de la Force Rétro » : rejetée par le labo. btc1h < -0.05 et foule > 45 et volume1h > 1.8 ; long seulement ; stop 0.6 %, objectif 5 %, suiveur 1.3 %, 300 min max
 - 28/12 10:24 : Idée de l'IA « Compression avant explosion et MACD » : rejetée par le labo. compression > 0.6 et ma200 < -2 et macd > 0.05 ; long seulement ; stop 0.85 %, objectif 3 %, suiveur 1.3 %, 420 min max
 - 28/12 10:24 : Idée de l'IA « Force relative et comportement de la fou » : rejetée par le labo. acheteurs < 40 et btc1h < -0.2 et foule > 55 ; long seulement ; stop 0.85 %, objectif 2 %, suiveur 1.3 %, 300 min max
 - 28/12 10:24 : Idée de l'IA « Mélange de tendance et de volume » : rejetée par le labo. bollinger < 9 et h1 > 0.01 et h4 > 0.01 et volume1h < 1.5 ; long seulement ; stop 0.85 %, objectif 2 %, suiveur 1.3 %, 225 min max
@@ -124,9 +127,6 @@ Les pertes et les abandons ont souvent été causées par des conditions d'entr�
 - 28/12 05:46 : Idée de l'IA « Stratégie Compressio-Bande » : rejetée par le labo. bollinger < 10 et compression > 0.65 et ma200 < -2.2 ; long seulement ; stop 0.65 %, objectif 6.25 %, suiveur 1.3 %, 300 min max
 - 28/12 05:37 : Idée de l'IA « Stratégie de convergence entre la foule » : rejetée par le labo. acheteurs < 40 et compression > 0.6 et foule < 45 et volume > 1.2 ; long seulement ; stop 0.6 %, objectif 7.5 %, suiveur 1.3 %, 360 min max
 - 28/12 05:37 : Idée de l'IA « Stratégie de rejets et de volume » : rejetée par le labo. acheteurs < 40 et btc15 > 0.5 et meche > 0.05 et volume1h > 1.5 ; long seulement ; stop 0.55 %, objectif 4 %, suiveur 1.3 %, 120 min max
-- 28/12 05:37 : Idée de l'IA « Stratégie de compression avant explosion » : rejetée par le labo. btc1h < -0.2 et compression > 0.5 et foule < 35 et volume > 2 ; long seulement ; stop 0.75 %, objectif 5.5 %, suiveur 1.3 %, 240 min max
-- 28/12 05:26 : Idée de l'IA « Stratégie de compression et de force » : rejetée par le labo. btc1h < -0.3 et compression > 0.4 et force < -0.5 et ma200 < -2.8 ; long seulement ; stop 0.45 %, objectif 6 %, suiveur 1.3 %, 360 min max
-- 28/12 05:26 : Idée de l'IA « Stratégie de pression de vente et de BOL » : rejetée par le labo. acheteurs < 40 et bollinger > 10 et btc1h < -0.5 et place24 > 2 ; long seulement ; stop 0.6 %, objectif 7 %, suiveur 1.3 %, 300 min max
 
 ## Abandonnées
 
