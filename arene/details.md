@@ -7,7 +7,7 @@ Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25
 ✨ = stratégie qu'il a inventée, à partir de 34 indicateurs et 20 stratégies classiques.
 
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 8655215 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 8666136 stratégies testées sur 3 jours de vrais prix, seconde par seconde.
 
 ## Banc d'essai
 
@@ -20,14 +20,14 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| jouer contre le croisement des moyennes sur 60 s (force 3.88), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 0.7, sort si flux 30 s se retourne de 2.2 ; stop 0.396 %, objectif 0.996 %, suiveur 0.795 %, 1800 s maximum | 0.54 | -0.038 % | -0.034 % | 43 |
-| jouer contre le croisement des moyennes sur 60 s (force 3.88), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 0.7, sort si flux 30 s se retourne de 2.2 ; stop 0.396 %, objectif 0.996 %, suiveur 1 %, 1800 s maximum | 0.54 | -0.038 % | -0.034 % | 43 |
-| jouer contre le croisement des moyennes sur 60 s (force 3.88), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 0.7, sort si flux 30 s se retourne de 2.2 ; stop 0.396 %, objectif 0.996 %, suiveur 0.968 %, 1800 s maximum | 0.54 | -0.038 % | -0.034 % | 43 |
-| jouer contre le croisement des moyennes sur 60 s (force 3.88), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 0.7, sort si flux 30 s se retourne de 2.2 ; stop 0.396 %, objectif 0.996 %, suiveur 0.974 %, 1800 s maximum | 0.54 | -0.038 % | -0.034 % | 43 |
-| jouer contre le croisement des moyennes sur 60 s (force 3.88), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 0.7, sort si flux 30 s se retourne de 2.2 ; stop 0.396 %, objectif 0.996 %, suiveur 0.964 %, 1800 s maximum | 0.54 | -0.038 % | -0.034 % | 43 |
-| jouer contre le croisement des moyennes sur 60 s (force 3.88), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 0.7, sort si flux 30 s se retourne de 2.2 ; stop 0.396 %, objectif 0.996 %, suiveur 0.759 %, 1800 s maximum | 0.54 | -0.038 % | -0.034 % | 43 |
-| jouer contre le croisement des moyennes sur 60 s (force 3.88), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 0.7, sort si flux 30 s se retourne de 2.2 ; stop 0.396 %, objectif 0.996 %, suiveur 0.785 %, 1800 s maximum | 0.54 | -0.038 % | -0.034 % | 43 |
-| jouer contre le croisement des moyennes sur 60 s (force 3.88), volume ≥ 3 fois la normale, confirmé par rond 300 s ≥ 0.7, sort si flux 30 s se retourne de 2.2 ; stop 0.396 %, objectif 0.996 %, suiveur 0.452 %, 1800 s maximum | 0.54 | -0.038 % | -0.034 % | 43 |
+| ✨ jouer contre (moyennes mobiles 30 s moins RSI 5 s) (force 2.81) ; stop 0.45 %, objectif 0.18 %, suiveur 0.35 %, 1800 s maximum | -5.94 | -0.098 % | -0.111 % | 236 |
+| ✨ jouer contre bougie englobante 10 s si volume 30 s ≥ 1.8 (force 2.81) ; stop 0.45 %, objectif 0.18 %, suiveur 0.35 %, 1800 s maximum | -7.83 | -0.114 % | -0.118 % | 233 |
+| ✨ jouer contre ((OBV 20 s plus chiffre rond 120 s) renforcé par bougie englobante 10 s si volume 30 s ≥ 1.8) (force 1.69) ; stop 0.12 %, objectif 0.5 %, suiveur 0.7 %, 1040 s maximum | -12.08 | -0.108 % | -0.116 % | 468 |
+| ✨ suivre (Bollinger 60 s et sortie de calme 60 s) (force 1.8) ; stop 0.28 %, objectif 0.25 %, suiveur 0.07 %, 1800 s maximum | -12.27 | -0.124 % | -0.090 % | 471 |
+| ✨ jouer contre ((OBV 20 s plus chiffre rond 120 s) renforcé par bougie englobante 10 s si volume 30 s ≥ 1.8) (force 1.69) ; stop 0.12 %, objectif 0.5 %, suiveur 0.7 %, 900 s maximum | -14.43 | -0.108 % | -0.121 % | 502 |
+| ✨ jouer contre (OBV 20 s plus chiffre rond 120 s) (force 1.69), volume ≥ 0.7 fois la normale ; stop 0.12 %, objectif 0.5 %, suiveur 0.7 %, 1138 s maximum | -15.70 | -0.116 % | -0.114 % | 604 |
+| ✨ jouer contre (OBV 20 s plus chiffre rond 120 s) (force 1.69), volume ≥ 0.7 fois la normale ; stop 0.12 %, objectif 0.5 %, suiveur 0.7 %, 900 s maximum | -16.66 | -0.120 % | -0.123 % | 693 |
+| ✨ jouer contre (OBV 20 s plus chiffre rond 120 s) (force 1.69), volume ≥ 0.7 fois la normale ; stop 0.123 %, objectif 0.5 %, suiveur 0.7 %, 900 s maximum | -17.06 | -0.119 % | -0.125 % | 691 |
 
 ## Pourquoi les trades se ferment
 
@@ -115,7 +115,7 @@ Stratégies suivies sans argent, sur des prix arrivés après leur découverte. 
 | 23:14:45 | BTC Short x50 (B4) | 493 s | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 90 s | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1007 %, SOL 0.1170 %, XRP 0.1130 %, BNB 0.1220 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1007 %, SOL 0.1170 %, XRP 0.1130 %, BNB 0.1219 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 1685 relevés, 0 erreurs. Labo : 170588 essais réels, 170517 sur faux marché. 
+Technique : 1805 relevés, 0 erreurs. Labo : 181509 essais réels, 181437 sur faux marché. 
 
