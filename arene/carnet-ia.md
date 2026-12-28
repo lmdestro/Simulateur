@@ -2,6 +2,28 @@
 
 Après chaque trade (ou 20 minutes sans position), elle cherche ce qui a marché ou raté et réécrit ses règles.
 
+## Version 44 (28/12 11:03), suivi d'élan, levier x3
+
+Résultat avec ces règles : aucun trade.
+
+Son bilan : 67 gagnants, moyenne -0.29% par trade, total -21.50$
+
+Causes des pertes, selon elle :
+
+- Entrée trop tardive : plusieurs trades ont été perdants car l'entrée a été trop tardive, laissant le prix repartir dans le sens opposé.
+- Stop trop serré : certains trades ont été coupés trop tôt, le prix repartant dans le sens du trade après la sortie.
+- Gain laissé filer : dans certains cas, les gains ont été laissés filer, conduisant à des pertes finales.
+- Levier trop gros : le levier a été trop élevé dans certains trades, amplifiant les pertes.
+
+Ses nouvelles règles :
+
+- Suivez l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10)
+- Fixez le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain
+- Ne laissez pas trop de temps s'écouler avant d'entrer dans les tendances et assurez-vous d'entrer dans les tendances avant qu'elles ne se confirment
+- Augmentez la vigilance sur les sorties prématurées, et ne laissez pas filer les gains
+- Gardez plusieurs positions ouvertes sur des coins différents, et pas toutes dans le même sens
+- Utilisez un levier de 3 à 10 pour maximiser les gains et limiter les pertes
+
 ## Version 43 (28/12 10:37), suivi d'élan, levier x3
 
 Résultat avec ces règles : 2 trades, 2 gagnants, moyenne +1.58% par trade, total +1.58$.
@@ -932,6 +954,16 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 
 ## Analyse de chaque trade
 
+**28/12 11:03, ALGO : estimé -2 %, obtenu +1.7 % (+0.84 $)**
+
+- Bilan : 67 gagnants, moyenne -0.29% par trade, total -21.50$
+- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale, fixer le stop à -2.5% et l'objectif à +4% pour éviter de laisser filer le gain, ne pas attendre trop longtemps avant d'entrer dans les趋势
+- Problème : Entrée trop tardive : plusieurs trades ont été perdants car l'entrée a été trop tardive, laissant le prix repartir dans le sens opposé.
+- Problème : Stop trop serré : certains trades ont été coupés trop tôt, le prix repartant dans le sens du trade après la sortie.
+- Problème : Gain laissé filer : dans certains cas, les gains ont été laissés filer, conduisant à des pertes finales.
+- Problème : Levier trop gros : le levier a été trop élevé dans certains trades, amplifiant les pertes.
+- Décision : règles corrigées
+
 **28/12 10:56, STRK : estimé +2.5 %, obtenu +1.5 % (+0.74 $)**
 
 - Bilan : 66 gagnants sur 149 trades, moyenne -0.30% par trade, total -22.34$
@@ -1511,15 +1543,5 @@ Son bilan : Bases de trader professionnel agressif données au départ. Mise fix
 - Bilan : 24 gagnants, 26 perdants, total -16.21$
 - Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
 - Problème : Entrée trop tardive : certains trades ont été ouverts trop tard, ce qui a entraîné des pertes. Par exemple, JST long x3 et STRK short x3 ont été ouverts trop tâ
-- Décision : règles gardées
-
-**27/12 14:09, JST : estimé -2.5 %, obtenu -0.6 % (-0.30 $)**
-
-- Bilan : 22 gagnants, moyenne +0.33% par trade, total +3.66$
-- Ce qui marche : Suivre l'élan 1h et 4h avec un volume supérieur à la normale (levier 3 à 10).
-- Problème : Entrée trop tardive dans le trade PERDU ALGO short x10 : estimé -1.5%, obtenu -16.1% de la mise (-8.05$).
-- Problème : Stop trop serré dans le trade PERDU JST short x3 : estimé -2.5%, obtenu -0.6% de la mise (-0.30$). Le prix a continué à baisser après la sortie.
-- Problème : Gain laissé filer dans le trade PERDU ICP short x10 : estimé -3.9%, obtenu -14.5% de la mise (-7.27$). Le prix a continué à baisser après la sortie.
-- Problème : Levier trop gros dans le trade PERDU JST long x3 : estimé +1.5%, obtenu -1.3% de la mise (-0.66$). Le levier a amplifié la perte.
 - Décision : règles gardées
 
