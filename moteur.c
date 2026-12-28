@@ -1,13 +1,14 @@
-/* Rejoue une stratégie seconde par seconde. Gains en fraction du prix, coûts déduits. */
+/* Rejoue une stratégie minute par minute. Gains en fraction du prix, coûts déduits. */
 #include <math.h>
 int rejouer(int n, const double *o, const double *h, const double *l, const double *c,
             const float *f, double seuil, int sens, const float *tend, double tmin, const float *vol, double vmin,
             const float *conf, double cmin, const float *sortie, double smin,
             double st, double ob, double su, double act, int dur, double cout, double liq,
-            int debut, int retard, int maxi, int *quand, double *gain, double *mieux, int *raison)
+            int debut, int rythme, int retard, int maxi, int *quand, double *gain, double *mieux, int *raison)
 {
     int k = 0, t = debut;
     while (t < n - retard - 2 && k < maxi) {
+        if ((debut - t) % rythme) { t += rythme - (t - debut) % rythme; continue; }   /* il ne cherche une ouverture qu'aux heures d'analyse */
         float x = f[t];
         int cote = x >= seuil ? 1 : (x <= -seuil ? -1 : 0);
         if (!cote) { t++; continue; }
@@ -24,13 +25,13 @@ int rejouer(int n, const double *o, const double *h, const double *l, const doub
             if (haut >= ob) { g = ob; r = 2; break; }               /* objectif */
             if (haut > som) som = haut;
             r = 3;
-            if (sortie && i > e && i + 2 < n && sortie[i] * cote <= -smin) { r = 5; i += 2; break; }   /* le marché se retourne */
+            if (sortie && i > e && i + 1 < n && sortie[i] * cote <= -smin) { r = 5; i++; break; }   /* le marché se retourne */
         }
         if (r == 3 || r == 5) g = (o[i] / p - 1) * cote;                     /* durée */
-        g -= cout + (r <= 1 ? 0.0001 : 0);
+        g -= cout + (r <= 1 ? 0.0001 : 0) + (i - e) * 0.0001 / 480;   /* stop moins bien exécuté, financement 0,01 % par 8 h */
         if (g <= -liq) { g = -liq; r = 4; }
         quand[k] = e; gain[k] = g; mieux[k] = som; raison[k] = r; k++;
-        t = i + 10;
+        t = i + 1;
     }
     return k;
 }

@@ -104,11 +104,11 @@ def marier(a, b):
 
 def lire(a):
     if a[0] == "si":
-        return f"{lire(a[1])} si {AMBIANCE[a[2][0]]} {a[2][1]} s {'≥' if a[4] > 0 else '≤'} {a[3]:g}"
+        return f"{lire(a[1])} si {AMBIANCE[a[2][0]]} {a[2][1]} min {'≥' if a[4] > 0 else '≤'} {a[3]:g}"
     if a[0] in OPS:
-        m = {"+": "plus", "-": "moins", "et": "et", "ou": "ou", "x": "renforcé par", "puis": f"{(a + [0])[3]} s après"}[a[0]]
+        m = {"+": "plus", "-": "moins", "et": "et", "ou": "ou", "x": "renforcé par", "puis": f"{(a + [0])[3]} min après"}[a[0]]
         return f"({lire(a[1])} {m} {lire(a[2])})"
-    return f"{DIRECTION[a[0]]} {a[1]} s"
+    return f"{DIRECTION[a[0]]} {a[1]} min"
 
 
 def calculer(mesure, a):

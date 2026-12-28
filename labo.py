@@ -1,4 +1,4 @@
-"""Le labo : mesures à la seconde, stratégies de scalping, recherche et corrections."""
+"""Le labo : mesures à la minute, stratégies, recherche et corrections."""
 import collections
 import ctypes
 import json
@@ -15,8 +15,10 @@ import atelier as A
 
 ICI = Path(__file__).parent
 FEN = (5, 10, 20, 30, 60, 120, 300, 600)
-MEMOIRE = 900                       # secondes servant à mesurer l'agitation normale
-RETARD = 2                          # secondes entre le signal et l'entrée
+MEMOIRE = 900                       # minutes servant à mesurer l'agitation normale
+ANALYSE = 15                        # minutes entre deux recherches d'ouverture, calées sur l'horloge (h00, h15, h30, h45)
+RETARD = 1                          # entrée à l'ouverture de la minute qui suit le signal
+EXAMEN = 0.2                        # part la plus récente des prix, jamais montrée à la recherche
 ACTIVATION = 0.0001
 GLISSEMENT = 0.0001                 # un stop est exécuté un peu moins bien que son niveau
 RAISONS = ("stop", "stop suiveur", "objectif", "durée", "liquidation", "retournement")
@@ -59,7 +61,7 @@ def somme(x, w):
 
 
 def avant(x, w, f):
-    """Maximum ou minimum des w secondes précédentes, seconde en cours exclue."""
+    """Maximum ou minimum des w minutes précédentes, minute en cours exclue."""
     r, pas = x.copy(), 1
     while pas < w:
         d = min(pas, w - pas)
@@ -75,11 +77,13 @@ def ema(x, w):
 
 
 class Donnees:
-    """Bougies d'une seconde : X = {coin: tableau 6 x n (ouverture, haut, bas, clôture, volume, volume acheteur)}."""
-    def __init__(self, X, meneur="BTC"):
+    """Bougies d'une minute : X = {coin: tableau 6 x n (ouverture, haut, bas, clôture, volume, volume acheteur)}."""
+    def __init__(self, X, fin=0, meneur="BTC"):
         self.X, self.coins, self.meneur, self.cache, self.verrou = X, list(X), meneur, {}, threading.Lock()
         self.recentes = collections.deque()
         self.n = min(x.shape[1] for x in X.values())
+        # première bougie, après l'échauffement, qui se termine sur un quart d'heure
+        self.debut = 1500 + (-(fin // 60 + 1 - (self.n - 1) + 1500)) % ANALYSE
         self.sigma = {}
         for c, x in X.items():
             r = np.diff(np.log(x[3]), prepend=math.log(x[3, 0]))
@@ -146,7 +150,7 @@ class Donnees:
 
 
 def faux_marche(X, graine=None):
-    """Mêmes secousses, direction tirée à pile ou face chaque seconde : aucun signal n'y est réel."""
+    """Mêmes secousses, direction tirée à pile ou face chaque minute : aucun signal n'y est réel."""
     n = min(x.shape[1] for x in X.values())
     s = np.random.default_rng(graine).choice((-1.0, 1.0), n)
     F = {}
@@ -190,10 +194,10 @@ def borner(r, cout):
     r = dict(r)
     lim = lambda v, a, b: min(b, max(a, float(v)))
     r["seuil"] = round(lim(r["seuil"], 0.8, 6), 2)
-    r["stop"] = round(lim(r["stop"], 0.03, 0.7), 3)          # en % du prix
-    r["objectif"] = round(lim(r["objectif"], cout * 100 + 0.03, 2), 3)
-    r["suiveur"] = round(lim(r["suiveur"], 0.02, 1), 3)
-    r["duree"] = int(lim(r["duree"], 15, 1800))
+    r["stop"] = round(lim(r["stop"], 0.15, 1.2), 3)          # en % du prix
+    r["objectif"] = round(lim(r["objectif"], cout * 100 + 0.1, 6), 3)
+    r["suiveur"] = round(lim(r["suiveur"], 0.1, 3), 3)
+    r["duree"] = int(lim(r["duree"], 5, 480))
     if r["famille"].startswith("f:"):
         r["w"] = 0
     elif r["w"] not in FEN:
@@ -214,8 +218,8 @@ def surveillance():
 def inventer(cout):
     f = "f:" + json.dumps(A.creer()) if random.random() < 0.65 else random.choice(list(A.DIRECTION))
     r = {"famille": f, "w": random.choice(FEN), "seuil": random.uniform(1, 3.5), "sens": random.choice((1, -1)),
-         "stop": random.choice((0.05, 0.08, 0.12, 0.18, 0.28, 0.45)), "objectif": random.choice((0.18, 0.25, 0.35, 0.5, 0.8, 1.3)),
-         "suiveur": random.choice((0.04, 0.07, 0.12, 0.2, 0.35, 0.7)), "duree": random.choice((60, 120, 240, 480, 900, 1800)),
+         "stop": random.choice((0.25, 0.4, 0.6, 0.8, 1, 1.2)), "objectif": random.choice((0.35, 0.6, 1, 1.5, 2.5, 4)),
+         "suiveur": random.choice((0.2, 0.35, 0.6, 1, 1.6, 2.5)), "duree": random.choice((15, 30, 60, 120, 240, 480)),
          "tendance": None, "volume": None}
     if random.random() < 0.45:
         r["tendance"] = [random.choice((120, 300, 600)), random.choice((0, 0.5, 1, -3))]      # -3 : filtre presque neutre
@@ -269,18 +273,18 @@ def cle(r):
 
 def decrire(r):
     if r["famille"] in FAMILLES:
-        x = f"{FAMILLES[r['famille']][0 if r['sens'] > 0 else 1]} sur {r['w']} s (force {r['seuil']:g})"
+        x = f"{FAMILLES[r['famille']][0 if r['sens'] > 0 else 1]} sur {r['w']} min (force {r['seuil']:g})"
     else:
         x = f"{'✨ ' if r['famille'].startswith('f:') else ''}{'suivre' if r['sens'] > 0 else 'jouer contre'} {A.lire(formule(r))} (force {r['seuil']:g})"
     if r["tendance"]:
-        x += f", tendance {r['tendance'][0] // 60} min ≥ {r['tendance'][1]:g}"
+        x += f", tendance {r['tendance'][0]} min ≥ {r['tendance'][1]:g}"
     if r["volume"]:
         x += f", volume ≥ {r['volume'][1]:g} fois la normale"
     if r.get("confirme"):
-        x += f", confirmé par {r['confirme'][0]} {r['confirme'][1]} s ≥ {r['confirme'][2]:g}"
+        x += f", confirmé par {r['confirme'][0]} {r['confirme'][1]} min ≥ {r['confirme'][2]:g}"
     if r.get("sortie"):
-        x += f", sort si {r['sortie'][0]} {r['sortie'][1]} s se retourne de {r['sortie'][2]:g}"
-    return x + f" ; stop {r['stop']:g} %, objectif {r['objectif']:g} %, suiveur {r['suiveur']:g} %, {r['duree']} s maximum"
+        x += f", sort si {r['sortie'][0]} {r['sortie'][1]} min se retourne de {r['sortie'][2]:g}"
+    return x + f" ; stop {r['stop']:g} %, objectif {r['objectif']:g} %, suiveur {r['suiveur']:g} %, {r['duree']} min maximum"
 
 
 def signal(r, D, c, t=-1):
@@ -305,7 +309,7 @@ def P(x, t=ctypes.c_double):
 
 
 def rejouer(r, D, couts):
-    """Tous les trades de la stratégie : (seconde, gain en fraction du prix, meilleur moment, raison)."""
+    """Tous les trades de la stratégie : (minute, gain en fraction du prix, meilleur moment, raison)."""
     lots, d = [], ctypes.c_double
     for c in D.coins:
         if r["famille"] == "meneur" and c == D.meneur:
@@ -324,50 +328,68 @@ def rejouer(r, D, couts):
                     P(co, F) if co is not None else None, d(r["confirme"][2] if co is not None else 0),
                     P(so, F) if so is not None else None, d(r["sortie"][2] if so is not None else 0),
                     d(r["stop"] / 100), d(r["objectif"] / 100), d(r["suiveur"] / 100), d(couts[c] + ACTIVATION), r["duree"], d(couts[c]), d(1 / 50),
-                    1500, RETARD, M, P(q, ctypes.c_int), P(g), P(m), P(z, ctypes.c_int))
+                    D.debut, ANALYSE, RETARD, M, P(q, ctypes.c_int), P(g), P(m), P(z, ctypes.c_int))
         lots.append((q[:k], g[:k], m[:k], z[:k]))
     return [np.concatenate(y) for y in zip(*lots)]
 
 
 def evaluer(r, D, couts):
-    """Note = solidité du gain moyen, la plus faible entre la période d'apprentissage (70 %) et le contrôle (30 % récents)."""
+    """Note = solidité du gain, la plus faible entre l'apprentissage (60 %) et le contrôle (20 %). Les 20 % les plus récents restent cachés : c'est l'examen."""
     q, g, m, z = rejouer(r, D, couts)
-    coupe = 1500 + (D.n - 1500) * 0.7
+    long = D.n - 1500
+    a, b = 1500 + long * 0.75 * (1 - EXAMEN), 1500 + long * (1 - EXAMEN)
     res = []
-    for masque, mini in ((q < coupe, 60), (q >= coupe, 25)):
+    for masque, mini in ((q < a, 50), ((q >= a) & (q + r["duree"] < b), 16)):
         x, y = g[masque] * 100, q[masque]
         if len(x) < mini:
             return None
-        blocs = np.unique(y // max(60, r["duree"]), return_inverse=True)[1]    # trades simultanés = un seul avis
+        blocs = np.unique(y // max(15, r["duree"]), return_inverse=True)[1]    # trades simultanés = un seul avis
         moy = np.bincount(blocs, x) / np.bincount(blocs)
         if len(moy) < mini * 0.6:
             return None
-        res.append((float(moy.mean() / (moy.std() + 0.02) * math.sqrt(len(moy))), float(x.mean()), len(x), float((x > 0).mean() * 100)))
+        res.append((float(moy.mean() / (moy.std() + 0.05) * math.sqrt(len(moy))), float(x.mean()), len(x), float((x > 0).mean() * 100)))
     complexe = 0.08 * (len(A.feuilles(formule(r))) - 1 + bool(r.get("confirme")) + bool(r.get("sortie")))      # à résultat égal, la plus simple gagne
-    return {"note": min(res[0][0], res[1][0]) - complexe, "appris": res[0], "controle": res[1], "par_jour": len(g) / max(1, D.n - 1500) * 86400}
+    note, pire = min(res[0][0], res[1][0]), min(res[0][1], res[1][1])
+    if pire <= 0:                                          # perdante en moyenne : jamais bien notée
+        note = min(note, 0) + pire * 5
+    return {"note": note - complexe, "appris": res[0], "controle": res[1], "par_jour": len(g) / max(1, long) * 1440, "idee": idee(r)}
 
 
 def resume(x, y, duree):
     """(solidité, gain moyen en %, nombre) ; les trades simultanés ne comptent que pour un avis."""
     if len(x) < 2:
         return 0.0, float(x.mean()) if len(x) else 0.0, len(x)
-    blocs = np.unique(y // max(60, duree), return_inverse=True)[1]
+    blocs = np.unique(y // max(15, duree), return_inverse=True)[1]
     moy = np.bincount(blocs, x) / np.bincount(blocs)
-    return float(moy.mean() / (moy.std() + 0.02) * math.sqrt(len(moy))), float(x.mean()), len(x)
+    return float(moy.mean() / (moy.std() + 0.05) * math.sqrt(len(moy))), float(x.mean()), len(x)
+
+
+def divers(entrees, n, par=2):
+    """Les meilleures, mais pas plus de quelques-unes par idée : sinon la recherche tourne en rond."""
+    compte, res = {}, []
+    for x in sorted(entrees, key=lambda z: -z[1]["note"]):
+        k = x[1]["idee"]
+        if compte.get(k, 0) < par:
+            compte[k] = compte.get(k, 0) + 1
+            res.append(x)
+            if len(res) >= n:
+                break
+    return res
 
 
 class Labo:
     def __init__(self, couts, garder=(), barre=0.0):
         self.couts, self.garder, self.barre_memoire = couts, [dict(r) for r in garder], barre * 0.9
         self.D = self.F = None
-        self.fin = 0                                     # heure de la dernière seconde connue du labo
+        self.parents, self.compte = {}, 0
+        self.fin = 0                                     # heure de la dernière minute connue du labo
         self.vrais, self.faux = {}, {}
         self.tests, self.total, self.actif, self.verrou, self.erreur = [0, 0], 0, False, threading.RLock(), ""
 
     def inedit(self, r, ne):
         """Résultat sur les prix arrivés APRÈS la découverte de la stratégie : elle n'a pas pu les apprendre."""
         q, g, _, _ = rejouer(r, self.D, self.couts)
-        masque = q > self.D.n - 1 - (self.fin - ne)
+        masque = q > self.D.n - 1 - (self.fin - ne) / 60
         return resume(g[masque] * 100, q[masque], r["duree"])
 
     def robuste(self, r):
@@ -383,7 +405,7 @@ class Labo:
         """Meilleures stratégies rentables partout, robustes, une seule par idée."""
         vues, res = set(deja), []
         for r, j in self.classement(1200):
-            k = idee(r)
+            k = j["idee"]
             if j["appris"][1] <= 0 or j["controle"][1] <= 0 or k in vues:
                 continue
             vues.add(k)                                  # on ne juge que la meilleure version de chaque idée
@@ -395,9 +417,9 @@ class Labo:
 
     def charger(self, X, fin=0):
         """Nouvelles données : les meilleures stratégies connues sont toutes renotées."""
-        D, F = Donnees(X), Donnees(faux_marche(X))
+        D, F = Donnees(X, fin), Donnees(faux_marche(X), fin)
         with self.verrou:
-            haut, basf = [r for r, _ in self.classement(150)] + self.garder, [r for r, _ in sorted(self.faux.values(), key=lambda z: -z[1]["note"])[:150]]
+            haut, basf = [r for r, _ in divers(self.vrais.values(), 150, 3)] + self.garder, [r for r, _ in divers(self.faux.values(), 150, 3)]
             if self.tests[1] >= 1500:
                 self.barre_memoire = max(self.barre_memoire * 0.97, self.barre())
             self.garder, self.D, self.F, self.vrais, self.faux, self.fin = [], D, F, {}, {}, fin
@@ -424,8 +446,9 @@ class Labo:
             if j:
                 table[cle(r)] = (r, j)
                 if len(table) > 1200:
-                    for k in sorted(table, key=lambda k: table[k][1]["note"])[:600]:
-                        del table[k]
+                    gardees = divers(table.values(), 700, 12)
+                    table.clear()
+                    table.update({cle(x): (x, y) for x, y in gardees})
         return j
 
     def classement(self, n=20):
@@ -441,10 +464,13 @@ class Labo:
         return bool(j) and self.tests[1] >= 1500 and j["note"] > max(4, 1.25 * self.barre()) and j["appris"][1] > 0 and j["controle"][1] > 0
 
     def tour(self):
+        self.compte += 1
         for vrai in (True, False):                       # autant d'essais sur le vrai et sur le faux marché
-            with self.verrou:
-                t = self.vrais if vrai else self.faux
-                haut = sorted(t.values(), key=lambda z: -z[1]["note"])[:40]
+            if vrai not in self.parents or self.compte % 25 == 0:
+                with self.verrou:
+                    t = list((self.vrais if vrai else self.faux).values())
+                self.parents[vrai] = divers(t, 80)
+            haut = self.parents[vrai]
             c = max(self.couts.values())
             u = random.random()
             if haut and u < 0.45:
