@@ -12,7 +12,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 05:15 | ETH Long | -0.59 $ | il était en gain (+0.08 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes |  |
+| 05:15 | ETH Long | -0.59 $ | il était en gain (+0.08 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
 | 04:49 | ETH Short | -0.97 $ | il était en gain (+0.03 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | sorti trop tôt |
 | 04:49 | BTC Short | -1.89 $ | il était en gain (+0.05 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | sorti trop tôt |
 | 03:49 | BTC Long | -7.06 $ | il était en gain (+0.07 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | sorti trop tôt |
