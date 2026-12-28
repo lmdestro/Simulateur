@@ -12,8 +12,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 05:22 | XRP Long | -5.35 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes |  |
-| 05:22 | ETH Long | -4.63 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes |  |
+| 05:22 | XRP Long | -5.35 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | sorti trop tôt |
+| 05:22 | ETH Long | -4.63 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | sorti trop tôt |
 | 05:15 | ETH Long | -0.59 $ | il était en gain (+0.08 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
 | 04:49 | ETH Short | -0.97 $ | il était en gain (+0.03 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | sorti trop tôt |
 | 04:49 | BTC Short | -1.89 $ | il était en gain (+0.05 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | sorti trop tôt |
