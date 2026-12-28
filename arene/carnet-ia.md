@@ -1,6 +1,6 @@
 # Journal du labo
 
-835902 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 402, dont 14 retenues.
+837344 stratégies testées sur environ 9 jours de vrais prix. Idées de l'IA : 402, dont 14 retenues.
 
 Note à battre : **7.66**. C'est la meilleure note obtenue par pure chance sur un faux marché. Au-dessus, une stratégie est dite solide ; en dessous, elle peut n'être qu'un coup de chance.
 
@@ -9,7 +9,7 @@ Contrôle des mesures, valeur médiane : rsi 45.6, bollinger 38.8, acheteurs 48.
 ## Stratégies en direct
 
 - **S33** (labo, « croisement ») : acheteurs < 34 et bollinger < 7.91 et h4 < -1.41 ; long seulement ; stop 0.76 %, objectif 2.67 %, suiveur 2.3 %, 430 min max. En direct : 17 trades, -66.16 $. Attendu au labo : +0.10 % du prix par trade.
-- **S35** (labo, « croisement ») : acheteurs < 44.9 et m15 < -0.0891 et ma200 < -2.26 et volume1h < 1.68 ; long seulement ; stop 0.57 %, objectif 6.65 %, suiveur 1.84 %, 415 min max. En direct : 10 trades, -39.42 $. Attendu au labo : +0.16 % du prix par trade.
+- **S35** (labo, « croisement ») : acheteurs < 44.9 et m15 < -0.0891 et ma200 < -2.26 et volume1h < 1.68 ; long seulement ; stop 0.57 %, objectif 6.65 %, suiveur 1.84 %, 415 min max. En direct : 11 trades, -42.84 $. Attendu au labo : +0.16 % du prix par trade.
 - **S37** (labo, « croisement ») : acheteurs < 44.9 et btc1h < -0.328 et ma20 < -0.547 et ma200 < -1.98 ; long seulement ; stop 0.61 %, objectif 8 %, suiveur 1.69 %, 430 min max. En direct : 4 trades, -14.61 $. Attendu au labo : +0.45 % du prix par trade.
 - **S38** (labo, « croisement ») : acheteurs < 44.9 et ma200 < -2.31 et meche > 0.0174 ; long seulement ; stop 1.04 %, objectif 2.35 %, suiveur 1.69 %, 440 min max. En direct : 1 trades, -6.00 $. Attendu au labo : +0.14 % du prix par trade.
 - **S39** (labo, « croisement ») : acheteurs < 44.9 et h4 < 0.602 et ma200 < -2.44 et macd < 0.0454 ; long seulement ; stop 0.72 %, objectif 2.35 %, suiveur 2.67 %, 440 min max. En direct : 1 trades, -4.23 $. Attendu au labo : +0.05 % du prix par trade.
@@ -19,7 +19,6 @@ Contrôle des mesures, valeur médiane : rsi 45.6, bollinger 38.8, acheteurs 48.
 
 | Règles | Note | Gain moyen | Réussite | Contrôle récent |
 |---|---|---|---|---|
-| compression > 0.748 et foule > 60.9 et ma200 < -2.82 ; long et short en miroir ; stop 3 %, objectif 4 %, suiveur 2 %, 60 min max | -1.75 | +0.17 % | 59 % | +0.08 % |
 
 ## Ce que l'IA retient
 
