@@ -9,7 +9,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 ✨ = stratégie qu'il a inventée, à partir de 37 indicateurs et 22 stratégies classiques.
 
 
-🏆 = meilleure que la chance. Note à atteindre : 5.02. 709070 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 158, réussis : 1 (1 %). Sur un faux marché, où tout est dû à la chance : 0 sur 34 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 5.02. 714620 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 158, réussis : 1 (1 %). Sur un faux marché, où tout est dû à la chance : 0 sur 34 (0 %).
 
 ## Banc d'essai
 
@@ -139,7 +139,7 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1167 %, XRP 0.1130 %, BNB 0.1217 %, DOGE 0.1212 %, ADA 0.1811 %, LINK 0.1133 %, AVAX 0.1178 %, LTC 0.1252 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1167 %, XRP 0.1130 %, BNB 0.1217 %, DOGE 0.1212 %, ADA 0.1813 %, LINK 0.1133 %, AVAX 0.1179 %, LTC 0.1252 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 15996 relevés, 0 erreurs. Labo : 709070 essais réels, 708821 sur faux marché. 
+Technique : 16116 relevés, 0 erreurs. Labo : 714620 essais réels, 714371 sur faux marché. 
 
