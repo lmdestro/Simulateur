@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 38.2 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 38.3 h simulées.
 
 ## Stratégies en jeu
 
@@ -9,7 +9,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 ✨ = stratégie qu'il a inventée, à partir de 37 indicateurs et 22 stratégies classiques.
 
 
-🏆 = meilleure que la chance. Note à atteindre : 4.26. 1992915 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 521, réussis : 1 (0 %). Sur un faux marché, où tout est dû à la chance : 1 sur 128 (1 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.26. 1996725 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 521, réussis : 1 (0 %). Sur un faux marché, où tout est dû à la chance : 1 sur 128 (1 %).
 
 ## Banc d'essai
 
@@ -143,6 +143,6 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1168 %, XRP 0.1133 %, BNB 0.1218 %, DOGE 0.1216 %, ADA 0.1813 %, LINK 0.1133 %, AVAX 0.1179 %, LTC 0.1251 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 4635 relevés, 1 erreurs. Labo : 145457 essais réels, 145331 sur faux marché. 
+Technique : 4754 relevés, 1 erreurs. Labo : 149267 essais réels, 149140 sur faux marché. 
 
 - 12:00 Binance : HTTP Error 500: Internal Server Error
