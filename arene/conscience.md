@@ -1,6 +1,6 @@
 # Conscience du bot
 
-39 trades vécus, 12 échecs expliqués, 0 règles en vigueur.
+40 trades vécus, 12 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -40,6 +40,10 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
+| short contre la tendance | 3 | +1.601 % |
+| marché normal contre la tendance | 3 | +1.601 % |
+| LINK short | 3 | +1.601 % |
+| création RSI + cassure (Donchian) + pente de régression à contre-pied en marché normal | 3 | +0.624 % |
 
 ## Ce qu'il surveille
 

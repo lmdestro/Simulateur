@@ -1,6 +1,6 @@
 # Solde : 1036.55 $
 
-Argent libre : **1036.55 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 14:09.
+Argent libre : **1036.55 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 14:11.
 
 ✅ Trades gagnants : **25** &nbsp; ❌ Trades perdants : **12**
 
@@ -29,10 +29,11 @@ Aucun trade ouvert : aucune stratégie n'a encore réussi l'examen, il cherche.
 
 ## Entraînement sans argent
 
-3 apprenties, 3 trades d'essai ouverts. Terminés : 2 gagnants, 2 perdants, résultat s'ils avaient été joués : +50.15 $.
+3 apprenties, 2 trades d'essai ouverts. Terminés : 3 gagnants, 2 perdants, résultat s'ils avaient été joués : +87.13 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
+| 14:10 | LINK Short (A8) | 🟢 +36.98 $ |
 | 09:40 | LINK Short (A8) | 🟢 +32.99 $ |
 | 09:07 | LINK Short (A5) | 🟢 +50.09 $ |
 | 06:15 | LINK Long (A7) | 🔴 -9.79 $ |
