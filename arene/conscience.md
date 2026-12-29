@@ -1,6 +1,6 @@
 # Conscience du bot
 
-37 trades vécus, 12 échecs expliqués, 0 règles en vigueur.
+38 trades vécus, 12 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
