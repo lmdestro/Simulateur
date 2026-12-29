@@ -1,6 +1,6 @@
 # Solde : 1036.55 $
 
-Argent libre : **1036.55 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 04:41.
+Argent libre : **1036.55 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 04:43.
 
 ✅ Trades gagnants : **25** &nbsp; ❌ Trades perdants : **12**
 
@@ -29,9 +29,12 @@ Aucun trade ouvert : aucune stratégie n'a encore réussi l'examen, il cherche.
 
 ## Entraînement sans argent
 
-4 apprenties, 1 trades d'essai ouverts. Terminés : 0 gagnants, 0 perdants, résultat s'ils avaient été joués : +0.00 $.
+4 apprenties, 0 trades d'essai ouverts. Terminés : 0 gagnants, 1 perdants, résultat s'ils avaient été joués : -23.14 $.
 
+| Heure | Essai | Résultat fictif |
+|---|---|---|
+| 04:42 | ETH Short (A8) | 🔴 -23.14 $ |
 
-🧠 [Sa conscience](conscience.md) : 10 échecs expliqués, 0 règles apprises, confiance en lui 60 %.
+🧠 [Sa conscience](conscience.md) : 11 échecs expliqués, 0 règles apprises, confiance en lui 60 %.
 
 [Détails : historique, stratégies, corrections](details.md)

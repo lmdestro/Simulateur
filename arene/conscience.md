@@ -1,6 +1,6 @@
 # Conscience du bot
 
-35 trades vécus, 10 échecs expliqués, 0 règles en vigueur.
+36 trades vécus, 11 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,6 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 04:42 | ETH Short (sans argent) | -23.14 $ | il était en gain (+0.43 % du prix) et l'a rendu |  |
 | 08:12 | SOL Long | -10.25 $ | il était en gain (+0.15 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
 | 08:12 | ETH Long | -9.85 $ | il était en gain (+0.16 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
 | 05:22 | XRP Long | -5.35 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | sorti trop tôt |
