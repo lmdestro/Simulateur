@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 27.6 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 27.7 h simulées.
 
 ## Stratégies en jeu
 
@@ -9,7 +9,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 ✨ = stratégie qu'il a inventée, à partir de 37 indicateurs et 22 stratégies classiques.
 
 
-🏆 = meilleure que la chance. Note à atteindre : 4.52. 783765 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 172, réussis : 1 (1 %). Sur un faux marché, où tout est dû à la chance : 0 sur 45 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.52. 787604 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 172, réussis : 1 (1 %). Sur un faux marché, où tout est dû à la chance : 0 sur 45 (0 %).
 
 ## Banc d'essai
 
@@ -141,5 +141,5 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1167 %, XRP 0.1130 %, BNB 0.1216 %, DOGE 0.1211 %, ADA 0.1808 %, LINK 0.1132 %, AVAX 0.1178 %, LTC 0.1251 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 497 relevés, 0 erreurs. Labo : 26094 essais réels, 26012 sur faux marché. 
+Technique : 580 relevés, 0 erreurs. Labo : 29933 essais réels, 29851 sur faux marché. 
 
