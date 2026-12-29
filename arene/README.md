@@ -1,6 +1,6 @@
 # Solde : 1036.55 $
 
-Argent libre : **1036.55 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 05:51.
+Argent libre : **1036.55 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 05:53.
 
 ✅ Trades gagnants : **25** &nbsp; ❌ Trades perdants : **12**
 
@@ -10,7 +10,7 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **+0.00 $** en 0 trades
 
 ## Trades ouverts
 
-Aucun trade ouvert : aucune stratégie n'a encore réussi l'examen, il cherche.
+Aucun trade ouvert. 1 stratégies guettent.
 
 ## Derniers trades fermés
 
