@@ -9,7 +9,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 ✨ = stratégie qu'il a inventée, à partir de 37 indicateurs et 22 stratégies classiques.
 
 
-🏆 = meilleure que la chance. Note à atteindre : 4.26. 2193799 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 583, réussis : 1 (0 %). Sur un faux marché, où tout est dû à la chance : 1 sur 129 (1 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.26. 2197476 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 583, réussis : 1 (0 %). Sur un faux marché, où tout est dû à la chance : 1 sur 129 (1 %).
 
 ## Banc d'essai
 
@@ -143,6 +143,6 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1168 %, XRP 0.1133 %, BNB 0.1218 %, DOGE 0.1217 %, ADA 0.1814 %, LINK 0.1133 %, AVAX 0.1180 %, LTC 0.1252 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 11206 relevés, 1 erreurs. Labo : 346341 essais réels, 346125 sur faux marché. 
+Technique : 11326 relevés, 1 erreurs. Labo : 350018 essais réels, 349801 sur faux marché. 
 
 - 12:00 Binance : HTTP Error 500: Internal Server Error
