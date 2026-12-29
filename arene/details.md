@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 35.3 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 35.4 h simulées.
 
 ## Stratégies en jeu
 
@@ -9,7 +9,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 ✨ = stratégie qu'il a inventée, à partir de 37 indicateurs et 22 stratégies classiques.
 
 
-🏆 = meilleure que la chance. Note à atteindre : 4.19. 1664027 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 452, réussis : 1 (0 %). Sur un faux marché, où tout est dû à la chance : 1 sur 103 (1 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.19. 1668026 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 452, réussis : 1 (0 %). Sur un faux marché, où tout est dû à la chance : 1 sur 103 (1 %).
 
 ## Banc d'essai
 
@@ -29,14 +29,14 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre (((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après support et résistance 60 min) 5 min après Ichimoku 600 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.578 %, suiveur 1.81 %, 403 min maximum | 3.93 | +0.144 % | +0.252 % | 8 |
 | ✨ jouer contre (((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après support et résistance 60 min) 5 min après Ichimoku 600 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.578 %, suiveur 1.816 %, 403 min maximum | 3.93 | +0.143 % | +0.252 % | 8 |
-| ✨ jouer contre (RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) (force 1.53), volume ≥ 1.8 fois la normale, confirmé par absorption 60 min ≥ -1 ; stop 0.879 %, objectif 2.603 %, suiveur 2.059 %, 400 min maximum | 3.84 | +0.147 % | +0.199 % | 8 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après suite de bougies 300 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.574 %, suiveur 1.807 %, 400 min maximum | 3.84 | +0.123 % | +0.131 % | 8 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après suite de bougies 300 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.574 %, suiveur 1.808 %, 400 min maximum | 3.84 | +0.123 % | +0.131 % | 8 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après suite de bougies 300 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.574 %, suiveur 1.81 %, 400 min maximum | 3.84 | +0.123 % | +0.130 % | 8 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après suite de bougies 300 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.574 %, suiveur 1.815 %, 400 min maximum | 3.83 | +0.123 % | +0.129 % | 8 |
-| ✨ jouer contre (((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après suite de bougies 300 min) 5 min après Keltner 60 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.574 %, suiveur 1.807 %, 400 min maximum | 3.83 | +0.130 % | +0.189 % | 8 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après suite de bougies 300 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.574 %, suiveur 1.818 %, 400 min maximum | 3.83 | +0.128 % | +0.129 % | 8 |
+| ✨ jouer contre (((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après support et résistance 60 min) 5 min après Ichimoku 600 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.574 %, suiveur 1.816 %, 403 min maximum | 3.93 | +0.147 % | +0.251 % | 8 |
+| ✨ jouer contre (((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après support et résistance 60 min) 5 min après Ichimoku 600 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.603 %, suiveur 1.807 %, 403 min maximum | 3.91 | +0.141 % | +0.259 % | 8 |
+| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après RSI 60 min) (force 1.53), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.574 %, suiveur 1.808 %, 403 min maximum | 3.91 | +0.143 % | +0.182 % | 8 |
+| ✨ jouer contre (((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après support et résistance 60 min) 5 min après Ichimoku 600 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.603 %, suiveur 1.81 %, 403 min maximum | 3.91 | +0.140 % | +0.259 % | 8 |
+| ✨ jouer contre (((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après support et résistance 60 min) 5 min après accélération 600 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.603 %, suiveur 1.807 %, 403 min maximum | 3.89 | +0.180 % | +0.251 % | 8 |
+| ✨ jouer contre (((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après support et résistance 60 min) 5 min après Bollinger 600 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.591 %, suiveur 1.823 %, 403 min maximum | 3.88 | +0.178 % | +0.247 % | 8 |
 
 ## Pourquoi les trades se ferment
 
@@ -141,7 +141,7 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1167 %, XRP 0.1131 %, BNB 0.1216 %, DOGE 0.1213 %, ADA 0.1807 %, LINK 0.1131 %, AVAX 0.1178 %, LTC 0.1251 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1167 %, XRP 0.1131 %, BNB 0.1216 %, DOGE 0.1213 %, ADA 0.1806 %, LINK 0.1131 %, AVAX 0.1178 %, LTC 0.1251 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 11348 relevés, 0 erreurs. Labo : 367458 essais réels, 367196 sur faux marché. 
+Technique : 11468 relevés, 0 erreurs. Labo : 371457 essais réels, 371195 sur faux marché. 
 
