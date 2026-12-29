@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 42.3 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 42.4 h simulées.
 
 ## Stratégies en jeu
 
@@ -10,7 +10,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 
 - **B24** : ✨ jouer contre ((élan 600 min renforcé par support et résistance 20 min) ou ((absorption 10 min et moyennes mobiles 20 min) renforcé par flux d'ordres 300 min)) (force 2.31), volume ≥ 1.8 fois la normale ; stop 0.813 %, objectif 6 %, suiveur 1.176 %, 480 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.082 % du prix par trade. Note 1.60. Sur prix inédits : 139 trades, +0.191 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 2433832 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 649, réussis : 2 (0 %). Sur un faux marché, où tout est dû à la chance : 1 sur 144 (1 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 2437025 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 649, réussis : 2 (0 %). Sur un faux marché, où tout est dû à la chance : 1 sur 144 (1 %).
 
 ## Banc d'essai
 
@@ -143,7 +143,7 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1168 %, XRP 0.1134 %, BNB 0.1218 %, DOGE 0.1217 %, ADA 0.1818 %, LINK 0.1134 %, AVAX 0.1180 %, LTC 0.1250 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1168 %, XRP 0.1133 %, BNB 0.1218 %, DOGE 0.1217 %, ADA 0.1817 %, LINK 0.1134 %, AVAX 0.1180 %, LTC 0.1250 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 2063 relevés, 0 erreurs. Labo : 65602 essais réels, 65489 sur faux marché. 
+Technique : 2168 relevés, 0 erreurs. Labo : 68795 essais réels, 68683 sur faux marché. 
 
