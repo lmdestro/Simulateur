@@ -1,6 +1,6 @@
 # Conscience du bot
 
-40 trades vécus, 12 échecs expliqués, 0 règles en vigueur.
+41 trades vécus, 13 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,6 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 14:40 | XRP Long (sans argent) | -23.47 $ | il était en gain (+0.27 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 06:15 | LINK Long (sans argent) | -9.79 $ | le prix a à peine bougé en sa faveur |  |
 | 04:42 | ETH Short (sans argent) | -23.14 $ | il était en gain (+0.43 % du prix) et l'a rendu |  |
 | 08:12 | SOL Long | -10.25 $ | il était en gain (+0.15 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
@@ -41,9 +42,11 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | Situation | Trades | Moyenne |
 |---|---|---|
 | short contre la tendance | 3 | +1.601 % |
-| marché normal contre la tendance | 3 | +1.601 % |
 | LINK short | 3 | +1.601 % |
-| création RSI + cassure (Donchian) + pente de régression à contre-pied en marché normal | 3 | +0.624 % |
+| marché normal contre la tendance | 4 | +0.966 % |
+| volume fort contre la tendance | 3 | +0.795 % |
+| création RSI + cassure (Donchian) + pente de régression à contre-pied contre la tendance | 3 | +0.620 % |
+| création RSI + cassure (Donchian) + pente de régression à contre-pied en marché normal | 4 | +0.233 % |
 
 ## Ce qu'il surveille
 
