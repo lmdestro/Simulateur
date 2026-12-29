@@ -1,6 +1,6 @@
 # Solde : 1036.55 $
 
-Argent libre : **1036.55 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 16:19.
+Argent libre : **1036.55 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 16:21.
 
 ✅ Trades gagnants : **25** &nbsp; ❌ Trades perdants : **12**
 
@@ -29,17 +29,17 @@ Aucun trade ouvert : aucune stratégie n'a encore réussi l'examen, il cherche.
 
 ## Entraînement sans argent
 
-3 apprenties, 1 trades d'essai ouverts. Terminés : 3 gagnants, 3 perdants, résultat s'ils avaient été joués : +63.65 $.
+3 apprenties, 0 trades d'essai ouverts. Terminés : 3 gagnants, 4 perdants, résultat s'ils avaient été joués : +39.92 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
+| 16:21 | DOGE Long (A8) | 🔴 -23.74 $ |
 | 14:40 | XRP Long (A8) | 🔴 -23.47 $ |
 | 14:10 | LINK Short (A8) | 🟢 +36.98 $ |
 | 09:40 | LINK Short (A8) | 🟢 +32.99 $ |
 | 09:07 | LINK Short (A5) | 🟢 +50.09 $ |
 | 06:15 | LINK Long (A7) | 🔴 -9.79 $ |
-| 04:42 | ETH Short (A8) | 🔴 -23.14 $ |
 
-🧠 [Sa conscience](conscience.md) : 13 échecs expliqués, 0 règles apprises, confiance en lui 60 %.
+🧠 [Sa conscience](conscience.md) : 14 échecs expliqués, 0 règles apprises, confiance en lui 60 %.
 
 [Détails : historique, stratégies, corrections](details.md)
