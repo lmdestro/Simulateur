@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 44.5 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 44.6 h simulées.
 
 ## Stratégies en jeu
 
@@ -10,7 +10,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 
 - **B24** : ✨ jouer contre ((élan 600 min renforcé par support et résistance 20 min) ou ((absorption 10 min et moyennes mobiles 20 min) renforcé par flux d'ordres 300 min)) (force 2.31), volume ≥ 1.8 fois la normale ; stop 0.813 %, objectif 6 %, suiveur 1.176 %, 480 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.111 % du prix par trade. Note 1.13. Sur prix inédits : 140 trades, +0.184 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.26. 2638666 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 710, réussis : 2 (0 %). Sur un faux marché, où tout est dû à la chance : 1 sur 160 (1 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.26. 2641829 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 710, réussis : 2 (0 %). Sur un faux marché, où tout est dû à la chance : 1 sur 160 (1 %).
 
 ## Banc d'essai
 
@@ -30,14 +30,14 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 5 min après flux d'ordres 60 min)) 5 min après élan de tout le marché 60 min) (force 1.52), volume ≥ 1.8 fois la normale, confirmé par absorption 30 min ≥ 0, sort si flux 300 min se retourne de 2.2 ; stop 0.878 %, objectif 1.632 %, suiveur 2.258 %, 415 min maximum | 4.21 | +0.096 % | +0.201 % | 7 |
+| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 5 min après flux d'ordres 60 min)) 5 min après élan de tout le marché 60 min) (force 1.52), volume ≥ 1.8 fois la normale, confirmé par absorption 30 min ≥ 0, sort si flux 300 min se retourne de 2.2 ; stop 0.879 %, objectif 1.632 %, suiveur 2.258 %, 415 min maximum | 4.21 | +0.095 % | +0.200 % | 7 |
+| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 5 min après flux d'ordres 60 min)) 5 min après élan de tout le marché 60 min) (force 1.52), volume ≥ 1.8 fois la normale, confirmé par absorption 30 min ≥ 0, sort si flux 300 min se retourne de 2.2 ; stop 0.879 %, objectif 1.632 %, suiveur 3 %, 415 min maximum | 4.21 | +0.095 % | +0.200 % | 7 |
 | ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 5 min après flux d'ordres 60 min)) 5 min après (élan de tout le marché 60 min 20 min après moyennes mobiles 600 min)) (force 1.52), volume ≥ 1.8 fois la normale, confirmé par absorption 30 min ≥ 0, sort si flux 300 min se retourne de 2.2 ; stop 0.878 %, objectif 1.632 %, suiveur 1.993 %, 415 min maximum | 4.21 | +0.099 % | +0.210 % | 7 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 5 min après élan du Bitcoin 60 min) (force 1.52), volume ≥ 1.8 fois la normale, confirmé par absorption 30 min ≥ 0 ; stop 0.879 %, objectif 2.22 %, suiveur 1.464 %, 415 min maximum | 4.12 | +0.166 % | +0.267 % | 8 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 5 min après élan du Bitcoin 60 min) (force 1.52), volume ≥ 1.8 fois la normale, confirmé par absorption 30 min ≥ 0 ; stop 0.879 %, objectif 2.218 %, suiveur 1.464 %, 415 min maximum | 4.12 | +0.166 % | +0.267 % | 8 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 5 min après élan de tout le marché 60 min) (force 1.52), volume ≥ 1.8 fois la normale, confirmé par absorption 30 min ≥ 0, sort si flux 300 min se retourne de 2.2 ; stop 0.879 %, objectif 1.632 %, suiveur 2.589 %, 415 min maximum | 4.12 | +0.112 % | +0.209 % | 8 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 5 min après élan de tout le marché 60 min) (force 1.52), volume ≥ 1.8 fois la normale, confirmé par absorption 30 min ≥ 0, sort si flux 300 min se retourne de 2.2 ; stop 0.879 %, objectif 1.632 %, suiveur 1.563 %, 415 min maximum | 4.12 | +0.112 % | +0.209 % | 8 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 5 min après élan de tout le marché 60 min) (force 1.52), volume ≥ 1.8 fois la normale, confirmé par absorption 30 min ≥ 0, sort si flux 300 min se retourne de 2.2 ; stop 0.879 %, objectif 1.632 %, suiveur 1.787 %, 415 min maximum | 4.12 | +0.112 % | +0.209 % | 8 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 5 min après élan de tout le marché 60 min) (force 1.52), volume ≥ 1.8 fois la normale, confirmé par absorption 30 min ≥ 0, sort si flux 300 min se retourne de 2.2 ; stop 0.879 %, objectif 1.632 %, suiveur 2.051 %, 415 min maximum | 4.12 | +0.112 % | +0.209 % | 8 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 5 min après élan de tout le marché 60 min) (force 1.52), volume ≥ 1.8 fois la normale, confirmé par absorption 30 min ≥ 0, sort si flux 300 min se retourne de 2.2 ; stop 0.879 %, objectif 1.632 %, suiveur 1.503 %, 415 min maximum | 4.12 | +0.114 % | +0.209 % | 8 |
+| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 5 min après flux d'ordres 60 min)) 5 min après (élan de tout le marché 60 min 20 min après moyennes mobiles 600 min)) (force 1.52), volume ≥ 1.8 fois la normale, confirmé par absorption 30 min ≥ 0, sort si flux 300 min se retourne de 2.2 ; stop 0.878 %, objectif 1.632 %, suiveur 2.795 %, 415 min maximum | 4.21 | +0.099 % | +0.210 % | 7 |
+| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 5 min après flux d'ordres 60 min)) 5 min après (élan de tout le marché 60 min 20 min après moyennes mobiles 600 min)) (force 1.52), volume ≥ 1.8 fois la normale, confirmé par absorption 30 min ≥ 0, sort si flux 300 min se retourne de 2.2 ; stop 0.878 %, objectif 1.632 %, suiveur 3 %, 415 min maximum | 4.21 | +0.099 % | +0.210 % | 7 |
+| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 5 min après flux d'ordres 60 min)) 5 min après (élan de tout le marché 60 min 20 min après moyennes mobiles 600 min)) (force 1.52), volume ≥ 1.8 fois la normale, confirmé par absorption 30 min ≥ 0, sort si flux 300 min se retourne de 2.2 ; stop 0.878 %, objectif 1.632 %, suiveur 2.976 %, 415 min maximum | 4.21 | +0.099 % | +0.210 % | 7 |
+| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 5 min après flux d'ordres 60 min)) 5 min après (élan de tout le marché 60 min 20 min après moyennes mobiles 600 min)) (force 1.52), volume ≥ 1.8 fois la normale, confirmé par absorption 30 min ≥ 0, sort si flux 300 min se retourne de 2.2 ; stop 0.878 %, objectif 1.632 %, suiveur 1.563 %, 415 min maximum | 4.21 | +0.099 % | +0.210 % | 7 |
 
 ## Pourquoi les trades se ferment
 
@@ -143,7 +143,7 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1007 %, SOL 0.1170 %, XRP 0.1134 %, BNB 0.1219 %, DOGE 0.1218 %, ADA 0.1822 %, LINK 0.1136 %, AVAX 0.1182 %, LTC 0.1254 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1007 %, SOL 0.1170 %, XRP 0.1134 %, BNB 0.1219 %, DOGE 0.1218 %, ADA 0.1821 %, LINK 0.1136 %, AVAX 0.1182 %, LTC 0.1253 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 8924 relevés, 0 erreurs. Labo : 270436 essais réels, 270217 sur faux marché. 
+Technique : 9028 relevés, 0 erreurs. Labo : 273599 essais réels, 273381 sur faux marché. 
 
