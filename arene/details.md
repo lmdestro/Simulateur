@@ -9,7 +9,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 ✨ = stratégie qu'il a inventée, à partir de 37 indicateurs et 22 stratégies classiques.
 
 
-🏆 = meilleure que la chance. Note à atteindre : 4.52. 1260644 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 312, réussis : 1 (0 %). Sur un faux marché, où tout est dû à la chance : 0 sur 78 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.52. 1264316 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 312, réussis : 1 (0 %). Sur un faux marché, où tout est dû à la chance : 0 sur 78 (0 %).
 
 ## Banc d'essai
 
@@ -29,6 +29,7 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après sortie de calme 60 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.433 %, suiveur 1.82 %, 404 min maximum | 3.84 | +0.134 % | +0.237 % | 8 |
 | ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après sortie de calme 60 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.878 %, objectif 2.433 %, suiveur 1.822 %, 404 min maximum | 3.84 | +0.134 % | +0.230 % | 8 |
 | ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après pente de régression 60 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.878 %, objectif 2.433 %, suiveur 1.822 %, 404 min maximum | 3.82 | +0.132 % | +0.190 % | 8 |
 | ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après sortie de calme 60 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.878 %, objectif 2.433 %, suiveur 1.854 %, 404 min maximum | 3.82 | +0.131 % | +0.229 % | 8 |
@@ -36,7 +37,6 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | ✨ jouer contre (((RSI 600 min ou Keltner 20 min) et élan 600 min) 20 min après élan du Bitcoin 600 min) (force 2.17), volume ≥ 1.8 fois la normale, confirmé par cassure 300 min ≥ -2 ; stop 0.879 %, objectif 2.433 %, suiveur 1.82 %, 404 min maximum | 3.82 | +0.147 % | +0.131 % | 9 |
 | ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après sortie de calme 60 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.433 %, suiveur 1.854 %, 404 min maximum | 3.82 | +0.130 % | +0.236 % | 8 |
 | ✨ jouer contre (((RSI 600 min ou Keltner 20 min) et élan 600 min) 20 min après élan du Bitcoin 600 min) (force 2.17), volume ≥ 1.8 fois la normale, confirmé par cassure 300 min ≥ -2 ; stop 0.879 %, objectif 2.433 %, suiveur 1.822 %, 404 min maximum | 3.82 | +0.147 % | +0.131 % | 9 |
-| ✨ jouer contre (((RSI 600 min ou Keltner 20 min) et élan 600 min) 20 min après élan du Bitcoin 600 min) (force 2.17), volume ≥ 1.8 fois la normale, confirmé par cassure 300 min ≥ -2 ; stop 0.879 %, objectif 2.433 %, suiveur 1.824 %, 404 min maximum | 3.82 | +0.147 % | +0.130 % | 9 |
 
 ## Pourquoi les trades se ferment
 
@@ -141,9 +141,9 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1166 %, XRP 0.1130 %, BNB 0.1216 %, DOGE 0.1209 %, ADA 0.1801 %, LINK 0.1129 %, AVAX 0.1177 %, LTC 0.1252 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1166 %, XRP 0.1130 %, BNB 0.1216 %, DOGE 0.1209 %, ADA 0.1800 %, LINK 0.1129 %, AVAX 0.1177 %, LTC 0.1252 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 12107 relevés, 3 erreurs. Labo : 502973 essais réels, 502676 sur faux marché. 
+Technique : 12203 relevés, 3 erreurs. Labo : 506645 essais réels, 506348 sur faux marché. 
 
 - 04:00 Binance : HTTP Error 500: Internal Server Error
 - 04:00 Binance : HTTP Error 500: Internal Server Error
