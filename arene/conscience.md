@@ -1,6 +1,6 @@
 # Conscience du bot
 
-42 trades vécus, 14 échecs expliqués, 0 règles en vigueur.
+44 trades vécus, 15 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,6 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 21:10 | XRP Long (sans argent) | -4.47 $ | il était en gain (+0.41 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 16:21 | DOGE Long (sans argent) | -23.74 $ | il était en gain (+0.77 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 14:40 | XRP Long (sans argent) | -23.47 $ | il était en gain (+0.27 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 06:15 | LINK Long (sans argent) | -9.79 $ | le prix a à peine bougé en sa faveur |  |
@@ -44,13 +45,15 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 |---|---|---|
 | short contre la tendance | 3 | +1.601 % |
 | LINK short | 3 | +1.601 % |
-| marché normal contre la tendance | 5 | +0.583 % |
-| volume fort contre la tendance | 4 | +0.359 % |
-| création RSI + cassure (Donchian) + pente de régression à contre-pied contre la tendance | 4 | +0.228 % |
+| marché normal contre la tendance | 7 | +0.402 % |
+| volume fort contre la tendance | 5 | +0.251 % |
+| création RSI + cassure (Donchian) + pente de régression à contre-pied avec volume normal | 3 | +0.211 % |
+| création RSI + cassure (Donchian) + pente de régression à contre-pied contre la tendance | 6 | +0.135 % |
 
 ## Ce qu'il surveille
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| création RSI + cassure (Donchian) + pente de régression à contre-pied avec volume fort | 3 | -0.190 % |
-| création RSI + cassure (Donchian) + pente de régression à contre-pied en marché normal | 5 | -0.003 % |
+| long contre la tendance | 4 | -0.497 % |
+| création RSI + cassure (Donchian) + pente de régression à contre-pied avec volume fort | 4 | -0.187 % |
+| création RSI + cassure (Donchian) + pente de régression à contre-pied en marché normal | 7 | -0.016 % |

@@ -1,6 +1,6 @@
-# Solde : 1042.06 $
+# Solde : 1033.67 $
 
-Argent libre : **936.55 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 21:08.
+Argent libre : **936.55 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 21:10.
 
 ✅ Trades gagnants : **25** &nbsp; ❌ Trades perdants : **12**
 
@@ -12,8 +12,8 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **+0.00 $** en 0 trades
 
 | Trade | Entrée → actuel | Misé | PNL |
 |---|---|---|---|
-| **LINK** Long x50 | 7.3615 $ → 7.4065 $ | 50 $ | 🟢 **+12.39 $** (+25 %) |
-| **ETH** Long x50 | 1 536.53 $ → 1 533.91 $ | 50 $ | 🔴 **-6.88 $** (-14 %) |
+| **LINK** Long x50 | 7.3615 $ → 7.3915 $ | 50 $ | 🟢 **+7.30 $** (+15 %) |
+| **ETH** Long x50 | 1 536.53 $ → 1 531.89 $ | 50 $ | 🔴 **-10.17 $** (-20 %) |
 
 ## Derniers trades fermés
 
@@ -32,17 +32,17 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **+0.00 $** en 0 trades
 
 ## Entraînement sans argent
 
-3 apprenties, 4 trades d'essai ouverts. Terminés : 3 gagnants, 4 perdants, résultat s'ils avaient été joués : +39.92 $.
+3 apprenties, 2 trades d'essai ouverts. Terminés : 4 gagnants, 5 perdants, résultat s'ils avaient été joués : +37.43 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
+| 21:10 | DOGE Long (A8) | 🟢 +1.99 $ |
+| 21:10 | XRP Long (A8) | 🔴 -4.47 $ |
 | 16:21 | DOGE Long (A8) | 🔴 -23.74 $ |
 | 14:40 | XRP Long (A8) | 🔴 -23.47 $ |
 | 14:10 | LINK Short (A8) | 🟢 +36.98 $ |
 | 09:40 | LINK Short (A8) | 🟢 +32.99 $ |
-| 09:07 | LINK Short (A5) | 🟢 +50.09 $ |
-| 06:15 | LINK Long (A7) | 🔴 -9.79 $ |
 
-🧠 [Sa conscience](conscience.md) : 14 échecs expliqués, 0 règles apprises, confiance en lui 60 %.
+🧠 [Sa conscience](conscience.md) : 15 échecs expliqués, 0 règles apprises, confiance en lui 60 %.
 
 [Détails : historique, stratégies, corrections](details.md)
