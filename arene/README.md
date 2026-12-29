@@ -1,6 +1,6 @@
-# Solde : 1027.44 $
+# Solde : 1021.51 $
 
-Argent libre : **936.55 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 19:42.
+Argent libre : **936.55 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 19:44.
 
 ✅ Trades gagnants : **25** &nbsp; ❌ Trades perdants : **12**
 
@@ -12,8 +12,8 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **+0.00 $** en 0 trades
 
 | Trade | Entrée → actuel | Misé | PNL |
 |---|---|---|---|
-| **LINK** Long x50 | 7.3615 $ → 7.3715 $ | 50 $ | 🟢 **+0.55 $** (+1 %) |
-| **ETH** Long x50 | 1 536.53 $ → 1 532.18 $ | 50 $ | 🔴 **-9.65 $** (-19 %) |
+| **LINK** Long x50 | 7.3615 $ → 7.3605 $ | 50 $ | 🔴 **-3.19 $** (-6 %) |
+| **ETH** Long x50 | 1 536.53 $ → 1 530.84 $ | 50 $ | 🔴 **-11.85 $** (-24 %) |
 
 ## Derniers trades fermés
 
