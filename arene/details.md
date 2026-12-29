@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 26.8 h simulées.
+Résultat cumulé, toutes remises comprises : **+36.55 $** en 37 trades, dont 25 gagnants. 26.9 h simulées.
 
 ## Stratégies en jeu
 
@@ -9,7 +9,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 ✨ = stratégie qu'il a inventée, à partir de 37 indicateurs et 22 stratégies classiques.
 
 
-🏆 = meilleure que la chance. Note à atteindre : 5.02. 653739 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 155, réussis : 1 (1 %). Sur un faux marché, où tout est dû à la chance : 0 sur 34 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 5.02. 659092 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 155, réussis : 1 (1 %). Sur un faux marché, où tout est dû à la chance : 0 sur 34 (0 %).
 
 ## Banc d'essai
 
@@ -29,14 +29,14 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre (((RSI 600 min ou écart aux autres cryptos 10 min) et élan 600 min) 20 min après élan du Bitcoin 600 min) (force 2.17), volume ≥ 1.8 fois la normale, sort si flux 300 min se retourne de 2.2 ; stop 0.862 %, objectif 2.014 %, suiveur 1.617 %, 402 min maximum | 3.93 | +0.064 % | +0.178 % | 11 |
+| ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale, confirmé par macd 10 min ≥ -2 ; stop 0.849 %, objectif 2.014 %, suiveur 2.103 %, 402 min maximum | 3.92 | +0.077 % | +0.151 % | 8 |
+| ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale, confirmé par macd 10 min ≥ -2 ; stop 0.849 %, objectif 2.014 %, suiveur 2.247 %, 402 min maximum | 3.92 | +0.077 % | +0.151 % | 8 |
+| ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale, confirmé par macd 10 min ≥ -2 ; stop 0.849 %, objectif 2.014 %, suiveur 3 %, 402 min maximum | 3.92 | +0.077 % | +0.151 % | 8 |
 | ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale, confirmé par macd 10 min ≥ -2 ; stop 0.862 %, objectif 2.014 %, suiveur 2.103 %, 402 min maximum | 3.89 | +0.084 % | +0.149 % | 8 |
 | ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale, confirmé par macd 10 min ≥ -2 ; stop 0.862 %, objectif 2.014 %, suiveur 1.999 %, 402 min maximum | 3.89 | +0.084 % | +0.149 % | 8 |
 | ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale, confirmé par macd 10 min ≥ -2 ; stop 0.862 %, objectif 2.014 %, suiveur 3 %, 402 min maximum | 3.89 | +0.084 % | +0.149 % | 8 |
 | ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale, confirmé par macd 10 min ≥ -2 ; stop 0.862 %, objectif 2.014 %, suiveur 2.081 %, 402 min maximum | 3.89 | +0.084 % | +0.149 % | 8 |
-| ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale, confirmé par macd 10 min ≥ -2 ; stop 0.862 %, objectif 1.979 %, suiveur 2.103 %, 402 min maximum | 3.88 | +0.076 % | +0.141 % | 8 |
-| ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale, confirmé par macd 10 min ≥ -2 ; stop 0.862 %, objectif 1.979 %, suiveur 2.462 %, 402 min maximum | 3.88 | +0.076 % | +0.141 % | 8 |
-| ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale, confirmé par macd 10 min ≥ -2 ; stop 0.862 %, objectif 1.979 %, suiveur 3 %, 402 min maximum | 3.88 | +0.076 % | +0.141 % | 8 |
-| ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 10 min après flux d'ordres 60 min) (force 2.17), volume ≥ 1.8 fois la normale, confirmé par macd 10 min ≥ -2 ; stop 0.862 %, objectif 2.077 %, suiveur 2.103 %, 402 min maximum | 3.87 | +0.085 % | +0.147 % | 8 |
 
 ## Pourquoi les trades se ferment
 
@@ -139,7 +139,7 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1167 %, XRP 0.1130 %, BNB 0.1216 %, DOGE 0.1211 %, ADA 0.1811 %, LINK 0.1133 %, AVAX 0.1178 %, LTC 0.1252 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1167 %, XRP 0.1130 %, BNB 0.1216 %, DOGE 0.1211 %, ADA 0.1812 %, LINK 0.1133 %, AVAX 0.1178 %, LTC 0.1252 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 14800 relevés, 0 erreurs. Labo : 653739 essais réels, 653497 sur faux marché. 
+Technique : 14919 relevés, 0 erreurs. Labo : 659092 essais réels, 658849 sur faux marché. 
 
