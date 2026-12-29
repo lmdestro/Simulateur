@@ -10,7 +10,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 
 - **B23** : ✨ jouer contre ((RSI 600 min et chiffre rond 120 min) 10 min après ((sortie de calme 300 min et OBV 30 min) 10 min après élan du Bitcoin 600 min)) (force 2.17), volume ≥ 1.8 fois la normale, sort si flux 300 min se retourne de 2.2 ; stop 1.078 %, objectif 2.399 %, suiveur 1.582 %, 415 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.049 % du prix par trade. Note 1.74. Sur prix inédits : 90 trades, +0.295 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.52. 1188117 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 290, réussis : 1 (0 %). Sur un faux marché, où tout est dû à la chance : 0 sur 68 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.52. 1191744 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 290, réussis : 1 (0 %). Sur un faux marché, où tout est dû à la chance : 0 sur 68 (0 %).
 
 ## Banc d'essai
 
@@ -31,14 +31,14 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après VWAP 120 min) (force 1.53), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.572 %, suiveur 1.907 %, 415 min maximum | 3.71 | +0.129 % | +0.217 % | 8 |
 | ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après RSI 60 min) (force 1.53), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.572 %, suiveur 1.81 %, 415 min maximum | 3.68 | +0.127 % | +0.222 % | 8 |
 | ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après RSI 60 min) (force 1.53), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.572 %, suiveur 1.811 %, 415 min maximum | 3.68 | +0.127 % | +0.222 % | 8 |
 | ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après RSI 60 min) (force 1.53), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.572 %, suiveur 1.816 %, 415 min maximum | 3.68 | +0.127 % | +0.222 % | 8 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après Bollinger 120 min) (force 1.53), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.433 %, suiveur 1.947 %, 415 min maximum | 3.66 | +0.124 % | +0.183 % | 9 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après VWAP 120 min) (force 1.53), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.589 %, suiveur 1.822 %, 415 min maximum | 3.66 | +0.136 % | +0.206 % | 8 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après Bollinger 120 min) (force 1.53), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.433 %, suiveur 1.907 %, 415 min maximum | 3.65 | +0.123 % | +0.176 % | 9 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après Bollinger 120 min) (force 1.53), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.433 %, suiveur 1.912 %, 415 min maximum | 3.65 | +0.123 % | +0.176 % | 9 |
-| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après moyennes mobiles 60 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.572 %, suiveur 1.947 %, 415 min maximum | 3.65 | +0.131 % | +0.200 % | 9 |
+| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après RSI 60 min) (force 1.53), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.572 %, suiveur 1.822 %, 415 min maximum | 3.68 | +0.136 % | +0.221 % | 8 |
+| ✨ jouer contre (((RSI 600 min ou sortie de calme 10 min) et élan 600 min) 20 min après élan du Bitcoin 600 min) (force 2.17), volume ≥ 1.8 fois la normale ; stop 0.765 %, objectif 2.433 %, suiveur 1.775 %, 415 min maximum | 3.68 | +0.070 % | +0.109 % | 10 |
+| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après moyennes mobiles 60 min) (force 1.52), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.826 %, suiveur 1.907 %, 415 min maximum | 3.67 | +0.138 % | +0.237 % | 9 |
+| ✨ jouer contre ((RSI 600 min 10 min après (OBV 30 min 10 min après élan du Bitcoin 600 min)) 20 min après RSI 60 min) (force 1.53), volume ≥ 1.8 fois la normale ; stop 0.879 %, objectif 2.433 %, suiveur 1.811 %, 415 min maximum | 3.67 | +0.119 % | +0.221 % | 8 |
 
 ## Pourquoi les trades se ferment
 
@@ -144,7 +144,7 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.1000 %, ETH 0.1006 %, SOL 0.1166 %, XRP 0.1130 %, BNB 0.1216 %, DOGE 0.1210 %, ADA 0.1800 %, LINK 0.1129 %, AVAX 0.1177 %, LTC 0.1251 % de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 10195 relevés, 3 erreurs. Labo : 430446 essais réels, 430181 sur faux marché. 
+Technique : 10290 relevés, 3 erreurs. Labo : 434073 essais réels, 433807 sur faux marché. 
 
 - 04:00 Binance : HTTP Error 500: Internal Server Error
 - 04:00 Binance : HTTP Error 500: Internal Server Error
