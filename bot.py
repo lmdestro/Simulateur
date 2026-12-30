@@ -14,13 +14,15 @@ import datetime as dt
 import numpy as np
 
 import labo as L
+from collegue import Duo
 from conscience import Conscience
 
 API = "https://data-api.binance.vision/api/v3"
 COINS = ("BTC", "ETH", "SOL", "XRP", "BNB", "DOGE", "ADA", "LINK", "AVAX", "LTC")      # dix cryptos très échangées
 DOSSIER = Path(os.environ.get("DOSSIER", "arene"))
 MISE, LEVIER = 50, 50            # mise minimum en dollars ; même levier pour tous les trades
-FRAIS = 0.0010                 # 0,05 % à l'ouverture + 0,05 % à la fermeture, tarif de base courant (Bybit, Kraken, Hyperliquid), en plus du vrai spread
+PLACE, IMMEDIAT = 0.0002, 0.00055      # frais par ordre : placé à l'avance, ou immédiat (tarif de base Bybit)
+FRAIS = PLACE + IMMEDIAT       # entrée placée, sortie immédiate ; un objectif atteint sort par un ordre placé : 0,04 % en tout
 EQUIPE, ESSAI, FENETRE, AJUSTEMENTS = 5, 10, 20, 3
 APPRENTIES = 4                 # stratégies pas encore prouvées, qui jouent en direct sans argent pour apprendre
 RISQUE, PERTE_JOUR = 0.10, 0.08       # part du solde perdue si tous les stops sautent ; perte sur 24 h qui l'arrête
@@ -102,6 +104,8 @@ class Marche:
         rep = list(self.fils.map(lambda c: self.bougies(c, self.ts.get(c, maintenant - 10) + 1, 1000, "1s"), COINS))
         neuves = {}
         for c, r in zip(COINS, rep):
+            if r == [] and maintenant - self.ts.get(c, maintenant) > 1100:      # aucun prix sur cette tranche : on passe à la suivante
+                self.ts[c] += 1000
             r = {x[0]: x for x in r or [] if self.ts.get(c, 0) < x[0] < maintenant}
             if r:
                 neuves[c] = [r[t] for t in sorted(r)]
@@ -129,7 +133,7 @@ class Marche:
         return {c: np.ascontiguousarray(self.X[c][:, self.X[c].shape[1] - (self.t[c] - fin) // 60 - n:self.X[c].shape[1] - (self.t[c] - fin) // 60]) for c in COINS}, fin
 
     def cout(self, c):
-        return self.ecart[c] + FRAIS
+        return self.ecart[c] / 2 + FRAIS
 
 
 class Barjot:
@@ -142,16 +146,16 @@ class Barjot:
             e["journal"] = e.get("journal", []) + [f"{heure(marche.horloge())} : Nouveau départ avec {capital} $, {MISE} $ minimum par trade et levier x{LEVIER}. Le savoir est gardé."]
         if e and e.get("nb") and e.get("frais", 0.00015) != FRAIS:      # nouveau tarif : on garde le solde, mais on compte à part
             d = (FRAIS - e.get("frais", 0.00015)) * 100
-            e["repere"] = {"t": marche.horloge(), "cumul": e["cumul"], "nb": e["nb"], "gagnes": e["nb_gagnes"]}
+            e["repere"] = e.get("repere") or {"t": marche.horloge(), "cumul": e["cumul"], "nb": e["nb"], "gagnes": e["nb_gagnes"]}
             for v in e.get("conscience", {}).get("vecu", {}).values():      # ses souvenirs sont recalculés au nouveau tarif
                 v[1], v[2] = v[1] - d * v[0], v[2] - 2 * d * v[1] + d * d * v[0]
-            e["journal"] = e.get("journal", []) + [f"{heure(marche.horloge())} : Frais alignés sur les vraies plateformes : {FRAIS * 100:.2f} % aller-retour, plus le spread."]
-        if e and e.get("rythme") != "conscience 2":
-            for x in ("equipe", "banc", "recettes", "bannies", "recales", "examens", "reussis"):
+            e["journal"] = e.get("journal", []) + [f"{heure(marche.horloge())} : Il place maintenant ses ordres à l'avance : 0,04 à 0,08 % de frais par trade au lieu de 0,10 %, mais certains ordres ne sont jamais servis."]
+        if e and e.get("rythme") != "duo":
+            for x in ("equipe", "banc", "recettes", "bannies", "recales", "examens", "reussis", "apprenties", "chance"):
                 e.pop(x, None)
             e["barre"] = e["testees"] = 0
             e.get("conscience", {}).update(vecu={}, regles={})
-            e["journal"] = e.get("journal", []) + [f"{heure(marche.horloge())} : Grande mise à jour : 10 cryptos, 90 jours de prix, 5 stratégies vraiment différentes, examen plus dur, et il mesure maintenant s'il tient ses propres promesses."]
+            e["journal"] = e.get("journal", []) + [f"{heure(marche.horloge())} : Barjot a maintenant une collègue, Nora. Ils discutent en privé, et leurs idées passent le même examen que les autres."]
         self.repere = e.get("repere")
         self.m, self.capital = marche, capital
         self.conscience, self.fantomes = Conscience(e.get("conscience")), e.get("fantomes", {})
@@ -162,6 +166,7 @@ class Barjot:
         self.cimetiere, self.vies, self.num = e.get("cimetiere", []), e.get("vies", []), e.get("num", 0)
         self.bannies = e.get("bannies", {})
         self.banc = e.get("banc", [])
+        self.annules, self.duo = e.get("annules", 0), Duo(e.get("duo"))
         self.recales, self.examens, self.reussis = e.get("recales", {}), e.get("examens", 0), e.get("reussis", 0)
         self.apprenties, self.essais, self.num_a = e.get("apprenties", []), e.get("essais", []), e.get("num_a", 0)
         self.nb_essais = e.get("nb_essais", [0, 0, 0.0])        # gagnés, perdus, résultat fictif
@@ -177,8 +182,8 @@ class Barjot:
         self.labo.total = e.get("testees", 0)
 
     def etat(self):
-        return {"capital": self.capital, "frais": FRAIS, "repere": self.repere, "conscience": self.conscience.etat(), "libre": self.libre, "positions": self.positions, "fantomes": self.fantomes, "ts": self.m.ts, "rythme": "conscience 2", "trades": self.trades[-400:], "equipe": self.equipe, "journal": self.journal[-200:], "cimetiere": self.cimetiere[-60:],
-                "vies": self.vies, "num": self.num, "banc": self.banc, "recales": self.recales, "examens": self.examens, "reussis": self.reussis, "chance": self.chance, "apprenties": self.apprenties, "essais": self.essais[-60:], "num_a": self.num_a, "nb_essais": self.nb_essais, "bannies": self.bannies, "debut_vie": self.debut_vie, "secondes": self.secondes, "nb": self.nb,
+        return {"capital": self.capital, "frais": FRAIS, "repere": self.repere, "conscience": self.conscience.etat(), "libre": self.libre, "positions": self.positions, "fantomes": self.fantomes, "ts": self.m.ts, "rythme": "duo", "duo": self.duo.etat(), "trades": self.trades[-400:], "equipe": self.equipe, "journal": self.journal[-200:], "cimetiere": self.cimetiere[-60:],
+                "vies": self.vies, "num": self.num, "banc": self.banc, "recales": self.recales, "examens": self.examens, "reussis": self.reussis, "chance": self.chance, "annules": self.annules, "apprenties": self.apprenties, "essais": self.essais[-60:], "num_a": self.num_a, "nb_essais": self.nb_essais, "bannies": self.bannies, "debut_vie": self.debut_vie, "secondes": self.secondes, "nb": self.nb,
                 "nb_gagnes": self.nb_gagnes, "cumul": self.cumul, "par_raison": self.par_raison, "testees": self.labo.total,
                 "recettes": [r for r, _ in self.labo.classement(60)] or self.labo.garder, "barre": self.labo.barre()}
 
@@ -188,6 +193,8 @@ class Barjot:
     # --- Compte
     def pnl(self, c, p=None):
         p = p or self.positions[c]
+        if p.get("attente"):
+            return 0.0
         v = (self.m.cote.get(c, p["entree"]) / p["entree"] - 1) * p["sens"] - p["cout"] - self.financement(p)
         return max(-p["mise"], p["mise"] * p["levier"] * v)
 
@@ -211,6 +218,10 @@ class Barjot:
             mise = MISE
             if perte(mise, r["stop"] / 100) + sum(perte(p["mise"], p["stop"]) for p in self.positions.values()) > RISQUE * self.total():
                 return
+        # Ordre placé, jamais au-delà du prix du moment : sinon il serait exécuté tout de suite, au tarif fort.
+        limite = min(self.m.X[c][3, -1] * (1 - r["recul"] / 100), self.m.cote[c]) if sens > 0 else max(self.m.X[c][3, -1] * (1 + r["recul"] / 100), self.m.cote[c])
+        if r["recul"] < 0:
+            limite = self.m.cote[c]
         levier, regle = LEVIER, self.conscience.interdit(ctx)
         if not regle:                                      # il s'écoute : pas d'argent s'il n'y croit pas, s'il se trompe trop, ou après une mauvaise journée
             jour = sum(x["gain"] for x in self.trades if x["t"] > self.m.horloge() - 86400)
@@ -218,10 +229,13 @@ class Barjot:
         if z.get("apprentie"):
             regle = "!apprentie"
         cle = f"{c}|{z['id']}"
+        if not regle and self.duo.veto(z["id"]):
+            regle = "!nora"
+        p_avis = self.duo.avis.get(z["id"])
         if regle and cle in self.fantomes:
             return
-        p = {"sens": sens, "mise": mise, "levier": levier, "entree": self.m.cote[c], "t": self.m.horloge(), "cout": cout, "id": z["id"],
-                             "stop": r["stop"] / 100, "objectif": r["objectif"] / 100, "suiveur": r["suiveur"] / 100, "duree": r["duree"] * 60, "pic": 0.0, "mieux": 0.0, "sortie": r.get("sortie"), "tendance": ctx["tendance"], "ctx": ctx, "prevu": mise * levier * ctx["prevision"] * lucide / 100, "promesse": ctx["prevision"]}
+        p = {"sens": sens, "mise": mise, "levier": levier, "entree": limite, "attente": None if r["recul"] < 0 else self.m.horloge() + L.ATTENTE * 60, "surcout": cout - 0.0004 if r["recul"] < 0 else 0.0, "t": self.m.horloge(), "cout": cout + (cout - 0.0004 if r["recul"] < 0 else 0), "id": z["id"],
+                             "stop": r["stop"] / 100, "objectif": r["objectif"] / 100, "suiveur": r["suiveur"] / 100, "duree": r["duree"] * 60, "pic": 0.0, "mieux": 0.0, "sortie": r.get("sortie"), "tendance": ctx["tendance"], "ctx": ctx, "prevu": mise * levier * ctx["prevision"] * lucide / 100, "promesse": ctx["prevision"], "avis": p_avis}
         if regle:                                          # sa mémoire dit non : il regarde ce que ça aurait donné, sans argent
             self.fantomes[cle] = {**p, "regle": regle}
             return
@@ -229,19 +243,21 @@ class Barjot:
         self.positions[c] = p
 
     def financement(self, p):
-        return max(0, self.m.horloge() - p["t"]) / 28800 * 0.0001       # 0,01 % de la position toutes les 8 heures
+        return max(0, p.get("fin", self.m.horloge()) - p["t"]) / 28800 * 0.0001       # 0,01 % de la position toutes les 8 heures
 
     def fermer(self, c, var, raison):
         p = self.positions.pop(c)
-        p["cout"] += self.financement(p)
+        p["cout"] = (L.COUT_PLACE + p["surcout"] if raison == "objectif" and "surcout" in p else p["cout"]) + self.financement(p)
+        quand = p.get("fin", self.m.horloge())
         g = p["mise"] * p["levier"] * (var - p["cout"])
         if g <= -p["mise"]:
             g, raison = -p["mise"], "liquidation"
         self.libre += p["mise"] + g
-        x = {"coin": c, "gain": g, "raison": raison, "sens": p["sens"], "levier": p["levier"], "mise": p["mise"], "id": p["id"], "t": self.m.horloge(),
-             "tenu": self.m.horloge() - p["t"], "mieux": max(p["mieux"], p["pic"]), "cout": p["cout"], "var": var, "prevu": p["prevu"], "tendance": p["tendance"], "prix": p["entree"] * (1 + var * p["sens"]), "apres": None, "lecon": "", **{k: p["ctx"][k] for k in ("technique", "tendance_nom", "agitation", "volume", "tranche")}}
+        x = {"coin": c, "gain": g, "raison": raison, "sens": p["sens"], "levier": p["levier"], "mise": p["mise"], "id": p["id"], "t": quand,
+             "tenu": quand - p["t"], "mieux": max(p["mieux"], p["pic"]), "cout": p["cout"], "var": var, "prevu": p["prevu"], "tendance": p["tendance"], "prix": p["entree"] * (1 + var * p["sens"]), "apres": None, "lecon": "", **{k: p["ctx"][k] for k in ("technique", "tendance_nom", "agitation", "volume", "tranche")}}
         self.trades.append(x)
         self.constater(p, (var - p["cout"]) * 100, True)
+        self.duo.constater(p.get("avis"), (var - p["cout"]) * 100)
         if raison != "fin de session":                     # une fermeture forcée n'apprend rien
             for y in self.conscience.vivre(x, heure(x["t"])):
                 self.noter(y)
@@ -288,33 +304,51 @@ class Barjot:
 
     @staticmethod
     def avancer(p, bougies):
-        """Rejoue les secondes écoulées avec leur plus haut et leur plus bas, comme au labo. Renvoie (variation, raison) si ça se ferme."""
+        """Relit chaque seconde écoulée. Renvoie (variation, raison) si ça se ferme, (None, "annulé") si l'ordre n'a jamais été servi."""
+        e, s, T = p["entree"], p["sens"], 0.0001
         for t, o, h, l, f in [(x[0], *map(float, x[1:5])) for x in bougies]:
             if t <= p["t"]:
                 continue
-            e, s = p["entree"], p["sens"]
-            ouv, haut, bas = (o / e - 1) * s, (h / e - 1 if s > 0 else 1 - l / e), (l / e - 1 if s > 0 else 1 - h / e)
+            haut, bas = (h / e - 1 if s > 0 else 1 - l / e), (l / e - 1 if s > 0 else 1 - h / e)
+            entre = False
+            if p.get("attente"):
+                if t > p["attente"]:
+                    return None, "annulé"
+                if not (l < e * (1 - T) if s > 0 else h > e * (1 + T)):
+                    continue
+                p["attente"], p["t"], entre = None, t, True
+            ouv = 0.0 if entre else (o / e - 1) * s
             niv, nom = -p["stop"], "stop"
-            if p["mieux"] >= p["suiveur"] + p["cout"] + L.ACTIVATION and p["mieux"] - p["suiveur"] > niv:
+            if p["mieux"] >= p["suiveur"] + p["cout"] - p.get("surcout", 0) + L.ACTIVATION and p["mieux"] - p["suiveur"] > niv:
                 niv, nom = p["mieux"] - p["suiveur"], "stop suiveur"
+            p["fin"] = t
             if bas <= niv:
                 return min(ouv, niv) - L.GLISSEMENT, nom
-            if haut >= p["objectif"]:
+            if entre:
+                continue
+            if haut >= p["objectif"] + T:
                 return p["objectif"], "objectif"
             if t - p["t"] >= p["duree"]:
                 return (f / e - 1) * s, "durée"
+            p.pop("fin")
             p["pic"] = max(p["pic"], haut)
             if t % 60 == 59:                                # comme au labo : le stop suiveur avance une fois par minute
                 p["mieux"] = p["pic"]
+        p.pop("fin", None)
 
     def surveiller(self, neuves):
         for c in list(self.positions):
             x = self.avancer(self.positions[c], neuves.get(c, []))
-            if x:
+            if x and x[0] is None:
+                self.libre += self.positions.pop(c)["mise"]
+                self.annules += 1
+            elif x:
                 self.fermer(c, *x)
         for q in list(self.fantomes):
             x = self.avancer(self.fantomes[q], neuves.get(q.split("|")[0], []))
-            if x:
+            if x and x[0] is None:
+                self.fantomes.pop(q)
+            elif x:
                 self.dissiper(q, *x)
 
     def constater(self, p, obtenu, reel):
@@ -325,11 +359,12 @@ class Barjot:
     def dissiper(self, q, var, raison):
         """Fin d'un trade joué sans argent : il en tire les mêmes leçons."""
         p, c, t = self.fantomes.pop(q), q.split("|")[0], self.m.horloge()
-        cout = p["cout"] + self.financement(p)
+        cout = (L.COUT_PLACE + p.get("surcout", 0) if raison == "objectif" else p["cout"]) + self.financement(p)
         g = max(-p["mise"], p["mise"] * p["levier"] * (var - cout))
         x = {"coin": c, "gain": g, "raison": raison, "sens": p["sens"], "id": p["id"], "t": t, "mieux": max(p["mieux"], p["pic"]), "cout": cout, "var": var,
              **{y: p["ctx"][y] for y in ("technique", "tendance_nom", "agitation", "volume", "tranche")}}
         self.essais.append({y: x[y] for y in ("coin", "gain", "raison", "sens", "id", "t")})
+        self.duo.constater(p.get("avis"), (var - cout) * 100)
         self.nb_essais = [self.nb_essais[0] + (g > 0), self.nb_essais[1] + (g <= 0), self.nb_essais[2] + g]
         if p["regle"] == "!apprentie":
             for y in self.conscience.vivre(x, heure(t), False):
@@ -377,6 +412,7 @@ class Barjot:
         self.num += 1
         z = {**x, "id": f"B{self.num}", "n": 0, "total": 0.0, "ajuste": 0, "trades": [], "bilan": 0.0, "entree": t}
         self.equipe.append(z)
+        self.duo.admises += L.idee(z["recette"]) in self.duo.signatures
         self.noter(f"{z['id']} entre en jeu : {L.decrire(z['recette'])}. Labo : {z['appris']:+.3f} % puis {z['attendu']:+.3f} % par trade, frais déduits. Examen : {z['direct'][2]} trades, {z['direct'][1]:+.3f} %.")
         return True
 
@@ -457,11 +493,11 @@ class Barjot:
             return
         D = L.Donnees(self.m.aligner(QUEUE)[0])
         for c, p in list(self.positions.items()):             # à chaque minute : ce trade a-t-il encore une raison d'être ?
-            if self.m.t[c] > p["t"] and L.retourne(p.get("sortie"), D, c, p["sens"]):
+            if not p.get("attente") and self.m.t[c] > p["t"] and L.retourne(p.get("sortie"), D, c, p["sens"]):
                 self.fermer(c, (self.m.cote[c] / p["entree"] - 1) * p["sens"], "retournement")
         for q, p in list(self.fantomes.items()):
             c = q.split("|")[0]
-            if self.m.t[c] > p["t"] and L.retourne(p.get("sortie"), D, c, p["sens"]):
+            if not p.get("attente") and self.m.t[c] > p["t"] and L.retourne(p.get("sortie"), D, c, p["sens"]):
                 self.dissiper(q, (self.m.cote[c] / p["entree"] - 1) * p["sens"], "retournement")
         for z in eleves:
             for c in COINS:
@@ -490,6 +526,39 @@ class Barjot:
         self.labo.charger(X, fin)
         self.remplir()
 
+    def faits(self):
+        """Ce que Barjot et Nora ont sous les yeux. Jamais les résultats de l'examen : ils finiraient par l'apprendre par cœur."""
+        k, T = self.conscience, self.trades[-12:]
+        O = [f"Solde {self.total():.0f} $ pour {self.capital} $ au départ. {self.nb} trades, {self.nb_gagnes} gagnants.",
+             f"Part de ses promesses que Barjot tient en direct : {k.lucidite() * 100:.0f} %. Essais sans argent : {self.nb_essais[0]} gagnants, {self.nb_essais[1]} perdants."]
+        for nom, Z in (("En jeu", self.equipe), ("Apprentie", self.apprenties)):
+            O += [f"{nom} {z['id']} : {L.decrire(z['recette'])[:260]}. Labo : {z['appris']:+.3f} % puis {z['attendu']:+.3f} % par trade. En direct : {z['n']} trades, {z['total']:+.2f} $." for z in list(Z)]
+        O += [f"Trade récent {x['id']} {x['coin']} : {x['raison']}, {x['gain']:+.2f} $." for x in T[-5:]]
+        O += [f"Échec : {y['trade']}, {y['pourquoi']}." for y in k.lecons[-4:]]
+        O += [f"Idée du labo : {L.decrire(r)[:200]} ({j['appris'][1]:+.3f} % puis {j['controle'][1]:+.3f} %)." for r, j in L.divers(self.labo.classement(400), 4, 1)]
+        return "\n".join(O)
+
+    def tester_duo(self):
+        """Leurs idées sont essayées avec beaucoup de réglages, et le faux marché reçoit autant d'essais."""
+        while self.duo.idees:
+            idee, n = self.duo.idees.pop(0), 40
+            bons, gains = [0, 0], []
+            for i in range(n):
+                x = L.inventer(max(self.labo.couts.values()))
+                L.ecrire(x, idee["arbre"])
+                x.update(sens=idee["sens"], confirme=None)      # l'hypothèse telle quelle, avec 40 réglages différents
+                x["seuil"] = 0.8 + i % 8 * 0.3
+                x = L.borner(x, max(self.labo.couts.values()))
+                for v, vrai in enumerate((True, False)):
+                    j = self.labo.essayer(x, vrai)
+                    if j:
+                        bons[v] += j["appris"][1] > 0 and j["controle"][1] > 0
+                        if vrai:
+                            gains.append((j["appris"][1] + j["controle"][1]) / 2)
+            self.duo.verdict(idee, bons[0] / n, bons[1] / n, float(np.median(gains)) if len(gains) >= 5 else None)
+            self.duo.testees += 1
+            self.duo.signatures += [s for s in [L.idee(x)] if s not in self.duo.signatures]
+
     def former(self, banc):
         """Choisit les apprenties : les plus prometteuses du moment, toutes différentes. Elles jouent sans argent."""
         gardees = []
@@ -517,6 +586,7 @@ class Barjot:
         self.apprenties = gardees
 
     def remplir(self):
+        self.tester_duo()
         banc = []
         for z in list(self.equipe) + self.banc:
             j = self.labo.essayer(z["recette"])
@@ -572,7 +642,9 @@ class Barjot:
              *([f"Avec les vrais frais, depuis le {dt.datetime.fromtimestamp(self.repere['t'], ZoneInfo('Europe/Brussels')):%d/%m à %H:%M} : **{self.cumul - self.repere['cumul']:+.2f} $** en {self.nb - self.repere['nb']} trades", ""] if self.repere else []), "## Trades ouverts", ""]
         if self.positions:
             O += ["| Trade | Entrée → actuel | Misé | PNL |", "|---|---|---|---|"]
-            O += [f"| **{c}** {'Long' if p['sens'] > 0 else 'Short'} x{p['levier']} | {prix(p['entree'])} → {prix(self.m.cote.get(c, p['entree']))} | {p['mise']:.0f} $ | {'🟢' if g >= 0 else '🔴'} **{g:+.2f} $** ({g / p['mise'] * 100:+.0f} %) |" for c, p, g in self.lignes()]
+            attend = [(c, p) for c, p, _ in self.lignes() if p.get("attente")]
+            O += [f"| **{c}** {'Long' if p['sens'] > 0 else 'Short'} x{p['levier']} | {prix(p['entree'])} → {prix(self.m.cote.get(c, p['entree']))} | {p['mise']:.0f} $ | {'🟢' if g >= 0 else '🔴'} **{g:+.2f} $** ({g / p['mise'] * 100:+.0f} %) |" for c, p, g in self.lignes() if not p.get("attente")]
+            O += [f"| **{c}** {'Long' if p['sens'] > 0 else 'Short'} x{p['levier']} | ordre placé à {prix(p['entree'])} | {p['mise']:.0f} $ | ⏳ en attente |" for c, p in attend]
         else:
             O.append(f"Aucun trade ouvert. {len(self.equipe)} stratégies guettent." if self.equipe else "Aucun trade ouvert : aucune stratégie n'a encore réussi l'examen, il cherche.")
         if self.trades:
@@ -597,13 +669,17 @@ class Barjot:
         O += ["", f"🏆 = meilleure que la chance. Note à atteindre : {max(4, 1.25 * b):.2f}. {self.labo.total} stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : {self.examens}, réussis : {self.reussis} ({self.reussis / max(1, self.examens) * 100:.0f} %). Sur un faux marché, où tout est dû à la chance : {self.chance[1]} sur {self.chance[0]} ({self.chance[1] / max(1, self.chance[0]) * 100:.0f} %).", "", "## Banc d'essai", "", f"Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la recherche, puis sur les nouveaux prix. Il faut y gagner nettement, sur au moins {EPREUVE} trades, pour jouer avec de l'argent.", "", "| Règles | Note | Prix inédits |", "|---|---|---|"]
         O += [f"| {L.decrire(z['recette'])} | {z['note']:.2f} | {z['direct'][2]} trades, {z['direct'][1]:+.3f} % |" for z in sorted(self.banc, key=lambda z: -self.merite(z))[:12]]
         O += ["", "## Apprenties (sans argent)", ""] + [f"- **{z['id']}** : {L.decrire(z['recette'])}. Examen : {z['direct'][2]} trades, {z['direct'][1]:+.3f} %." for z in self.apprenties]
+        d = self.duo
+        V = [x["verdict"] for x in d.carnet]
+        O += ["", "## Barjot et Nora", "", f"{d.discussions} séances de recherche, dont le contenu reste entre eux. Hypothèses jugées par le labo : {len(V)}, dont {V.count('soutenue')} soutenues, {V.count('incertaine')} incertaines et {V.count('réfutée')} réfutées. Stratégies issues de leur travail arrivées en jeu : {d.admises}. "
+              + (f"Nora a vu juste assez souvent : elle peut bloquer un trade." if d.fiable() else f"Nora donne son avis, mais ne peut pas encore bloquer un trade : ses prévisions doivent d'abord se vérifier ({len(d.bilan)} jugées).") + (f" {d.erreurs} discussions ratées ({d.derniere})." if d.erreurs else "")]
         O += ["", "## Meilleures au labo", "", "| Règles | Note | Apprentissage | Contrôle | Trades par jour |", "|---|---|---|---|---|"]
         O += [f"| {L.decrire(r)} | {j['note']:.2f} | {j['appris'][1]:+.3f} % | {j['controle'][1]:+.3f} % | {j['par_jour']:.0f} |" for r, j in self.labo.classement(8)]
         O += ["", "## Pourquoi les trades se ferment", "", "| Sortie | Nombre | Résultat |", "|---|---|---|"] + [f"| {k} | {n} | {s:+.2f} $ |" for k, (n, s) in self.par_raison.items()]
         O += ["", "## Journal", ""] + ["- " + x for x in self.journal[-80:][::-1]]
         O += ["", "## Derniers trades", "", "| Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |", "|---|---|---|---|---|---|---|"]
         O += [f"| {heure(x['t'], True)} | {x['coin']} {'Long' if x['sens'] > 0 else 'Short'} x{x['levier']} ({x['id']}) | {x['tenu'] / 60:.0f} min | {x['raison']} | {x['prevu']:+.2f} $ | {'🟢' if x['gain'] > 0 else '🔴'} {x['gain']:+.2f} $ | {x.get('lecon', '')} |" for x in T[-100:][::-1]]
-        O += ["", "Coût compté par trade, aller-retour : " + ", ".join(f"{c} {self.m.cout(c) * 100:.4f} %" for c in COINS) + " de la position (vrai spread + 0,05 % à l'ouverture + 0,05 % à la fermeture). Un stop sort en plus 0,01 % moins bien que prévu.", "",
+        O += ["", "Coût compté par trade, aller-retour : " + ", ".join(f"{c} {self.m.cout(c) * 100:.4f} %" for c in COINS) + f" de la position (entrée placée 0,02 % ou immédiate 0,055 % plus un demi-spread, sortie immédiate 0,055 % et moitié du spread ; objectif atteint : 0,04 % en tout). {self.annules} ordres jamais servis. Un stop sort en plus 0,01 % moins bien que prévu.", "",
               f"Technique : {self.m.releves} relevés, {self.m.erreurs} erreurs. Labo : {self.labo.tests[0]} essais réels, {self.labo.tests[1]} sur faux marché. {self.labo.erreur}", ""] + ["- " + x for x in TECH[::-1]]
         return "\n".join(O) + "\n"
 
@@ -643,6 +719,7 @@ def main():
             break
     a.renoter()
     a.labo.demarrer()
+    a.duo.demarrer(a.faits, lambda: {z["id"] for z in a.equipe + a.apprenties})
     print("Je teste des stratégies pendant 3 minutes avant le premier trade...", flush=True)
     fils, stop, debut = ThreadPoolExecutor(2), [], time.time()
     for s in (signal.SIGINT, signal.SIGTERM):
@@ -671,7 +748,7 @@ def main():
             a.sauver()
             envoi = fils.submit(publier)                 # en arrière-plan : les stops sont surveillés pendant l'envoi
         time.sleep(max(0.05, 1 - (time.time() - t)))
-    a.labo.actif = False
+    a.labo.actif = a.duo.actif = False
     fils.shutdown(wait=True)
     a.sauver(False)
     publier()

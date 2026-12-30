@@ -17,7 +17,8 @@ ICI = Path(__file__).parent
 FEN = (5, 10, 20, 30, 60, 120, 300, 600)
 MEMOIRE = 900                       # minutes servant à mesurer l'agitation normale
 ANALYSE = 15                        # minutes entre deux recherches d'ouverture, calées sur l'horloge (h00, h15, h30, h45)
-RETARD = 1                          # entrée à l'ouverture de la minute qui suit le signal
+ATTENTE = 14                        # minutes pendant lesquelles l'ordre placé attend d'être servi
+COUT_PLACE = 0.0004                 # entrée et sortie par ordres placés : 0,02 % chacun
 CACHE = 2600                        # indicateurs gardés en mémoire, environ 0,5 Mo chacun
 EXAMEN = 0.2                        # part la plus récente des prix, jamais montrée à la recherche
 ACTIVATION = 0.0001
@@ -213,6 +214,7 @@ def borner(r, cout):
         r["w"] = 0
     elif r["w"] not in FEN:
         r["w"] = 60
+    r["recul"] = -1 if (r.get("recul") or 0) < 0 else round(lim(r.get("recul") or 0, 0, 0.6), 3)
     r.setdefault("confirme", None)
     r.setdefault("sortie", None)
     return r
@@ -227,8 +229,9 @@ def surveillance():
 
 
 def inventer(cout):
+    recul = random.choice((-1, -1, 0, 0, 0.05, 0.1, 0.2, 0.35))
     f = "f:" + json.dumps(A.creer()) if random.random() < 0.65 else random.choice(list(A.DIRECTION))
-    r = {"famille": f, "w": random.choice(FEN), "seuil": random.uniform(1, 3.5), "sens": random.choice((1, -1)),
+    r = {"recul": recul, "famille": f, "w": random.choice(FEN), "seuil": random.uniform(1, 3.5), "sens": random.choice((1, -1)),
          "stop": random.choice((0.25, 0.4, 0.6, 0.8, 1, 1.2)), "objectif": random.choice((0.35, 0.6, 1, 1.5, 2.5, 4)),
          "suiveur": random.choice((0.2, 0.35, 0.6, 1, 1.6, 2.5)), "duree": random.choice((15, 30, 60, 120, 240, 480)),
          "tendance": None, "volume": None}
@@ -250,7 +253,7 @@ def croiser(a, b, cout):
         ecrire(r, A.marier(formule(a), formule(b)))
     elif not b["famille"].startswith("f:"):
         r["confirme"] = [b["famille"], b["w"], random.choice((0, 0.5, 1)) if a["sens"] == b["sens"] else random.choice((-1, 0))]
-    for k in ("stop", "objectif", "suiveur", "duree", "sortie", "tendance", "volume"):
+    for k in ("stop", "objectif", "suiveur", "duree", "recul", "sortie", "tendance", "volume"):
         if random.random() < 0.35:
             r[k] = b.get(k)
     return borner(r, cout)
@@ -261,8 +264,8 @@ def muter(r, cout):
     for _ in range(random.choice((1, 1, 2))):
         q = random.random()
         if q < 0.5:
-            k = random.choice(("seuil", "stop", "objectif", "suiveur", "duree"))
-            r[k] *= random.uniform(0.6, 1.6)
+            k = random.choice(("seuil", "stop", "objectif", "suiveur", "duree", "recul"))
+            r[k] = r[k] * random.uniform(0.6, 1.6) + (random.choice((0, 0.04, 0.1)) if k == "recul" else 0)
         elif q < 0.6:
             ecrire(r, A.changer(formule(r)))
         elif q < 0.68:
@@ -270,6 +273,7 @@ def muter(r, cout):
         elif q < 0.77:
             r["sortie"] = random.choice((None, surveillance(), surveillance()))
         elif q < 0.86:
+            r["recul"] = random.choice((-1, 0, 0.1, r.get("recul", 0), r.get("recul", 0)))
             r["tendance"] = random.choice((None, [random.choice((120, 300, 600)), random.choice((0, 0.5, 1))]))
         elif q < 0.95:
             r["volume"] = random.choice((None, [random.choice((5, 10, 30, 60)), random.choice((0.7, 1.2, 1.8, 3))]))
@@ -279,7 +283,7 @@ def muter(r, cout):
 
 
 def cle(r):
-    return (r["famille"], r["w"], r["sens"], r["seuil"], r["stop"], r["objectif"], r["suiveur"], r["duree"], str(r["tendance"]), str(r["volume"]), str(r.get("confirme")), str(r.get("sortie")))
+    return (r["famille"], r["w"], r["sens"], r["seuil"], r["stop"], r["objectif"], r["suiveur"], r["duree"], str(r["tendance"]), str(r["volume"]), str(r.get("confirme")), str(r.get("sortie")), r["recul"])
 
 
 def decrire(r):
@@ -295,6 +299,10 @@ def decrire(r):
         x += f", confirmé par {r['confirme'][0]} {r['confirme'][1]} min ≥ {r['confirme'][2]:g}"
     if r.get("sortie"):
         x += f", sort si {r['sortie'][0]} {r['sortie'][1]} min se retourne de {r['sortie'][2]:g}"
+    if r.get("recul", 0) < 0:
+        x += ", entrée immédiate"
+    elif r.get("recul"):
+        x += f", ordre placé {r['recul']:g} % en retrait"
     return x + f" ; stop {r['stop']:g} %, objectif {r['objectif']:g} %, suiveur {r['suiveur']:g} %, {r['duree']} min maximum"
 
 
@@ -328,7 +336,7 @@ def situations(tendance, agitation, volume):
 
 
 def rejouer(r, D, couts):
-    return [np.concatenate(y) for y in zip(*par_coin(r, D, couts))]
+    return [np.concatenate(y) for y in zip(*par_coin(r, D, couts))][:4]
 
 
 def par_coin(r, D, couts):
@@ -338,7 +346,7 @@ def par_coin(r, D, couts):
         if r["famille"] == "meneur" and c == D.meneur:
             continue
         x, M = D.X[c], 6000
-        q, g, m, z = np.empty(M, np.int32), np.empty(M), np.empty(M), np.empty(M, np.int32)
+        q, g, m, z, s = np.empty(M, np.int32), np.empty(M), np.empty(M), np.empty(M, np.int32), np.empty(M, np.int32)
         f = D.mesure(c, r["famille"], r["w"])
         te = D.mesure(c, "elan", r["tendance"][0]) if r["tendance"] else None
         vo = D.mesure(c, "volume", r["volume"][0]) if r["volume"] else None
@@ -350,9 +358,9 @@ def par_coin(r, D, couts):
                     P(vo, F) if vo is not None else None, d(r["volume"][1] if r["volume"] else 0),
                     P(co, F) if co is not None else None, d(r["confirme"][2] if co is not None else 0),
                     P(so, F) if so is not None else None, d(r["sortie"][2] if so is not None else 0),
-                    d(r["stop"] / 100), d(r["objectif"] / 100), d(r["suiveur"] / 100), d(couts[c] + ACTIVATION), r["duree"], d(couts[c]), d(1 / 50),
-                    D.debut, ANALYSE, RETARD, M, P(q, ctypes.c_int), P(g), P(m), P(z, ctypes.c_int))
-        lots.append((q[:k], g[:k], m[:k], z[:k]))
+                    d(r["stop"] / 100), d(r["objectif"] / 100), d(r["suiveur"] / 100), d(couts[c] + ACTIVATION), r["duree"], d(couts[c]), d(COUT_PLACE), d(couts[c] - 0.0004), d(r["recul"] / 100), ATTENTE, d(1 / 50),
+                    D.debut, ANALYSE, M, P(q, ctypes.c_int), P(g), P(m), P(z, ctypes.c_int), P(s, ctypes.c_int))
+        lots.append((q[:k], g[:k], m[:k], z[:k], s[:k]))
     return lots
 
 
@@ -424,7 +432,7 @@ class Labo:
     def empreinte(self, r):
         """Les moments où la stratégie joue. Deux stratégies aux mêmes moments sont des clones, même si leurs formules diffèrent."""
         res, D = set(), self.D
-        for i, (q, _, _, _) in enumerate(par_coin(r, D, self.couts)):
+        for i, (q, *_) in enumerate(par_coin(r, D, self.couts)):
             res.update((i, int(t) // 60) for t in q)
         return res
 
@@ -436,10 +444,9 @@ class Labo:
         """Ce que la stratégie a vécu selon l'ambiance : base, puis correction prudente pour chaque situation."""
         D, G, S = self.D, [], []
         lots = [(c, x) for c, x in zip([c for c in D.coins if not (r["famille"] == "meneur" and c == D.meneur)], par_coin(r, D, self.couts))]
-        for c, (q, g, _, _) in lots:
+        for c, (q, g, _, _, t) in lots:
             if not len(q):
                 continue
-            t = q - RETARD
             f = D.mesure(c, r["famille"], r["w"])[t]
             S += situations(D.mesure(c, "elan", 60)[t] * np.sign(f) * r["sens"], D.mesure(c, "agit24", 60)[t], D.mesure(c, "volume", 60)[t])
             G += (g * 100).tolist()

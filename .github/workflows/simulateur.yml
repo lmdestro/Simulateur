@@ -32,10 +32,20 @@ jobs:
   simuler:
     runs-on: ubuntu-latest
     timeout-minutes: 355
+    env:
+      MODELE_IA: "qwen2.5:7b"
     steps:
       - uses: actions/checkout@v4
       - name: Installer numpy
         run: python3 --version && pip install --quiet --upgrade --break-system-packages 'numpy>=2.3.5'
+      - name: Installer l'IA des deux collègues
+        continue-on-error: true
+        timeout-minutes: 12
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sleep 3
+          curl -sf http://127.0.0.1:11434/api/version || (nohup ollama serve >/tmp/ollama.log 2>&1 & sleep 5)
+          ollama pull "$MODELE_IA" 2>&1 | tail -1
       - name: Simuler
         env:
           HEURES: ${{ inputs.heures }}
