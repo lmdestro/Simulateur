@@ -14,6 +14,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Utiliser l'Ichimoku pour confirmer les tendances saisonnières. | suivre (Ichimoku 20 min et accélération du flux 5 min) | 0 % | 0 % |
+| ❌ réfutée | Sélectionner les cryptomonnaies en fonction de leur élan du marché. | suivre (flux d'ordres 300 min moins écart au Bitcoin 5 min) | 0 % | 0 % |
+| ❌ réfutée | Utiliser des indicateurs de volume pour filtrer les trades. | suivre (cassure (Donchian) 120 min et moyennes mobiles 120 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser le volume ≥ 1.8 pour filtrer les trades. | jouer contre (élan 300 min ou flux d'ordres 600 min) | 0 % | 0 % |
 | ❌ réfutée | Prioriser les signaux qui confirment la tendance à long terme et utiliser une règle simple pour filtrer les signaux. | jouer contre (moyennes mobiles 120 min et MACD 20 min) | 0 % | 0 % |
 | ❌ réfutée | Ajuster les stop loss en fonction de la volatilité : 0.6% si la volatilité est supérieure à 2%. | jouer contre (VWAP 30 min ou élan du Bitcoin 5 min) | 0 % | 0 % |
