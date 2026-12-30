@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [30/12 à 21:13 : les frais et l'exécution](2026-12-30_21h13.md)
 - [30/12 à 20:09 : les erreurs de jugement](2026-12-30_20h09.md)
 - [30/12 à 19:07 : les sorties](2026-12-30_19h07.md)
 - [30/12 à 18:06 : les niveaux de prix](2026-12-30_18h06.md)
@@ -18,6 +19,10 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Test sur diverses crypto-monnaies pour valider la stratégie. | suivre (élan du Bitcoin 60 min et Ichimoku 60 min) | 0 % | 0 % |
+| ❌ réfutée | Optimiser les stratégies en fonction de la volatilité pour réduire les coûts de trading. | suivre (RSI 20 min et VWAP 60 min) | 3 % | 0 % |
+| ❌ réfutée | Filtrer dynamiquement les signaux de volume en augmentant progressivement les seuils. | suivre (Ichimoku 60 min et Bollinger 30 min) | 0 % | 0 % |
+| ❌ réfutée | Utiliser des signaux de volume inférieur à la normale, mais les filtrer dynamiquement pour minimiser les coûts de trading et maximiser la rentabilité. | jouer contre (VWAP 60 min et MACD 120 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser l'Ichimoku Cloud et les moyennes mobiles pour confirmer la direction de la tendance et ajuster les objectifs de profit en fonction de la volatilité. | suivre (Ichimoku 20 min plus moyennes mobiles 120 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre des signaux de surachat ou survente sur le RSI, confirmés par des volumes supérieurs à la moyenne. | jouer contre (RSI 120 min et Chaikin 300 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser les volumes importants (CMF) pour confirmer la direction de la tendance et ajuster les objectifs de profit. | suivre (Chaikin 300 min plus moyennes mobiles 120 min) | 0 % | 0 % |
