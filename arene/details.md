@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+52.75 $** en 39 trades, dont 26 gagnants. 47.1 h simulées.
+Résultat cumulé, toutes remises comprises : **+52.75 $** en 39 trades, dont 26 gagnants. 47.2 h simulées.
 
 ## Stratégies en jeu
 
@@ -10,7 +10,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 
 - **B25** : ✨ jouer contre ((DMI 300 min ou (stochastique 20 min moins élan de tout le marché 5 min)) moins accélération 5 min) (force 2.43), volume ≥ 1.8 fois la normale, ordre placé 0.433 % en retrait ; stop 0.561 %, objectif 1.592 %, suiveur 1.892 %, 43 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.213 % du prix par trade. Note 1.14. Sur prix inédits : 108 trades, +0.276 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.09. 123418 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 36, réussis : 6 (17 %). Sur un faux marché, où tout est dû à la chance : 2 sur 12 (17 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.09. 129139 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 36, réussis : 6 (17 %). Sur un faux marché, où tout est dû à la chance : 2 sur 12 (17 %).
 
 ## Banc d'essai
 
@@ -47,13 +47,13 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
 | ✨ jouer contre ((DMI 300 min ou Keltner 5 min) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 1.064 %, objectif 1.369 %, suiveur 1.009 %, 93 min maximum | 2.99 | +0.099 % | +0.307 % | 7 |
-| ✨ jouer contre ((DMI 300 min ou (VWAP 10 min moins élan de tout le marché 5 min)) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.783 %, objectif 1.369 %, suiveur 1.048 %, 93 min maximum | 2.92 | +0.110 % | +0.212 % | 8 |
-| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.1), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.755 %, objectif 1.619 %, suiveur 1.966 %, 93 min maximum | 2.91 | +0.124 % | +0.500 % | 5 |
-| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.1), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.755 %, objectif 1.619 %, suiveur 2.257 %, 93 min maximum | 2.91 | +0.124 % | +0.500 % | 5 |
-| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.1), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.755 %, objectif 1.619 %, suiveur 2.312 %, 93 min maximum | 2.91 | +0.124 % | +0.500 % | 5 |
-| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.1), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.755 %, objectif 1.619 %, suiveur 2.918 %, 93 min maximum | 2.91 | +0.124 % | +0.500 % | 5 |
-| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.1), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.755 %, objectif 1.619 %, suiveur 2.836 %, 93 min maximum | 2.91 | +0.124 % | +0.500 % | 5 |
-| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.1), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.755 %, objectif 1.619 %, suiveur 1.751 %, 93 min maximum | 2.91 | +0.124 % | +0.500 % | 5 |
+| ✨ jouer contre ((DMI 300 min ou Keltner 5 min) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 1.064 %, objectif 1.369 %, suiveur 0.979 %, 93 min maximum | 2.98 | +0.095 % | +0.301 % | 7 |
+| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.1), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.755 %, objectif 1.619 %, suiveur 1.307 %, 93 min maximum | 2.94 | +0.130 % | +0.485 % | 5 |
+| ✨ jouer contre ((sortie de calme 120 min 20 min après élan du Bitcoin 600 min) ou ((élan de tout le marché 30 min ou repli dans la tendance 600 min) 20 min après élan 5 min)) (force 2.23), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.558 % en retrait ; stop 0.755 %, objectif 1.369 %, suiveur 1.697 %, 93 min maximum | 2.94 | +0.151 % | +0.113 % | 5 |
+| ✨ jouer contre ((sortie de calme 120 min 20 min après élan du Bitcoin 600 min) ou ((élan de tout le marché 30 min ou repli dans la tendance 600 min) 20 min après élan 5 min)) (force 2.23), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.558 % en retrait ; stop 0.755 %, objectif 1.369 %, suiveur 1.383 %, 93 min maximum | 2.94 | +0.151 % | +0.113 % | 5 |
+| ✨ jouer contre ((sortie de calme 120 min 20 min après élan du Bitcoin 600 min) ou ((élan de tout le marché 30 min ou repli dans la tendance 600 min) 20 min après élan 5 min)) (force 2.23), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.558 % en retrait ; stop 0.755 %, objectif 1.369 %, suiveur 2.229 %, 93 min maximum | 2.94 | +0.151 % | +0.113 % | 5 |
+| ✨ jouer contre ((sortie de calme 120 min 20 min après élan du Bitcoin 600 min) ou ((élan de tout le marché 30 min ou repli dans la tendance 600 min) 20 min après élan 5 min)) (force 2.23), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.558 % en retrait ; stop 0.755 %, objectif 1.369 %, suiveur 2.232 %, 93 min maximum | 2.94 | +0.151 % | +0.113 % | 5 |
+| ✨ jouer contre ((DMI 300 min ou Keltner 5 min) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.74 %, objectif 1.369 %, suiveur 0.979 %, 93 min maximum | 2.93 | +0.080 % | +0.232 % | 7 |
 
 ## Pourquoi les trades se ferment
 
@@ -166,5 +166,5 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.0750 %, ETH 0.0753 %, SOL 0.0833 %, XRP 0.0816 %, BNB 0.0859 %, DOGE 0.0857 %, ADA 0.1151 %, LINK 0.0816 %, AVAX 0.0839 %, LTC 0.0875 % de la position (entrée placée 0,02 % ou immédiate 0,055 % plus un demi-spread, sortie immédiate 0,055 % et moitié du spread ; objectif atteint : 0,04 % en tout). 0 ordres jamais servis. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 2536 relevés, 0 erreurs. Labo : 123418 essais réels, 123352 sur faux marché. 
+Technique : 2655 relevés, 0 erreurs. Labo : 129139 essais réels, 129072 sur faux marché. 
 
