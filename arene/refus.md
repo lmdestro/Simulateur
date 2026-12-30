@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-378 refus suivis jusqu'au bout : 207.0 auraient gagné, 171.0 auraient perdu. 87 encore suivis.
+381 refus suivis jusqu'au bout : 209.0 auraient gagné, 172.0 auraient perdu. 84 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,9 +10,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | filtre de volume | 131 | 79.0 | +0.37 % | ⏳ trop tôt (10/12 moments) |
 | stratégie non validée sur cette crypto | 122 | 64.0 | +0.23 % | ⏳ trop tôt (10/12 moments) |
-| signal un peu trop faible | 86 | 48.0 | +0.20 % | ⏳ trop tôt (9/12 moments) |
+| signal un peu trop faible | 87 | 49.0 | +0.20 % | ⏳ trop tôt (10/12 moments) |
 | confirmation absente | 16 | 8.0 | +0.09 % | ⏳ trop tôt (6/12 moments) |
-| stratégie pas encore admise | 10 | 7.0 | +0.38 % | ⏳ trop tôt (2/12 moments) |
+| stratégie pas encore admise | 12 | 8.0 | +0.32 % | ⏳ trop tôt (3/12 moments) |
 | ordre placé, jamais servi | 7 | 0 | -0.42 % | ⏳ trop tôt (3/12 moments) |
 | filtre de tendance | 4 | 1 | -0.03 % | ⏳ trop tôt (3/12 moments) |
 | déjà trop de trades dans le même sens | 2 | 0 | -0.07 % | ⏳ trop tôt (1/12 moments) |
@@ -23,6 +23,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 00:24 | KAIA Long (banc) | signal un peu trop faible | ▂▂▁▂▁▁▁▃▄▄▄▅▅▅██ | 🟢 +11.74 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume normal |
+| 31/12 00:24 | ETH Long (banc) | stratégie pas encore admise | ▇██▇█▇▇▅▁▁▃▃▄▄▆▂ | 🔴 -9.13 $ | il a d'abord donné +0.20 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
+| 31/12 00:21 | BTC Long (banc) | stratégie pas encore admise | ▁▇▄▁▂█▇▅▅▃▃▆█▆██ | 🟢 +9.73 $ | il est monté à +0.56 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
 | 31/12 00:17 | WLD Short (banc) | filtre de volume | █▁▁ | 🔴 -29.21 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 31/12 00:17 | WLD Short (banc) | filtre de volume | █▁▃ | 🔴 -22.19 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 31/12 00:17 | WLD Short (banc) | filtre de volume | █▁▃ | 🔴 -21.64 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
@@ -100,6 +103,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 22:37 | AERO Short (banc) | stratégie non validée sur cette crypto | ▇████▆▄▂▁▁ | 🔴 -22.59 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume normal |
 | 30/12 22:37 | AERO Short (banc) | stratégie non validée sur cette crypto | █████▆▃▂▁▁ | 🔴 -23.01 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
 | 30/12 22:37 | SUI Long (banc) | filtre de volume | ▂▂▂▂▂▁▁▁▃▃▃▃▄▄▆█ | 🟢 +32.23 $ | il a d'abord reculé de 0.55 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
-| 30/12 22:36 | AERO Short (banc) | stratégie non validée sur cette crypto | ▇████▆▂▁▁ | 🔴 -19.14 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume normal |
-| 30/12 22:36 | SUI Long (banc) | confirmation absente | ▁▂▁▁▁▁▃▃▃▃▃▄▄▆▇█ | 🟢 +36.28 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
-| 30/12 22:34 | VET Long (banc) | filtre de tendance | ▂▂▁▁▂▁▁▁▁▁▁▁▄▅▇█ | 🟢 +52.54 $ | il a d'abord reculé de 0.54 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
