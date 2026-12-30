@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-342 refus suivis jusqu'au bout : 193.0 auraient gagné, 149.0 auraient perdu. 110 encore suivis.
+344 refus suivis jusqu'au bout : 193.0 auraient gagné, 151.0 auraient perdu. 108 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 115 | 60.0 | +0.22 % | ⏳ trop tôt (9/12 moments) |
-| filtre de volume | 111 | 69.0 | +0.39 % | ⏳ trop tôt (10/12 moments) |
+| filtre de volume | 113 | 69.0 | +0.36 % | ⏳ trop tôt (10/12 moments) |
 | signal un peu trop faible | 83 | 48.0 | +0.24 % | ⏳ trop tôt (9/12 moments) |
 | confirmation absente | 15 | 8.0 | +0.18 % | ⏳ trop tôt (5/12 moments) |
 | stratégie pas encore admise | 10 | 7.0 | +0.38 % | ⏳ trop tôt (2/12 moments) |
@@ -22,6 +22,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 23:39 | NEAR Short (A17) | filtre de volume | ▇▇▄▇▆▇██▂▂▁ | 🔴 -22.62 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume normal |
+| 30/12 23:37 | VET Long (B26) | filtre de volume | █▇▅▆▃▅▄▂▁▁ | 🔴 -31.55 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
 | 30/12 23:31 | ZEC Long (B25) | stratégie non validée sur cette crypto | ▃▃▇█▇▇▆▆▅▄▃▃▂▁▂▁ | 🔴 -16.31 $ | il a d'abord donné +0.99 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 30/12 23:31 | BNB Long (banc) | filtre de volume | ▁▁▁▁▂▄▄██████▇▇▅ | 🟢 +17.09 $ | il est monté à +1.36 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
 | 30/12 23:30 | UNI Long (banc) | stratégie non validée sur cette crypto | █▅▅▅▄▁▅▁ | 🔴 -18.96 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume fort |
@@ -100,5 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 21:42 | APT Long (banc) | stratégie non validée sur cette crypto | ▁▂▂▅▅▅▆▆▅▅▅▄▅▅▆█ | 🟢 +36.01 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 30/12 21:42 | CFX Long (banc) | stratégie non validée sur cette crypto | ▆▆▇▄▁▄█▇▇▅▂▂▃▃▃▂ | 🔴 -13.68 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
 | 30/12 21:41 | APT Long (banc) | stratégie non validée sur cette crypto | ▁▂▂▃▆▅▆▆▅▅▅▄▆▆▆█ | 🟢 +32.21 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 30/12 21:40 | SKY Long (banc) | filtre de volume | ▄▄▃▁▁▂▂▂▃▃▃▇███▇ | 🟢 +13.57 $ | il a d'abord reculé de 0.68 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
-| 30/12 21:38 | SKY Long (banc) | filtre de volume | ▄▄▄▁▂▁▂▂▁▃▂▇███▇ | 🟢 +12.73 $ | il a d'abord reculé de 0.69 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
