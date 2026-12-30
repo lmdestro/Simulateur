@@ -17,6 +17,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Combiner des indicateurs de tendance et de volume pour confirmer la direction de la tendance et ajuster les objectifs de profit. | suivre (moyennes mobiles 120 min ou Chaikin 300 min) | 0 % | 0 % |
+| ❌ réfutée | Intégrer le volume importants (Chaikin Money Flow) pour confirmer la direction de la tendance et ajuster les objectifs de profit. | suivre (Chaikin 300 min ou moyennes mobiles 120 min) | 0 % | 0 % |
+| ❌ réfutée | Utiliser l'Ichimoku et les moyennes mobiles pour confirmer la direction de la tendance et ajuster les objectifs de profit en fonction de la volatilité. | suivre (DMI 300 min ou Ichimoku 20 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser la pente de régression des bougies pour déterminer les supports et résistances. | jouer contre (pente de régression 30 min et Bollinger 20 min) | 3 % | 0 % |
 | ❌ réfutée | Utiliser l'ADL (Accumulation Distribution Line) pour confirmer les supports et résistances. | jouer contre (moyennes mobiles 120 min et VWAP 5 min) | 0 % | 0 % |
 | ❌ réfutée | Identifier dynamiquement les supports et résistances à l'aide de l'Ichimoku et du RSI. | jouer contre (bougie englobante 120 min et pente de régression 5 min) | 0 % | 0 % |
