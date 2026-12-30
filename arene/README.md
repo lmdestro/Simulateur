@@ -1,6 +1,6 @@
 # Solde : 1052.75 $
 
-Argent libre : **1002.75 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 13:24.
+Argent libre : **1002.75 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 13:26.
 
 ✅ Trades gagnants : **26** &nbsp; ❌ Trades perdants : **13**
 
@@ -46,6 +46,6 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **+16.20 $** en 2 trades
 
 🚫 [Les trades qu'il n'a pas pris](refus.md) : 2 suivis jusqu'au bout, 0 auraient gagné, 2 auraient perdu. 40 en cours.
 
-💬 [Conversations de Barjot et Nora](conversations/README.md) : 2 séances enregistrées.
+💬 [Conversations de Barjot et Nora](conversations/README.md) : 3 séances enregistrées.
 
 [Détails : historique, stratégies, corrections](details.md)
