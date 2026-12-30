@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+52.75 $** en 39 trades, dont 26 gagnants. 48.2 h simulées.
+Résultat cumulé, toutes remises comprises : **+52.75 $** en 39 trades, dont 26 gagnants. 48.3 h simulées.
 
 ## Stratégies en jeu
 
@@ -11,7 +11,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B25** : ✨ jouer contre ((DMI 300 min ou (stochastique 20 min moins élan de tout le marché 5 min)) moins accélération 5 min) (force 2.43), volume ≥ 1.8 fois la normale, ordre placé 0.433 % en retrait ; stop 0.561 %, objectif 1.592 %, suiveur 1.892 %, 43 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.213 % du prix par trade. Note 1.14. Sur prix inédits : 108 trades, +0.276 % en moyenne.
 - **B26** : ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou repli dans la tendance 120 min)) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.1 % en retrait ; stop 1.153 %, objectif 1.822 %, suiveur 1.737 %, 272 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.364 % du prix par trade. Note 2.53. Sur prix inédits : 36 trades, +0.746 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 267101 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 88, réussis : 27 (31 %). Sur un faux marché, où tout est dû à la chance : 4 sur 54 (7 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 269734 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 88, réussis : 27 (31 %). Sur un faux marché, où tout est dû à la chance : 4 sur 54 (7 %).
 
 ## Banc d'essai
 
@@ -48,13 +48,13 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
 | ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (VWAP 30 min moins élan du Bitcoin 5 min))) (force 3.05), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, sort si vwap 30 min se retourne de 2.2, ordre placé 0.093 % en retrait ; stop 0.862 %, objectif 1.62 %, suiveur 3 %, 265 min maximum | 3.50 | +0.171 % | +0.424 % | 4 |
+| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus Chaikin 300 min) (force 3.05), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, sort si vwap 30 min se retourne de 2.2, ordre placé 0.093 % en retrait ; stop 0.862 %, objectif 1.62 %, suiveur 3 %, 265 min maximum | 3.39 | +0.186 % | +0.420 % | 4 |
 | ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (VWAP 30 min moins élan du Bitcoin 5 min))) (force 3.05), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, sort si vwap 30 min se retourne de 2.2, ordre placé 0.093 % en retrait ; stop 0.872 %, objectif 1.62 %, suiveur 3 %, 345 min maximum | 3.34 | +0.169 % | +0.455 % | 4 |
 | ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (VWAP 30 min moins élan du Bitcoin 5 min))) (force 3.05), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, sort si vwap 30 min se retourne de 2.2, ordre placé 0.093 % en retrait ; stop 0.872 %, objectif 1.62 %, suiveur 2.957 %, 345 min maximum | 3.34 | +0.169 % | +0.455 % | 4 |
 | ✨ jouer contre ((sortie de calme 120 min 20 min après élan du Bitcoin 300 min) ou ((élan de tout le marché 30 min ou VWAP 60 min) 20 min après élan 5 min)) (force 2), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.559 % en retrait ; stop 0.742 %, objectif 1.397 %, suiveur 1.141 %, 93 min maximum | 3.34 | +0.141 % | +0.142 % | 6 |
 | ✨ jouer contre ((sortie de calme 120 min 20 min après élan du Bitcoin 300 min) ou ((élan de tout le marché 30 min ou VWAP 60 min) 20 min après élan 5 min)) (force 2), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.559 % en retrait ; stop 0.742 %, objectif 1.396 %, suiveur 1.141 %, 93 min maximum | 3.34 | +0.141 % | +0.141 % | 6 |
+| ✨ jouer contre ((sortie de calme 120 min 20 min après élan du Bitcoin 300 min) ou ((élan de tout le marché 30 min ou VWAP 60 min) 20 min après élan 5 min)) (force 2), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.559 % en retrait ; stop 0.741 %, objectif 1.397 %, suiveur 1.141 %, 93 min maximum | 3.34 | +0.138 % | +0.142 % | 6 |
 | ✨ jouer contre ((sortie de calme 120 min 20 min après élan du Bitcoin 300 min) ou ((élan de tout le marché 30 min ou VWAP 60 min) 20 min après élan 5 min)) (force 2), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.559 % en retrait ; stop 0.742 %, objectif 1.391 %, suiveur 1.141 %, 93 min maximum | 3.33 | +0.139 % | +0.139 % | 6 |
-| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (VWAP 30 min moins élan du Bitcoin 5 min))) (force 3.05), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, sort si vwap 30 min se retourne de 2.2, ordre placé 0.093 % en retrait ; stop 0.862 %, objectif 1.62 %, suiveur 3 %, 345 min maximum | 3.32 | +0.172 % | +0.427 % | 4 |
-| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (VWAP 30 min moins élan du Bitcoin 5 min))) (force 3.05), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, sort si vwap 30 min se retourne de 2.2, ordre placé 0.093 % en retrait ; stop 0.862 %, objectif 1.62 %, suiveur 2.941 %, 345 min maximum | 3.32 | +0.172 % | +0.427 % | 4 |
 
 ## Pourquoi les trades se ferment
 
@@ -168,5 +168,5 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.0750 %, ETH 0.0753 %, SOL 0.0832 %, XRP 0.0816 %, BNB 0.0858 %, DOGE 0.0856 %, ADA 0.1148 %, LINK 0.0816 %, AVAX 0.0838 %, LTC 0.0875 % de la position (entrée placée 0,02 % ou immédiate 0,055 % plus un demi-spread, sortie immédiate 0,055 % et moitié du spread ; objectif atteint : 0,04 % en tout). 0 ordres jamais servis. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 1115 relevés, 0 erreurs. Labo : 31827 essais réels, 31624 sur faux marché. 
+Technique : 1217 relevés, 0 erreurs. Labo : 34460 essais réels, 34258 sur faux marché. 
 
