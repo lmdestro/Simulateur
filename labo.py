@@ -80,9 +80,10 @@ def ema(x, w):
 
 class Donnees:
     """Bougies d'une minute : X = {coin: tableau 6 x n (ouverture, haut, bas, clôture, volume, volume acheteur)}."""
-    def __init__(self, X, fin=0, meneur="BTC"):
+    def __init__(self, X, fin=0, meneur="BTC", reference=None):
         self.X, self.coins, self.meneur, self.cache, self.verrou = X, list(X), meneur, {}, threading.Lock()
         self.recentes = collections.deque()
+        self.reference = [c for c in (reference or X) if c in X]      # « tout le marché » veut toujours dire les mêmes cryptos
         self.n, self.fin = min(x.shape[1] for x in X.values()), fin
         # première bougie, après l'échauffement, qui se termine sur un quart d'heure
         self.debut = 1500 + (-(fin // 60 + 1 - (self.n - 1) + 1500)) % ANALYSE
@@ -158,7 +159,7 @@ class Donnees:
         if nom == "volume":
             return somme(v, w) / w / np.maximum(somme(v, MEMOIRE) / MEMOIRE, 1e-9)
         return A.indicateur(nom, w, self.X[c], self.sigma[c], somme, avant, ema, lambda x, y: self.mesure(c, x, y),
-                            lambda x, y: [self.mesure(d, x, y)[-len(p):] for d in self.coins if d != c])
+                            lambda x, y: [self.mesure(d, x, y)[-len(p):] for d in self.reference if d != c])
 
 
 def faux_marche(X, graine=None):
@@ -339,10 +340,10 @@ def rejouer(r, D, couts):
     return [np.concatenate(y) for y in zip(*par_coin(r, D, couts))][:4]
 
 
-def par_coin(r, D, couts):
+def par_coin(r, D, couts, coins=None):
     """Tous les trades de la stratégie, crypto par crypto : (minute, gain en fraction du prix, meilleur moment, raison)."""
     lots, d = [], ctypes.c_double
-    for c in D.coins:
+    for c in coins or D.coins:
         if r["famille"] == "meneur" and c == D.meneur:
             continue
         x, M = D.X[c], 6000
@@ -413,7 +414,8 @@ def divers(entrees, n, par=2):
 class Labo:
     def __init__(self, couts, garder=(), barre=0.0):
         self.couts, self.garder, self.barre_memoire = couts, [dict(r) for r in garder], barre * 0.9
-        self.D = self.F = None
+        self.D = self.F = self.G = None
+        self.couts_larges = {}
         self.parents, self.compte = {}, 0
         self.fin = 0                                     # heure de la dernière minute connue du labo
         self.vrais, self.faux = {}, {}
@@ -425,6 +427,16 @@ class Labo:
         q, g, _, _ = rejouer(r, D, self.couts)
         masque = q > D.n - 1 - (self.fin - ne) / 60
         return resume(g[masque] * 100, q[masque], r["duree"], r["stop"])
+
+    def ailleurs(self, r):
+        """Second examen : la stratégie, telle quelle, sur les cryptos que le labo n'a jamais étudiées."""
+        if self.G is None:
+            return None
+        coins = [c for c in self.G.coins if c not in self.G.reference and c in self.couts_larges]
+        if len(coins) < 10:
+            return None
+        q, g = [np.concatenate(x) for x in list(zip(*par_coin(r, self.G, self.couts_larges, coins)))[:2]]
+        return list(resume(g * 100, q, r["duree"], r["stop"]))
 
     def debut_examen(self):
         return self.fin - (self.D.n - 1500) * 60 * EXAMEN

@@ -5,10 +5,10 @@ import labo as L
 
 NOMS = {"!prévision": "gain prévu trop faible", "!entraînement": "il s'entraînait sans argent", "!journée": "trop de pertes dans la journée", "!nora": "Nora s'y opposait",
         "sens": "déjà trop de trades dans le même sens", "risque": "budget de risque plein", "solde": "pas assez d'argent libre", "pause": "pause après des pertes",
-        "occupé": "déjà un trade sur cette crypto", "servi": "ordre placé, jamais servi", "règle": "règle de sa conscience", "examen": "stratégie pas encore admise",
+        "occupé": "déjà un trade sur cette crypto", "servi": "ordre placé, jamais servi", "règle": "règle de sa conscience", "examen": "stratégie pas encore admise", "ailleurs": "stratégie non validée sur cette crypto",
         "tendance": "filtre de tendance", "volume": "filtre de volume", "confirme": "confirmation absente", "faible": "signal un peu trop faible"}
 FILTRES = ("tendance", "volume", "confirme", "faible")
-OUVERTS, MINI = 80, 12           # refus suivis en même temps ; moments différents avant de conclure
+OUVERTS, MINI = 150, 12           # refus suivis en même temps ; moments différents avant de conclure
 
 
 def presque(r, D, c):
