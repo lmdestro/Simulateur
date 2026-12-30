@@ -11,7 +11,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B25** : ✨ jouer contre ((DMI 300 min ou (stochastique 20 min moins élan de tout le marché 5 min)) moins accélération 5 min) (force 2.43), volume ≥ 1.8 fois la normale, ordre placé 0.433 % en retrait ; stop 0.561 %, objectif 1.592 %, suiveur 1.892 %, 43 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.213 % du prix par trade. Note 1.05. Sur les cryptos jamais étudiées : 638 trades, -0.041 %, donc elle joue seulement sur les dix de référence. Sur prix inédits : 108 trades, +0.276 % en moyenne.
 - **B26** : ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou repli dans la tendance 120 min)) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.1 % en retrait ; stop 1.153 %, objectif 1.822 %, suiveur 1.737 %, 272 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.364 % du prix par trade. Note 2.47. Sur les cryptos jamais étudiées : 366 trades, +0.006 %, donc elle joue seulement sur les dix de référence. Sur prix inédits : 36 trades, +0.746 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 400138 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 95, réussis : 31 (33 %). Sur un faux marché, où tout est dû à la chance : 7 sur 90 (8 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 403288 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 95, réussis : 31 (33 %). Sur un faux marché, où tout est dû à la chance : 7 sur 90 (8 %).
 
 ## Banc d'essai
 
@@ -47,14 +47,14 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre ((DMI 300 min ou (flux d'ordres 600 min moins absorption 120 min)) moins accélération 5 min) (force 2.12), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.397 %, suiveur 1.138 %, 161 min maximum | 3.61 | +0.081 % | +0.277 % | 7 |
 | ✨ jouer contre ((DMI 300 min ou élan 120 min) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.382 %, suiveur 1.191 %, 155 min maximum | 3.57 | +0.052 % | +0.277 % | 8 |
 | ✨ jouer contre ((DMI 300 min ou moyennes mobiles 120 min) moins accélération 5 min) (force 2.01), volume ≥ 1.8 fois la normale, confirmé par divergence 10 min ≥ 0, sort si rsi 30 min se retourne de 2.2, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.404 %, suiveur 1.153 %, 155 min maximum | 3.56 | +0.047 % | +0.260 % | 8 |
 | ✨ jouer contre ((DMI 300 min ou moyennes mobiles 120 min) moins accélération 5 min) (force 2.01), volume ≥ 1.8 fois la normale, confirmé par divergence 10 min ≥ 0, sort si rsi 30 min se retourne de 2.2, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.403 %, suiveur 1.153 %, 155 min maximum | 3.56 | +0.047 % | +0.259 % | 8 |
 | ✨ jouer contre ((DMI 300 min ou moyennes mobiles 120 min) moins accélération 5 min) (force 2.01), volume ≥ 1.8 fois la normale, confirmé par divergence 10 min ≥ 0, sort si rsi 30 min se retourne de 2.2, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.403 %, suiveur 1.156 %, 155 min maximum | 3.56 | +0.047 % | +0.259 % | 8 |
+| ✨ jouer contre ((DMI 300 min ou moyennes mobiles 120 min) moins accélération 5 min) (force 2.01), volume ≥ 1.8 fois la normale, confirmé par divergence 10 min ≥ 0, sort si rsi 30 min se retourne de 2.2, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.404 %, suiveur 1.167 %, 155 min maximum | 3.56 | +0.047 % | +0.259 % | 8 |
 | ✨ jouer contre ((DMI 300 min ou moyennes mobiles 120 min) moins accélération 5 min) (force 2.01), volume ≥ 1.8 fois la normale, confirmé par divergence 10 min ≥ 0, sort si rsi 30 min se retourne de 2.2, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.397 %, suiveur 1.153 %, 155 min maximum | 3.55 | +0.048 % | +0.270 % | 8 |
 | ✨ jouer contre ((DMI 300 min ou élan 120 min) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.397 %, suiveur 1.153 %, 155 min maximum | 3.51 | +0.058 % | +0.267 % | 8 |
-| ✨ jouer contre ((DMI 300 min ou élan 120 min) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.397 %, suiveur 1.191 %, 155 min maximum | 3.51 | +0.054 % | +0.267 % | 8 |
-| ✨ jouer contre ((DMI 300 min ou élan 120 min) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.352 %, suiveur 1.153 %, 155 min maximum | 3.51 | +0.053 % | +0.263 % | 8 |
 
 ## Pourquoi les trades se ferment
 
@@ -166,9 +166,9 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Cryptos surveillées : 91, dont 58 assez peu chères à trader : BTC, ETH, SOL, XRP, BNB, DOGE, ADA, LINK, AVAX, LTC, TRX, ZEC, HYPE, BCH, NEAR, UNI, SUI, HBAR, TAO, ENA, QNT, AAVE, JST, PUMP, MORPHO, SKY, ASTER, WLD, ICP, NIGHT, ONDO, POL, STRK, INJ, CAKE, DASH, FIL, VET, ETHFI, AERO, APT, MON, TIA, CRV, PENGU, SEI, VIRTUAL, LUNC, LDO, NVDAB, KAIA, FLOKI, XPL, SPCXB, CRCLB, WIF, KMNO, S.
+Cryptos surveillées : 91, dont 55 assez peu chères à trader : BTC, ETH, SOL, XRP, BNB, DOGE, ADA, LINK, AVAX, LTC, TRX, ZEC, HYPE, BCH, NEAR, UNI, SUI, HBAR, TAO, ENA, QNT, AAVE, PUMP, SKY, ASTER, WLD, ICP, NIGHT, ONDO, POL, STRK, INJ, CAKE, DASH, FIL, VET, RAY, ETHFI, AERO, PYTH, APT, TIA, CRV, PENGU, SEI, VIRTUAL, LUNC, LDO, NVDAB, KAIA, XPL, SPCXB, CRCLB, WIF, S.
 
 Coût compté par trade, aller-retour : BTC 0.0750 %, ETH 0.0753 %, SOL 0.0833 %, XRP 0.0816 %, BNB 0.0859 %, DOGE 0.0857 %, ADA 0.1150 %, LINK 0.0816 %, AVAX 0.0839 %, LTC 0.0875 % de la position (entrée placée 0,02 % ou immédiate 0,055 % plus un demi-spread, sortie immédiate 0,055 % et moitié du spread ; objectif atteint : 0,04 % en tout). 1 ordres jamais servis. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 4120 relevés, 0 erreurs. Labo : 116373 essais réels, 116015 sur faux marché. 
+Technique : 4235 relevés, 0 erreurs. Labo : 119523 essais réels, 119164 sur faux marché. 
 
