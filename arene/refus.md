@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-196 refus suivis jusqu'au bout : 107.0 auraient gagné, 89.0 auraient perdu. 115 encore suivis.
+199 refus suivis jusqu'au bout : 107.0 auraient gagné, 92.0 auraient perdu. 72 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,8 +8,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 64 | 33.0 | +0.13 % | ⏳ trop tôt (5/12 moments) |
-| signal un peu trop faible | 58 | 34.0 | +0.27 % | ⏳ trop tôt (5/12 moments) |
+| stratégie non validée sur cette crypto | 66 | 33.0 | +0.10 % | ⏳ trop tôt (6/12 moments) |
+| signal un peu trop faible | 59 | 34.0 | +0.26 % | ⏳ trop tôt (6/12 moments) |
 | filtre de volume | 54 | 30.0 | +0.19 % | ⏳ trop tôt (6/12 moments) |
 | confirmation absente | 9 | 5 | +0.39 % | ⏳ trop tôt (4/12 moments) |
 | stratégie pas encore admise | 5 | 5 | +0.80 % | ⏳ trop tôt (1/12 moments) |
@@ -22,6 +22,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 19:29 | ONDO Short (banc) | stratégie non validée sur cette crypto | ▆▅▆████▅▆▄▄▄▄▄▃▁ | 🔴 -20.89 $ | il a d'abord donné +0.30 %, puis s'est retourné ; avec la tendance, marché agité, volume fort |
+| 30/12 19:29 | ONDO Short (banc) | signal un peu trop faible | ▆▅▆████▄▅▄▄▄▄▄▂▁ | 🔴 -19.29 $ | il a d'abord donné +0.27 %, puis s'est retourné ; avec la tendance, marché agité, volume fort |
+| 30/12 19:29 | ONDO Short (B25) | stratégie non validée sur cette crypto | ▆▄▆████▄▅▃▃▃▃▃▂▁ | 🔴 -17.19 $ | il a d'abord donné +0.29 %, puis s'est retourné ; avec la tendance, marché agité, volume fort |
 | 30/12 19:13 | VET Long (banc) | stratégie non validée sur cette crypto | ██▆▇▅▇▇▅▃▂▃▃▁▁ | 🔴 -29.46 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
 | 30/12 19:13 | LUNC Long (A15) | confirmation absente | █▇▇▇▇▄▄▄▄▄▅▅▄▄▃▁ | 🔴 -32.51 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
 | 30/12 19:13 | LUNC Long (B26) | stratégie non validée sur cette crypto | █▇▇▇▇▄▄▄▄▄▅▅▄▄▃▁ | 🔴 -31.33 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
@@ -99,6 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 17:31 | BTC Short (B25) | filtre de volume | ▂▁▃▂▃▅▁▄▆▅█▇▆█▄▆ | 🟢 +3.13 $ | il est monté à +0.37 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
 | 30/12 17:31 | VET Short (banc) | signal un peu trop faible | ▂▁▃▃▅▃▃▄▅▅▄▆██▇▇ | 🟢 +28.33 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
 | 30/12 17:20 | FIL Short (banc) | stratégie non validée sur cette crypto | ▂▂▁▁▃▃▂▅▂▁▂▂▂▆██ | 🟢 +17.58 $ | il est monté à +0.97 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
-| 30/12 17:20 | JUP Short (banc) | signal un peu trop faible | ▂▁▁▁▄▅▄▆▄▂▃▄▃▇██ | 🟢 +29.24 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume fort |
-| 30/12 17:19 | VET Short (banc) | confirmation absente | ▂▁▂▂▃▄▃▂▄▄▅▅▅▅▇█ | 🟢 +39.33 $ | il a d'abord reculé de 0.34 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
-| 30/12 17:19 | VET Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▃▃▄▃▃▄▄▅▅▅▅▇█ | 🟢 +38.77 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
