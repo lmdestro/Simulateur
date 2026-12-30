@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-58 refus suivis jusqu'au bout : 26 auraient gagné, 32 auraient perdu. 57 encore suivis.
+59 refus suivis jusqu'au bout : 27 auraient gagné, 32 auraient perdu. 129 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | filtre de volume | 24 | 9 | -0.12 % | ⏳ trop tôt (3/12 moments) |
-| stratégie non validée sur cette crypto | 17 | 8 | +0.01 % | ⏳ trop tôt (2/12 moments) |
+| stratégie non validée sur cette crypto | 18 | 9 | +0.02 % | ⏳ trop tôt (2/12 moments) |
 | signal un peu trop faible | 13 | 6 | +0.25 % | ⏳ trop tôt (2/12 moments) |
 | confirmation absente | 3 | 3 | +1.64 % | ⏳ trop tôt (1/12 moments) |
 | ordre placé, jamais servi | 1 | 0 | -0.16 % | ⏳ trop tôt (1/12 moments) |
@@ -20,6 +20,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 15:44 | UNI Short (banc) | stratégie non validée sur cette crypto | ▁▂▄█▆▆▇▃▂▂ | 🟢 +4.49 $ | il est monté à +1.10 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 30/12 15:40 | STRK Short (banc) | filtre de volume | █▆▆▄▅▆██▇▃▁ | 🔴 -21.99 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 30/12 15:39 | NEAR Long (banc) | stratégie non validée sur cette crypto | ▇▆███▅▁▁ | 🔴 -22.63 $ | il a d'abord donné +0.25 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
 | 30/12 15:39 | VET Long (A15) | stratégie non validée sur cette crypto | ██▆▆▄▅▆▄▄▂▁▁ | 🔴 -32.97 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
