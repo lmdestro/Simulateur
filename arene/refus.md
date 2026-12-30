@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-30 refus suivis jusqu'au bout : 18 auraient gagné, 12 auraient perdu. 37 encore suivis.
+33 refus suivis jusqu'au bout : 18 auraient gagné, 15 auraient perdu. 34 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,8 +9,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | filtre de volume | 12 | 7 | +0.37 % | ⏳ trop tôt (2/12 moments) |
-| stratégie non validée sur cette crypto | 9 | 5 | +0.26 % | ⏳ trop tôt (1/12 moments) |
-| signal un peu trop faible | 5 | 3 | +0.69 % | ⏳ trop tôt (1/12 moments) |
+| stratégie non validée sur cette crypto | 10 | 5 | +0.17 % | ⏳ trop tôt (2/12 moments) |
+| signal un peu trop faible | 7 | 3 | +0.27 % | ⏳ trop tôt (2/12 moments) |
 | confirmation absente | 3 | 3 | +1.64 % | ⏳ trop tôt (1/12 moments) |
 | ordre placé, jamais servi | 1 | 0 | -0.16 % | ⏳ trop tôt (1/12 moments) |
 
@@ -20,6 +20,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 15:16 | XPL Short (banc) | signal un peu trop faible | ▇▇██▇▆▅▁▄ | 🔴 -22.25 $ | il a d'abord donné +0.25 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 30/12 15:16 | ICP Short (A18) | stratégie non validée sur cette crypto | ███▄▆▅▆▇▅▅▇▆▅▄▇▁ | 🔴 -17.36 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume normal |
+| 30/12 15:16 | APT Short (A18) | signal un peu trop faible | ▆█▇█▇▆▆▆▇▇▇▄▄▄▅▁ | 🔴 -16.84 $ | il a d'abord donné +0.37 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 30/12 15:14 | MON Short (B26) | filtre de volume | ▅▄▆▆▄▃▇▇█▇▂▃▃█▇▁ | 🔴 -32.01 $ | il a d'abord donné +1.46 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 30/12 15:13 | MON Short (A15) | filtre de volume | ▃▂▄▃▂▁▄▄▆▄▁▂▂▅▄█ | 🟢 +38.75 $ | il a d'abord reculé de 0.78 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 30/12 15:10 | MON Long (banc) | stratégie non validée sur cette crypto | █▆▁▃ | 🔴 -19.12 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume fort |
