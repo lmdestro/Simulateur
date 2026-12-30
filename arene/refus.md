@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-337 refus suivis jusqu'au bout : 192.0 auraient gagné, 145.0 auraient perdu. 122 encore suivis.
+338 refus suivis jusqu'au bout : 192.0 auraient gagné, 146.0 auraient perdu. 114 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 111 | 60.0 | +0.26 % | ⏳ trop tôt (9/12 moments) |
+| stratégie non validée sur cette crypto | 112 | 60.0 | +0.25 % | ⏳ trop tôt (9/12 moments) |
 | filtre de volume | 110 | 68.0 | +0.39 % | ⏳ trop tôt (9/12 moments) |
 | signal un peu trop faible | 83 | 48.0 | +0.24 % | ⏳ trop tôt (9/12 moments) |
 | confirmation absente | 15 | 8.0 | +0.18 % | ⏳ trop tôt (5/12 moments) |
@@ -22,6 +22,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 23:29 | UNI Long (B25) | stratégie non validée sur cette crypto | █▅▅▅▃▁▁ | 🔴 -16.40 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume fort |
 | 30/12 23:24 | XPL Long (banc) | signal un peu trop faible | ▆▇█▇▆▇▃▆▂▂▁▁ | 🔴 -22.71 $ | il a d'abord donné +0.37 %, puis s'est retourné ; avec la tendance, marché agité, volume fort |
 | 30/12 23:20 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▂▁▇█▆▆▄▅ | 🟢 +7.36 $ | il est monté à +0.88 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
 | 30/12 23:18 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▁▁▅▇▅█ | 🟢 +32.25 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume normal |
@@ -101,4 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 21:33 | CRV Long (banc) | filtre de volume | ▃▃▇▄▄▁▂▃▄▄█▇▄▆▆▃ | 🔴 -3.32 $ | il a d'abord donné +0.52 %, puis s'est retourné ; contre la tendance, marché normal, volume faible |
 | 30/12 21:32 | PENGU Long (banc) | filtre de volume | ▄▄▃▄▁▁▃▅▇██▇▅▅▆▆ | 🟢 +3.72 $ | il a d'abord reculé de 0.63 % avant de repartir du bon côté ; contre la tendance, marché normal, volume faible |
 | 30/12 21:24 | MON Long (banc) | filtre de volume | ▂▁▂▃▄▄▅▃▃▄▂▂▃▄▆█ | 🟢 +44.07 $ | il a d'abord reculé de 0.42 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
-| 30/12 21:23 | POL Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▁▂▁▄▄▄▆▇██▆█▇ | 🟢 +22.40 $ | il est monté à +1.30 %, puis en a rendu une partie ; sans tendance, marché normal, volume fort |

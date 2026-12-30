@@ -21,6 +21,10 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par l'absorption de la foule et l'accélération du prix. | jouer contre (absorption 30 min et accélération 5 min) | 0 % | 0 % |
+| ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par une croissance continue des prix ou des volumes. | jouer contre (moyennes mobiles 10 min et Ichimoku 60 min) | 0 % | 0 % |
+| ❌ réfutée | Attendre une stabilisation de la liquidité avec un volume supérieur à la normale pour confirmer la reprise. | jouer contre (cassure (Donchian) 60 min et VWAP 60 min) | 0 % | 0 % |
+| ❌ réfutée | Attendre une stabilisation de la liquidité et une confirmation de reprise avant de prendre position. | jouer contre (Ichimoku 60 min et suite de bougies 30 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser une combinaison d'indicateurs pour identifier les moments propices à entrer dans la tendance haussière. | suivre (divergence prix et volume 30 min et suite de bougies 30 min) | 0 % | 0 % |
 | ❌ réfutée | Combinaison d'indicateurs pour filtrer les signaux faibles et coûteux. | suivre (absorption 30 min et cassure (Donchian) 60 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser un volume ajusté (VWAP) combiné à une pente de régression 20 min pour confirmer les tendances haussières. | suivre (repli dans la tendance 120 min et accélération 5 min) | 5 % | 3 % |
