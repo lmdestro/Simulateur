@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-159 refus suivis jusqu'au bout : 91.0 auraient gagné, 68.0 auraient perdu. 57 encore suivis.
+161 refus suivis jusqu'au bout : 93.0 auraient gagné, 68.0 auraient perdu. 55 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,8 +9,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | filtre de volume | 49 | 28.0 | +0.21 % | ⏳ trop tôt (5/12 moments) |
-| stratégie non validée sur cette crypto | 48 | 26.0 | +0.15 % | ⏳ trop tôt (4/12 moments) |
-| signal un peu trop faible | 44 | 28.0 | +0.39 % | ⏳ trop tôt (5/12 moments) |
+| stratégie non validée sur cette crypto | 49 | 27.0 | +0.17 % | ⏳ trop tôt (5/12 moments) |
+| signal un peu trop faible | 45 | 29.0 | +0.40 % | ⏳ trop tôt (5/12 moments) |
 | confirmation absente | 8 | 5 | +0.60 % | ⏳ trop tôt (3/12 moments) |
 | ordre placé, jamais servi | 4 | 0 | -0.30 % | ⏳ trop tôt (2/12 moments) |
 | stratégie pas encore admise | 4 | 4 | +0.79 % | ⏳ trop tôt (1/12 moments) |
@@ -22,6 +22,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 18:24 | UNI Short (A15) | stratégie non validée sur cette crypto | ▂▄▂▃▄▂▅▃▁▂▇▄▃▄▅█ | 🟢 +38.71 $ | il a d'abord reculé de 0.69 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 30/12 18:22 | SOL Short (banc) | signal un peu trop faible | ▁▁▂▂▄▆▇▅▆▆▇▇████ | 🟢 +22.61 $ | il est monté à +1.11 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
 | 30/12 18:21 | ENA Short (banc) | filtre de volume | ▃▃▁▁▁▃▃▆▆███▆▄▂▂ | 🔴 -6.77 $ | il a d'abord donné +1.06 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
 | 30/12 18:21 | LTC Short (banc) | stratégie pas encore admise | ▁▁▃▃▆▇▆▄▄▇█▇████ | 🟢 +21.27 $ | il est monté à +1.07 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
 | 30/12 18:21 | ETH Short (banc) | signal un peu trop faible | ▁▁▁▁▄▃▄▂▁▅▅▄▅█▆█ | 🟢 +14.74 $ | il est monté à +0.76 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
@@ -100,5 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 16:31 | SPCXB Long (A15) | stratégie non validée sur cette crypto | ▇▇████▇█▇▇▆▇▆▆▅▁ | 🔴 -32.28 $ | il a d'abord donné +0.21 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 30/12 16:31 | SPCXB Long (B26) | stratégie non validée sur cette crypto | ▇█▆▇▆▇▆▇██▇▇▇▆▅▁ | 🔴 -31.11 $ | il a d'abord donné +0.22 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 30/12 16:30 | CRCLB Short (banc) | signal un peu trop faible | ▁▁▂▄▅▆▆▆▅▅▇▇▇███ | 🟢 +44.09 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
-| 30/12 16:30 | CRCLB Short (A15) | signal un peu trop faible | ▁▁▂▄▅▆▆▆▅▅▇▇▇███ | 🟢 +38.79 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
-| 30/12 16:28 | ETH Long (B25) | ordre placé, jamais servi | ▃▃▃▇█▆▃▅▆▇▅▁▂▅▂▁ | 🔴 -5.37 $ | il a d'abord donné +0.36 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
