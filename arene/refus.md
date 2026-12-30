@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-227 refus suivis jusqu'au bout : 120.0 auraient gagné, 107.0 auraient perdu. 91 encore suivis.
+229 refus suivis jusqu'au bout : 120.0 auraient gagné, 109.0 auraient perdu. 121 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,8 +9,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 72 | 34.0 | +0.07 % | ⏳ trop tôt (6/12 moments) |
-| signal un peu trop faible | 69 | 39.0 | +0.22 % | ⏳ trop tôt (6/12 moments) |
-| filtre de volume | 63 | 35.0 | +0.17 % | ⏳ trop tôt (7/12 moments) |
+| signal un peu trop faible | 70 | 39.0 | +0.21 % | ⏳ trop tôt (7/12 moments) |
+| filtre de volume | 64 | 35.0 | +0.15 % | ⏳ trop tôt (7/12 moments) |
 | confirmation absente | 9 | 5 | +0.39 % | ⏳ trop tôt (4/12 moments) |
 | stratégie pas encore admise | 8 | 7 | +0.50 % | ⏳ trop tôt (2/12 moments) |
 | ordre placé, jamais servi | 4 | 0 | -0.30 % | ⏳ trop tôt (2/12 moments) |
@@ -22,6 +22,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 20:30 | SKY Long (banc) | filtre de volume | ████████▄▄▄▂▂▃▄▁ | 🔴 -20.15 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume normal |
+| 30/12 20:30 | DOGE Long (banc) | signal un peu trop faible | ▅▆▆▇███▇▆▆▇▅▅▆▄▁ | 🔴 -21.04 $ | il a d'abord donné +0.67 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 30/12 20:25 | VET Long (A15) | stratégie non validée sur cette crypto | ▅▆▆█▇▇████▇▇▇▃▃▁ | 🔴 -32.90 $ | il a d'abord donné +1.17 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 30/12 20:25 | VET Long (B26) | stratégie non validée sur cette crypto | ▅▆▆█▇▇████▇▇▇▃▃▁ | 🔴 -31.72 $ | il a d'abord donné +1.17 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 30/12 20:24 | SUI Long (banc) | signal un peu trop faible | █▇▇████▇██▆▄▅▄▂▁ | 🔴 -28.97 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
@@ -100,5 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 18:17 | ADA Short (banc) | signal un peu trop faible | ▂▁▁▁▄▅▄▃▄▅▆▇▇█▇█ | 🟢 +16.08 $ | il a d'abord reculé de 0.28 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
 | 30/12 18:17 | DOGE Short (banc) | filtre de volume | ▁▁▁▂▅█▆▄▅▆▇▇▇███ | 🟢 +13.64 $ | il est monté à +0.74 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
 | 30/12 18:17 | ETH Short (banc) | stratégie pas encore admise | ▁▁▁▁▄▅▃▂▂▄▄▅▅█▇▇ | 🟢 +13.43 $ | il est monté à +0.76 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
-| 30/12 18:17 | BTC Short (banc) | filtre de volume | ▁▂▁▁▄▅▃▃▄▄▅▆▆█▇▇ | 🟢 +10.27 $ | il est monté à +0.65 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
-| 30/12 18:16 | APT Short (banc) | stratégie non validée sur cette crypto | ▃▃▄▂▁▁▃▄▇▅▇▇██▇█ | 🟢 +19.32 $ | il a d'abord reculé de 0.41 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
