@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [30/12 à 12:39 : le retour après un excès](2026-12-30_12h39.md)
 - [30/12 à 11:45 : suivre la tendance](2026-12-30_11h45.md)
 
 ## Verdicts du labo
