@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+52.75 $** en 39 trades, dont 26 gagnants. 47.8 h simulées.
+Résultat cumulé, toutes remises comprises : **+52.75 $** en 39 trades, dont 26 gagnants. 47.9 h simulées.
 
 ## Stratégies en jeu
 
@@ -11,7 +11,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B25** : ✨ jouer contre ((DMI 300 min ou (stochastique 20 min moins élan de tout le marché 5 min)) moins accélération 5 min) (force 2.43), volume ≥ 1.8 fois la normale, ordre placé 0.433 % en retrait ; stop 0.561 %, objectif 1.592 %, suiveur 1.892 %, 43 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.213 % du prix par trade. Note 1.04. Sur prix inédits : 108 trades, +0.276 % en moyenne.
 - **B26** : ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou repli dans la tendance 120 min)) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.1 % en retrait ; stop 1.153 %, objectif 1.822 %, suiveur 1.737 %, 272 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.364 % du prix par trade. Note 2.55. Sur prix inédits : 36 trades, +0.746 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 225546 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 85, réussis : 25 (29 %). Sur un faux marché, où tout est dû à la chance : 4 sur 32 (12 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 230019 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 85, réussis : 25 (29 %). Sur un faux marché, où tout est dû à la chance : 4 sur 32 (12 %).
 
 ## Banc d'essai
 
@@ -48,13 +48,13 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
 | ✨ jouer contre ((DMI 300 min ou (flux d'ordres 600 min moins absorption 120 min)) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.383 %, suiveur 1.141 %, 150 min maximum | 3.41 | +0.082 % | +0.294 % | 7 |
+| ✨ jouer contre ((DMI 300 min ou (flux d'ordres 600 min moins absorption 120 min)) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.383 %, suiveur 1.149 %, 150 min maximum | 3.41 | +0.081 % | +0.294 % | 7 |
 | ✨ jouer contre ((DMI 300 min ou (flux d'ordres 600 min moins absorption 120 min)) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.383 %, suiveur 1.163 %, 150 min maximum | 3.39 | +0.078 % | +0.309 % | 7 |
 | ✨ jouer contre ((DMI 300 min ou (flux d'ordres 600 min moins absorption 120 min)) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.383 %, suiveur 1.169 %, 150 min maximum | 3.38 | +0.075 % | +0.309 % | 7 |
+| ✨ jouer contre ((DMI 300 min ou (flux d'ordres 600 min moins absorption 120 min)) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.383 %, suiveur 1.18 %, 150 min maximum | 3.37 | +0.074 % | +0.309 % | 7 |
+| ✨ jouer contre ((DMI 300 min ou (flux d'ordres 600 min moins absorption 120 min)) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.448 % en retrait ; stop 0.925 %, objectif 1.383 %, suiveur 1.141 %, 150 min maximum | 3.32 | +0.070 % | +0.282 % | 7 |
+| ✨ jouer contre ((DMI 300 min ou (flux d'ordres 600 min moins absorption 120 min)) moins accélération 5 min) (force 2.18), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.151 %, suiveur 1.141 %, 150 min maximum | 3.29 | +0.086 % | +0.223 % | 7 |
 | ✨ jouer contre ((DMI 300 min ou (flux d'ordres 600 min moins absorption 120 min)) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.383 %, suiveur 0.986 %, 150 min maximum | 3.28 | +0.071 % | +0.284 % | 7 |
-| ✨ jouer contre ((DMI 300 min ou (flux d'ordres 600 min moins absorption 120 min)) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.818 %, objectif 1.383 %, suiveur 1.169 %, 150 min maximum | 3.22 | +0.075 % | +0.261 % | 8 |
-| ✨ jouer contre (sortie de calme 120 min ou (élan de tout le marché 30 min 20 min après élan 5 min)) (force 1.97), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.558 % en retrait ; stop 0.744 %, objectif 1.397 %, suiveur 1.18 %, 91 min maximum | 3.21 | +0.117 % | +0.077 % | 6 |
-| ✨ jouer contre (sortie de calme 120 min ou (élan de tout le marché 30 min 20 min après élan 5 min)) (force 1.97), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.558 % en retrait ; stop 0.744 %, objectif 1.397 %, suiveur 1.141 %, 91 min maximum | 3.21 | +0.120 % | +0.077 % | 6 |
-| ✨ jouer contre ((sortie de calme 120 min 20 min après élan du Bitcoin 600 min) ou ((élan de tout le marché 30 min ou repli dans la tendance 600 min) 20 min après élan 5 min)) (force 1.96), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.559 % en retrait ; stop 0.744 %, objectif 1.397 %, suiveur 1.141 %, 91 min maximum | 3.18 | +0.135 % | +0.106 % | 6 |
 
 ## Pourquoi les trades se ferment
 
@@ -168,6 +168,6 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.0750 %, ETH 0.0753 %, SOL 0.0833 %, XRP 0.0816 %, BNB 0.0858 %, DOGE 0.0857 %, ADA 0.1149 %, LINK 0.0816 %, AVAX 0.0839 %, LTC 0.0875 % de la position (entrée placée 0,02 % ou immédiate 0,055 % plus un demi-spread, sortie immédiate 0,055 % et moitié du spread ; objectif atteint : 0,04 % en tout). 0 ordres jamais servis. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 1996 relevés, 1 erreurs. Labo : 73050 essais réels, 72833 sur faux marché. 
+Technique : 2115 relevés, 1 erreurs. Labo : 77523 essais réels, 77305 sur faux marché. 
 
 - 11:00 Binance : HTTP Error 500: Internal Server Error
