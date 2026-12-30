@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-10 refus suivis jusqu'au bout : 2 auraient gagné, 8 auraient perdu. 28 encore suivis.
+17 refus suivis jusqu'au bout : 9 auraient gagné, 8 auraient perdu. 21 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,10 +8,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 5 | 1 | -0.59 % | ⏳ trop tôt (2/12 moments) |
-| stratégie non validée sur cette crypto | 3 | 1 | -0.46 % | ⏳ trop tôt (1/12 moments) |
+| filtre de volume | 8 | 4 | +0.24 % | ⏳ trop tôt (2/12 moments) |
+| stratégie non validée sur cette crypto | 5 | 3 | +0.35 % | ⏳ trop tôt (1/12 moments) |
+| signal un peu trop faible | 3 | 2 | +0.76 % | ⏳ trop tôt (1/12 moments) |
 | ordre placé, jamais servi | 1 | 0 | -0.16 % | ⏳ trop tôt (1/12 moments) |
-| signal un peu trop faible | 1 | 0 | -0.91 % | ⏳ trop tôt (1/12 moments) |
 
 Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans ce filtre : 0 fois jusqu'ici.
 
@@ -19,6 +19,13 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 14:50 | PUMP Long (banc) | signal un peu trop faible | ▁▁▁▂▂▁▃▃▃▃▃▆▆▆▇█ | 🟢 +40.22 $ | il est monté à +2.15 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
+| 30/12 14:50 | PUMP Long (banc) | signal un peu trop faible | ▁▁▁▂▂▁▃▃▃▄▃▆▆▆▇█ | 🟢 +39.47 $ | il est monté à +2.15 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
+| 30/12 14:50 | PUMP Long (banc) | stratégie non validée sur cette crypto | ▁▂▂▂▂▂▄▄▄▄▄▇████ | 🟢 +32.24 $ | il est monté à +2.15 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
+| 30/12 14:50 | PUMP Long (banc) | filtre de volume | ▁▁▁▂▂▁▃▃▃▄▃▆▆▆▇█ | 🟢 +38.79 $ | il est monté à +2.15 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
+| 30/12 14:50 | PUMP Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▂▂▁▃▃▃▃▃▅▆▆▆█ | 🟢 +45.27 $ | il est monté à +2.12 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
+| 30/12 14:50 | PUMP Long (banc) | filtre de volume | ▁▁▁▁▁▂▁▂▂▂▃▅▅▅▆█ | 🟢 +44.09 $ | il est monté à +2.03 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
+| 30/12 14:50 | PUMP Long (B25) | filtre de volume | ▁▁▁▂▂▁▃▃▃▄▃▆▆▆▇█ | 🟢 +38.79 $ | il est monté à +2.14 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 30/12 14:48 | NEAR Short (banc) | stratégie non validée sur cette crypto | ▁▂▃▅▂▁▂▃▄▆▅█████ | 🟢 +31.04 $ | il est monté à +1.50 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 30/12 14:31 | NEAR Short (B25) | filtre de volume | ▁▂▄▅▆▅▁▁▃▃▅▅▇█▆█ | 🟢 +29.55 $ | il est monté à +1.44 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 30/12 14:10 | AR Short (banc) | signal un peu trop faible | ▅▅▆▆▆▆▆█▇█▇████▁ | 🔴 -22.77 $ | il a d'abord donné +0.76 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
