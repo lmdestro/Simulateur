@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-362 refus suivis jusqu'au bout : 199.0 auraient gagné, 163.0 auraient perdu. 93 encore suivis.
+364 refus suivis jusqu'au bout : 200.0 auraient gagné, 164.0 auraient perdu. 91 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,13 +8,14 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
+| filtre de volume | 120 | 73.0 | +0.36 % | ⏳ trop tôt (10/12 moments) |
 | stratégie non validée sur cette crypto | 120 | 63.0 | +0.24 % | ⏳ trop tôt (9/12 moments) |
-| filtre de volume | 119 | 72.0 | +0.35 % | ⏳ trop tôt (10/12 moments) |
 | signal un peu trop faible | 86 | 48.0 | +0.20 % | ⏳ trop tôt (9/12 moments) |
 | confirmation absente | 16 | 8.0 | +0.09 % | ⏳ trop tôt (6/12 moments) |
 | stratégie pas encore admise | 10 | 7.0 | +0.38 % | ⏳ trop tôt (2/12 moments) |
 | ordre placé, jamais servi | 7 | 0 | -0.42 % | ⏳ trop tôt (3/12 moments) |
 | filtre de tendance | 4 | 1 | -0.03 % | ⏳ trop tôt (3/12 moments) |
+| déjà trop de trades dans le même sens | 1 | 0 | -0.08 % | ⏳ trop tôt (1/12 moments) |
 
 Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans ce filtre : 0 fois jusqu'ici.
 
@@ -22,6 +23,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 00:08 | XRP Long (B25) | déjà trop de trades dans le même sens | ▆█▁▄▂▆▅▇▂▄▁▂▁▃▆▆ | 🔴 -2.12 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume fort |
+| 31/12 00:07 | WLD Long (banc) | filtre de volume | ▃▃▄▄▅▂▃▃▃▂▂▃▁▁▃█ | 🟢 +32.23 $ | il a d'abord reculé de 0.50 % avant de repartir du bon côté ; avec la tendance, marché normal, volume normal |
 | 30/12 23:58 | UNI Long (banc) | signal un peu trop faible | ▇██▇▄▃▄▄▃▄▄▄▄▄▃▁ | 🔴 -32.40 $ | il a d'abord donné +0.32 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
 | 30/12 23:58 | SOL Long (B25) | ordre placé, jamais servi | ▇█▆▇▃▃▂▄▃▆▄▅▃▃▁▁ | 🔴 -16.28 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume fort |
 | 30/12 23:58 | BTC Long (B25) | ordre placé, jamais servi | ▆█▄▅▄▂▁▃▂█▇▇▅▅▂▂ | 🔴 -10.83 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume fort |
@@ -100,5 +103,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 22:30 | UNI Short (A15) | confirmation absente | ▄▇██▅▅▆▆█▆▅▅▄▄▄▁ | 🔴 -32.51 $ | il a d'abord donné +1.49 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 30/12 22:29 | ONDO Long (A15) | filtre de volume | ▁▁▃▄▆▄▄▄▄▄▅▁▂▁▄█ | 🟢 +38.74 $ | il est parti du bon côté et a tenu ; avec la tendance, marché agité, volume normal |
 | 30/12 22:10 | FF Long (A15) | filtre de volume | ▅▃▄▂▃▂█▇█▄▄▅▆▇▇▁ | 🔴 -33.15 $ | il a d'abord donné +0.93 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 30/12 22:08 | MORPHO Long (banc) | filtre de volume | ▃▄▄▅▆▇▅▆▆▆▇█▇▃▂▁ | 🔴 -10.74 $ | il a d'abord donné +0.79 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 30/12 22:08 | ASTER Short (A15) | stratégie non validée sur cette crypto | ▂▁▃▅▅▆▆▆▇▇██▇▇▆▇ | 🟢 +17.95 $ | il est monté à +1.22 %, puis en a rendu une partie ; sans tendance, marché normal, volume fort |
