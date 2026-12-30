@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-99 refus suivis jusqu'au bout : 44 auraient gagné, 55 auraient perdu. 96 encore suivis.
+103 refus suivis jusqu'au bout : 48 auraient gagné, 55 auraient perdu. 92 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,8 +9,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | filtre de volume | 34 | 17 | +0.19 % | ⏳ trop tôt (4/12 moments) |
-| stratégie non validée sur cette crypto | 31 | 12 | -0.15 % | ⏳ trop tôt (3/12 moments) |
-| signal un peu trop faible | 23 | 12 | +0.32 % | ⏳ trop tôt (3/12 moments) |
+| stratégie non validée sur cette crypto | 33 | 14 | -0.08 % | ⏳ trop tôt (3/12 moments) |
+| signal un peu trop faible | 25 | 14 | +0.40 % | ⏳ trop tôt (3/12 moments) |
 | confirmation absente | 5 | 3 | +0.60 % | ⏳ trop tôt (2/12 moments) |
 | ordre placé, jamais servi | 4 | 0 | -0.30 % | ⏳ trop tôt (2/12 moments) |
 | filtre de tendance | 2 | 0 | -0.69 % | ⏳ trop tôt (1/12 moments) |
@@ -21,6 +21,10 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 16:46 | STRK Long (banc) | signal un peu trop faible | ▁▂▄▄▃▃▃▅▅█▇ | 🟢 +38.80 $ | il est monté à +1.91 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
+| 30/12 16:46 | STRK Long (banc) | stratégie non validée sur cette crypto | ▁▂▄▄▃▃▃▄▅██ | 🟢 +45.27 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
+| 30/12 16:46 | UNI Long (banc) | stratégie non validée sur cette crypto | ▅▅▇▄▇▆▁▄██▇▆▂▃▇▇ | 🟢 +1.63 $ | il est monté à +0.55 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
+| 30/12 16:45 | BCH Short (banc) | signal un peu trop faible | ▂▁▂▄▃▃▃▃▃▄▆█▆▆▇█ | 🟢 +25.87 $ | il a d'abord reculé de 0.47 % avant de repartir du bon côté ; sans tendance, marché normal, volume fort |
 | 30/12 16:44 | LINK Short (A15) | filtre de volume | ▁▁▁▁▁▃▄▄▄▅▄▄▆▇▆█ | 🟢 +38.78 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume fort |
 | 30/12 16:44 | BCH Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▄▂▃▃▃▃▄▄▇▆▅▇█ | 🟢 +28.55 $ | il a d'abord reculé de 0.47 % avant de repartir du bon côté ; sans tendance, marché normal, volume fort |
 | 30/12 16:43 | CRCLB Long (A16) | stratégie non validée sur cette crypto | ▇██▇█▆▆▃▄▄▄▃▄▃▁▁ | 🔴 -24.17 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
@@ -97,7 +101,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 15:07 | STRK Short (A15) | confirmation absente | ▂▃▁▁▃▇▇███ | 🟢 +38.80 $ | il a d'abord reculé de 0.51 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 30/12 15:07 | STRK Short (B26) | confirmation absente | ▂▂▁▁▂▆▆▇██ | 🟢 +44.55 $ | il a d'abord reculé de 0.51 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 30/12 15:04 | STRK Long (banc) | stratégie non validée sur cette crypto | ▄▆▇█▆▁▁ | 🔴 -18.59 $ | il a d'abord donné +1.02 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
-| 30/12 15:03 | STRK Long (banc) | stratégie non validée sur cette crypto | ▁▄▆█▄▆ | 🟢 +14.44 $ | il est monté à +0.94 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
-| 30/12 15:02 | STRK Long (banc) | confirmation absente | ▁▃▄▆█ | 🟢 +39.35 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
-| 30/12 15:02 | STRK Long (banc) | stratégie non validée sur cette crypto | ▁▃▄▆█ | 🟢 +38.80 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
-| 30/12 15:02 | PUMP Long (A16) | signal un peu trop faible | ▁▂▁▁▁▁▁▂▃▃▆▇▇▅▅█ | 🟢 +61.28 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
