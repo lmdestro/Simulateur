@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-17 refus suivis jusqu'au bout : 9 auraient gagné, 8 auraient perdu. 21 encore suivis.
+18 refus suivis jusqu'au bout : 9 auraient gagné, 9 auraient perdu. 20 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | filtre de volume | 8 | 4 | +0.24 % | ⏳ trop tôt (2/12 moments) |
 | stratégie non validée sur cette crypto | 5 | 3 | +0.35 % | ⏳ trop tôt (1/12 moments) |
-| signal un peu trop faible | 3 | 2 | +0.76 % | ⏳ trop tôt (1/12 moments) |
+| signal un peu trop faible | 4 | 2 | +0.24 % | ⏳ trop tôt (1/12 moments) |
 | ordre placé, jamais servi | 1 | 0 | -0.16 % | ⏳ trop tôt (1/12 moments) |
 
 Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans ce filtre : 0 fois jusqu'ici.
@@ -19,6 +19,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 14:56 | STRK Short (A15) | signal un peu trop faible | ▇▆▇▇███████▇▁▄ | 🔴 -32.44 $ | il a d'abord donné +1.04 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 30/12 14:50 | PUMP Long (banc) | signal un peu trop faible | ▁▁▁▂▂▁▃▃▃▃▃▆▆▆▇█ | 🟢 +40.22 $ | il est monté à +2.15 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 30/12 14:50 | PUMP Long (banc) | signal un peu trop faible | ▁▁▁▂▂▁▃▃▃▄▃▆▆▆▇█ | 🟢 +39.47 $ | il est monté à +2.15 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 30/12 14:50 | PUMP Long (banc) | stratégie non validée sur cette crypto | ▁▂▂▂▂▂▄▄▄▄▄▇████ | 🟢 +32.24 $ | il est monté à +2.15 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
