@@ -15,6 +15,8 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Jouer contre les mouvements en présence de volumes importants confirmés par la moyenne mobile 120 min ≥ 0 | suivre (stochastique 20 min ou moyennes mobiles 120 min) | 0 % | 5 % |
+| ❌ réfutée | Jouer contre les mouvements en présence de volumes importants confirmés par l'Ichimoku 20 min avec l'accélération 5 min ≥ -1 | suivre (stochastique 20 min ou moyennes mobiles 120 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser l'Ichimoku pour confirmer les tendances saisonnières. | suivre (Ichimoku 20 min et accélération du flux 5 min) | 0 % | 0 % |
 | ❌ réfutée | Sélectionner les cryptomonnaies en fonction de leur élan du marché. | suivre (flux d'ordres 300 min moins écart au Bitcoin 5 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser des indicateurs de volume pour filtrer les trades. | suivre (cassure (Donchian) 120 min et moyennes mobiles 120 min) | 0 % | 0 % |
