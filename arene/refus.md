@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-70 refus suivis jusqu'au bout : 31 auraient gagné, 39 auraient perdu. 101 encore suivis.
+73 refus suivis jusqu'au bout : 31 auraient gagné, 42 auraient perdu. 98 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,9 +9,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | filtre de volume | 28 | 11 | -0.09 % | ⏳ trop tôt (3/12 moments) |
-| stratégie non validée sur cette crypto | 19 | 9 | -0.02 % | ⏳ trop tôt (2/12 moments) |
-| signal un peu trop faible | 17 | 8 | +0.15 % | ⏳ trop tôt (2/12 moments) |
-| confirmation absente | 3 | 3 | +1.64 % | ⏳ trop tôt (1/12 moments) |
+| stratégie non validée sur cette crypto | 20 | 9 | -0.08 % | ⏳ trop tôt (2/12 moments) |
+| signal un peu trop faible | 18 | 8 | +0.08 % | ⏳ trop tôt (2/12 moments) |
+| confirmation absente | 4 | 3 | +1.06 % | ⏳ trop tôt (2/12 moments) |
 | ordre placé, jamais servi | 2 | 0 | -0.43 % | ⏳ trop tôt (2/12 moments) |
 | filtre de tendance | 1 | 0 | -0.69 % | ⏳ trop tôt (1/12 moments) |
 
@@ -21,6 +21,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 16:15 | UNI Long (banc) | confirmation absente | ▅▆▅▅▆▇▆▆▆▆▆█▅▄▂▁ | 🔴 -16.97 $ | il a d'abord donné +0.46 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
+| 30/12 16:15 | NEAR Long (banc) | stratégie non validée sur cette crypto | ▆▇▅▅▆▅▅█▇▇▆▇█▄▅▁ | 🔴 -28.65 $ | il a d'abord donné +0.69 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
+| 30/12 16:15 | FIL Long (banc) | signal un peu trop faible | ▅██▆▆▆▆▆▆▆▇▇▆▆▅▁ | 🔴 -29.09 $ | il a d'abord donné +0.75 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 30/12 16:14 | SOL Long (B25) | ordre placé, jamais servi | ▆▆▆▆███▇▆▅▆▆▅▆▃▁ | 🔴 -17.45 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume fort |
 | 30/12 16:13 | FIL Long (banc) | stratégie non validée sur cette crypto | ▅███▆▇▆▄▇▆▇█▅▅▅▁ | 🔴 -18.62 $ | il a d'abord donné +0.73 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 30/12 16:11 | FIL Long (banc) | filtre de volume | ▃▃█▇▅▃▃▅▃▅▄▅▆▅▃▁ | 🔴 -11.18 $ | il a d'abord donné +0.65 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
