@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-106 refus suivis jusqu'au bout : 50 auraient gagné, 56 auraient perdu. 89 encore suivis.
+109 refus suivis jusqu'au bout : 51 auraient gagné, 58 auraient perdu. 86 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,8 +8,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 36 | 16 | -0.05 % | ⏳ trop tôt (3/12 moments) |
-| filtre de volume | 34 | 17 | +0.19 % | ⏳ trop tôt (4/12 moments) |
+| stratégie non validée sur cette crypto | 38 | 17 | -0.05 % | ⏳ trop tôt (3/12 moments) |
+| filtre de volume | 35 | 17 | +0.16 % | ⏳ trop tôt (4/12 moments) |
 | signal un peu trop faible | 25 | 14 | +0.40 % | ⏳ trop tôt (3/12 moments) |
 | confirmation absente | 5 | 3 | +0.60 % | ⏳ trop tôt (2/12 moments) |
 | ordre placé, jamais servi | 4 | 0 | -0.30 % | ⏳ trop tôt (2/12 moments) |
@@ -21,6 +21,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 16:53 | UNI Short (banc) | filtre de volume | ██▇▅▄▆▃▃▁▁ | 🔴 -21.42 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume fort |
+| 30/12 16:53 | UNI Short (A16) | stratégie non validée sur cette crypto | ▅▆█▄▅▅▆▇▆█▅▅▆██▁ | 🔴 -24.15 $ | il a d'abord donné +0.93 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 30/12 16:53 | BCH Short (banc) | stratégie non validée sur cette crypto | ▃▁▃▅▅▄▃▃▄▅█▇▆███ | 🟢 +19.15 $ | il a d'abord reculé de 0.47 % avant de repartir du bon côté ; sans tendance, marché normal, volume fort |
 | 30/12 16:51 | ZEC Short (banc) | stratégie non validée sur cette crypto | ██▅▅▅▃▃▁▁ | 🔴 -16.88 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
 | 30/12 16:49 | BCH Short (banc) | stratégie non validée sur cette crypto | ▃▁▃▆▆▃▄▄▅▅█▇▆▇██ | 🟢 +20.25 $ | il a d'abord reculé de 0.48 % avant de repartir du bon côté ; sans tendance, marché normal, volume fort |
 | 30/12 16:49 | BCH Short (banc) | stratégie non validée sur cette crypto | ▃▁▃▆▆▃▄▄▅▅█▇▆▇██ | 🟢 +20.49 $ | il a d'abord reculé de 0.47 % avant de repartir du bon côté ; sans tendance, marché normal, volume fort |
@@ -98,6 +101,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 15:16 | ICP Short (A18) | stratégie non validée sur cette crypto | ███▄▆▅▆▇▅▅▇▆▅▄▇▁ | 🔴 -17.36 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume normal |
 | 30/12 15:16 | APT Short (A18) | signal un peu trop faible | ▆█▇█▇▆▆▆▇▇▇▄▄▄▅▁ | 🔴 -16.84 $ | il a d'abord donné +0.37 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 30/12 15:14 | MON Short (B26) | filtre de volume | ▅▄▆▆▄▃▇▇█▇▂▃▃█▇▁ | 🔴 -32.01 $ | il a d'abord donné +1.46 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 30/12 15:13 | MON Short (A15) | filtre de volume | ▃▂▄▃▂▁▄▄▆▄▁▂▂▅▄█ | 🟢 +38.75 $ | il a d'abord reculé de 0.78 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
-| 30/12 15:10 | MON Long (banc) | stratégie non validée sur cette crypto | █▆▁▃ | 🔴 -19.12 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume fort |
-| 30/12 15:10 | JUP Long (banc) | filtre de volume | ▂▁▁▂▂▆▇▇▆▅▅█████ | 🟢 +17.42 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume fort |
