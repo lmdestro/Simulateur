@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-63 refus suivis jusqu'au bout : 28 auraient gagné, 35 auraient perdu. 125 encore suivis.
+65 refus suivis jusqu'au bout : 29 auraient gagné, 36 auraient perdu. 106 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | filtre de volume | 25 | 9 | -0.17 % | ⏳ trop tôt (3/12 moments) |
 | stratégie non validée sur cette crypto | 18 | 9 | +0.02 % | ⏳ trop tôt (2/12 moments) |
-| signal un peu trop faible | 15 | 7 | +0.23 % | ⏳ trop tôt (2/12 moments) |
+| signal un peu trop faible | 17 | 8 | +0.15 % | ⏳ trop tôt (2/12 moments) |
 | confirmation absente | 3 | 3 | +1.64 % | ⏳ trop tôt (1/12 moments) |
 | ordre placé, jamais servi | 1 | 0 | -0.16 % | ⏳ trop tôt (1/12 moments) |
 | filtre de tendance | 1 | 0 | -0.69 % | ⏳ trop tôt (1/12 moments) |
@@ -21,6 +21,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 15:59 | XPL Long (banc) | signal un peu trop faible | ▇▇▇████▄▅▆█▃▂▁▁ | 🔴 -21.63 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume fort |
+| 30/12 15:59 | BCH Short (B25) | signal un peu trop faible | ▅▁▁▁▄▅█▄▅█▆▆▆▅▅▇ | 🟢 +1.49 $ | il a d'abord reculé de 0.48 % avant de repartir du bon côté ; sans tendance, marché normal, volume fort |
 | 30/12 15:57 | XPL Long (B25) | signal un peu trop faible | ▇▆▇▇███▃▄▅▇▁▁ | 🔴 -16.63 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume fort |
 | 30/12 15:57 | XPL Long (A18) | signal un peu trop faible | ▁▅▃▃▅▄▅▇▇▇██▆▇▅▄ | 🟢 +21.52 $ | il est monté à +2.16 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
 | 30/12 15:51 | SENT Short (A18) | filtre de tendance | ▇▆▇▇█▆█▅▅▇█▆▅▆▆▁ | 🔴 -17.29 $ | il a d'abord donné +0.24 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
