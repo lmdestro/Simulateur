@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-0 refus suivis jusqu'au bout : 0 auraient gagné, 0 auraient perdu. 3 encore suivis.
+0 refus suivis jusqu'au bout : 0 auraient gagné, 0 auraient perdu. 23 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
