@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [30/12 à 14:39 : la volatilité](2026-12-30_14h39.md)
 - [30/12 à 13:26 : le volume et le flux d'ordres](2026-12-30_13h26.md)
 - [30/12 à 12:39 : le retour après un excès](2026-12-30_12h39.md)
 - [30/12 à 11:45 : suivre la tendance](2026-12-30_11h45.md)
@@ -12,6 +13,10 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Utiliser le volume ≥ 1.8 pour filtrer les trades. | jouer contre (élan 300 min ou flux d'ordres 600 min) | 0 % | 0 % |
+| ❌ réfutée | Prioriser les signaux qui confirment la tendance à long terme et utiliser une règle simple pour filtrer les signaux. | jouer contre (moyennes mobiles 120 min et MACD 20 min) | 0 % | 0 % |
+| ❌ réfutée | Ajuster les stop loss en fonction de la volatilité : 0.6% si la volatilité est supérieure à 2%. | jouer contre (VWAP 30 min ou élan du Bitcoin 5 min) | 0 % | 0 % |
+| ❌ réfutée | Utiliser un DMI et un flux d'ordres pour filtrer les signaux, et confirmer avec des moyennes mobiles et MACD. | jouer contre (stochastique 20 min et moyennes mobiles 120 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser une limite de temps de 60 minutes pour les trades. | suivre (accélération 5 min et élan du Bitcoin 5 min) | 5 % | 0 % |
 | ❌ réfutée | Ajuster les objectifs de profit en fonction des frais de trading. | suivre (flux d'ordres 600 min et VWAP 30 min) | 3 % | 5 % |
 | ❌ réfutée | Intégrer l'indicateur VWAP pour détecter des signaux de surachat ou de sous-achat. | suivre (VWAP 30 min et écart au Bitcoin 5 min) | 3 % | 0 % |
