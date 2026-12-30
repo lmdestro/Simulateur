@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-308 refus suivis jusqu'au bout : 166.0 auraient gagné, 142.0 auraient perdu. 75 encore suivis.
+310 refus suivis jusqu'au bout : 168.0 auraient gagné, 142.0 auraient perdu. 73 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 100 | 49.0 | +0.12 % | ⏳ trop tôt (8/12 moments) |
-| filtre de volume | 95 | 54.0 | +0.21 % | ⏳ trop tôt (9/12 moments) |
+| filtre de volume | 97 | 56.0 | +0.24 % | ⏳ trop tôt (9/12 moments) |
 | signal un peu trop faible | 80 | 47.0 | +0.26 % | ⏳ trop tôt (8/12 moments) |
 | confirmation absente | 15 | 8.0 | +0.18 % | ⏳ trop tôt (5/12 moments) |
 | stratégie pas encore admise | 10 | 7.0 | +0.38 % | ⏳ trop tôt (2/12 moments) |
@@ -22,6 +22,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 22:50 | SUI Long (banc) | filtre de volume | ▂▂▂▁▁▁▁▃▃▃▃▅▇▆▇█ | 🟢 +40.19 $ | il a d'abord reculé de 0.55 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
+| 30/12 22:50 | SUI Long (banc) | filtre de volume | ▂▂▂▁▁▁▁▃▃▃▃▅▇▆▇█ | 🟢 +39.44 $ | il a d'abord reculé de 0.55 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
 | 30/12 22:45 | SUI Long (banc) | filtre de volume | ▂▂▂▁▁▁▁▃▂▃▃▃▅█▆█ | 🟢 +36.02 $ | il a d'abord reculé de 0.56 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
 | 30/12 22:45 | JTO Short (A15) | filtre de volume | ▅▆▇██▅▆▆▅▄▅▄▆▄▂▁ | 🔴 -33.13 $ | il a d'abord donné +1.24 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
 | 30/12 22:38 | ZEC Short (banc) | filtre de volume | ████████▇▇▄▃▂▁ | 🔴 -21.84 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume normal |
@@ -100,5 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 20:43 | QNT Long (banc) | stratégie non validée sur cette crypto | ▇▄██████▅▂▁▆▃▃▁▁ | 🔴 -12.55 $ | il a d'abord donné +0.20 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 30/12 20:43 | QNT Long (banc) | stratégie non validée sur cette crypto | ▇▄██████▅▂▁▆▃▃▁▁ | 🔴 -12.30 $ | il a d'abord donné +0.21 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 30/12 20:38 | QNT Long (banc) | stratégie non validée sur cette crypto | ▆▂▆▇█▇██▅▃▁▃▄▄▃▂ | 🔴 -10.51 $ | il a d'abord donné +0.21 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 30/12 20:38 | QNT Long (banc) | stratégie non validée sur cette crypto | ▆▂▆▇█▇██▅▃▁▃▄▄▃▂ | 🔴 -10.51 $ | il a d'abord donné +0.21 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 30/12 20:30 | SKY Long (banc) | filtre de volume | ████████▄▄▄▂▂▃▄▁ | 🔴 -20.15 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume normal |
