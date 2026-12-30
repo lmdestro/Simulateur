@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [30/12 à 22:16 : suivre la tendance](2026-12-30_22h16.md)
 - [30/12 à 21:13 : les frais et l'exécution](2026-12-30_21h13.md)
 - [30/12 à 20:09 : les erreurs de jugement](2026-12-30_20h09.md)
 - [30/12 à 19:07 : les sorties](2026-12-30_19h07.md)
@@ -19,6 +20,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Utiliser une combinaison d'indicateurs pour identifier les moments propices à entrer dans la tendance haussière. | suivre (divergence prix et volume 30 min et suite de bougies 30 min) | 0 % | 0 % |
+| ❌ réfutée | Combinaison d'indicateurs pour filtrer les signaux faibles et coûteux. | suivre (absorption 30 min et cassure (Donchian) 60 min) | 0 % | 0 % |
+| ❌ réfutée | Utiliser un volume ajusté (VWAP) combiné à une pente de régression 20 min pour confirmer les tendances haussières. | suivre (repli dans la tendance 120 min et accélération 5 min) | 5 % | 3 % |
 | ❌ réfutée | Test sur diverses crypto-monnaies pour valider la stratégie. | suivre (élan du Bitcoin 60 min et Ichimoku 60 min) | 0 % | 0 % |
 | ❌ réfutée | Optimiser les stratégies en fonction de la volatilité pour réduire les coûts de trading. | suivre (RSI 20 min et VWAP 60 min) | 3 % | 0 % |
 | ❌ réfutée | Filtrer dynamiquement les signaux de volume en augmentant progressivement les seuils. | suivre (Ichimoku 60 min et Bollinger 30 min) | 0 % | 0 % |
