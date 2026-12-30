@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-268 refus suivis jusqu'au bout : 141.0 auraient gagné, 127.0 auraient perdu. 73 encore suivis.
+269 refus suivis jusqu'au bout : 141.0 auraient gagné, 128.0 auraient perdu. 72 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 86 | 40.0 | +0.08 % | ⏳ trop tôt (8/12 moments) |
+| stratégie non validée sur cette crypto | 87 | 40.0 | +0.06 % | ⏳ trop tôt (8/12 moments) |
 | filtre de volume | 81 | 47.0 | +0.18 % | ⏳ trop tôt (8/12 moments) |
 | signal un peu trop faible | 74 | 42.0 | +0.20 % | ⏳ trop tôt (7/12 moments) |
 | confirmation absente | 10 | 5 | +0.22 % | ⏳ trop tôt (5/12 moments) |
@@ -22,6 +22,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 21:47 | CFX Long (A15) | stratégie non validée sur cette crypto | █▇▇▅▅▂▄▆▆▅▃▃▄▃▄▁ | 🔴 -33.11 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 30/12 21:46 | CFX Long (B26) | confirmation absente | █▇▇▅▅▂▂▆▆▄▃▂▃▃▄▁ | 🔴 -31.93 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 30/12 21:42 | APT Long (banc) | stratégie non validée sur cette crypto | ▁▂▂▅▅▅▆▆▅▅▅▄▅▅▆█ | 🟢 +36.01 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 30/12 21:42 | CFX Long (banc) | stratégie non validée sur cette crypto | ▆▆▇▄▁▄█▇▇▅▂▂▃▃▃▂ | 🔴 -13.68 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
@@ -101,4 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 19:12 | QNT Long (B25) | stratégie non validée sur cette crypto | █▅▃▁▁ | 🔴 -16.58 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 30/12 19:12 | LDO Short (A15) | stratégie non validée sur cette crypto | ▂▂▁▂▂▃▂▄▄▄▃▄▄▄▆█ | 🟢 +38.74 $ | il a d'abord reculé de 0.53 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
 | 30/12 19:12 | LDO Short (B26) | stratégie non validée sur cette crypto | ▂▂▁▂▂▃▂▄▄▄▃▄▄▄▅█ | 🟢 +44.49 $ | il a d'abord reculé de 0.53 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
-| 30/12 19:10 | VET Long (A15) | stratégie non validée sur cette crypto | ██▇▇▅▅▃▅▅▄▁▁▁ | 🔴 -32.86 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
