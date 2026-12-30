@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-43 refus suivis jusqu'au bout : 24 auraient gagné, 19 auraient perdu. 72 encore suivis.
+45 refus suivis jusqu'au bout : 24 auraient gagné, 21 auraient perdu. 70 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 15 | 7 | +0.09 % | ⏳ trop tôt (2/12 moments) |
+| filtre de volume | 17 | 7 | -0.07 % | ⏳ trop tôt (3/12 moments) |
 | stratégie non validée sur cette crypto | 13 | 8 | +0.37 % | ⏳ trop tôt (2/12 moments) |
 | signal un peu trop faible | 11 | 6 | +0.43 % | ⏳ trop tôt (2/12 moments) |
 | confirmation absente | 3 | 3 | +1.64 % | ⏳ trop tôt (1/12 moments) |
@@ -20,6 +20,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 15:33 | WIF Long (A15) | filtre de volume | ▆▆█▇█▆█▆█▇▅▆▄▅▃▁ | 🔴 -33.21 $ | il a d'abord donné +0.68 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
+| 30/12 15:33 | WIF Long (B26) | filtre de volume | ▆▆█▇█▆█▆█▇▅▆▄▅▂▁ | 🔴 -32.04 $ | il a d'abord donné +0.68 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
 | 30/12 15:27 | STRK Short (A15) | signal un peu trop faible | ▂▂▁▁▂▅▄▂▁▂▃▄▄█▆ | 🟢 +38.79 $ | il est monté à +2.31 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 30/12 15:27 | STRK Short (B26) | signal un peu trop faible | ▂▂▁▁▂▅▄▂▁▂▃▄▄█▇ | 🟢 +44.54 $ | il est monté à +2.31 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 30/12 15:25 | DASH Short (B26) | filtre de volume | ▄▆▄▅▅▅▇▆▇█▇▆█▄▁▁ | 🔴 -31.45 $ | il a d'abord donné +1.59 %, puis s'est retourné ; contre la tendance, marché agité, volume normal |
