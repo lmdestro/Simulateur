@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-49 refus suivis jusqu'au bout : 24 auraient gagné, 25 auraient perdu. 66 encore suivis.
+58 refus suivis jusqu'au bout : 26 auraient gagné, 32 auraient perdu. 57 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,8 +8,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 19 | 7 | -0.15 % | ⏳ trop tôt (3/12 moments) |
-| stratégie non validée sur cette crypto | 13 | 8 | +0.37 % | ⏳ trop tôt (2/12 moments) |
+| filtre de volume | 24 | 9 | -0.12 % | ⏳ trop tôt (3/12 moments) |
+| stratégie non validée sur cette crypto | 17 | 8 | +0.01 % | ⏳ trop tôt (2/12 moments) |
 | signal un peu trop faible | 13 | 6 | +0.25 % | ⏳ trop tôt (2/12 moments) |
 | confirmation absente | 3 | 3 | +1.64 % | ⏳ trop tôt (1/12 moments) |
 | ordre placé, jamais servi | 1 | 0 | -0.16 % | ⏳ trop tôt (1/12 moments) |
@@ -20,6 +20,15 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 15:40 | STRK Short (banc) | filtre de volume | █▆▆▄▅▆██▇▃▁ | 🔴 -21.99 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 30/12 15:39 | NEAR Long (banc) | stratégie non validée sur cette crypto | ▇▆███▅▁▁ | 🔴 -22.63 $ | il a d'abord donné +0.25 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
+| 30/12 15:39 | VET Long (A15) | stratégie non validée sur cette crypto | ██▆▆▄▅▆▄▄▂▁▁ | 🔴 -32.97 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 30/12 15:39 | ZEC Short (A15) | filtre de volume | ▁▁▁▁▃▂▁▂▁▂▇█ | 🟢 +38.80 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 30/12 15:39 | VET Long (B26) | stratégie non validée sur cette crypto | ██▆▆▄▅▆▄▄▂▁▁ | 🔴 -31.80 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 30/12 15:39 | ZEC Short (B26) | filtre de volume | ▁▁▁▁▃▂▁▂▁▂▆█ | 🟢 +44.55 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 30/12 15:39 | PUMP Long (A15) | filtre de volume | ██▇▅▄▄▄▄▄▄▄▄▄▄▃▁ | 🔴 -32.49 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume fort |
+| 30/12 15:39 | PUMP Long (B26) | filtre de volume | ██▇▅▄▃▄▃▄▃▄▄▄▄▃▁ | 🔴 -31.31 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume fort |
+| 30/12 15:39 | VET Long (banc) | stratégie non validée sur cette crypto | ▅▅▅▄▅▅██▆▅▆▆▄▃▃▁ | 🔴 -28.62 $ | il a d'abord donné +1.14 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 30/12 15:35 | STRK Short (banc) | filtre de volume | █▆▆▄▄▁ | 🔴 -19.86 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 30/12 15:35 | STRK Short (banc) | filtre de volume | █▆▆▄▅▁ | 🔴 -21.44 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 30/12 15:35 | STRK Short (banc) | signal un peu trop faible | █▅▅▃▄▁ | 🔴 -22.41 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
