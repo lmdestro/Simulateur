@@ -1,6 +1,6 @@
-# Solde : 1053.34 $
+# Solde : 1051.97 $
 
-Argent libre : **952.75 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 19:57.
+Argent libre : **952.75 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 20:02.
 
 ✅ Trades gagnants : **26** &nbsp; ❌ Trades perdants : **13**
 
@@ -13,7 +13,7 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **+16.20 $** en 2 trades
 | Trade | Entrée → actuel | Misé | PNL |
 |---|---|---|---|
 | **SOL** Short x50 | 58.834 $ → 58.755 $ | 50 $ | 🟢 **+1.23 $** (+2 %) |
-| **AVAX** Short x50 | 5.5067 $ → 5.5035 $ | 50 $ | 🔴 **-0.65 $** (-1 %) |
+| **AVAX** Short x50 | 5.5067 $ → 5.5065 $ | 50 $ | 🔴 **-2.01 $** (-4 %) |
 
 ## Derniers trades fermés
 
@@ -45,7 +45,7 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **+16.20 $** en 2 trades
 
 🧠 [Sa conscience](conscience.md) : 17 échecs expliqués, 0 règles apprises, confiance en lui 100 %.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 202 suivis jusqu'au bout, 110.0 auraient gagné, 92.0 auraient perdu. 72 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 203 suivis jusqu'au bout, 110.0 auraient gagné, 93.0 auraient perdu. 85 en cours.
 
 💬 [Conversations de Barjot et Nora](conversations/README.md) : 8 séances enregistrées.
 
