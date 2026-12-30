@@ -45,7 +45,7 @@ ACCORD = {"type": "object", "required": ["idees", "avis", "lecon_barjot", "lecon
     "lecon_barjot": TEXTE, "lecon_nora": TEXTE}}
 
 
-def demander(messages, schema=None, longueur=220):
+def demander(messages, schema=None, longueur=450):
     corps = {"model": MODELE, "stream": False, "keep_alive": "90m", "messages": messages, "options": {"temperature": 0.8, "num_ctx": 6144, "num_predict": longueur, "num_thread": 2}}
     if schema:
         corps["format"] = schema
@@ -136,7 +136,7 @@ class Duo:
             m = [{"role": "system", "content": ROLES[qui] + "\nTes leçons passées : " + memoire}, {"role": "user", "content": contexte}]
             m += [{"role": "assistant" if q == qui else "user", "content": t} for q, t in fil]
             m.append({"role": "user", "content": "(Consigne pour ta réponse : " + consigne + ")"})
-            fil.append((qui, self.demander(m).strip()[:900]))
+            fil.append((qui, self.demander(m).strip()[:2500]))
         dialogue = "\n".join(f"{q} : {t}" for q, t in fil)
         m = [{"role": "system", "content": "Tu résumes fidèlement la décision commune de Barjot et Nora. Réponds uniquement avec le JSON demandé, en français."},
              {"role": "user", "content": f"{contexte}\n\nDiscussion :\n{dialogue}\n\nIndicateurs disponibles : " + ", ".join(f"{k} ({v})" for k, v in A.DIRECTION.items())
