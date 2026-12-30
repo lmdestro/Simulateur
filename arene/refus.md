@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-24 refus suivis jusqu'au bout : 14 auraient gagné, 10 auraient perdu. 38 encore suivis.
+26 refus suivis jusqu'au bout : 16 auraient gagné, 10 auraient perdu. 36 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -11,8 +11,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | filtre de volume | 9 | 5 | +0.38 % | ⏳ trop tôt (2/12 moments) |
 | stratégie non validée sur cette crypto | 8 | 5 | +0.39 % | ⏳ trop tôt (1/12 moments) |
 | signal un peu trop faible | 5 | 3 | +0.69 % | ⏳ trop tôt (1/12 moments) |
+| confirmation absente | 3 | 3 | +1.64 % | ⏳ trop tôt (1/12 moments) |
 | ordre placé, jamais servi | 1 | 0 | -0.16 % | ⏳ trop tôt (1/12 moments) |
-| confirmation absente | 1 | 1 | +1.57 % | ⏳ trop tôt (1/12 moments) |
 
 Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans ce filtre : 0 fois jusqu'ici.
 
@@ -20,6 +20,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 15:07 | STRK Short (A15) | confirmation absente | ▂▃▁▁▃▇▇███ | 🟢 +38.80 $ | il a d'abord reculé de 0.51 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 30/12 15:07 | STRK Short (B26) | confirmation absente | ▂▂▁▁▂▆▆▇██ | 🟢 +44.55 $ | il a d'abord reculé de 0.51 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 30/12 15:04 | STRK Long (banc) | stratégie non validée sur cette crypto | ▄▆▇█▆▁▁ | 🔴 -18.59 $ | il a d'abord donné +1.02 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
 | 30/12 15:03 | STRK Long (banc) | stratégie non validée sur cette crypto | ▁▄▆█▄▆ | 🟢 +14.44 $ | il est monté à +0.94 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
 | 30/12 15:02 | STRK Long (banc) | confirmation absente | ▁▃▄▆█ | 🟢 +39.35 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
