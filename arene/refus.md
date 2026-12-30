@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-76 refus suivis jusqu'au bout : 33 auraient gagné, 43 auraient perdu. 95 encore suivis.
+78 refus suivis jusqu'au bout : 33 auraient gagné, 45 auraient perdu. 93 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,10 +10,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | filtre de volume | 28 | 11 | -0.09 % | ⏳ trop tôt (3/12 moments) |
 | stratégie non validée sur cette crypto | 21 | 9 | -0.12 % | ⏳ trop tôt (3/12 moments) |
-| signal un peu trop faible | 20 | 10 | +0.24 % | ⏳ trop tôt (3/12 moments) |
+| signal un peu trop faible | 21 | 10 | +0.20 % | ⏳ trop tôt (3/12 moments) |
 | confirmation absente | 4 | 3 | +1.06 % | ⏳ trop tôt (2/12 moments) |
 | ordre placé, jamais servi | 2 | 0 | -0.43 % | ⏳ trop tôt (2/12 moments) |
-| filtre de tendance | 1 | 0 | -0.69 % | ⏳ trop tôt (1/12 moments) |
+| filtre de tendance | 2 | 0 | -0.69 % | ⏳ trop tôt (1/12 moments) |
 
 Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans ce filtre : 0 fois jusqu'ici.
 
@@ -21,6 +21,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 16:21 | JUP Short (A18) | filtre de tendance | █▅▇███▁▁▁ | 🔴 -17.19 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume fort |
+| 30/12 16:21 | UNI Short (B25) | signal un peu trop faible | █▃▁▁ | 🔴 -16.41 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 30/12 16:19 | AERO Short (B26) | signal un peu trop faible | ▁▁▁▂▁▁▁▂▃▃▂▂▅███ | 🟢 +44.53 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 30/12 16:18 | STRK Short (A15) | signal un peu trop faible | ▁▂▃▇▆█ | 🟢 +38.80 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 30/12 16:18 | CRCLB Long (A16) | stratégie non validée sur cette crypto | ▇▅▆▇████▅▅▆▆█▄▂▁ | 🔴 -24.34 $ | il a d'abord donné +0.31 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
