@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-218 refus suivis jusqu'au bout : 118.0 auraient gagné, 100.0 auraient perdu. 100 encore suivis.
+227 refus suivis jusqu'au bout : 120.0 auraient gagné, 107.0 auraient perdu. 91 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,11 +8,11 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 69 | 34.0 | +0.11 % | ⏳ trop tôt (6/12 moments) |
-| signal un peu trop faible | 65 | 38.0 | +0.27 % | ⏳ trop tôt (6/12 moments) |
-| filtre de volume | 62 | 35.0 | +0.18 % | ⏳ trop tôt (7/12 moments) |
+| stratégie non validée sur cette crypto | 72 | 34.0 | +0.07 % | ⏳ trop tôt (6/12 moments) |
+| signal un peu trop faible | 69 | 39.0 | +0.22 % | ⏳ trop tôt (6/12 moments) |
+| filtre de volume | 63 | 35.0 | +0.17 % | ⏳ trop tôt (7/12 moments) |
 | confirmation absente | 9 | 5 | +0.39 % | ⏳ trop tôt (4/12 moments) |
-| stratégie pas encore admise | 7 | 6 | +0.56 % | ⏳ trop tôt (2/12 moments) |
+| stratégie pas encore admise | 8 | 7 | +0.50 % | ⏳ trop tôt (2/12 moments) |
 | ordre placé, jamais servi | 4 | 0 | -0.30 % | ⏳ trop tôt (2/12 moments) |
 | filtre de tendance | 2 | 0 | -0.69 % | ⏳ trop tôt (1/12 moments) |
 
@@ -22,6 +22,15 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 20:25 | VET Long (A15) | stratégie non validée sur cette crypto | ▅▆▆█▇▇████▇▇▇▃▃▁ | 🔴 -32.90 $ | il a d'abord donné +1.17 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
+| 30/12 20:25 | VET Long (B26) | stratégie non validée sur cette crypto | ▅▆▆█▇▇████▇▇▇▃▃▁ | 🔴 -31.72 $ | il a d'abord donné +1.17 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
+| 30/12 20:24 | SUI Long (banc) | signal un peu trop faible | █▇▇████▇██▆▄▅▄▂▁ | 🔴 -28.97 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 30/12 20:23 | SUI Long (banc) | signal un peu trop faible | █▇▆████▆█▇█▅▂▃▂▁ | 🔴 -21.94 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 30/12 20:23 | SUI Long (banc) | signal un peu trop faible | █▇▆████▆█▇█▅▁▃▂▁ | 🔴 -21.39 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 30/12 20:23 | SKY Long (B25) | filtre de volume | ▇▇▇▇██████▇▂▃▃▂▁ | 🔴 -16.45 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
+| 30/12 20:23 | HBAR Short (banc) | signal un peu trop faible | ▂▁▃▁▂▁▁▄▆▆▃▇▇▅▅█ | 🟢 +10.86 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume normal |
+| 30/12 20:23 | AVAX Short (banc) | stratégie pas encore admise | ▅▃▃▂▁▁▁▃▅▆▄█▅▅▅█ | 🟢 +1.31 $ | il a d'abord reculé de 0.28 % avant de repartir du bon côté ; avec la tendance, marché normal, volume normal |
+| 30/12 20:22 | CAKE Short (banc) | stratégie non validée sur cette crypto | ▄▄▄▂▂▁▂▄▅▅▆█▅▃▁▃ | 🔴 -4.64 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume fort |
 | 30/12 20:21 | BCH Short (banc) | filtre de volume | ▃▂▂▁▂▂▁▂▃▅▇▆▇█▇█ | 🟢 +11.80 $ | il est monté à +0.69 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
 | 30/12 20:21 | LINK Short (banc) | filtre de volume | ▆▆▆▂▃▁▁▃▄▇█▇▇▇▅█ | 🟢 +1.06 $ | il a d'abord reculé de 0.38 % avant de repartir du bon côté ; avec la tendance, marché normal, volume normal |
 | 30/12 20:21 | AVAX Short (banc) | stratégie pas encore admise | ▇▄▄▁▃▁▁▃▄▆██▅▄▄▆ | 🔴 -2.47 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume normal |
@@ -93,12 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 18:17 | ETH Short (banc) | stratégie pas encore admise | ▁▁▁▁▄▅▃▂▂▄▄▅▅█▇▇ | 🟢 +13.43 $ | il est monté à +0.76 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
 | 30/12 18:17 | BTC Short (banc) | filtre de volume | ▁▂▁▁▄▅▃▃▄▄▅▆▆█▇▇ | 🟢 +10.27 $ | il est monté à +0.65 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
 | 30/12 18:16 | APT Short (banc) | stratégie non validée sur cette crypto | ▃▃▄▂▁▁▃▄▇▅▇▇██▇█ | 🟢 +19.32 $ | il a d'abord reculé de 0.41 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
-| 30/12 18:16 | LDO Short (A18) | stratégie non validée sur cette crypto | ▁▂▂▃▄▆▇▅▄▆▇▇▆███ | 🟢 +41.00 $ | il est monté à +1.89 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
-| 30/12 18:06 | TRX Long (A18) | signal un peu trop faible | ▇███▆▇▅▅▇▇▇▇▆▇▁▁ | 🔴 -7.71 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
-| 30/12 18:03 | LUNC Long (B26) | signal un peu trop faible | ▂▂▂▄▂▂▁▂▂▆▄▁▂▃█▃ | 🟢 +1.37 $ | il est monté à +0.92 %, puis en a rendu une partie ; sans tendance, marché normal, volume normal |
-| 30/12 18:02 | ONDO Long (banc) | filtre de volume | ▅▆██▄▄▆█████▆▃▁▁ | 🔴 -17.57 $ | il a d'abord donné +0.37 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 30/12 18:02 | BCH Short (B26) | stratégie non validée sur cette crypto | ▁▁▁▁▄▂▅▅▄▅█▇▆▇██ | 🟢 +44.48 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 30/12 18:00 | SOL Short (B26) | signal un peu trop faible | ▁▁▁▂▃▃▆▆▄▅▆▇▇▇▇█ | 🟢 +44.48 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume fort |
-| 30/12 17:55 | ENA Short (A15) | signal un peu trop faible | ▃▁▁▁▁▂▅▆▅▄▄▄▅▅▆█ | 🟢 +38.77 $ | il a d'abord reculé de 0.70 % avant de repartir du bon côté ; sans tendance, marché normal, volume fort |
-| 30/12 17:54 | XRP Short (banc) | signal un peu trop faible | ▁▁▃▅▇▄▅▆▇██▇▇███ | 🟢 +21.50 $ | il est monté à +1.12 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
-| 30/12 17:51 | RAY Short (A18) | signal un peu trop faible | ▃▂▂▅▄▂▁▂▂▅▆▆▄▄▆█ | 🟢 +20.04 $ | il a d'abord reculé de 0.30 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
