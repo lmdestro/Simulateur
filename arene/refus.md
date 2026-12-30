@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-280 refus suivis jusqu'au bout : 149.0 auraient gagné, 131.0 auraient perdu. 74 encore suivis.
+282 refus suivis jusqu'au bout : 149.0 auraient gagné, 133.0 auraient perdu. 72 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,9 +9,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 93 | 45.0 | +0.10 % | ⏳ trop tôt (8/12 moments) |
-| filtre de volume | 83 | 47.0 | +0.17 % | ⏳ trop tôt (8/12 moments) |
+| filtre de volume | 84 | 47.0 | +0.16 % | ⏳ trop tôt (8/12 moments) |
 | signal un peu trop faible | 75 | 43.0 | +0.21 % | ⏳ trop tôt (8/12 moments) |
-| confirmation absente | 12 | 7 | +0.32 % | ⏳ trop tôt (5/12 moments) |
+| confirmation absente | 13 | 7 | +0.20 % | ⏳ trop tôt (5/12 moments) |
 | stratégie pas encore admise | 10 | 7 | +0.38 % | ⏳ trop tôt (2/12 moments) |
 | ordre placé, jamais servi | 4 | 0 | -0.30 % | ⏳ trop tôt (2/12 moments) |
 | filtre de tendance | 3 | 0 | -0.73 % | ⏳ trop tôt (2/12 moments) |
@@ -22,6 +22,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 22:06 | SUI Long (B26) | confirmation absente | ▇▃▂▄▇██▇█▇█▇▆▅▄▁ | 🔴 -31.24 $ | il a d'abord donné +0.34 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 30/12 22:04 | CRV Long (banc) | filtre de volume | ▃▁▃▅▅██▅▆▆▇▄▄▁▁▁ | 🔴 -8.96 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume faible |
 | 30/12 22:01 | VET Short (banc) | stratégie non validée sur cette crypto | ██▆▇▄▁▃ | 🔴 -22.80 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
 | 30/12 22:01 | VET Long (A15) | stratégie non validée sur cette crypto | ▃▄▃▄▄▅▅▄▃▂▁▁▂▃▆█ | 🟢 +38.78 $ | il a d'abord reculé de 0.68 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
 | 30/12 22:01 | VET Long (B26) | stratégie non validée sur cette crypto | ▃▃▂▃▄▅▄▃▃▁▁▁▂▃▆█ | 🟢 +44.53 $ | il a d'abord reculé de 0.68 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
@@ -100,5 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 20:12 | SKY Long (A17) | filtre de volume | ▁▂▁▃▄▆▆███▇▄▂▆▁▁ | 🔴 -1.86 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume normal |
 | 30/12 20:10 | VET Long (banc) | stratégie non validée sur cette crypto | ▁▄▅▇▅▆█▆▅▆▄▆▆▅▅▁ | 🔴 -0.49 $ | il a d'abord donné +1.11 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 30/12 20:01 | QNT Long (banc) | signal un peu trop faible | ▇██▁▃▄▇▆▇▅▆█▇▆▄▅ | 🔴 -5.17 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
-| 30/12 19:39 | XRP Short (A16) | signal un peu trop faible | ▁▂▁▃▃▄▅▅▅▅▅▅▆▇█▆ | 🟢 +32.59 $ | il est monté à +2.00 %, puis en a rendu une partie ; sans tendance, marché normal, volume fort |
-| 30/12 19:39 | ETH Short (A16) | filtre de volume | ▁▁▁▃▂▃▃▃▄▄▄▄▅▇█▅ | 🟢 +33.79 $ | il est monté à +2.31 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
