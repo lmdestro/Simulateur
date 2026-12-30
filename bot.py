@@ -914,7 +914,7 @@ def main():
             if travail and travail.exception():
                 fond(f"labo : {travail.exception()}")
             note, travail = t, fils.submit(a.renoter)
-        if t - sauve >= 120 and (envoi is None or envoi.done()):
+        if t - sauve >= 300 and (envoi is None or envoi.done()):
             sauve = t
             a.sauver()
             envoi = fils.submit(publier)                 # en arrière-plan : les stops sont surveillés pendant l'envoi

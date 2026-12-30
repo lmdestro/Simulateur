@@ -58,12 +58,20 @@ jobs:
           git config user.email "simulateur@users.noreply.github.com"
           exec python3 bot.py
       - name: Enchaîner la session suivante
-        if: success() && inputs.relances != '0' && inputs.relances != ''
+        if: ${{ !cancelled() }}
         env:
           GH_TOKEN: ${{ github.token }}
           RESTE: ${{ inputs.relances }}
+          ETAT: ${{ job.status }}
           HEURES: ${{ inputs.heures }}
           CAPITAL: ${{ inputs.capital }}
         run: |
+          FIN=$(head -c 10 fin.txt 2>/dev/null || true)          # date de fin en secondes : la chaîne continue jusque-là, même après une panne
+          if [[ "$FIN" =~ ^[0-9]{10}$ ]]; then
+            if [ "$(date +%s)" -ge "$FIN" ]; then echo "Date de fin atteinte."; exit 0; fi
+            if [ "$ETAT" != "success" ]; then echo "Session en panne, nouvel essai dans 5 minutes."; sleep 300; fi
+            gh workflow run simulateur.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f heures="$HEURES" -f capital="$CAPITAL" -f relances=1 -f remise_a_zero=false
+            exit 0
+          fi
           case "$RESTE" in [1-4]) ;; *) echo "Nombre de relances non valide, arrêt."; exit 0;; esac
           gh workflow run simulateur.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f heures="$HEURES" -f capital="$CAPITAL" -f relances="$((RESTE - 1))" -f remise_a_zero=false
