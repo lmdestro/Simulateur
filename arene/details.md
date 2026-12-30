@@ -11,7 +11,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B25** : ✨ jouer contre ((DMI 300 min ou (stochastique 20 min moins élan de tout le marché 5 min)) moins accélération 5 min) (force 2.43), volume ≥ 1.8 fois la normale, ordre placé 0.433 % en retrait ; stop 0.561 %, objectif 1.592 %, suiveur 1.892 %, 43 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.219 % du prix par trade. Note 1.24. Sur prix inédits : 108 trades, +0.282 % en moyenne.
 - **B26** : ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou repli dans la tendance 120 min)) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.1 % en retrait ; stop 1.153 %, objectif 1.822 %, suiveur 1.737 %, 272 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.368 % du prix par trade. Note 2.47. Sur prix inédits : 36 trades, +0.750 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.00. 169596 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 65, réussis : 15 (23 %). Sur un faux marché, où tout est dû à la chance : 3 sur 25 (12 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.00. 173011 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 65, réussis : 15 (23 %). Sur un faux marché, où tout est dû à la chance : 3 sur 25 (12 %).
 
 ## Banc d'essai
 
@@ -47,14 +47,14 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (repli dans la tendance 120 min moins élan du Bitcoin 5 min))) (force 2.96), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, sort si rsi 30 min se retourne de 2.2, ordre placé 0.093 % en retrait ; stop 1.164 %, objectif 1.619 %, suiveur 1.538 %, 279 min maximum | 3.40 | +0.211 % | +0.729 % | 5 |
+| ✨ jouer contre ((DMI 300 min ou (flux d'ordres 600 min moins absorption 120 min)) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.925 %, objectif 1.369 %, suiveur 1.177 %, 159 min maximum | 3.35 | +0.098 % | +0.298 % | 7 |
 | ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (repli dans la tendance 120 min moins élan du Bitcoin 5 min))) (force 2.96), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, sort si rsi 30 min se retourne de 2.2, ordre placé 0.093 % en retrait ; stop 1.2 %, objectif 1.619 %, suiveur 1.538 %, 279 min maximum | 3.32 | +0.204 % | +0.720 % | 5 |
 | ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou repli dans la tendance 120 min)) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.093 % en retrait ; stop 1.153 %, objectif 1.683 %, suiveur 3 %, 283 min maximum | 3.24 | +0.247 % | +0.520 % | 4 |
 | ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou repli dans la tendance 120 min)) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.093 % en retrait ; stop 1.153 %, objectif 1.683 %, suiveur 2.53 %, 283 min maximum | 3.24 | +0.247 % | +0.520 % | 4 |
+| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou repli dans la tendance 120 min)) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.093 % en retrait ; stop 1.153 %, objectif 1.681 %, suiveur 2.53 %, 283 min maximum | 3.24 | +0.246 % | +0.519 % | 4 |
 | ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou repli dans la tendance 120 min)) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.093 % en retrait ; stop 1.153 %, objectif 1.619 %, suiveur 3 %, 283 min maximum | 3.20 | +0.237 % | +0.491 % | 4 |
 | ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou repli dans la tendance 120 min)) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.093 % en retrait ; stop 1.153 %, objectif 1.619 %, suiveur 1.88 %, 283 min maximum | 3.20 | +0.237 % | +0.491 % | 4 |
-| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou repli dans la tendance 120 min)) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.093 % en retrait ; stop 1.153 %, objectif 1.619 %, suiveur 1.901 %, 283 min maximum | 3.20 | +0.237 % | +0.491 % | 4 |
-| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou repli dans la tendance 120 min)) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.093 % en retrait ; stop 1.153 %, objectif 1.619 %, suiveur 1.154 %, 283 min maximum | 3.20 | +0.222 % | +0.466 % | 4 |
-| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (repli dans la tendance 120 min moins élan du Bitcoin 5 min))) (force 2.96), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, sort si rsi 30 min se retourne de 2.2, ordre placé 0.093 % en retrait ; stop 1.2 %, objectif 1.619 %, suiveur 1.538 %, 283 min maximum | 3.18 | +0.204 % | +0.710 % | 5 |
 
 ## Pourquoi les trades se ferment
 
@@ -166,7 +166,7 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.0750 %, ETH 0.0753 %, SOL 0.0833 %, XRP 0.0816 %, BNB 0.0859 %, DOGE 0.0857 %, ADA 0.1152 %, LINK 0.0817 %, AVAX 0.0839 %, LTC 0.0875 % de la position (entrée placée 0,02 % ou immédiate 0,055 % plus un demi-spread, sortie immédiate 0,055 % et moitié du spread ; objectif atteint : 0,04 % en tout). 0 ordres jamais servis. Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.0750 %, ETH 0.0753 %, SOL 0.0833 %, XRP 0.0816 %, BNB 0.0859 %, DOGE 0.0857 %, ADA 0.1151 %, LINK 0.0816 %, AVAX 0.0839 %, LTC 0.0875 % de la position (entrée placée 0,02 % ou immédiate 0,055 % plus un demi-spread, sortie immédiate 0,055 % et moitié du spread ; objectif atteint : 0,04 % en tout). 0 ordres jamais servis. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 461 relevés, 0 erreurs. Labo : 17100 essais réels, 16974 sur faux marché. 
+Technique : 580 relevés, 0 erreurs. Labo : 20515 essais réels, 20389 sur faux marché. 
 
