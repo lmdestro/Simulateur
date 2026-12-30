@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-335 refus suivis jusqu'au bout : 191.0 auraient gagné, 144.0 auraient perdu. 124 encore suivis.
+337 refus suivis jusqu'au bout : 192.0 auraient gagné, 145.0 auraient perdu. 122 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,9 +8,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
+| stratégie non validée sur cette crypto | 111 | 60.0 | +0.26 % | ⏳ trop tôt (9/12 moments) |
 | filtre de volume | 110 | 68.0 | +0.39 % | ⏳ trop tôt (9/12 moments) |
-| stratégie non validée sur cette crypto | 110 | 59.0 | +0.26 % | ⏳ trop tôt (9/12 moments) |
-| signal un peu trop faible | 82 | 48.0 | +0.26 % | ⏳ trop tôt (9/12 moments) |
+| signal un peu trop faible | 83 | 48.0 | +0.24 % | ⏳ trop tôt (9/12 moments) |
 | confirmation absente | 15 | 8.0 | +0.18 % | ⏳ trop tôt (5/12 moments) |
 | stratégie pas encore admise | 10 | 7.0 | +0.38 % | ⏳ trop tôt (2/12 moments) |
 | ordre placé, jamais servi | 4 | 0 | -0.30 % | ⏳ trop tôt (2/12 moments) |
@@ -22,6 +22,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 23:24 | XPL Long (banc) | signal un peu trop faible | ▆▇█▇▆▇▃▆▂▂▁▁ | 🔴 -22.71 $ | il a d'abord donné +0.37 %, puis s'est retourné ; avec la tendance, marché agité, volume fort |
+| 30/12 23:20 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▂▁▇█▆▆▄▅ | 🟢 +7.36 $ | il est monté à +0.88 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
 | 30/12 23:18 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▁▁▅▇▅█ | 🟢 +32.25 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume normal |
 | 30/12 23:11 | SUI Long (banc) | stratégie non validée sur cette crypto | ▂▂▃▃▂▁▁▁▁▁▁▂▄▄▅█ | 🟢 +36.29 $ | il est monté à +1.80 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
 | 30/12 23:11 | MON Long (banc) | filtre de volume | ▁▁▂▁▁▂▁▁▁▂▂▂▂▃▆█ | 🟢 +40.22 $ | il est monté à +2.54 %, puis en a rendu une partie ; sans tendance, marché normal, volume faible |
@@ -100,5 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 21:32 | PENGU Long (banc) | filtre de volume | ▄▄▃▄▁▁▃▅▇██▇▅▅▆▆ | 🟢 +3.72 $ | il a d'abord reculé de 0.63 % avant de repartir du bon côté ; contre la tendance, marché normal, volume faible |
 | 30/12 21:24 | MON Long (banc) | filtre de volume | ▂▁▂▃▄▄▅▃▃▄▂▂▃▄▆█ | 🟢 +44.07 $ | il a d'abord reculé de 0.42 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 30/12 21:23 | POL Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▁▂▁▄▄▄▆▇██▆█▇ | 🟢 +22.40 $ | il est monté à +1.30 %, puis en a rendu une partie ; sans tendance, marché normal, volume fort |
-| 30/12 21:18 | SKY Long (banc) | filtre de volume | ▁▁▁▁▁▂▃▂▂▃▃▂▂▅▇█ | 🟢 +33.20 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
-| 30/12 21:14 | MORPHO Long (B25) | filtre de volume | ▁▃▄▆▁▆▆▇▆▇██▇▅▆▅ | 🟢 +4.49 $ | il est monté à +0.64 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
