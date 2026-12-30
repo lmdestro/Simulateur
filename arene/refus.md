@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-22 refus suivis jusqu'au bout : 13 auraient gagné, 9 auraient perdu. 40 encore suivis.
+24 refus suivis jusqu'au bout : 14 auraient gagné, 10 auraient perdu. 38 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | filtre de volume | 9 | 5 | +0.38 % | ⏳ trop tôt (2/12 moments) |
-| stratégie non validée sur cette crypto | 6 | 4 | +0.55 % | ⏳ trop tôt (1/12 moments) |
+| stratégie non validée sur cette crypto | 8 | 5 | +0.39 % | ⏳ trop tôt (1/12 moments) |
 | signal un peu trop faible | 5 | 3 | +0.69 % | ⏳ trop tôt (1/12 moments) |
 | ordre placé, jamais servi | 1 | 0 | -0.16 % | ⏳ trop tôt (1/12 moments) |
 | confirmation absente | 1 | 1 | +1.57 % | ⏳ trop tôt (1/12 moments) |
@@ -20,6 +20,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 15:04 | STRK Long (banc) | stratégie non validée sur cette crypto | ▄▆▇█▆▁▁ | 🔴 -18.59 $ | il a d'abord donné +1.02 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
+| 30/12 15:03 | STRK Long (banc) | stratégie non validée sur cette crypto | ▁▄▆█▄▆ | 🟢 +14.44 $ | il est monté à +0.94 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
 | 30/12 15:02 | STRK Long (banc) | confirmation absente | ▁▃▄▆█ | 🟢 +39.35 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 30/12 15:02 | STRK Long (banc) | stratégie non validée sur cette crypto | ▁▃▄▆█ | 🟢 +38.80 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 30/12 15:02 | PUMP Long (A16) | signal un peu trop faible | ▁▂▁▁▁▁▁▂▃▃▆▇▇▅▅█ | 🟢 +61.28 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
