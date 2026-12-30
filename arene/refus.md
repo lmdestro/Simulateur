@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-59 refus suivis jusqu'au bout : 27 auraient gagné, 32 auraient perdu. 129 encore suivis.
+61 refus suivis jusqu'au bout : 27 auraient gagné, 34 auraient perdu. 127 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,11 +8,12 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 24 | 9 | -0.12 % | ⏳ trop tôt (3/12 moments) |
+| filtre de volume | 25 | 9 | -0.17 % | ⏳ trop tôt (3/12 moments) |
 | stratégie non validée sur cette crypto | 18 | 9 | +0.02 % | ⏳ trop tôt (2/12 moments) |
 | signal un peu trop faible | 13 | 6 | +0.25 % | ⏳ trop tôt (2/12 moments) |
 | confirmation absente | 3 | 3 | +1.64 % | ⏳ trop tôt (1/12 moments) |
 | ordre placé, jamais servi | 1 | 0 | -0.16 % | ⏳ trop tôt (1/12 moments) |
+| filtre de tendance | 1 | 0 | -0.69 % | ⏳ trop tôt (1/12 moments) |
 
 Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans ce filtre : 0 fois jusqu'ici.
 
@@ -20,6 +21,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 15:51 | SENT Short (A18) | filtre de tendance | ▇▆▇▇█▆█▅▅▇█▆▅▆▆▁ | 🔴 -17.29 $ | il a d'abord donné +0.24 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
+| 30/12 15:51 | LDO Short (B26) | filtre de volume | ██▇█▇▇█▇▇▇▇▇▄▅▅▁ | 🔴 -31.96 $ | il a d'abord donné +0.23 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
 | 30/12 15:44 | UNI Short (banc) | stratégie non validée sur cette crypto | ▁▂▄█▆▆▇▃▂▂ | 🟢 +4.49 $ | il est monté à +1.10 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 30/12 15:40 | STRK Short (banc) | filtre de volume | █▆▆▄▅▆██▇▃▁ | 🔴 -21.99 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 30/12 15:39 | NEAR Long (banc) | stratégie non validée sur cette crypto | ▇▆███▅▁▁ | 🔴 -22.63 $ | il a d'abord donné +0.25 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
