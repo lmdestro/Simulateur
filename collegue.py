@@ -1,10 +1,13 @@
 """Nora, la collègue de Barjot. Ils discutent entre eux avec une petite IA locale ; leurs idées passent par le labo et l'examen, comme les autres.
-Leur conversation n'est ni affichée ni enregistrée : seules les leçons qu'ils en tirent et leurs décisions sont gardées."""
+Chaque séance est enregistrée mot pour mot dans arene/conversations."""
 import json
 import os
 import threading
 import time
 import urllib.request
+import datetime as dt
+from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import atelier as A
 
@@ -54,6 +57,7 @@ def demander(messages, schema=None, longueur=220):
 class Duo:
     def __init__(self, etat=None, demander=demander):
         e = etat or {}
+        self.dossier, self.seances = Path(os.environ.get("DOSSIER", "arene")) / "conversations", e.get("seances", [])
         self.demander = demander
         self.lecons = e.get("lecons", {"Barjot": [], "Nora": []})
         self.avis, self.bilan = e.get("avis", {}), e.get("bilan", [])          # bilan : [confiance de Nora, résultat obtenu en %]
@@ -64,7 +68,7 @@ class Duo:
 
     def etat(self):
         return {"lecons": self.lecons, "avis": self.avis, "bilan": self.bilan[-200:], "discussions": self.discussions, "testees": self.testees,
-                "signatures": self.signatures[-300:], "carnet": self.carnet[-150:], "etudes": self.etudes, "admises": self.admises}
+                "signatures": self.signatures[-300:], "carnet": self.carnet[-150:], "etudes": self.etudes, "seances": self.seances, "admises": self.admises}
 
     # --- Nora mérite-t-elle qu'on l'écoute ?
     def constater(self, confiance, obtenu):
@@ -78,6 +82,34 @@ class Duo:
 
     def veto(self, ident):
         return self.fiable() and self.avis.get(ident, 100) < 50
+
+    # --- Archives lisibles
+    def archiver(self, sujet, fil, idees):
+        """Une page par séance, dans l'ordre des dates."""
+        t = dt.datetime.now(ZoneInfo("Europe/Brussels"))
+        nom = f"{t:%Y-%m-%d_%Hh%M}.md"
+        O = [f"# {sujet[0].upper() + sujet[1:]}", "", f"Séance du {t:%d/%m/%Y à %H:%M}", ""]
+        for qui, texte in fil:
+            O += [f"### {'🎲' if qui == 'Barjot' else '🔎'} {qui}", "", texte, ""]
+        O += ["## Ce qu'ils demandent au labo", ""] + ([f"- {i['hypothese']} → {'suivre' if i['sens'] > 0 else 'jouer contre'} {A.lire(i['arbre'])}" for i in idees] or ["Rien de nouveau cette fois."])
+        O += ["", "## Leurs leçons", ""] + [f"- **{q}** : {self.lecons[q][-1]}" for q in ("Barjot", "Nora") if self.lecons[q]] + ["", "[Toutes les conversations](README.md)"]
+        self.dossier.mkdir(parents=True, exist_ok=True)
+        (self.dossier / nom).write_text("\n".join(O) + "\n", encoding="utf-8")
+        self.seances.append({"fichier": nom, "quand": f"{t:%d/%m à %H:%M}", "sujet": sujet})
+
+    def sommaire(self):
+        """La page d'accueil du dossier : les séances, puis les verdicts du labo."""
+        signe = {"soutenue": "✅ soutenue", "réfutée": "❌ réfutée", "incertaine": "❔ incertaine"}
+        O = ["# Conversations de Barjot et Nora", "", "Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance environ toutes les 45 minutes.", "", "## Séances", ""]
+        O += [f"- [{x['quand']} : {x['sujet']}]({x['fichier']})" for x in self.seances[::-1]] or ["La première séance arrive."]
+        O += ["", "## Verdicts du labo", ""]
+        if self.carnet:
+            O += ["| Verdict | Hypothèse | Test | Réglages rentables | Au hasard |", "|---|---|---|---|---|"]
+            O += [f"| {signe[x['verdict']]} | {x['hypothese'].replace('|', '/')} | {'suivre' if x['sens'] > 0 else 'jouer contre'} {x['formule']} | {x['vrai'] * 100:.0f} % | {x['faux'] * 100:.0f} % |" for x in self.carnet[-60:][::-1]]
+        else:
+            O.append("Aucune hypothèse jugée pour l'instant.")
+        self.dossier.mkdir(parents=True, exist_ok=True)
+        (self.dossier / "README.md").write_text("\n".join(O) + "\n", encoding="utf-8")
 
     # --- Discussion
     def sujet(self):
@@ -109,18 +141,20 @@ class Duo:
         m = [{"role": "system", "content": "Tu résumes fidèlement la décision commune de Barjot et Nora. Réponds uniquement avec le JSON demandé, en français."},
              {"role": "user", "content": f"{contexte}\n\nDiscussion :\n{dialogue}\n\nIndicateurs disponibles : " + ", ".join(f"{k} ({v})" for k, v in A.DIRECTION.items())
               + "\n\nDonne : de 2 à 4 expériences variées sur ce sujet, chacune avec son hypothèse en une phrase, sans refaire une expérience déjà réfutée ; l'avis de Nora sur chaque stratégie citée (0 = elle va perdre, 100 = elle va gagner) ; une leçon courte et concrète pour chacun."}]
-        x = json.loads(self.demander(m, ACCORD, 900))
+        x, neuves = json.loads(self.demander(m, ACCORD, 900)), []
         for i in x["idees"]:
             if i["premier"] in A.DIRECTION and i["second"] in A.DIRECTION and i["minutes_premier"] in A.FEN and i["minutes_second"] in A.FEN and i["lien"] in LIENS:
                 arbre = [LIENS[i["lien"]], [i["premier"], i["minutes_premier"]], [i["second"], i["minutes_second"]]]
                 sens = 1 if i["sens"] == "suivre" else -1
                 if not any(y["formule"] == A.lire(arbre) and y["sens"] == sens for y in self.carnet):
-                    self.idees.append({"sujet": sujet, "hypothese": " ".join(i["hypothese"].split())[:180], "arbre": arbre, "sens": sens})
+                    neuves.append({"sujet": sujet, "hypothese": " ".join(i["hypothese"].split())[:180], "arbre": arbre, "sens": sens})
         self.avis = {**{k: v for k, v in self.avis.items() if k in connus}, **{a["strategie"]: max(0, min(100, int(a["confiance"]))) for a in x["avis"] if a["strategie"] in connus}}
         for qui, k in (("Barjot", "lecon_barjot"), ("Nora", "lecon_nora")):
             t = " ".join(str(x[k]).split())[:220]
             if t and t not in self.lecons[qui]:
                 self.lecons[qui] = (self.lecons[qui] + [t])[-20:]
+        self.idees += neuves
+        self.archiver(sujet, fil, neuves)
         self.discussions += 1
         self.etudes[sujet] = self.etudes.get(sujet, 0) + 1
 

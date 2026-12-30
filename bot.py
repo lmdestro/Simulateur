@@ -658,6 +658,7 @@ class Barjot:
                 O += [f"| {heure(x['t'])} | {x['coin']} {'Long' if x['sens'] > 0 else 'Short'} ({x['id']}) | {'🟢' if x['gain'] > 0 else '🔴'} {x['gain']:+.2f} $ |" for x in self.essais[-6:][::-1]]
         k = self.conscience
         O += ["", f"🧠 [Sa conscience](conscience.md) : {len(k.lecons)} échecs expliqués, {len(k.regles)} règles apprises, confiance en lui {k.lucidite() * 100:.0f} %." + (" Il s'entraîne sans argent." if k.entrainement else "")]
+        O += ["", f"💬 [Conversations de Barjot et Nora](conversations/README.md) : {len(self.duo.seances)} séances enregistrées."]
         return "\n".join(O + ["", "[Détails : historique, stratégies, corrections](details.md)"]) + "\n"
 
     def details(self):
@@ -671,7 +672,7 @@ class Barjot:
         O += ["", "## Apprenties (sans argent)", ""] + [f"- **{z['id']}** : {L.decrire(z['recette'])}. Examen : {z['direct'][2]} trades, {z['direct'][1]:+.3f} %." for z in self.apprenties]
         d = self.duo
         V = [x["verdict"] for x in d.carnet]
-        O += ["", "## Barjot et Nora", "", f"{d.discussions} séances de recherche, dont le contenu reste entre eux. Hypothèses jugées par le labo : {len(V)}, dont {V.count('soutenue')} soutenues, {V.count('incertaine')} incertaines et {V.count('réfutée')} réfutées. Stratégies issues de leur travail arrivées en jeu : {d.admises}. "
+        O += ["", "## Barjot et Nora", "", f"{d.discussions} séances de recherche, [à lire ici](conversations/README.md). Hypothèses jugées par le labo : {len(V)}, dont {V.count('soutenue')} soutenues, {V.count('incertaine')} incertaines et {V.count('réfutée')} réfutées. Stratégies issues de leur travail arrivées en jeu : {d.admises}. "
               + (f"Nora a vu juste assez souvent : elle peut bloquer un trade." if d.fiable() else f"Nora donne son avis, mais ne peut pas encore bloquer un trade : ses prévisions doivent d'abord se vérifier ({len(d.bilan)} jugées).") + (f" {d.erreurs} discussions ratées ({d.derniere})." if d.erreurs else "")]
         O += ["", "## Meilleures au labo", "", "| Règles | Note | Apprentissage | Contrôle | Trades par jour |", "|---|---|---|---|---|"]
         O += [f"| {L.decrire(r)} | {j['note']:.2f} | {j['appris'][1]:+.3f} % | {j['controle'][1]:+.3f} % | {j['par_jour']:.0f} |" for r, j in self.labo.classement(8)]
@@ -685,6 +686,7 @@ class Barjot:
 
     def sauver(self, en_cours=True):
         DOSSIER.mkdir(parents=True, exist_ok=True)
+        self.duo.sommaire()
         for nom, x in (("etat.json", json.dumps(self.etat(), default=float)), ("README.md", self.page(en_cours)), ("details.md", self.details()), ("conscience.md", self.conscience.page())):
             (DOSSIER / nom).write_text(x, encoding="utf-8")
 
