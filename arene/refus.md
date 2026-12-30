@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-199 refus suivis jusqu'au bout : 107.0 auraient gagné, 92.0 auraient perdu. 72 encore suivis.
+202 refus suivis jusqu'au bout : 110.0 auraient gagné, 92.0 auraient perdu. 69 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,8 +9,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 66 | 33.0 | +0.10 % | ⏳ trop tôt (6/12 moments) |
-| signal un peu trop faible | 59 | 34.0 | +0.26 % | ⏳ trop tôt (6/12 moments) |
-| filtre de volume | 54 | 30.0 | +0.19 % | ⏳ trop tôt (6/12 moments) |
+| signal un peu trop faible | 61 | 36.0 | +0.29 % | ⏳ trop tôt (6/12 moments) |
+| filtre de volume | 55 | 31.0 | +0.21 % | ⏳ trop tôt (6/12 moments) |
 | confirmation absente | 9 | 5 | +0.39 % | ⏳ trop tôt (4/12 moments) |
 | stratégie pas encore admise | 5 | 5 | +0.80 % | ⏳ trop tôt (1/12 moments) |
 | ordre placé, jamais servi | 4 | 0 | -0.30 % | ⏳ trop tôt (2/12 moments) |
@@ -22,6 +22,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 19:39 | XRP Short (A16) | signal un peu trop faible | ▁▂▁▃▃▄▅▅▅▅▅▅▆▇█▆ | 🟢 +32.59 $ | il est monté à +2.00 %, puis en a rendu une partie ; sans tendance, marché normal, volume fort |
+| 30/12 19:39 | ETH Short (A16) | filtre de volume | ▁▁▁▃▂▃▃▃▄▄▄▄▅▇█▅ | 🟢 +33.79 $ | il est monté à +2.31 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
+| 30/12 19:39 | BTC Short (A16) | signal un peu trop faible | ▁▁▂▃▃▃▃▃▄▅▄▄▅▇█▆ | 🟢 +32.79 $ | il est monté à +1.91 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 30/12 19:29 | ONDO Short (banc) | stratégie non validée sur cette crypto | ▆▅▆████▅▆▄▄▄▄▄▃▁ | 🔴 -20.89 $ | il a d'abord donné +0.30 %, puis s'est retourné ; avec la tendance, marché agité, volume fort |
 | 30/12 19:29 | ONDO Short (banc) | signal un peu trop faible | ▆▅▆████▄▅▄▄▄▄▄▂▁ | 🔴 -19.29 $ | il a d'abord donné +0.27 %, puis s'est retourné ; avec la tendance, marché agité, volume fort |
 | 30/12 19:29 | ONDO Short (B25) | stratégie non validée sur cette crypto | ▆▄▆████▄▅▃▃▃▃▃▂▁ | 🔴 -17.19 $ | il a d'abord donné +0.29 %, puis s'est retourné ; avec la tendance, marché agité, volume fort |
@@ -99,6 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 17:31 | ENA Short (B25) | signal un peu trop faible | ▂▁▁▁▁▁▁▂▄▇▇█▆█▅▅ | 🟢 +9.88 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; sans tendance, marché normal, volume fort |
 | 30/12 17:31 | LINK Short (B25) | signal un peu trop faible | ▂▁▁▁▂▃▂▅▆▅██▆█▅▆ | 🟢 +6.04 $ | il a d'abord reculé de 0.25 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
 | 30/12 17:31 | ETH Short (B25) | filtre de volume | ▂▁▂▂▂▄▁▄▇▅█▇▅█▄▄ | 🟢 +1.11 $ | il est monté à +0.45 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
-| 30/12 17:31 | BTC Short (B25) | filtre de volume | ▂▁▃▂▃▅▁▄▆▅█▇▆█▄▆ | 🟢 +3.13 $ | il est monté à +0.37 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
-| 30/12 17:31 | VET Short (banc) | signal un peu trop faible | ▂▁▃▃▅▃▃▄▅▅▄▆██▇▇ | 🟢 +28.33 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
-| 30/12 17:20 | FIL Short (banc) | stratégie non validée sur cette crypto | ▂▂▁▁▃▃▂▅▂▁▂▂▂▆██ | 🟢 +17.58 $ | il est monté à +0.97 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
