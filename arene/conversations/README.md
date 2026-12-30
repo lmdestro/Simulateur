@@ -11,6 +11,10 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Suivre les bougies englobantes 30 min pour confirmer la reprise après une stabilisation de la liquidité | jouer contre (suite de bougies 30 min ou Ichimoku 60 min) | 3 % | 0 % |
+| ❌ réfutée | Suivre la sortie de calme 600 min pour identifier les moments de stabilisation de la liquidité | jouer contre (cassure (Donchian) 60 min ou VWAP 60 min) | 0 % | 0 % |
+| ❌ réfutée | Suivre l'accélération du prix pour entrer après une stabilisation de la liquidité | jouer contre (accélération 20 min ou Ichimoku 60 min) | 0 % | 0 % |
+| ❌ réfutée | Suivre l'Ichimoku 60 min pour confirmer la reprise après une stabilisation de la liquidité | jouer contre (Ichimoku 60 min ou cassure (Donchian) 60 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser l'accélération du prix comme indicateur de force pour entrer dans les positions. | suivre (pente de régression 20 min ou moyennes mobiles 10 min) | 0 % | 0 % |
 | ❌ réfutée | Filtrer les entrées pour éviter les fausses pistes et se concentrer sur les signaux forts de tendance. | suivre (cassure (Donchian) 60 min ou bougie englobante 30 min) | 3 % | 0 % |
 | ❌ réfutée | Utiliser des indicateurs pour identifier les moments propices à entrer dans la tendance haussière du Bitcoin. | suivre (suite de bougies 30 min ou accélération du flux 10 min) | 0 % | 0 % |
