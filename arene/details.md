@@ -8,9 +8,9 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 
 ✨ = stratégie qu'il a inventée, à partir de 37 indicateurs et 22 stratégies classiques.
 
-- **B25** : ✨ jouer contre ((DMI 300 min ou (stochastique 20 min moins élan de tout le marché 5 min)) moins accélération 5 min) (force 2.43), volume ≥ 1.8 fois la normale, ordre placé 0.433 % en retrait ; stop 0.561 %, objectif 1.592 %, suiveur 1.892 %, 43 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.214 % du prix par trade. Note 1.28. Sur prix inédits : 108 trades, +0.277 % en moyenne.
+- **B25** : ✨ jouer contre ((DMI 300 min ou (stochastique 20 min moins élan de tout le marché 5 min)) moins accélération 5 min) (force 2.43), volume ≥ 1.8 fois la normale, ordre placé 0.433 % en retrait ; stop 0.561 %, objectif 1.592 %, suiveur 1.892 %, 43 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.213 % du prix par trade. Note 1.02. Sur prix inédits : 108 trades, +0.276 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.09. 46766 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 12, réussis : 1 (8 %). Sur un faux marché, où tout est dû à la chance : 2 sur 12 (17 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.09. 52940 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 24, réussis : 2 (8 %). Sur un faux marché, où tout est dû à la chance : 2 sur 12 (17 %).
 
 ## Banc d'essai
 
@@ -18,32 +18,36 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 | Règles | Note | Prix inédits |
 |---|---|---|
-| ✨ suivre ((accélération 5 min moins RSI 60 min) ou (accélération 5 min renforcé par RSI 60 min)) (force 2.38), tendance 600 min ≥ -3, volume ≥ 1.8 fois la normale, confirmé par divergence 5 min ≥ -2, ordre placé 0.333 % en retrait ; stop 0.8 %, objectif 1.804 %, suiveur 0.907 %, 60 min maximum | 1.16 | 115 trades, +0.316 % |
-| ✨ suivre (accélération 5 min renforcé par ((DMI 10 min ou RSI 60 min) et élan 60 min si efficacité de Kaufman 5 min ≤ 2)) (force 2.38), tendance 600 min ≥ -3, volume ≥ 1.8 fois la normale, ordre placé 0.281 % en retrait ; stop 0.849 %, objectif 0.917 %, suiveur 0.855 %, 65 min maximum | 1.24 | 148 trades, +0.143 % |
+| ✨ suivre (accélération 5 min renforcé par DMI 10 min) (force 2.37), volume ≥ 1.2 fois la normale, ordre placé 0.412 % en retrait ; stop 0.645 %, objectif 1.851 %, suiveur 2.918 %, 60 min maximum | 1.99 | 97 trades, +0.402 % |
+| ✨ suivre (accélération 5 min renforcé par ((RSI 60 min ou support et résistance 120 min) et RSI 120 min)) (force 2.13), tendance 600 min ≥ -3, volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 1.04 %, objectif 1.592 %, suiveur 2.406 %, 48 min maximum | 1.97 | 102 trades, +0.292 % |
+| ✨ suivre ((accélération 5 min renforcé par élan 60 min) ou repli dans la tendance 60 min) (force 2.36), volume ≥ 1.8 fois la normale, ordre placé 0.534 % en retrait ; stop 0.787 %, objectif 1.366 %, suiveur 1.819 %, 58 min maximum | 2.18 | 76 trades, +0.174 % |
+| ✨ suivre ((accélération 5 min moins RSI 60 min) ou (accélération 5 min renforcé par RSI 60 min)) (force 2.38), tendance 600 min ≥ -3, volume ≥ 1.8 fois la normale, confirmé par divergence 5 min ≥ -2, ordre placé 0.333 % en retrait ; stop 0.8 %, objectif 1.804 %, suiveur 0.907 %, 60 min maximum | 1.01 | 115 trades, +0.318 % |
+| ✨ jouer contre ((DMI 300 min ou (suite de bougies 10 min moins élan de tout le marché 5 min)) moins accélération 5 min) (force 2.03), volume ≥ 1.8 fois la normale, ordre placé 0.433 % en retrait ; stop 0.561 %, objectif 1.646 %, suiveur 1.373 %, 75 min maximum | 2.02 | 146 trades, +0.241 % |
+| ✨ suivre (accélération 5 min renforcé par ((DMI 10 min ou RSI 60 min) et élan 60 min si efficacité de Kaufman 5 min ≤ 2)) (force 2.38), tendance 600 min ≥ -3, volume ≥ 1.8 fois la normale, ordre placé 0.281 % en retrait ; stop 0.849 %, objectif 0.917 %, suiveur 0.855 %, 65 min maximum | 0.90 | 148 trades, +0.145 % |
 
 ## Apprenties (sans argent)
 
 - **A15** : ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (stochastique 20 min moins élan de tout le marché 5 min))) (force 2.87), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.1 % en retrait ; stop 1.2 %, objectif 1.592 %, suiveur 1.6 %, 322 min maximum. Examen : 62 trades, +0.427 %.
-- **A16** : ✨ suivre ((RSI 5 min 5 min après accélération 20 min) moins Ichimoku 20 min) (force 3.17), volume ≥ 1.8 fois la normale, ordre placé 0.04 % en retrait ; stop 0.869 %, objectif 2.492 %, suiveur 3 %, 219 min maximum. Examen : 22 trades, +0.434 %.
-- **A17** : ✨ jouer contre ((élan de tout le marché 30 min ou RSI 60 min) 20 min après élan 5 min) (force 2.2), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.433 % en retrait ; stop 0.8 %, objectif 1.592 %, suiveur 1.551 %, 60 min maximum. Examen : 85 trades, +0.031 %.
-- **A18** : suivre un prix en haut ou en bas de sa zone sur 60 min (force 2.77), tendance 120 min ≥ 0.5, confirmé par acceleration 30 min ≥ -2, ordre placé 0.1 % en retrait ; stop 0.57 %, objectif 2.591 %, suiveur 1.349 %, 91 min maximum. Examen : 24 trades, -0.369 %.
+- **A16** : ✨ suivre ((RSI 5 min 5 min après accélération 20 min) moins Ichimoku 20 min) (force 3.17), volume ≥ 1.8 fois la normale, ordre placé 0.04 % en retrait ; stop 0.869 %, objectif 2.492 %, suiveur 3 %, 219 min maximum. Examen : 22 trades, +0.433 %.
+- **A17** : ✨ jouer contre ((élan de tout le marché 30 min ou RSI 60 min) 20 min après élan 5 min) (force 2.2), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.433 % en retrait ; stop 0.8 %, objectif 1.592 %, suiveur 1.551 %, 60 min maximum. Examen : 85 trades, +0.030 %.
+- **A18** : suivre un prix en haut ou en bas de sa zone sur 60 min (force 2.77), tendance 120 min ≥ 0.5, confirmé par acceleration 30 min ≥ -2, ordre placé 0.1 % en retrait ; stop 0.57 %, objectif 2.591 %, suiveur 1.349 %, 91 min maximum. Examen : 24 trades, -0.370 %.
 
 ## Barjot et Nora
 
-1 séances de recherche, dont le contenu reste entre eux. Hypothèses jugées par le labo : 0, dont 0 soutenues, 0 incertaines et 0 réfutées. Stratégies issues de leur travail arrivées en jeu : 0. Nora donne son avis, mais ne peut pas encore bloquer un trade : ses prévisions doivent d'abord se vérifier (0 jugées).
+1 séances de recherche, dont le contenu reste entre eux. Hypothèses jugées par le labo : 3, dont 0 soutenues, 0 incertaines et 3 réfutées. Stratégies issues de leur travail arrivées en jeu : 0. Nora donne son avis, mais ne peut pas encore bloquer un trade : ses prévisions doivent d'abord se vérifier (0 jugées).
 
 ## Meilleures au labo
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.08), volume ≥ 1.8 fois la normale, ordre placé 0.443 % en retrait ; stop 0.749 %, objectif 1.363 %, suiveur 2.802 %, 75 min maximum | 2.86 | +0.109 % | +0.368 % | 5 |
-| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.08), volume ≥ 1.8 fois la normale, ordre placé 0.443 % en retrait ; stop 0.766 %, objectif 1.363 %, suiveur 2.918 %, 75 min maximum | 2.83 | +0.119 % | +0.363 % | 5 |
-| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.08), volume ≥ 1.8 fois la normale, ordre placé 0.443 % en retrait ; stop 0.766 %, objectif 1.363 %, suiveur 2.802 %, 75 min maximum | 2.83 | +0.119 % | +0.363 % | 5 |
-| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.08), volume ≥ 1.8 fois la normale, ordre placé 0.443 % en retrait ; stop 0.766 %, objectif 1.363 %, suiveur 3 %, 75 min maximum | 2.83 | +0.119 % | +0.363 % | 5 |
-| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.08), volume ≥ 1.8 fois la normale, ordre placé 0.443 % en retrait ; stop 0.766 %, objectif 1.363 %, suiveur 1.256 %, 75 min maximum | 2.83 | +0.119 % | +0.363 % | 5 |
-| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.08), volume ≥ 1.8 fois la normale, ordre placé 0.443 % en retrait ; stop 0.766 %, objectif 1.363 %, suiveur 2.135 %, 75 min maximum | 2.83 | +0.119 % | +0.363 % | 5 |
-| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.08), volume ≥ 1.8 fois la normale, ordre placé 0.443 % en retrait ; stop 0.766 %, objectif 1.363 %, suiveur 2.058 %, 75 min maximum | 2.83 | +0.119 % | +0.363 % | 5 |
-| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.08), volume ≥ 1.8 fois la normale, ordre placé 0.443 % en retrait ; stop 0.766 %, objectif 1.363 %, suiveur 2.151 %, 75 min maximum | 2.83 | +0.119 % | +0.363 % | 5 |
+| ✨ suivre (accélération 5 min renforcé par (DMI 10 min 20 min après RSI 60 min)) (force 2.33), volume ≥ 1.2 fois la normale, ordre placé 0.443 % en retrait ; stop 0.64 %, objectif 1.809 %, suiveur 3 %, 60 min maximum | 2.63 | +0.222 % | +0.559 % | 4 |
+| ✨ suivre (accélération 5 min renforcé par (DMI 10 min 20 min après RSI 60 min)) (force 2.33), volume ≥ 1.2 fois la normale, ordre placé 0.443 % en retrait ; stop 0.64 %, objectif 1.851 %, suiveur 3 %, 60 min maximum | 2.59 | +0.214 % | +0.576 % | 4 |
+| ✨ suivre (accélération 5 min renforcé par (DMI 10 min 20 min après RSI 60 min)) (force 2.33), volume ≥ 1.2 fois la normale, ordre placé 0.443 % en retrait ; stop 0.64 %, objectif 1.851 %, suiveur 3 %, 65 min maximum | 2.58 | +0.202 % | +0.566 % | 4 |
+| ✨ suivre (accélération 5 min renforcé par (DMI 10 min 20 min après RSI 60 min)) (force 2.33), volume ≥ 1.2 fois la normale, confirmé par meche 5 min ≥ -2, ordre placé 0.443 % en retrait ; stop 0.706 %, objectif 1.618 %, suiveur 1.662 %, 65 min maximum | 2.57 | +0.310 % | +0.494 % | 3 |
+| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.08), volume ≥ 1.8 fois la normale, ordre placé 0.443 % en retrait ; stop 0.749 %, objectif 1.851 %, suiveur 1.385 %, 75 min maximum | 2.57 | +0.075 % | +0.509 % | 5 |
+| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.08), volume ≥ 1.8 fois la normale, ordre placé 0.443 % en retrait ; stop 0.864 %, objectif 1.851 %, suiveur 2.419 %, 75 min maximum | 2.56 | +0.086 % | +0.529 % | 5 |
+| ✨ suivre (accélération 5 min renforcé par (DMI 10 min 20 min après RSI 60 min)) (force 2.33), volume ≥ 1.2 fois la normale, ordre placé 0.443 % en retrait ; stop 0.64 %, objectif 2.236 %, suiveur 3 %, 60 min maximum | 2.56 | +0.219 % | +0.473 % | 4 |
+| ✨ suivre (accélération 5 min renforcé par (DMI 10 min 20 min après RSI 60 min)) (force 2.33), volume ≥ 1.2 fois la normale, confirmé par meche 5 min ≥ -2, ordre placé 0.443 % en retrait ; stop 0.706 %, objectif 1.618 %, suiveur 1.662 %, 60 min maximum | 2.53 | +0.329 % | +0.509 % | 3 |
 
 ## Pourquoi les trades se ferment
 
@@ -156,5 +160,5 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.0750 %, ETH 0.0753 %, SOL 0.0833 %, XRP 0.0816 %, BNB 0.0859 %, DOGE 0.0857 %, ADA 0.1151 %, LINK 0.0817 %, AVAX 0.0839 %, LTC 0.0876 % de la position (entrée placée 0,02 % ou immédiate 0,055 % plus un demi-spread, sortie immédiate 0,055 % et moitié du spread ; objectif atteint : 0,04 % en tout). 0 ordres jamais servis. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 986 relevés, 0 erreurs. Labo : 46766 essais réels, 46742 sur faux marché. 
+Technique : 1106 relevés, 0 erreurs. Labo : 52940 essais réels, 52896 sur faux marché. 
 
