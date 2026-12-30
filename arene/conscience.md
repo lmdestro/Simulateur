@@ -1,12 +1,12 @@
 # Conscience du bot
 
-49 trades vécus, 17 échecs expliqués, 0 règles en vigueur.
+51 trades vécus, 18 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Sur ses 2 dernières prévisions, il promettait **+0.061 %** par trade et a obtenu **+0.324 %**.
-Confiance qu'il s'accorde : **100 %**. Il réduit toutes ses prévisions d'autant.
+Sur ses 4 dernières prévisions, il promettait **+0.124 %** par trade et a obtenu **+0.192 %**.
+Confiance qu'il s'accorde : **87 %**. Il réduit toutes ses prévisions d'autant.
 
 Mode actuel : **il joue avec de l'argent**.
 
@@ -20,6 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 20:06 | AVAX Short | -2.24 $ | il était en gain (+0.32 % du prix) et l'a rendu |  |
 | 01:15 | ETH Long | -0.24 $ | il était en gain (+0.87 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance de la dernière heure | sorti trop tôt |
 | 21:29 | XRP Long (sans argent) | -8.82 $ | il était en gain (+0.34 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 21:10 | XRP Long (sans argent) | -4.47 $ | il était en gain (+0.41 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |

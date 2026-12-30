@@ -1,24 +1,23 @@
-# Solde : 1051.97 $
+# Solde : 1055.78 $
 
-Argent libre : **952.75 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 20:02.
+Argent libre : **1055.78 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 20:07.
 
-✅ Trades gagnants : **26** &nbsp; ❌ Trades perdants : **13**
+✅ Trades gagnants : **27** &nbsp; ❌ Trades perdants : **14**
 
-Gain ou perte depuis le début, remises comprises : **+52.75 $**
+Gain ou perte depuis le début, remises comprises : **+55.78 $**
 
-Avec les vrais frais, depuis le 28/12 à 10:43 : **+16.20 $** en 2 trades
+Avec les vrais frais, depuis le 28/12 à 10:43 : **+19.23 $** en 4 trades
 
 ## Trades ouverts
 
-| Trade | Entrée → actuel | Misé | PNL |
-|---|---|---|---|
-| **SOL** Short x50 | 58.834 $ → 58.755 $ | 50 $ | 🟢 **+1.23 $** (+2 %) |
-| **AVAX** Short x50 | 5.5067 $ → 5.5065 $ | 50 $ | 🔴 **-2.01 $** (-4 %) |
+Aucun trade ouvert. 2 stratégies guettent, 93 cryptos surveillées.
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 20:06 | **AVAX** Short x50 | 🔴 **-2.24 $** (-4 %) |
+| 20:04 | **SOL** Short x50 | 🟢 **+5.27 $** (+11 %) |
 | 03:30 | **LINK** Long x50 | 🟢 **+16.44 $** (+33 %) |
 | 01:15 | **ETH** Long x50 | 🔴 **-0.24 $** (-0 %) |
 | 10:27 | **XRP** Long x50 | 🟢 **+2.08 $** (+4 %) |
@@ -27,8 +26,6 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **+16.20 $** en 2 trades
 | 08:13 | **SOL** Long x50 | 🟢 **+2.00 $** (+4 %) |
 | 08:12 | **SOL** Long x50 | 🔴 **-10.25 $** (-21 %) |
 | 08:12 | **ETH** Long x50 | 🔴 **-9.85 $** (-20 %) |
-| 07:46 | **ETH** Long x50 | 🟢 **+6.42 $** (+13 %) |
-| 07:46 | **SOL** Long x50 | 🟢 **+7.95 $** (+16 %) |
 
 ## Entraînement sans argent
 
@@ -43,7 +40,7 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **+16.20 $** en 2 trades
 | 21:10 | XRP Long (A8) | 🔴 -4.47 $ |
 | 16:21 | DOGE Long (A8) | 🔴 -23.74 $ |
 
-🧠 [Sa conscience](conscience.md) : 17 échecs expliqués, 0 règles apprises, confiance en lui 100 %.
+🧠 [Sa conscience](conscience.md) : 18 échecs expliqués, 0 règles apprises, confiance en lui 87 %.
 
 🚫 [Les trades qu'il n'a pas pris](refus.md) : 203 suivis jusqu'au bout, 110.0 auraient gagné, 93.0 auraient perdu. 85 en cours.
 
