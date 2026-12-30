@@ -10,6 +10,10 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Utiliser l'accélération du prix comme indicateur de force pour entrer dans les positions. | suivre (pente de régression 20 min ou moyennes mobiles 10 min) | 0 % | 0 % |
+| ❌ réfutée | Filtrer les entrées pour éviter les fausses pistes et se concentrer sur les signaux forts de tendance. | suivre (cassure (Donchian) 60 min ou bougie englobante 30 min) | 3 % | 0 % |
+| ❌ réfutée | Utiliser des indicateurs pour identifier les moments propices à entrer dans la tendance haussière du Bitcoin. | suivre (suite de bougies 30 min ou accélération du flux 10 min) | 0 % | 0 % |
+| ❌ réfutée | Diversifier les actifs pour réduire les risques et profiter des tendances haussières de différentes cryptomonnaies. | suivre (divergence prix et volume 30 min ou Ichimoku 60 min) | 0 % | 0 % |
 | ❌ réfutée | Tester la stratégie sur XRP et DOT pour diversifier les tests et valider la pertinence de la stratégie. | jouer contre (élan du Bitcoin 60 min ou écart au Bitcoin 30 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser l'Ichimoku pour détecter les signaux de retournement de tendance plus précis lors de la diminution du volume. | jouer contre (Ichimoku 60 min ou accélération du flux 30 min) | 3 % | 0 % |
 | ❌ réfutée | Test sur des actifs comme BTC et ETH, avec des objectifs de profit plus élevés (1.5%) et des seuils de stop et suiveur ajustés (stop 0.8%, suiveur 1.2%). | jouer contre (élan du Bitcoin 60 min ou bougie englobante 30 min) | 0 % | 0 % |
