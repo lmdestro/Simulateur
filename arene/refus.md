@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-36 refus suivis jusqu'au bout : 20 auraient gagné, 16 auraient perdu. 31 encore suivis.
+38 refus suivis jusqu'au bout : 21 auraient gagné, 17 auraient perdu. 29 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,8 +8,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 12 | 7 | +0.37 % | ⏳ trop tôt (2/12 moments) |
-| stratégie non validée sur cette crypto | 11 | 6 | +0.27 % | ⏳ trop tôt (2/12 moments) |
+| filtre de volume | 13 | 7 | +0.28 % | ⏳ trop tôt (2/12 moments) |
+| stratégie non validée sur cette crypto | 12 | 7 | +0.37 % | ⏳ trop tôt (2/12 moments) |
 | signal un peu trop faible | 9 | 4 | +0.16 % | ⏳ trop tôt (2/12 moments) |
 | confirmation absente | 3 | 3 | +1.64 % | ⏳ trop tôt (1/12 moments) |
 | ordre placé, jamais servi | 1 | 0 | -0.16 % | ⏳ trop tôt (1/12 moments) |
@@ -20,6 +20,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 15:20 | VET Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▁▁▁▁▁▂▃▁▇▆▆█ | 🟢 +36.04 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 30/12 15:19 | TAO Short (banc) | filtre de volume | ▄▄▆▂▁▂▂▃▆▅█▃▅▄▃▁ | 🔴 -19.07 $ | il a d'abord donné +0.73 %, puis s'est retourné ; avec la tendance, marché agité, volume normal |
 | 30/12 15:18 | VET Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▁▁▁▁▁▂▃▁▇█ | 🟢 +32.24 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 30/12 15:18 | VET Short (A18) | signal un peu trop faible | ▁▁▁▂▄▂▄▃▃▃▄▅▇██▃ | 🟢 +13.16 $ | il est monté à +1.94 %, puis en a rendu une partie ; sans tendance, marché normal, volume normal |
 | 30/12 15:17 | AAVE Short (A16) | signal un peu trop faible | █▆▂▂▁ | 🔴 -24.00 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
