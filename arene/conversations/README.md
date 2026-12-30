@@ -4,7 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
-La première séance arrive.
+- [30/12 à 11:45 : suivre la tendance](2026-12-30_11h45.md)
 
 ## Verdicts du labo
 
