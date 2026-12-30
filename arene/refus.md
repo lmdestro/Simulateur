@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-310 refus suivis jusqu'au bout : 168.0 auraient gagné, 142.0 auraient perdu. 66 encore suivis.
+315 refus suivis jusqu'au bout : 172.0 auraient gagné, 143.0 auraient perdu. 61 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,8 +8,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 100 | 49.0 | +0.12 % | ⏳ trop tôt (8/12 moments) |
-| filtre de volume | 97 | 56.0 | +0.24 % | ⏳ trop tôt (9/12 moments) |
+| stratégie non validée sur cette crypto | 104 | 53.0 | +0.18 % | ⏳ trop tôt (9/12 moments) |
+| filtre de volume | 98 | 56.0 | +0.23 % | ⏳ trop tôt (9/12 moments) |
 | signal un peu trop faible | 80 | 47.0 | +0.26 % | ⏳ trop tôt (8/12 moments) |
 | confirmation absente | 15 | 8.0 | +0.18 % | ⏳ trop tôt (5/12 moments) |
 | stratégie pas encore admise | 10 | 7.0 | +0.38 % | ⏳ trop tôt (2/12 moments) |
@@ -22,6 +22,11 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 23:08 | VET Long (A15) | stratégie non validée sur cette crypto | ▃▃▃▃▂▁▁▁▁▂▃▃▄▇▇█ | 🟢 +38.79 $ | il a d'abord reculé de 0.74 % avant de repartir du bon côté ; avec la tendance, marché agité, volume fort |
+| 30/12 23:08 | NEAR Short (banc) | filtre de volume | ▅▆▇█▇▅▃▃▅▆▆▅▇█▄▁ | 🔴 -22.21 $ | il a d'abord donné +0.48 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
+| 30/12 23:07 | CFX Long (A15) | stratégie non validée sur cette crypto | ▂▁▁▁▁▂▂▂▅▅▆▅▅▅▄█ | 🟢 +38.77 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 30/12 23:06 | VET Long (banc) | stratégie non validée sur cette crypto | ▃▃▃▃▂▂▁▁▁▁▃▃▃▄▇█ | 🟢 +36.29 $ | il a d'abord reculé de 0.74 % avant de repartir du bon côté ; avec la tendance, marché agité, volume fort |
+| 30/12 23:05 | CFX Long (banc) | stratégie non validée sur cette crypto | ▂▁▁▁▁▂▂▂▅▆▅▆▆▅▅█ | 🟢 +36.27 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 30/12 22:50 | SUI Long (banc) | filtre de volume | ▂▂▂▁▁▁▁▃▃▃▃▅▇▆▇█ | 🟢 +40.19 $ | il a d'abord reculé de 0.55 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
 | 30/12 22:50 | SUI Long (banc) | filtre de volume | ▂▂▂▁▁▁▁▃▃▃▃▅▇▆▇█ | 🟢 +39.44 $ | il a d'abord reculé de 0.55 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
 | 30/12 22:45 | SUI Long (banc) | filtre de volume | ▂▂▂▁▁▁▁▃▂▃▃▃▅█▆█ | 🟢 +36.02 $ | il a d'abord reculé de 0.56 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
@@ -97,8 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 20:49 | HYPE Short (banc) | filtre de volume | ▇▆▁▂▁▁▁▃▆▂▁▄▇█▇▂ | 🔴 -12.41 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché calme, volume normal |
 | 30/12 20:47 | QNT Long (banc) | stratégie non validée sur cette crypto | ▇▅██▆██▇▄▂▅▆▄▁▄▄ | 🔴 -10.29 $ | il a d'abord donné +0.21 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 30/12 20:45 | SOL Long (banc) | signal un peu trop faible | ▁▂▇▆██▇▆▄▂▄▄▂▃▁▅ | 🟢 +7.20 $ | il est monté à +0.71 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 30/12 20:43 | VET Long (banc) | stratégie non validée sur cette crypto | ▂▁▃▂▃▂▁▂▃▃▂▃▄▅▅█ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
-| 30/12 20:43 | AERO Short (banc) | filtre de volume | ▁▁▃▅▄▄▇██▇█████▇ | 🟢 +24.72 $ | il est monté à +1.48 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
-| 30/12 20:43 | QNT Long (banc) | stratégie non validée sur cette crypto | ▇▄██████▅▂▁▆▃▃▁▁ | 🔴 -12.55 $ | il a d'abord donné +0.20 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 30/12 20:43 | QNT Long (banc) | stratégie non validée sur cette crypto | ▇▄██████▅▂▁▆▃▃▁▁ | 🔴 -12.30 $ | il a d'abord donné +0.21 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 30/12 20:38 | QNT Long (banc) | stratégie non validée sur cette crypto | ▆▂▆▇█▇██▅▃▁▃▄▄▃▂ | 🔴 -10.51 $ | il a d'abord donné +0.21 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
