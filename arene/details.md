@@ -10,7 +10,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 
 - **B25** : ✨ jouer contre ((DMI 300 min ou (stochastique 20 min moins élan de tout le marché 5 min)) moins accélération 5 min) (force 2.43), volume ≥ 1.8 fois la normale, ordre placé 0.433 % en retrait ; stop 0.561 %, objectif 1.592 %, suiveur 1.892 %, 43 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.213 % du prix par trade. Note 1.14. Sur prix inédits : 108 trades, +0.276 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.09. 99944 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 36, réussis : 6 (17 %). Sur un faux marché, où tout est dû à la chance : 2 sur 12 (17 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.09. 105923 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 36, réussis : 6 (17 %). Sur un faux marché, où tout est dû à la chance : 2 sur 12 (17 %).
 
 ## Banc d'essai
 
@@ -49,11 +49,11 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | ✨ suivre (accélération 5 min renforcé par (DMI 10 min 20 min après RSI 60 min)) (force 2.26), tendance 600 min ≥ -3, volume ≥ 1.2 fois la normale, ordre placé 0.442 % en retrait ; stop 0.613 %, objectif 1.809 %, suiveur 2.232 %, 88 min maximum | 2.84 | +0.196 % | +0.514 % | 4 |
 | ✨ suivre (accélération 5 min renforcé par (DMI 10 min 20 min après RSI 60 min)) (force 2.26), tendance 600 min ≥ -3, volume ≥ 1.2 fois la normale, ordre placé 0.442 % en retrait ; stop 0.613 %, objectif 1.809 %, suiveur 2.51 %, 88 min maximum | 2.84 | +0.196 % | +0.514 % | 4 |
 | ✨ suivre (accélération 5 min renforcé par (DMI 10 min 20 min après RSI 60 min)) (force 2.26), tendance 600 min ≥ -3, volume ≥ 1.2 fois la normale, ordre placé 0.442 % en retrait ; stop 0.613 %, objectif 1.809 %, suiveur 2.169 %, 88 min maximum | 2.84 | +0.196 % | +0.514 % | 4 |
+| ✨ suivre (accélération 5 min renforcé par (DMI 10 min 20 min après RSI 60 min)) (force 2.26), tendance 600 min ≥ -3, volume ≥ 1.2 fois la normale, ordre placé 0.442 % en retrait ; stop 0.613 %, objectif 1.809 %, suiveur 2.982 %, 88 min maximum | 2.84 | +0.196 % | +0.514 % | 4 |
+| ✨ suivre (accélération 5 min renforcé par (DMI 10 min 20 min après RSI 60 min)) (force 2.26), tendance 600 min ≥ -3, volume ≥ 1.2 fois la normale, ordre placé 0.442 % en retrait ; stop 0.613 %, objectif 1.809 %, suiveur 2.843 %, 88 min maximum | 2.84 | +0.196 % | +0.514 % | 4 |
 | ✨ suivre (accélération 5 min renforcé par (DMI 10 min 20 min après RSI 60 min)) (force 2.26), volume ≥ 1.2 fois la normale, ordre placé 0.442 % en retrait ; stop 0.613 %, objectif 1.809 %, suiveur 2.232 %, 88 min maximum | 2.83 | +0.190 % | +0.550 % | 4 |
 | ✨ jouer contre ((DMI 300 min ou (VWAP 10 min moins élan de tout le marché 5 min)) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.761 %, objectif 1.33 %, suiveur 1.048 %, 93 min maximum | 2.82 | +0.103 % | +0.205 % | 8 |
-| ✨ jouer contre ((DMI 300 min ou (VWAP 10 min moins élan de tout le marché 5 min)) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.761 %, objectif 1.33 %, suiveur 1.009 %, 93 min maximum | 2.81 | +0.102 % | +0.205 % | 8 |
-| ✨ jouer contre ((DMI 300 min ou (VWAP 10 min moins élan de tout le marché 5 min)) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.761 %, objectif 1.33 %, suiveur 0.942 %, 93 min maximum | 2.81 | +0.097 % | +0.196 % | 8 |
-| ✨ suivre (accélération 5 min moins RSI 60 min) (force 2.1), volume ≥ 1.8 fois la normale, ordre placé 0.442 % en retrait ; stop 0.783 %, objectif 1.649 %, suiveur 2.961 %, 93 min maximum | 2.78 | +0.102 % | +0.491 % | 5 |
+| ✨ suivre (accélération 5 min renforcé par (DMI 10 min 20 min après RSI 60 min)) (force 2.26), tendance 600 min ≥ -3, volume ≥ 1.2 fois la normale, ordre placé 0.442 % en retrait ; stop 0.621 %, objectif 1.809 %, suiveur 2.51 %, 88 min maximum | 2.82 | +0.203 % | +0.511 % | 4 |
 
 ## Pourquoi les trades se ferment
 
@@ -166,5 +166,5 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.0750 %, ETH 0.0753 %, SOL 0.0833 %, XRP 0.0816 %, BNB 0.0859 %, DOGE 0.0857 %, ADA 0.1151 %, LINK 0.0816 %, AVAX 0.0839 %, LTC 0.0875 % de la position (entrée placée 0,02 % ou immédiate 0,055 % plus un demi-spread, sortie immédiate 0,055 % et moitié du spread ; objectif atteint : 0,04 % en tout). 0 ordres jamais servis. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 2058 relevés, 0 erreurs. Labo : 99944 essais réels, 99877 sur faux marché. 
+Technique : 2178 relevés, 0 erreurs. Labo : 105923 essais réels, 105857 sur faux marché. 
 
