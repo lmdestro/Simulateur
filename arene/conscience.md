@@ -1,6 +1,6 @@
 # Conscience du bot
 
-51 trades vécus, 18 échecs expliqués, 0 règles en vigueur.
+56 trades vécus, 22 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,6 +20,10 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 00:40 | ADA Short (sans argent) | -4.07 $ | il était en gain (+0.75 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
+| 00:40 | DOGE Short (sans argent) | -3.67 $ | il était en gain (+0.52 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
+| 00:40 | SOL Short (sans argent) | -2.55 $ | il était en gain (+0.58 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
+| 00:40 | BTC Short (sans argent) | -8.44 $ | il était en gain (+0.39 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 20:06 | AVAX Short | -2.24 $ | il était en gain (+0.32 % du prix) et l'a rendu | sorti trop tôt |
 | 01:15 | ETH Long | -0.24 $ | il était en gain (+0.87 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance de la dernière heure | sorti trop tôt |
 | 21:29 | XRP Long (sans argent) | -8.82 $ | il était en gain (+0.34 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
@@ -46,11 +50,16 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| volume fort contre la tendance | 3 | +0.436 % |
-| marché normal contre la tendance | 3 | +0.436 % |
 | long contre la tendance | 3 | +0.436 % |
+| volume fort contre la tendance | 8 | +0.079 % |
+| marché normal contre la tendance | 8 | +0.079 % |
 
 ## Ce qu'il surveille
 
 | Situation | Trades | Moyenne |
 |---|---|---|
+| création RSI + élan + élan de tout le marché à contre-pied avec volume fort | 5 | -0.136 % |
+| création RSI + élan + élan de tout le marché à contre-pied contre la tendance | 5 | -0.136 % |
+| création RSI + élan + élan de tout le marché à contre-pied en marché normal | 5 | -0.136 % |
+| création RSI + élan + élan de tout le marché à contre-pied entre 20 h et 24 h | 5 | -0.136 % |
+| short contre la tendance | 5 | -0.136 % |

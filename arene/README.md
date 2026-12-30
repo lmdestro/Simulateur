@@ -1,6 +1,6 @@
 # Solde : 1055.78 $
 
-Argent libre : **1055.78 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 00:35.
+Argent libre : **1055.78 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 00:40.
 
 ✅ Trades gagnants : **27.0** &nbsp; ❌ Trades perdants : **14.0**
 
@@ -29,20 +29,20 @@ Aucun trade ouvert. 2 stratégies guettent, 92 cryptos surveillées.
 
 ## Entraînement sans argent
 
-4 apprenties, 14 trades d'essai ouverts. Terminés : 6 gagnants, 6 perdants, résultat s'ils avaient été joués : +83.88 $.
+4 apprenties, 9 trades d'essai ouverts. Terminés : 7 gagnants, 10 perdants, résultat s'ils avaient été joués : +66.93 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
+| 00:40 | LINK Short (A17) | 🟢 +1.78 $ |
+| 00:40 | ADA Short (A17) | 🔴 -4.07 $ |
+| 00:40 | DOGE Short (A17) | 🔴 -3.67 $ |
+| 00:40 | SOL Short (A17) | 🔴 -2.55 $ |
+| 00:40 | BTC Short (A17) | 🔴 -8.44 $ |
 | 18:05 | AVAX Short (A15) | 🟢 +38.74 $ |
-| 10:31 | LINK Long (A5) | 🟢 +16.53 $ |
-| 21:29 | XRP Long (A5) | 🔴 -8.82 $ |
-| 21:10 | DOGE Long (A8) | 🟢 +1.99 $ |
-| 21:10 | XRP Long (A8) | 🔴 -4.47 $ |
-| 16:21 | DOGE Long (A8) | 🔴 -23.74 $ |
 
-🧠 [Sa conscience](conscience.md) : 18 échecs expliqués, 0 règles apprises, confiance en lui 87 %.
+🧠 [Sa conscience](conscience.md) : 22 échecs expliqués, 0 règles apprises, confiance en lui 87 %.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 382 suivis jusqu'au bout, 209.0 auraient gagné, 173.0 auraient perdu. 82 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 393 suivis jusqu'au bout, 217.0 auraient gagné, 176.0 auraient perdu. 71 en cours.
 
 💬 [Conversations de Barjot et Nora](conversations/README.md) : 13 séances enregistrées.
 

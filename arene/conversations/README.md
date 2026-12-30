@@ -22,6 +22,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Simplifier la stratégie en utilisant le volume bas et l'indicateur RSI. | suivre (flux d'ordres 600 min et RSI 5 min) | 0 % | 0 % |
+| ❌ réfutée | Intégrer l'indicateur RSI pour détecter les conditions de surachat/vente. | suivre (VWAP 60 min et RSI 60 min) | 0 % | 0 % |
+| ❌ réfutée | Utiliser le volume bas et l'indicateur RSI pour générer des signaux de trade. | suivre (VWAP 300 min et RSI 5 min) | 0 % | 0 % |
 | ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par l'absorption de la foule et l'accélération du prix. | jouer contre (absorption 30 min et accélération 5 min) | 0 % | 0 % |
 | ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par une croissance continue des prix ou des volumes. | jouer contre (moyennes mobiles 10 min et Ichimoku 60 min) | 0 % | 0 % |
 | ❌ réfutée | Attendre une stabilisation de la liquidité avec un volume supérieur à la normale pour confirmer la reprise. | jouer contre (cassure (Donchian) 60 min et VWAP 60 min) | 0 % | 0 % |
