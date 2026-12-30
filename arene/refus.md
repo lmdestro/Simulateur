@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-269 refus suivis jusqu'au bout : 141.0 auraient gagné, 128.0 auraient perdu. 72 encore suivis.
+271 refus suivis jusqu'au bout : 143.0 auraient gagné, 128.0 auraient perdu. 70 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,10 +8,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 87 | 40.0 | +0.06 % | ⏳ trop tôt (8/12 moments) |
+| stratégie non validée sur cette crypto | 88 | 41.0 | +0.07 % | ⏳ trop tôt (8/12 moments) |
 | filtre de volume | 81 | 47.0 | +0.18 % | ⏳ trop tôt (8/12 moments) |
 | signal un peu trop faible | 74 | 42.0 | +0.20 % | ⏳ trop tôt (7/12 moments) |
-| confirmation absente | 10 | 5 | +0.22 % | ⏳ trop tôt (5/12 moments) |
+| confirmation absente | 11 | 6 | +0.25 % | ⏳ trop tôt (5/12 moments) |
 | stratégie pas encore admise | 10 | 7 | +0.38 % | ⏳ trop tôt (2/12 moments) |
 | ordre placé, jamais servi | 4 | 0 | -0.30 % | ⏳ trop tôt (2/12 moments) |
 | filtre de tendance | 3 | 0 | -0.73 % | ⏳ trop tôt (2/12 moments) |
@@ -22,6 +22,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 21:52 | POL Long (banc) | confirmation absente | ▁▁▂▂▄▄▆█▇▇█▇▇▆█▅ | 🟢 +14.60 $ | il est monté à +1.33 %, puis en a rendu une partie ; sans tendance, marché normal, volume fort |
+| 30/12 21:52 | POL Long (banc) | stratégie non validée sur cette crypto | ▁▁▂▂▄▄▆█▇▇█▇▇▆█▅ | 🟢 +14.60 $ | il est monté à +1.33 %, puis en a rendu une partie ; sans tendance, marché normal, volume fort |
 | 30/12 21:47 | CFX Long (A15) | stratégie non validée sur cette crypto | █▇▇▅▅▂▄▆▆▅▃▃▄▃▄▁ | 🔴 -33.11 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 30/12 21:46 | CFX Long (B26) | confirmation absente | █▇▇▅▅▂▂▆▆▄▃▂▃▃▄▁ | 🔴 -31.93 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 30/12 21:42 | APT Long (banc) | stratégie non validée sur cette crypto | ▁▂▂▅▅▅▆▆▅▅▅▄▅▅▆█ | 🟢 +36.01 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
@@ -100,5 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 19:13 | LUNC Long (B26) | stratégie non validée sur cette crypto | █▇▇▇▇▄▄▄▄▄▅▅▄▄▃▁ | 🔴 -31.33 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
 | 30/12 19:12 | QNT Long (banc) | signal un peu trop faible | █▅▃▂▁ | 🔴 -18.68 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 30/12 19:12 | QNT Long (B25) | stratégie non validée sur cette crypto | █▅▃▁▁ | 🔴 -16.58 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 30/12 19:12 | LDO Short (A15) | stratégie non validée sur cette crypto | ▂▂▁▂▂▃▂▄▄▄▃▄▄▄▆█ | 🟢 +38.74 $ | il a d'abord reculé de 0.53 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
-| 30/12 19:12 | LDO Short (B26) | stratégie non validée sur cette crypto | ▂▂▁▂▂▃▂▄▄▄▃▄▄▄▅█ | 🟢 +44.49 $ | il a d'abord reculé de 0.53 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
