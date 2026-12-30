@@ -11,7 +11,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B25** : ✨ jouer contre ((DMI 300 min ou (stochastique 20 min moins élan de tout le marché 5 min)) moins accélération 5 min) (force 2.43), volume ≥ 1.8 fois la normale, ordre placé 0.433 % en retrait ; stop 0.561 %, objectif 1.592 %, suiveur 1.892 %, 43 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.213 % du prix par trade. Note 1.04. Sur prix inédits : 108 trades, +0.276 % en moyenne.
 - **B26** : ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou repli dans la tendance 120 min)) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.1 % en retrait ; stop 1.153 %, objectif 1.822 %, suiveur 1.737 %, 272 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.364 % du prix par trade. Note 2.56. Sur prix inédits : 36 trades, +0.746 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.09. 145157 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 48, réussis : 9 (19 %). Sur un faux marché, où tout est dû à la chance : 2 sur 13 (15 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.09. 149657 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 48, réussis : 9 (19 %). Sur un faux marché, où tout est dû à la chance : 2 sur 13 (15 %).
 
 ## Banc d'essai
 
@@ -47,14 +47,14 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou repli dans la tendance 120 min)) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.085 % en retrait ; stop 1.153 %, objectif 1.619 %, suiveur 2.312 %, 272 min maximum | 3.09 | +0.223 % | +0.478 % | 4 |
 | ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (repli dans la tendance 120 min moins élan du Bitcoin 5 min))) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.1 % en retrait ; stop 1.2 %, objectif 1.619 %, suiveur 1.696 %, 192 min maximum | 2.96 | +0.228 % | +0.711 % | 5 |
-| ✨ jouer contre ((DMI 300 min ou VWAP 10 min) moins accélération 5 min) (force 2.06), volume ≥ 1.8 fois la normale, ordre placé 0.432 % en retrait ; stop 1.062 %, objectif 1.482 %, suiveur 1.908 %, 93 min maximum | 2.92 | +0.036 % | +0.349 % | 7 |
-| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (repli dans la tendance 120 min moins élan du Bitcoin 5 min))) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.1 % en retrait ; stop 1.153 %, objectif 1.619 %, suiveur 1.696 %, 192 min maximum | 2.90 | +0.219 % | +0.701 % | 5 |
-| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (repli dans la tendance 120 min moins élan du Bitcoin 5 min))) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.1 % en retrait ; stop 1.153 %, objectif 1.619 %, suiveur 1.613 %, 192 min maximum | 2.90 | +0.219 % | +0.701 % | 5 |
-| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus Chaikin 300 min) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.096 % en retrait ; stop 1.171 %, objectif 1.816 %, suiveur 1.96 %, 236 min maximum | 2.89 | +0.254 % | +0.410 % | 3 |
-| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus Chaikin 300 min) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.096 % en retrait ; stop 1.171 %, objectif 1.816 %, suiveur 1.908 %, 236 min maximum | 2.89 | +0.254 % | +0.410 % | 3 |
-| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus Chaikin 300 min) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.096 % en retrait ; stop 1.171 %, objectif 1.816 %, suiveur 2.784 %, 236 min maximum | 2.89 | +0.254 % | +0.410 % | 3 |
-| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus Chaikin 300 min) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.096 % en retrait ; stop 1.171 %, objectif 1.816 %, suiveur 3 %, 236 min maximum | 2.89 | +0.254 % | +0.410 % | 3 |
+| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (repli dans la tendance 120 min moins élan du Bitcoin 5 min))) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.1 % en retrait ; stop 1.2 %, objectif 1.619 %, suiveur 2.312 %, 192 min maximum | 2.96 | +0.228 % | +0.711 % | 5 |
+| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (repli dans la tendance 120 min moins élan du Bitcoin 5 min))) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.1 % en retrait ; stop 1.2 %, objectif 1.619 %, suiveur 1.47 %, 192 min maximum | 2.95 | +0.229 % | +0.691 % | 5 |
+| ✨ jouer contre (((élan de tout le marché 30 min ou DMI 60 min) 20 min après élan 5 min) ou accélération du flux 10 min) (force 2.23), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.568 % en retrait ; stop 0.755 %, objectif 1.303 %, suiveur 1.008 %, 55 min maximum | 2.95 | +0.199 % | +0.151 % | 4 |
+| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou repli dans la tendance 120 min)) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.085 % en retrait ; stop 1.153 %, objectif 1.738 %, suiveur 2.312 %, 272 min maximum | 2.95 | +0.218 % | +0.356 % | 4 |
+| ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (repli dans la tendance 120 min moins élan du Bitcoin 5 min))) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.096 % en retrait ; stop 1.2 %, objectif 1.715 %, suiveur 1.696 %, 192 min maximum | 2.94 | +0.211 % | +0.660 % | 5 |
+| ✨ jouer contre ((élan de tout le marché 30 min 20 min après élan 5 min) ou ((DMI 300 min ou VWAP 10 min) moins accélération 5 min)) (force 2.25), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.561 % en retrait ; stop 0.66 %, objectif 1.369 %, suiveur 1.18 %, 98 min maximum | 2.93 | +0.134 % | +0.078 % | 6 |
 
 ## Pourquoi les trades se ferment
 
@@ -168,5 +168,5 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 Coût compté par trade, aller-retour : BTC 0.0750 %, ETH 0.0753 %, SOL 0.0833 %, XRP 0.0816 %, BNB 0.0859 %, DOGE 0.0857 %, ADA 0.1151 %, LINK 0.0816 %, AVAX 0.0839 %, LTC 0.0875 % de la position (entrée placée 0,02 % ou immédiate 0,055 % plus un demi-spread, sortie immédiate 0,055 % et moitié du spread ; objectif atteint : 0,04 % en tout). 0 ordres jamais servis. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 3014 relevés, 0 erreurs. Labo : 145157 essais réels, 145060 sur faux marché. 
+Technique : 3134 relevés, 0 erreurs. Labo : 149657 essais réels, 149560 sur faux marché. 
 
