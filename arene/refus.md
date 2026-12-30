@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-395 refus suivis jusqu'au bout : 219.0 auraient gagné, 176.0 auraient perdu. 98 encore suivis.
+397 refus suivis jusqu'au bout : 221.0 auraient gagné, 176.0 auraient perdu. 96 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,9 +10,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | filtre de volume | 139 | 86.0 | +0.42 % | ⏳ trop tôt (11/12 moments) |
 | stratégie non validée sur cette crypto | 127 | 67.0 | +0.22 % | ⏳ trop tôt (10/12 moments) |
-| signal un peu trop faible | 88 | 49.0 | +0.19 % | ⏳ trop tôt (10/12 moments) |
+| signal un peu trop faible | 89 | 50.0 | +0.19 % | ⏳ trop tôt (10/12 moments) |
 | confirmation absente | 16 | 8.0 | +0.09 % | ⏳ trop tôt (6/12 moments) |
-| stratégie pas encore admise | 12 | 8.0 | +0.32 % | ⏳ trop tôt (3/12 moments) |
+| stratégie pas encore admise | 13 | 9.0 | +0.31 % | ⏳ trop tôt (3/12 moments) |
 | ordre placé, jamais servi | 7 | 0 | -0.42 % | ⏳ trop tôt (3/12 moments) |
 | filtre de tendance | 4 | 1 | -0.03 % | ⏳ trop tôt (3/12 moments) |
 | déjà trop de trades dans le même sens | 2 | 0 | -0.07 % | ⏳ trop tôt (1/12 moments) |
@@ -23,6 +23,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 00:53 | XRP Long (banc) | stratégie pas encore admise | ▃▁▁▂▃▁▁▃▂▁▂▂▄█▄▅ | 🟢 +2.39 $ | il est monté à +0.46 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
+| 31/12 00:53 | XRP Long (banc) | signal un peu trop faible | ▃▁▁▂▃▁▁▃▂▁▂▂▄█▄▅ | 🟢 +2.39 $ | il est monté à +0.46 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
 | 31/12 00:45 | NEAR Short (banc) | stratégie non validée sur cette crypto | ▃▃▃▄▁▅▆▆▇▄▇▇▇▇█▆ | 🟢 +10.53 $ | il a d'abord reculé de 0.45 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
 | 31/12 00:43 | TAO Long (banc) | filtre de volume | ▁▃▁▂▄▂▃▅▇█▇▆▇█▇█ | 🟢 +39.12 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume faible |
 | 31/12 00:39 | NEAR Short (banc) | stratégie non validée sur cette crypto | ▁▁▅▂▃▄▃▆█▇▅▇▇█▇▃ | 🟢 +2.92 $ | il a d'abord reculé de 0.46 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
@@ -101,5 +103,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 23:10 | SUI Long (banc) | filtre de volume | ▂▂▁▁▁▂▂▃▄▅▅▆▆▅▅█ | 🟢 +52.51 $ | il a d'abord reculé de 0.55 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
 | 30/12 23:10 | AERO Long (A15) | filtre de volume | ▂▂▂▃▄▃▂▂▁▁▂▄▆▅▄█ | 🟢 +38.73 $ | il a d'abord reculé de 0.87 % avant de repartir du bon côté ; avec la tendance, marché normal, volume faible |
 | 30/12 23:10 | AERO Long (B26) | filtre de volume | ▂▂▂▃▄▃▂▁▁▁▂▃▅▅▄█ | 🟢 +44.48 $ | il a d'abord reculé de 0.87 % avant de repartir du bon côté ; avec la tendance, marché normal, volume faible |
-| 30/12 23:10 | AVAX Long (A15) | filtre de volume | ▁▁▃▃▃▃▃▃▁▁▁▂▄▅▆█ | 🟢 +38.72 $ | il est monté à +1.74 %, puis en a rendu une partie ; sans tendance, marché normal, volume normal |
-| 30/12 23:10 | SUI Long (A15) | stratégie non validée sur cette crypto | ▃▁▂▄▄▄▄▃▃▂▁▂▃▅▇█ | 🟢 +38.71 $ | il a d'abord reculé de 1.07 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
