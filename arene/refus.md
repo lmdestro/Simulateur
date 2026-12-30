@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-116 refus suivis jusqu'au bout : 55 auraient gagné, 61 auraient perdu. 91 encore suivis.
+120 refus suivis jusqu'au bout : 59 auraient gagné, 61 auraient perdu. 87 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,10 +8,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 40 | 18 | -0.04 % | ⏳ trop tôt (3/12 moments) |
+| stratégie non validée sur cette crypto | 42 | 20 | +0.02 % | ⏳ trop tôt (4/12 moments) |
 | filtre de volume | 37 | 18 | +0.13 % | ⏳ trop tôt (4/12 moments) |
-| signal un peu trop faible | 26 | 15 | +0.41 % | ⏳ trop tôt (3/12 moments) |
-| confirmation absente | 7 | 4 | +0.46 % | ⏳ trop tôt (2/12 moments) |
+| signal un peu trop faible | 27 | 16 | +0.44 % | ⏳ trop tôt (4/12 moments) |
+| confirmation absente | 8 | 5 | +0.60 % | ⏳ trop tôt (3/12 moments) |
 | ordre placé, jamais servi | 4 | 0 | -0.30 % | ⏳ trop tôt (2/12 moments) |
 | filtre de tendance | 2 | 0 | -0.69 % | ⏳ trop tôt (1/12 moments) |
 
@@ -21,6 +21,10 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 17:20 | FIL Short (banc) | stratégie non validée sur cette crypto | ▂▂▁▁▃▃▂▅▂▁▂▂▂▆██ | 🟢 +17.58 $ | il est monté à +0.97 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
+| 30/12 17:20 | JUP Short (banc) | signal un peu trop faible | ▂▁▁▁▄▅▄▆▄▂▃▄▃▇██ | 🟢 +29.24 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume fort |
+| 30/12 17:19 | VET Short (banc) | confirmation absente | ▂▁▂▂▃▄▃▂▄▄▅▅▅▅▇█ | 🟢 +39.33 $ | il a d'abord reculé de 0.34 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
+| 30/12 17:19 | VET Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▃▃▄▃▃▄▄▅▅▅▅▇█ | 🟢 +38.77 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 30/12 17:15 | VET Long (A15) | confirmation absente | ▆▆▆▃█▆██▇▅▆▆▅▄▅▁ | 🔴 -32.76 $ | il a d'abord donné +0.66 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 30/12 17:15 | VET Long (B26) | stratégie non validée sur cette crypto | ▆▆▆▃█▆██▇▅▆▆▅▄▅▁ | 🔴 -31.59 $ | il a d'abord donné +0.66 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 30/12 17:11 | PYTH Short (B26) | stratégie non validée sur cette crypto | ▁▁▁▁▃▃▂▃▄▃▇▅▅▆▆█ | 🟢 +44.51 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
@@ -97,7 +101,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 15:27 | STRK Short (A15) | signal un peu trop faible | ▂▂▁▁▂▅▄▂▁▂▃▄▄█▆ | 🟢 +38.79 $ | il est monté à +2.31 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 30/12 15:27 | STRK Short (B26) | signal un peu trop faible | ▂▂▁▁▂▅▄▂▁▂▃▄▄█▇ | 🟢 +44.54 $ | il est monté à +2.31 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 30/12 15:25 | DASH Short (B26) | filtre de volume | ▄▆▄▅▅▅▇▆▇█▇▆█▄▁▁ | 🔴 -31.45 $ | il a d'abord donné +1.59 %, puis s'est retourné ; contre la tendance, marché agité, volume normal |
-| 30/12 15:24 | WIF Long (A16) | filtre de volume | ▅▇▆▆▇█▇█▅█▆▄▅▄▂▁ | 🔴 -25.00 $ | il a d'abord donné +0.62 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
-| 30/12 15:22 | VET Long (banc) | stratégie non validée sur cette crypto | ▂▂▂▁▂▁▁▁▁▂▃███▆▅ | 🟢 +11.26 $ | il est monté à +1.03 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
-| 30/12 15:20 | VET Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▁▁▁▁▁▂▃▁▇▆▆█ | 🟢 +36.04 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 30/12 15:19 | TAO Short (banc) | filtre de volume | ▄▄▆▂▁▂▂▃▆▅█▃▅▄▃▁ | 🔴 -19.07 $ | il a d'abord donné +0.73 %, puis s'est retourné ; avec la tendance, marché agité, volume normal |
