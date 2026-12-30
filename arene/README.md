@@ -1,6 +1,6 @@
 # Solde : 1055.78 $
 
-Argent libre : **1055.78 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 00:40.
+Argent libre : **1005.78 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 00:45.
 
 ✅ Trades gagnants : **27.0** &nbsp; ❌ Trades perdants : **14.0**
 
@@ -10,7 +10,9 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **+19.23 $** en 4 trades
 
 ## Trades ouverts
 
-Aucun trade ouvert. 2 stratégies guettent, 92 cryptos surveillées.
+| Trade | Entrée → actuel | Misé | PNL |
+|---|---|---|---|
+| **BTC** Short x50 | ordre placé à 50 025.09 $ | 50 $ | ⏳ en attente |
 
 ## Derniers trades fermés
 
@@ -42,7 +44,7 @@ Aucun trade ouvert. 2 stratégies guettent, 92 cryptos surveillées.
 
 🧠 [Sa conscience](conscience.md) : 22 échecs expliqués, 0 règles apprises, confiance en lui 87 %.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 393 suivis jusqu'au bout, 217.0 auraient gagné, 176.0 auraient perdu. 71 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 394 suivis jusqu'au bout, 218.0 auraient gagné, 176.0 auraient perdu. 100 en cours.
 
 💬 [Conversations de Barjot et Nora](conversations/README.md) : 13 séances enregistrées.
 
