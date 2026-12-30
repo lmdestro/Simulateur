@@ -1,6 +1,6 @@
-# Solde : 1048.10 $
+# Solde : 1053.34 $
 
-Argent libre : **952.75 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 19:52.
+Argent libre : **952.75 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 19:57.
 
 ✅ Trades gagnants : **26** &nbsp; ❌ Trades perdants : **13**
 
@@ -12,8 +12,8 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **+16.20 $** en 2 trades
 
 | Trade | Entrée → actuel | Misé | PNL |
 |---|---|---|---|
-| **SOL** Short x50 | 58.834 $ → 58.825 $ | 50 $ | 🔴 **-1.74 $** (-3 %) |
-| **AVAX** Short x50 | 5.5067 $ → 5.5085 $ | 50 $ | 🔴 **-2.92 $** (-6 %) |
+| **SOL** Short x50 | 58.834 $ → 58.755 $ | 50 $ | 🟢 **+1.23 $** (+2 %) |
+| **AVAX** Short x50 | 5.5067 $ → 5.5035 $ | 50 $ | 🔴 **-0.65 $** (-1 %) |
 
 ## Derniers trades fermés
 
