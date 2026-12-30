@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-203 refus suivis jusqu'au bout : 110.0 auraient gagné, 93.0 auraient perdu. 85 encore suivis.
+204 refus suivis jusqu'au bout : 110.0 auraient gagné, 94.0 auraient perdu. 84 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 66 | 33.0 | +0.10 % | ⏳ trop tôt (6/12 moments) |
+| stratégie non validée sur cette crypto | 67 | 33.0 | +0.10 % | ⏳ trop tôt (6/12 moments) |
 | signal un peu trop faible | 62 | 36.0 | +0.28 % | ⏳ trop tôt (6/12 moments) |
 | filtre de volume | 55 | 31.0 | +0.21 % | ⏳ trop tôt (6/12 moments) |
 | confirmation absente | 9 | 5 | +0.39 % | ⏳ trop tôt (4/12 moments) |
@@ -22,6 +22,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 20:10 | VET Long (banc) | stratégie non validée sur cette crypto | ▁▄▅▇▅▆█▆▅▆▄▆▆▅▅▁ | 🔴 -0.49 $ | il a d'abord donné +1.11 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 30/12 20:01 | QNT Long (banc) | signal un peu trop faible | ▇██▁▃▄▇▆▇▅▆█▇▆▄▅ | 🔴 -5.17 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
 | 30/12 19:39 | XRP Short (A16) | signal un peu trop faible | ▁▂▁▃▃▄▅▅▅▅▅▅▆▇█▆ | 🟢 +32.59 $ | il est monté à +2.00 %, puis en a rendu une partie ; sans tendance, marché normal, volume fort |
 | 30/12 19:39 | ETH Short (A16) | filtre de volume | ▁▁▁▃▂▃▃▃▄▄▄▄▅▇█▅ | 🟢 +33.79 $ | il est monté à +2.31 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
@@ -101,4 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 17:31 | NEAR Short (A18) | signal un peu trop faible | ▅▅▃▄▄▅▄▇██▆▃▄▄▂▁ | 🔴 -16.90 $ | il a d'abord donné +0.39 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 30/12 17:31 | PYTH Short (B25) | stratégie non validée sur cette crypto | ▂▁▁▁▁▂▂▄▅▅█▆▇█▇▆ | 🟢 +11.22 $ | il a d'abord reculé de 0.26 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
 | 30/12 17:31 | ENA Short (B25) | signal un peu trop faible | ▂▁▁▁▁▁▁▂▄▇▇█▆█▅▅ | 🟢 +9.88 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; sans tendance, marché normal, volume fort |
-| 30/12 17:31 | LINK Short (B25) | signal un peu trop faible | ▂▁▁▁▂▃▂▅▆▅██▆█▅▆ | 🟢 +6.04 $ | il a d'abord reculé de 0.25 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
