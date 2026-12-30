@@ -22,7 +22,7 @@ import refus as R
 API = "https://data-api.binance.vision/api/v3"
 COINS = ("BTC", "ETH", "SOL", "XRP", "BNB", "DOGE", "ADA", "LINK", "AVAX", "LTC")      # les dix cryptos de référence, sur lesquelles le labo cherche
 GECKO = "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=250&page=1"
-EXCLUS = set("U USDT USDC DAI USDE USDS FDUSD TUSD USD1 PYUSD BUSD USDP RLUSD USDD USDG EURC EURI EUR AEUR XUSD BFUSD USTC PAXG XAUT WBTC WETH WBETH STETH WSTETH BNSOL CBBTC WEETH".split())
+EXCLUS = set("U USDT USDC DAI USDE USDS FDUSD TUSD USD1 PYUSD BUSD USDP RLUSD USDD USDG EURC EURI EUR AEUR XUSD BFUSD USTC PAXG XAUT WBTC WETH WBETH STETH WSTETH BNSOL CBBTC WEETH NVDAB SPCXB CRCLB TSLAB AAPLB MSTRB COINB HOODB GOOGLB METAB AMZNB MSFTB SPYB QQQB".split())
 TAILLE, HISTOIRE_LARGE = 100, 20 * 1440        # cryptos surveillées ; minutes de prix gardées pour les 90 autres
 COUT_MAX = 0.0016                              # au-delà, le spread mange tout : crypto trop chère à trader
 DOSSIER = Path(os.environ.get("DOSSIER", "arene"))
@@ -60,7 +60,7 @@ class Marche:
     """Prix publics Binance : bougies d'une minute pour décider, d'une seconde pour surveiller les trades ouverts."""
     def __init__(self, lire=lire, horloge=time.time):
         self.lire, self.horloge, self.fils = lire, horloge, ThreadPoolExecutor(24)
-        self.univers, self.minutes, self.suivies, self.verrou, self.prochain, self.vus = list(COINS), {}, set(), threading.Lock(), 0.0, set()
+        self.univers, self.minutes, self.suivies, self.verrou, self.prochain, self.vus, self.gardees = list(COINS), {}, set(), threading.Lock(), 0.0, set(), []
         self.t, self.X, self.cote, self.ecart, self.ts = {}, {}, {}, {c: 0.00002 for c in COINS}, {}
         self.erreurs = self.releves = 0
 
@@ -82,12 +82,14 @@ class Marche:
 
     def choisir(self, gardees=()):
         """Les 100 plus grosses cryptos échangées sur Binance, sans stables ni copies d'une autre crypto."""
+        self.gardees = list(gardees)
         cap = self.essai(GECKO) or []
         info = self.essai(f"{API}/ticker/24hr?type=MINI") or []
         volumes = {x["symbol"][:-4]: float(x["quoteVolume"]) for x in info if x["symbol"].endswith("USDT") and float(x["quoteVolume"]) > 0}
-        noms = [str(x.get("symbol", "")).upper() for x in cap] or sorted(volumes, key=lambda c: -volumes[c])
+        action = lambda x: any(m in str(x.get("name", "")).lower() for m in ("stock", "tokenized", "ondo tokenized", "etf"))      # une action emballée n'est pas une crypto
+        noms = [str(x.get("symbol", "")).upper() for x in cap if not action(x)] or sorted(volumes, key=lambda c: -volumes[c])
         bons = [c for c in dict.fromkeys([*COINS, *noms]) if c in volumes and c not in EXCLUS and c.isalnum() and c.isascii()]
-        self.univers = list(dict.fromkeys([*COINS, *bons[:TAILLE], *gardees]))
+        self.univers = list(dict.fromkeys([*COINS, *bons[:TAILLE + 20], *gardees]))      # 20 de réserve : certaines sont trop récentes
 
     def charger(self):
         fin = int(self.horloge()) // 60 * 60                 # la minute en cours n'est pas terminée
@@ -102,13 +104,18 @@ class Marche:
         lots = {c: {} for c in self.univers}
         for c, r in self.fils.map(un, [(c, d) for c in self.univers for d in range(fin - duree[c] * 60, fin, 60000)]):
             lots[c].update({x[0]: x for x in r if x[0] < fin})
+        gardees, places = set(self.gardees), TAILLE
         for c in list(self.univers):
+            if places <= 0 and c not in gardees:
+                self.univers.remove(c)
+                continue
             actives = sum(x[5] > 0 for x in lots[c].values())
             if c in COINS and len(lots[c]) < HISTOIRE * 0.8:
                 raise SystemExit(f"Historique {c} incomplet : {len(lots[c])} minutes.")
             if c not in COINS and (len(lots[c]) < duree[c] * 0.95 or actives < duree[c] * 0.5):      # trop récente, ou presque jamais échangée
                 self.univers.remove(c)
                 continue
+            places -= 1
             t0, t1 = fin - duree[c] * 60, max(lots[c])
             self.X[c], self.t[c] = np.array([x[1:] for x in self.remplir(lots[c], t0, t1, lots[c][min(lots[c])][4])]).T.copy(), t1
 
