@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-354 refus suivis jusqu'au bout : 196.0 auraient gagné, 158.0 auraient perdu. 116 encore suivis.
+355 refus suivis jusqu'au bout : 196.0 auraient gagné, 159.0 auraient perdu. 115 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -13,7 +13,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | signal un peu trop faible | 84 | 48.0 | +0.23 % | ⏳ trop tôt (9/12 moments) |
 | confirmation absente | 16 | 8.0 | +0.09 % | ⏳ trop tôt (6/12 moments) |
 | stratégie pas encore admise | 10 | 7.0 | +0.38 % | ⏳ trop tôt (2/12 moments) |
-| ordre placé, jamais servi | 4 | 0 | -0.30 % | ⏳ trop tôt (2/12 moments) |
+| ordre placé, jamais servi | 5 | 0 | -0.37 % | ⏳ trop tôt (3/12 moments) |
 | filtre de tendance | 4 | 1 | -0.03 % | ⏳ trop tôt (3/12 moments) |
 
 Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans ce filtre : 0 fois jusqu'ici.
@@ -22,6 +22,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 30/12 23:50 | ETH Long (B25) | ordre placé, jamais servi | ██▆▅▅▃▃▄▂▂▁▄▃▂▂▁ | 🔴 -17.06 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
 | 30/12 23:47 | XPL Long (banc) | stratégie non validée sur cette crypto | ▇▆▆▆██▇▅▃▂▂▂▂▁▁ | 🔴 -22.63 $ | il a d'abord donné +0.22 %, puis s'est retourné ; avec la tendance, marché agité, volume fort |
 | 30/12 23:42 | ENA Short (banc) | stratégie non validée sur cette crypto | ▁▁▂▃▅▆▄▅▇▆▆▄█▇▇█ | 🟢 +36.04 $ | il est monté à +2.06 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 30/12 23:42 | QNT Long (banc) | stratégie non validée sur cette crypto | █▆▇▇▄▅▆▆▅▄▃▂▅▂▂▁ | 🔴 -22.34 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
@@ -101,4 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 22:01 | VET Long (B26) | stratégie non validée sur cette crypto | ▃▃▂▃▄▅▄▃▃▁▁▁▂▃▆█ | 🟢 +44.53 $ | il a d'abord reculé de 0.68 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
 | 30/12 22:01 | POL Long (banc) | confirmation absente | ▁▁▂▁▄▅██▆█▇▇██▆▇ | 🟢 +24.94 $ | il est monté à +1.33 %, puis en a rendu une partie ; sans tendance, marché normal, volume fort |
 | 30/12 22:00 | CRV Long (banc) | filtre de volume | ▃▁▃▆▆▅█▅▅▇█▄▅▆▁▁ | 🔴 -7.30 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume faible |
-| 30/12 22:00 | CRV Long (banc) | filtre de volume | ▃▁▃▆▆▅█▅▅▇█▄▅▆▁▁ | 🔴 -7.05 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume faible |
