@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-381 refus suivis jusqu'au bout : 209.0 auraient gagné, 172.0 auraient perdu. 84 encore suivis.
+382 refus suivis jusqu'au bout : 209.0 auraient gagné, 173.0 auraient perdu. 82 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | filtre de volume | 131 | 79.0 | +0.37 % | ⏳ trop tôt (10/12 moments) |
-| stratégie non validée sur cette crypto | 122 | 64.0 | +0.23 % | ⏳ trop tôt (10/12 moments) |
+| stratégie non validée sur cette crypto | 123 | 64.0 | +0.22 % | ⏳ trop tôt (10/12 moments) |
 | signal un peu trop faible | 87 | 49.0 | +0.20 % | ⏳ trop tôt (10/12 moments) |
 | confirmation absente | 16 | 8.0 | +0.09 % | ⏳ trop tôt (6/12 moments) |
 | stratégie pas encore admise | 12 | 8.0 | +0.32 % | ⏳ trop tôt (3/12 moments) |
@@ -23,6 +23,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 00:26 | BCH Long (banc) | stratégie non validée sur cette crypto | ███▇█▆▅▃▁▃▄▅▁▆▇▅ | 🔴 -7.76 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume fort |
 | 31/12 00:24 | KAIA Long (banc) | signal un peu trop faible | ▂▂▁▂▁▁▁▃▄▄▄▅▅▅██ | 🟢 +11.74 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume normal |
 | 31/12 00:24 | ETH Long (banc) | stratégie pas encore admise | ▇██▇█▇▇▅▁▁▃▃▄▄▆▂ | 🔴 -9.13 $ | il a d'abord donné +0.20 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 31/12 00:21 | BTC Long (banc) | stratégie pas encore admise | ▁▇▄▁▂█▇▅▅▃▃▆█▆██ | 🟢 +9.73 $ | il est monté à +0.56 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
@@ -102,4 +103,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 30/12 22:37 | AERO Short (banc) | signal un peu trop faible | ▇████▆▃▂▁▁ | 🔴 -20.74 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume normal |
 | 30/12 22:37 | AERO Short (banc) | stratégie non validée sur cette crypto | ▇████▆▄▂▁▁ | 🔴 -22.59 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume normal |
 | 30/12 22:37 | AERO Short (banc) | stratégie non validée sur cette crypto | █████▆▃▂▁▁ | 🔴 -23.01 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
-| 30/12 22:37 | SUI Long (banc) | filtre de volume | ▂▂▂▂▂▁▁▁▃▃▃▃▄▄▆█ | 🟢 +32.23 $ | il a d'abord reculé de 0.55 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
