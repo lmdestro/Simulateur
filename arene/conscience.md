@@ -1,12 +1,12 @@
 # Conscience du bot
 
-45 trades vécus, 16 échecs expliqués, 0 règles en vigueur.
+48 trades vécus, 17 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Pas encore de prévision vérifiée.
-Confiance qu'il s'accorde : **60 %**. Il réduit toutes ses prévisions d'autant.
+Sur ses 2 dernières prévisions, il promettait **+0.061 %** par trade et a obtenu **+0.324 %**.
+Confiance qu'il s'accorde : **100 %**. Il réduit toutes ses prévisions d'autant.
 
 Mode actuel : **il joue avec de l'argent**.
 
@@ -20,6 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 01:15 | ETH Long | -0.24 $ | il était en gain (+0.87 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance de la dernière heure | sorti trop tôt |
 | 21:29 | XRP Long (sans argent) | -8.82 $ | il était en gain (+0.34 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 21:10 | XRP Long (sans argent) | -4.47 $ | il était en gain (+0.41 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 16:21 | DOGE Long (sans argent) | -23.74 $ | il était en gain (+0.77 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
@@ -44,18 +45,11 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| short contre la tendance | 3 | +1.601 % |
-| LINK short | 3 | +1.601 % |
-| marché normal contre la tendance | 8 | +0.308 % |
-| création RSI + cassure (Donchian) + pente de régression à contre-pied avec volume normal | 3 | +0.211 % |
-| volume fort contre la tendance | 6 | +0.151 % |
-| création RSI + cassure (Donchian) + pente de régression à contre-pied contre la tendance | 6 | +0.135 % |
+| volume fort contre la tendance | 3 | +0.436 % |
+| marché normal contre la tendance | 3 | +0.436 % |
+| long contre la tendance | 3 | +0.436 % |
 
 ## Ce qu'il surveille
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| XRP long | 3 | -0.490 % |
-| long contre la tendance | 5 | -0.468 % |
-| création RSI + cassure (Donchian) + pente de régression à contre-pied avec volume fort | 4 | -0.187 % |
-| création RSI + cassure (Donchian) + pente de régression à contre-pied en marché normal | 7 | -0.016 % |

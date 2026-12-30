@@ -1,24 +1,23 @@
-# Solde : 1032.50 $
+# Solde : 1052.75 $
 
-Argent libre : **936.55 $**. Remis à 1000 $ : **0 fois**. Relais entre deux sessions : les trades ouverts sont gardés.
+Argent libre : **1052.75 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 10:36.
 
-✅ Trades gagnants : **25** &nbsp; ❌ Trades perdants : **12**
+✅ Trades gagnants : **26** &nbsp; ❌ Trades perdants : **13**
 
-Gain ou perte depuis le début, remises comprises : **+36.55 $**
+Gain ou perte depuis le début, remises comprises : **+52.75 $**
 
-Avec les vrais frais, depuis le 28/12 à 10:43 : **+0.00 $** en 0 trades
+Avec les vrais frais, depuis le 28/12 à 10:43 : **+16.20 $** en 2 trades
 
 ## Trades ouverts
 
-| Trade | Entrée → actuel | Misé | PNL |
-|---|---|---|---|
-| **LINK** Long x50 | 7.3615 $ → 7.3725 $ | 50 $ | 🟢 **+0.83 $** (+2 %) |
-| **ETH** Long x50 | 1 536.53 $ → 1 535.16 $ | 50 $ | 🔴 **-4.88 $** (-10 %) |
+Aucun trade ouvert. 1 stratégies guettent.
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 03:30 | **LINK** Long x50 | 🟢 **+16.44 $** (+33 %) |
+| 01:15 | **ETH** Long x50 | 🔴 **-0.24 $** (-0 %) |
 | 10:27 | **XRP** Long x50 | 🟢 **+2.08 $** (+4 %) |
 | 08:45 | **ETH** Long x50 | 🟢 **+8.36 $** (+17 %) |
 | 08:14 | **XRP** Long x50 | 🟢 **+8.05 $** (+16 %) |
@@ -27,22 +26,20 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **+0.00 $** en 0 trades
 | 08:12 | **ETH** Long x50 | 🔴 **-9.85 $** (-20 %) |
 | 07:46 | **ETH** Long x50 | 🟢 **+6.42 $** (+13 %) |
 | 07:46 | **SOL** Long x50 | 🟢 **+7.95 $** (+16 %) |
-| 07:39 | **XRP** Long x50 | 🟢 **+1.39 $** (+3 %) |
-| 06:47 | **BTC** Short x50 | 🟢 **+1.79 $** (+4 %) |
 
 ## Entraînement sans argent
 
-3 apprenties, 1 trades d'essai ouverts. Terminés : 4 gagnants, 6 perdants, résultat s'ils avaient été joués : +28.61 $.
+4 apprenties, 0 trades d'essai ouverts. Terminés : 5 gagnants, 6 perdants, résultat s'ils avaient été joués : +45.14 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
+| 10:31 | LINK Long (A5) | 🟢 +16.53 $ |
 | 21:29 | XRP Long (A5) | 🔴 -8.82 $ |
 | 21:10 | DOGE Long (A8) | 🟢 +1.99 $ |
 | 21:10 | XRP Long (A8) | 🔴 -4.47 $ |
 | 16:21 | DOGE Long (A8) | 🔴 -23.74 $ |
 | 14:40 | XRP Long (A8) | 🔴 -23.47 $ |
-| 14:10 | LINK Short (A8) | 🟢 +36.98 $ |
 
-🧠 [Sa conscience](conscience.md) : 16 échecs expliqués, 0 règles apprises, confiance en lui 60 %.
+🧠 [Sa conscience](conscience.md) : 17 échecs expliqués, 0 règles apprises, confiance en lui 100 %.
 
 [Détails : historique, stratégies, corrections](details.md)
