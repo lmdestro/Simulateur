@@ -1,6 +1,6 @@
 # Conscience du bot
 
-59 trades vécus, 23 échecs expliqués, 0 règles en vigueur.
+64 trades vécus, 23 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -51,12 +51,14 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied en marché normal | 3 | +1.549 % |
-| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume fort | 3 | +1.549 % |
-| marché normal avec la tendance | 4 | +0.805 % |
-| long contre la tendance | 3 | +0.436 % |
-| volume fort contre la tendance | 8 | +0.079 % |
-| marché normal contre la tendance | 8 | +0.079 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume fort | 5 | +1.549 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied en marché normal | 8 | +1.549 % |
+| volume fort avec la tendance | 4 | +1.549 % |
+| long avec la tendance | 7 | +1.549 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied entre 20 h et 24 h | 7 | +1.549 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec la tendance | 7 | +1.549 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume normal | 3 | +1.549 % |
+| marché normal avec la tendance | 9 | +1.218 % |
 
 ## Ce qu'il surveille
 
