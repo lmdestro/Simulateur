@@ -1,6 +1,6 @@
 # Conscience du bot
 
-95 trades vécus, 51 échecs expliqués, 0 règles en vigueur.
+97 trades vécus, 52 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,6 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 17:24 | ETH Long | -7.91 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
 | 17:19 | BTC Short (sans argent) | -4.00 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop |  |
 | 17:10 | ETH Long | -7.53 $ | il était en gain (+0.03 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
 | 17:10 | ETH Long | -7.60 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
@@ -80,14 +81,14 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
+| création VWAP + élan entre 16 h et 20 h | 3 | +0.125 % |
+| création VWAP + élan avec volume normal | 3 | +0.125 % |
 | création sortie de calme + support et résistance + élan de tout le marché à contre-pied sur BTC | 3 | +0.094 % |
 | création Ichimoku + sortie de calme + support et résistance à contre-pied avec volume fort | 4 | +0.067 % |
+| création VWAP + élan sur BTC | 5 | +0.055 % |
 | création Bollinger + pente de régression avec volume fort | 4 | +0.045 % |
 | création Bollinger + pente de régression sur ETH | 4 | +0.045 % |
-| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sans tendance | 3 | +0.021 % |
-| création Bollinger + pente de régression entre 12 h et 16 h | 7 | +0.017 % |
-| création VWAP + élan sur BTC | 4 | +0.017 % |
-| volume normal avec la tendance | 14 | +0.016 % |
+| création VWAP + élan en marché agité | 12 | +0.032 % |
 
 ## Ce qu'il surveille
 
