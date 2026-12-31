@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-877 refus suivis jusqu'au bout : 416.0 auraient gagné, 461.0 auraient perdu. 55 encore suivis.
+879 refus suivis jusqu'au bout : 417.0 auraient gagné, 462.0 auraient perdu. 46 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,11 +10,11 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 288 | 132.0 | +0.05 % | ➖ ça ne change presque rien |
 | filtre de volume | 267 | 146.0 | +0.23 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 203 | 93.0 | +0.05 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 204 | 94.0 | +0.06 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
 | confirmation absente | 40 | 19.0 | +0.03 % | ➖ ça ne change presque rien |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
-| filtre de tendance | 8 | 1 | -0.36 % | ⏳ trop tôt (5/12 moments) |
+| filtre de tendance | 9 | 1 | -0.39 % | ⏳ trop tôt (6/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
 | déjà un trade sur cette crypto | 2 | 0 | -0.65 % | ⏳ trop tôt (1/12 moments) |
 | pause après des pertes | 2 | 2.0 | +1.03 % | ⏳ trop tôt (2/12 moments) |
@@ -26,6 +26,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 13:00 | MORPHO Long (A18) | filtre de tendance | ▄▄▅▅▅▆█▇▅▇███▇▃▁ | 🔴 -17.31 $ | il a d'abord donné +0.74 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
+| 31/12 12:56 | UNI Long (A18) | signal un peu trop faible | ▁▁▁▅▅▄▅▃▇█▅▃▅▆▆▆ | 🟢 +16.42 $ | il est monté à +1.15 %, puis en a rendu une partie ; sans tendance, marché normal, volume faible |
 | 31/12 12:55 | LUNC Long (banc) | stratégie non validée sur cette crypto | ▁▃▆▃▁▃▆██▅▅▇▇▆▄▆ | 🟢 +7.25 $ | il est monté à +0.95 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 31/12 12:45 | VIRTUAL Short (A15) | confirmation absente | ▅▄▃▅▅▅▅▄█▇▇▇▆█▅▁ | 🔴 -33.30 $ | il a d'abord donné +0.95 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
 | 31/12 12:45 | VIRTUAL Short (B26) | confirmation absente | ▅▄▃▅▅▅▅▄█▇▇▇▆█▅▁ | 🔴 -32.12 $ | il a d'abord donné +0.95 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
@@ -104,5 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 08:11 | LUNC Long (banc) | confirmation absente | ▇██▄▁▁ | 🔴 -19.40 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
 | 31/12 08:11 | LUNC Long (A17) | confirmation absente | ███▄▁▁ | 🔴 -22.90 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 31/12 08:07 | ICP Short (A15) | filtre de volume | ▆█▃▇▆▄▃▁▅▄▁▄▅▅▃▂ | 🔴 -15.78 $ | il a d'abord donné +0.38 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
-| 31/12 08:01 | ZAMA Long (A16) | signal un peu trop faible | █▇▁▃ | 🔴 -24.42 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 31/12 07:55 | LUNC Long (B27) | signal un peu trop faible | ██▅▅▅▅▅▁▁▁ | 🔴 -25.99 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
