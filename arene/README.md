@@ -1,6 +1,6 @@
-# Solde : 978.16 $
+# Solde : 987.07 $
 
-Argent libre : **942.33 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 02:00.
+Argent libre : **942.33 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 02:05.
 
 ✅ Trades gagnants : **27.0** &nbsp; ❌ Trades perdants : **17.0**
 
@@ -12,7 +12,7 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **-44.22 $** en 7 trades
 
 | Trade | Entrée → actuel | Misé | PNL |
 |---|---|---|---|
-| **SOL** Short x50 | 61.766 $ → 62.065 $ | 50 $ | 🔴 **-14.17 $** (-28 %) |
+| **SOL** Short x50 | 61.766 $ → 61.845 $ | 50 $ | 🔴 **-5.27 $** (-11 %) |
 
 ## Derniers trades fermés
 
@@ -31,20 +31,20 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **-44.22 $** en 7 trades
 
 ## Entraînement sans argent
 
-4 apprenties, 6 trades d'essai ouverts. Terminés : 15 gagnants, 11 perdants, résultat s'ils avaient été joués : +354.48 $.
+4 apprenties, 3 trades d'essai ouverts. Terminés : 16 gagnants, 13 perdants, résultat s'ils avaient été joués : +348.92 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
+| 02:01 | ETH Short (A17) | 🔴 -22.14 $ |
+| 02:01 | BTC Short (A17) | 🔴 -22.14 $ |
+| 02:01 | XRP Long (A15) | 🟢 +38.71 $ |
 | 01:59 | BNB Long (A15) | 🟢 +38.72 $ |
 | 01:55 | LINK Short (A17) | 🔴 -22.30 $ |
 | 01:27 | AVAX Long (A15) | 🟢 +38.73 $ |
-| 01:27 | DOGE Long (A15) | 🟢 +38.73 $ |
-| 01:27 | SOL Long (A15) | 🟢 +38.73 $ |
-| 01:27 | ETH Long (A15) | 🟢 +38.73 $ |
 
-🧠 [Sa conscience](conscience.md) : 26 échecs expliqués, 0 règles apprises, confiance en lui 0 %. Il s'entraîne sans argent.
+🧠 [Sa conscience](conscience.md) : 28 échecs expliqués, 0 règles apprises, confiance en lui 0 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 498 suivis jusqu'au bout, 241.0 auraient gagné, 257.0 auraient perdu. 142 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 539 suivis jusqu'au bout, 250.0 auraient gagné, 289.0 auraient perdu. 101 en cours.
 
 💬 [Conversations de Barjot et Nora](conversations/README.md) : 14 séances enregistrées.
 

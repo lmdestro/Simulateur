@@ -1,6 +1,6 @@
 # Conscience du bot
 
-68 trades vécus, 26 échecs expliqués, 0 règles en vigueur.
+71 trades vécus, 28 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,6 +20,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 02:01 | ETH Short (sans argent) | -22.14 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance de la dernière heure |  |
+| 02:01 | BTC Short (sans argent) | -22.14 $ | il était en gain (+0.47 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 02:00 | ETH Short | -16.16 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance de la dernière heure ; le marché était agité et a touché le stop |  |
 | 02:00 | LINK Short | -31.12 $ | il était en gain (+0.32 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 01:55 | LINK Short (sans argent) | -22.30 $ | il était en gain (+0.29 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
@@ -56,23 +58,23 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | Situation | Trades | Moyenne |
 |---|---|---|
 | création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume normal | 3 | +1.549 % |
-| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied en marché normal | 9 | +1.549 % |
-| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume fort | 6 | +1.549 % |
-| long avec la tendance | 8 | +1.549 % |
-| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied entre 20 h et 24 h | 8 | +1.549 % |
-| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec la tendance | 8 | +1.549 % |
-| volume fort avec la tendance | 5 | +1.549 % |
-| marché normal avec la tendance | 10 | +1.251 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied en marché normal | 10 | +1.549 % |
+| long avec la tendance | 9 | +1.549 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied entre 20 h et 24 h | 9 | +1.549 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec la tendance | 9 | +1.549 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume fort | 7 | +1.549 % |
+| volume fort avec la tendance | 6 | +1.549 % |
+| marché normal avec la tendance | 11 | +1.278 % |
 
 ## Ce qu'il surveille
 
 | Situation | Trades | Moyenne |
 |---|---|---|
+| création RSI + élan + élan de tout le marché à contre-pied entre 0 h et 4 h | 3 | -0.888 % |
 | LINK short | 3 | -0.688 % |
-| short contre la tendance | 8 | -0.433 % |
-| création RSI + élan + élan de tout le marché à contre-pied avec volume fort | 6 | -0.262 % |
-| création RSI + élan + élan de tout le marché à contre-pied contre la tendance | 6 | -0.262 % |
-| création RSI + élan + élan de tout le marché à contre-pied en marché normal | 6 | -0.262 % |
-| volume fort contre la tendance | 11 | -0.196 % |
-| création DMI + accélération + stochastique + élan de tout le marché à contre-pied en marché normal | 3 | -0.175 % |
-| marché normal contre la tendance | 10 | -0.151 % |
+| BTC short | 3 | -0.623 % |
+| short contre la tendance | 10 | -0.523 % |
+| création RSI + élan + élan de tout le marché à contre-pied avec volume fort | 8 | -0.418 % |
+| création RSI + élan + élan de tout le marché à contre-pied contre la tendance | 8 | -0.418 % |
+| création RSI + élan + élan de tout le marché à contre-pied en marché normal | 8 | -0.418 % |
+| volume fort contre la tendance | 13 | -0.302 % |
