@@ -1,6 +1,6 @@
 # Solde : 1020.84 $
 
-Argent libre : **1020.84 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 02:50.
+Argent libre : **1020.84 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 02:55.
 
 ✅ Trades gagnants : **28.0** &nbsp; ❌ Trades perdants : **17.0**
 
@@ -29,16 +29,16 @@ Aucun trade ouvert. 2 stratégies guettent, 92 cryptos surveillées.
 
 ## Entraînement sans argent
 
-4 apprenties, 13 trades d'essai ouverts. Terminés : 16 gagnants, 13 perdants, résultat s'ils avaient été joués : +348.92 $.
+4 apprenties, 12 trades d'essai ouverts. Terminés : 17 gagnants, 13 perdants, résultat s'ils avaient été joués : +387.70 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
+| 02:51 | ADA Short (A15) | 🟢 +38.78 $ |
 | 02:01 | ETH Short (A17) | 🔴 -22.14 $ |
 | 02:01 | BTC Short (A17) | 🔴 -22.14 $ |
 | 02:01 | XRP Long (A15) | 🟢 +38.71 $ |
 | 01:59 | BNB Long (A15) | 🟢 +38.72 $ |
 | 01:55 | LINK Short (A17) | 🔴 -22.30 $ |
-| 01:27 | AVAX Long (A15) | 🟢 +38.73 $ |
 
 🧠 [Sa conscience](conscience.md) : 28 échecs expliqués, 0 règles apprises, confiance en lui 6 %. Il s'entraîne sans argent.
 

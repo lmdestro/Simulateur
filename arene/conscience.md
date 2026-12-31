@@ -1,6 +1,6 @@
 # Conscience du bot
 
-72 trades vécus, 28 échecs expliqués, 0 règles en vigueur.
+73 trades vécus, 28 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -57,12 +57,12 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume fort | 8 | +1.549 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied en marché normal | 11 | +1.549 % |
 | création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume normal | 3 | +1.549 % |
-| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied en marché normal | 10 | +1.549 % |
 | long avec la tendance | 9 | +1.549 % |
 | création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied entre 20 h et 24 h | 9 | +1.549 % |
 | création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec la tendance | 9 | +1.549 % |
-| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume fort | 7 | +1.549 % |
 | volume fort avec la tendance | 6 | +1.549 % |
 | marché normal avec la tendance | 11 | +1.278 % |
 
@@ -76,5 +76,5 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | création RSI + élan + élan de tout le marché à contre-pied avec volume fort | 8 | -0.418 % |
 | création RSI + élan + élan de tout le marché à contre-pied contre la tendance | 8 | -0.418 % |
 | création RSI + élan + élan de tout le marché à contre-pied en marché normal | 8 | -0.418 % |
-| short contre la tendance | 11 | -0.372 % |
-| volume fort contre la tendance | 14 | -0.199 % |
+| short contre la tendance | 12 | -0.212 % |
+| création RSI + élan + élan de tout le marché à contre-pied entre 20 h et 24 h | 5 | -0.136 % |
