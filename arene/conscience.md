@@ -20,9 +20,9 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 15:14 | ETH Long | -0.94 $ | le prix a à peine bougé en sa faveur |  |
-| 15:12 | BTC Long | -0.13 $ | il était en gain (+0.02 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais |  |
-| 15:12 | ETH Long | -0.46 $ | il était en gain (+0.06 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais |  |
+| 15:14 | ETH Long | -0.94 $ | le prix a à peine bougé en sa faveur | bonne sortie, ça a encore baissé contre lui |
+| 15:12 | BTC Long | -0.13 $ | il était en gain (+0.02 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais | bonne sortie, ça a encore baissé contre lui |
+| 15:12 | ETH Long | -0.46 $ | il était en gain (+0.06 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais | bonne sortie, ça a encore baissé contre lui |
 | 15:08 | ETH Long | -0.70 $ | le prix a à peine bougé en sa faveur | sorti trop tôt |
 | 15:04 | BTC Long | -10.04 $ | le prix est parti du mauvais côté dès l'entrée | sorti trop tôt |
 | 14:59 | ETH Long | -0.82 $ | il était en gain (+0.05 % du prix) et l'a rendu | bonne sortie, ça a encore baissé contre lui |
