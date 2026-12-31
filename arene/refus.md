@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-606 refus suivis jusqu'au bout : 291.0 auraient gagné, 315.0 auraient perdu. 141 encore suivis.
+611 refus suivis jusqu'au bout : 296.0 auraient gagné, 315.0 auraient perdu. 136 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,21 +9,27 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | filtre de volume | 192 | 105.0 | +0.29 % | ➖ ça ne change presque rien |
-| stratégie non validée sur cette crypto | 181 | 86.0 | +0.14 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 144 | 68.0 | +0.05 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 182 | 87.0 | +0.15 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 147 | 71.0 | +0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 45 | 17.0 | -0.20 % | ⏳ trop tôt (5/12 moments) |
 | confirmation absente | 26 | 13.0 | +0.16 % | ⏳ trop tôt (8/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | filtre de tendance | 4 | 1 | -0.03 % | ⏳ trop tôt (3/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
 | déjà un trade sur cette crypto | 2 | 0 | -0.65 % | ⏳ trop tôt (1/12 moments) |
+| pause après des pertes | 1 | 1 | +0.71 % | ⏳ trop tôt (1/12 moments) |
 
-Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans ce filtre : 1 fois jusqu'ici.
+Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans ce filtre : 2 fois jusqu'ici.
 
 ## Derniers refus
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 03:07 | ETH Short (B25) | pause après des pertes | ▁▁▂▅▇▇▇███▅▆▆▆▇▆ | 🟢 +17.77 $ | il est monté à +1.27 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
+| 31/12 03:05 | PYTH Short (A15) | signal un peu trop faible | ▁▁▂▄▅██ | 🟢 +38.80 $ | il est parti du bon côté et a tenu ; avec la tendance, marché agité, volume fort |
+| 31/12 03:05 | ZEC Short (A17) | stratégie non validée sur cette crypto | ▃▁▁▃▃▄▄▆▅▆▆▆▅▆▇█ | 🟢 +38.77 $ | il a d'abord reculé de 0.57 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 31/12 03:05 | QNT Short (banc) | signal un peu trop faible | ▂▁▂▁▁▁▁▁▄▄▅█▇▇██ | 🟢 +40.19 $ | il a d'abord reculé de 0.39 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 31/12 03:05 | QNT Short (banc) | signal un peu trop faible | ▂▁▂▁▁▁▁▁▄▄▅██▇██ | 🟢 +39.44 $ | il a d'abord reculé de 0.39 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 03:03 | ENA Short (banc) | filtre de volume | ▂▁▂▁▂▃▄▄▅▇▆█▇▇██ | 🟢 +40.20 $ | il est monté à +2.17 %, puis en a rendu une partie ; contre la tendance, marché agité, volume normal |
 | 31/12 03:03 | SOL Short (banc) | stratégie pas encore admise | ▂▁▂▂▂▁▁▁▄▅▆▇▇▇▇█ | 🟢 +36.02 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 31/12 03:03 | AAVE Short (A15) | filtre de volume | ▃▁▂▂▃▂▃▃▄▆▆▇█▇▇█ | 🟢 +38.77 $ | il a d'abord reculé de 0.78 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
@@ -99,8 +105,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 02:00 | STRK Long (banc) | signal un peu trop faible | ▇█▁ | 🔴 -18.59 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume normal |
 | 31/12 02:00 | HBAR Short (B25) | signal un peu trop faible | █▃▁ | 🔴 -16.52 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
 | 31/12 02:00 | SUI Short (B25) | stratégie non validée sur cette crypto | █▃▁ | 🔴 -16.37 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
-| 31/12 02:00 | LINK Short (B25) | déjà un trade sur cette crypto | █▂▁ | 🔴 -16.31 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
-| 31/12 02:00 | DOGE Short (B25) | filtre de volume | █▃▁ | 🔴 -16.41 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 31/12 02:00 | AVAX Short (B25) | déjà trop de trades dans le même sens | █▃▁ | 🔴 -16.37 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
-| 31/12 02:00 | JUP Long (banc) | signal un peu trop faible | ▁▁▁▂▂▂▂▃▄▅▅▅▅█▆ | 🟢 +36.29 $ | il est monté à +2.15 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
-| 31/12 02:00 | ONDO Long (banc) | signal un peu trop faible | ▁▁▁▂▂▂▃▄▄▅▆▅▅█▆ | 🟢 +36.29 $ | il est monté à +2.19 %, puis en a rendu une partie ; avec la tendance, marché agité, volume normal |

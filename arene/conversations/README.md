@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [31/12 à 03:08 : le Bitcoin et les autres cryptos](2026-12-31_03h08.md)
 - [31/12 à 01:51 : la volatilité](2026-12-31_01h51.md)
 - [31/12 à 00:33 : le volume et le flux d'ordres](2026-12-31_00h33.md)
 - [30/12 à 23:16 : le retour après un excès](2026-12-30_23h16.md)
@@ -23,6 +24,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 10-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, et une sortie de calme. | jouer contre (cassure (Donchian) 120 min et VWAP 60 min) | 0 % | 0 % |
+| ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 10-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, sur Bitcoin. | jouer contre (élan du Bitcoin 5 min et RSI 5 min) | 0 % | 0 % |
+| ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 10-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier. | jouer contre (VWAP 60 min et cassure (Donchian) 120 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser une moyenne mobile exponentielle de la volatilité intraday pour détecter les périodes de forte volatilité. | jouer contre (VWAP 60 min ou moyennes mobiles 120 min) | 0 % | 0 % |
 | ❌ réfutée | Attendre une accélération de la volatilité pour générer des signaux de trade, en utilisant des indicateurs comme la VIX. | jouer contre (accélération 5 min ou VWAP 30 min) | 0 % | 0 % |
 | ❌ réfutée | Intégrer des indicateurs de volume et de tendance pour filtrer les signaux en période de forte volatilité. | jouer contre (repli dans la tendance 60 min ou moyennes mobiles 120 min) | 0 % | 0 % |
