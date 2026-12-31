@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **-124.29 $** en 86 trades, dont 41 gagnants. 5.1 h simulées.
+Résultat cumulé, toutes remises comprises : **-124.29 $** en 86 trades, dont 41 gagnants. 5.2 h simulées.
 
 ## Stratégies en jeu
 
@@ -12,7 +12,7 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 - **B19** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.232 %, objectif 0.259 %, suiveur 0.067 %, 9 min 30 maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.023 % du prix par trade. Note 3.20.  Sur prix inédits : 242 trades, +0.005 % en moyenne.
 - **B20** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou Ichimoku 50 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par ichimoku 50 min ≥ -2 ; stop 0.195 %, objectif 0.269 %, suiveur 0.067 %, 5 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.025 % du prix par trade. Note 2.96.  Sur prix inédits : 223 trades, +0.001 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 5.38. 3217979 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 86, réussis : 32 (37 %). Sur un faux marché, où tout est dû à la chance : 0 sur 80 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 5.38. 3269654 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 86, réussis : 32 (37 %). Sur un faux marché, où tout est dû à la chance : 0 sur 80 (0 %).
 
 ## Banc d'essai
 
@@ -57,12 +57,12 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 |---|---|---|---|---|
 | ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.403 %, suiveur 0.052 %, 4 min 50 maximum | 4.64 | +0.006 % | +0.028 % | 108 |
 | ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.403 %, suiveur 0.052 %, 4 min 50 maximum | 4.64 | +0.007 % | +0.027 % | 108 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.402 %, suiveur 0.052 %, 4 min 50 maximum | 4.64 | +0.007 % | +0.027 % | 108 |
 | ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.399 %, suiveur 0.052 %, 4 min 50 maximum | 4.64 | +0.007 % | +0.027 % | 108 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.401 %, suiveur 0.052 %, 4 min 50 maximum | 4.64 | +0.007 % | +0.027 % | 108 |
 | ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.398 %, suiveur 0.052 %, 4 min 50 maximum | 4.64 | +0.007 % | +0.027 % | 108 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.387 %, suiveur 0.052 %, 4 min 50 maximum | 4.63 | +0.006 % | +0.028 % | 108 |
 | ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.387 %, suiveur 0.052 %, 4 min 50 maximum | 4.63 | +0.007 % | +0.027 % | 108 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.385 %, suiveur 0.052 %, 4 min 50 maximum | 4.63 | +0.006 % | +0.027 % | 108 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.38 %, suiveur 0.052 %, 4 min 50 maximum | 4.62 | +0.006 % | +0.028 % | 108 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.378 %, suiveur 0.052 %, 4 min 50 maximum | 4.62 | +0.006 % | +0.027 % | 108 |
 
 ## Pourquoi les trades se ferment
 
@@ -206,7 +206,7 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 | 14:38:06 | ETH Long x100 (B6) | 0.9 min | stop | -0.30 $ | 🔴 -7.53 $ | stop trop serré, le prix est reparti du bon côté ; jamais en gain : mauvaise entrée |
 | 14:31:32 | BTC Short x100 (B6) | 2.0 min | durée | -0.32 $ | 🟢 +4.46 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0107 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 14813 relevés, 0 erreurs. Labo : 2482083 essais réels, 2480698 sur faux marché. 
+Technique : 15113 relevés, 0 erreurs. Labo : 2533758 essais réels, 2532372 sur faux marché. 
 
