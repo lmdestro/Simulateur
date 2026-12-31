@@ -20,9 +20,9 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 16:10 | BTC Long | -10.00 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
-| 16:09 | BTC Long | -10.00 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop |  |
-| 16:07 | BTC Long | -10.00 $ | le prix a à peine bougé en sa faveur ; le marché était agité et a touché le stop |  |
+| 16:10 | BTC Long | -10.00 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
+| 16:09 | BTC Long | -10.00 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
+| 16:07 | BTC Long | -10.00 $ | le prix a à peine bougé en sa faveur ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
 | 16:02 | BTC Long | -0.58 $ | il était en gain (+0.14 % du prix) et l'a rendu | bonne sortie, ça a encore baissé contre lui |
 | 15:53 | ETH Long (sans argent) | -4.03 $ | il était en gain (+0.09 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
 | 15:52 | ETH Long | -12.41 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
