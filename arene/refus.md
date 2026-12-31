@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-689 refus suivis jusqu'au bout : 342.0 auraient gagné, 347.0 auraient perdu. 90 encore suivis.
+690 refus suivis jusqu'au bout : 342.0 auraient gagné, 348.0 auraient perdu. 89 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 220 | 127.0 | +0.31 % | ⚠️ il rate des occasions |
+| filtre de volume | 221 | 127.0 | +0.31 % | ⚠️ il rate des occasions |
 | stratégie non validée sur cette crypto | 209 | 101.0 | +0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 163 | 76.0 | +0.07 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 51 | 22.0 | -0.13 % | ⏳ trop tôt (7/12 moments) |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 05:04 | HYPE Short (banc) | filtre de volume | ██▇▇▇▆▆▇▄▃▃▃▃▃▁▁ | 🔴 -21.90 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume normal |
 | 31/12 05:00 | HYPE Short (banc) | filtre de volume | ███▇█▆▆▆▆▃▃▂▂▃▂▁ | 🔴 -20.05 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume normal |
 | 31/12 04:50 | LINK Short (A18) | signal un peu trop faible | ▇▆▇███▆▇▆▆▂▃▄▄▃▁ | 🔴 -16.55 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché agité, volume normal |
 | 31/12 04:50 | BNB Short (A15) | filtre de volume | █████▆▅▅▇▅▅▄▃▃▂▁ | 🔴 -32.44 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume normal |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 03:11 | KMNO Short (A16) | signal un peu trop faible | ▃▃▇▅▄▆▆▇██▆▆▆▂▂▁ | 🔴 -24.72 $ | il a d'abord donné +1.74 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 31/12 03:10 | RAY Short (B25) | signal un peu trop faible | ████▁▁ | 🔴 -17.04 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume fort |
 | 31/12 03:07 | ETH Short (B25) | pause après des pertes | ▁▁▂▅▇▇▇███▅▆▆▆▇▆ | 🟢 +17.77 $ | il est monté à +1.27 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 31/12 03:05 | PYTH Short (A15) | signal un peu trop faible | ▁▁▂▄▅██ | 🟢 +38.80 $ | il est parti du bon côté et a tenu ; avec la tendance, marché agité, volume fort |
