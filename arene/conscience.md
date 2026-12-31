@@ -1,11 +1,11 @@
 # Conscience du bot
 
-131 trades vécus, 72 échecs expliqués, 0 règles en vigueur.
+132 trades vécus, 72 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Sur ses 17 dernières prévisions, il promettait **+0.019 %** par trade et a obtenu **-0.013 %**.
+Sur ses 18 dernières prévisions, il promettait **+0.019 %** par trade et a obtenu **-0.012 %**.
 Confiance qu'il s'accorde : **0 %**. Il réduit toutes ses prévisions d'autant.
 
 Mode actuel : **entraînement sans argent, le temps de redevenir fiable**.
@@ -20,7 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 23:13 | BTC Short | -0.03 $ | le prix est parti du mauvais côté dès l'entrée ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme |  |
+| 23:13 | BTC Short | -0.03 $ | le prix est parti du mauvais côté dès l'entrée ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme | sortie correcte |
 | 23:08 | BTC Short | -4.00 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
 | 23:07 | BTC Short | -4.00 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
 | 23:07 | BTC Short | -4.00 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
