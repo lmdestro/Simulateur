@@ -1,12 +1,12 @@
 # Conscience du bot
 
-71 trades vécus, 28 échecs expliqués, 0 règles en vigueur.
+72 trades vécus, 28 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Sur ses 7 dernières prévisions, il promettait **+0.134 %** par trade et a obtenu **-0.253 %**.
-Confiance qu'il s'accorde : **0 %**. Il réduit toutes ses prévisions d'autant.
+Sur ses 8 dernières prévisions, il promettait **+0.129 %** par trade et a obtenu **-0.079 %**.
+Confiance qu'il s'accorde : **6 %**. Il réduit toutes ses prévisions d'autant.
 
 Mode actuel : **entraînement sans argent, le temps de redevenir fiable**.
 
@@ -73,8 +73,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | création RSI + élan + élan de tout le marché à contre-pied entre 0 h et 4 h | 3 | -0.888 % |
 | LINK short | 3 | -0.688 % |
 | BTC short | 3 | -0.623 % |
-| short contre la tendance | 10 | -0.523 % |
 | création RSI + élan + élan de tout le marché à contre-pied avec volume fort | 8 | -0.418 % |
 | création RSI + élan + élan de tout le marché à contre-pied contre la tendance | 8 | -0.418 % |
 | création RSI + élan + élan de tout le marché à contre-pied en marché normal | 8 | -0.418 % |
-| volume fort contre la tendance | 13 | -0.302 % |
+| short contre la tendance | 11 | -0.372 % |
+| volume fort contre la tendance | 14 | -0.199 % |

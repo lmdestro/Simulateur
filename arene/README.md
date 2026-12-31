@@ -1,23 +1,22 @@
-# Solde : 1013.76 $
+# Solde : 1020.84 $
 
-Argent libre : **942.33 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 02:40.
+Argent libre : **1020.84 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 02:45.
 
-✅ Trades gagnants : **27.0** &nbsp; ❌ Trades perdants : **17.0**
+✅ Trades gagnants : **28.0** &nbsp; ❌ Trades perdants : **17.0**
 
-Gain ou perte depuis le début, remises comprises : **-7.67 $**
+Gain ou perte depuis le début, remises comprises : **+20.84 $**
 
-Avec les vrais frais, depuis le 28/12 à 10:43 : **-44.22 $** en 7 trades
+Avec les vrais frais, depuis le 28/12 à 10:43 : **-15.71 $** en 8 trades
 
 ## Trades ouverts
 
-| Trade | Entrée → actuel | Misé | PNL |
-|---|---|---|---|
-| **SOL** Short x50 | 61.766 $ → 61.185 $ | 50 $ | 🟢 **+21.43 $** (+43 %) |
+Aucun trade ouvert. 2 stratégies guettent, 92 cryptos surveillées.
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 02:43 | **SOL** Short x50 | 🟢 **+28.51 $** (+57 %) |
 | 02:00 | **ETH** Short x50 | 🔴 **-16.16 $** (-32 %) |
 | 02:00 | **LINK** Short x50 | 🔴 **-31.12 $** (-62 %) |
 | 01:21 | **BTC** Short x50 | 🔴 **-16.17 $** (-32 %) |
@@ -27,11 +26,10 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **-44.22 $** en 7 trades
 | 01:15 | **ETH** Long x50 | 🔴 **-0.24 $** (-0 %) |
 | 10:27 | **XRP** Long x50 | 🟢 **+2.08 $** (+4 %) |
 | 08:45 | **ETH** Long x50 | 🟢 **+8.36 $** (+17 %) |
-| 08:14 | **XRP** Long x50 | 🟢 **+8.05 $** (+16 %) |
 
 ## Entraînement sans argent
 
-4 apprenties, 5 trades d'essai ouverts. Terminés : 16 gagnants, 13 perdants, résultat s'ils avaient été joués : +348.92 $.
+4 apprenties, 13 trades d'essai ouverts. Terminés : 16 gagnants, 13 perdants, résultat s'ils avaient été joués : +348.92 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
@@ -42,9 +40,9 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **-44.22 $** en 7 trades
 | 01:55 | LINK Short (A17) | 🔴 -22.30 $ |
 | 01:27 | AVAX Long (A15) | 🟢 +38.73 $ |
 
-🧠 [Sa conscience](conscience.md) : 28 échecs expliqués, 0 règles apprises, confiance en lui 0 %. Il s'entraîne sans argent.
+🧠 [Sa conscience](conscience.md) : 28 échecs expliqués, 0 règles apprises, confiance en lui 6 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 573 suivis jusqu'au bout, 261.0 auraient gagné, 312.0 auraient perdu. 141 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 592 suivis jusqu'au bout, 278.0 auraient gagné, 314.0 auraient perdu. 150 en cours.
 
 💬 [Conversations de Barjot et Nora](conversations/README.md) : 14 séances enregistrées.
 
