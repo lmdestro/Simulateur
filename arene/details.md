@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **-128.32 $** en 87 trades, dont 41 gagnants. 7.2 h simulées.
+Résultat cumulé, toutes remises comprises : **-128.11 $** en 88 trades, dont 42 gagnants. 7.3 h simulées.
 
 ## Stratégies en jeu
 
@@ -8,14 +8,14 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 
 ✨ = stratégie qu'il a inventée, à partir de 38 indicateurs et 26 stratégies classiques.
 
-- **B21** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.232 %, objectif 0.259 %, suiveur 0.067 %, 9 min 30 maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.024 % du prix par trade. Note 3.23.  Sur prix inédits : 244 trades, +0.003 % en moyenne.
+- **B21** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.232 %, objectif 0.259 %, suiveur 0.067 %, 9 min 30 maximum. Depuis son dernier réglage : 1 trades, +0.21 $. Corrections : 0. Attendu : +0.024 % du prix par trade. Note 3.23.  Sur prix inédits : 244 trades, +0.003 % en moyenne.
 - **B22** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.232 %, objectif 0.259 %, suiveur 0.067 %, 9 min 30 maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.024 % du prix par trade. Note 3.23.  Sur prix inédits : 244 trades, +0.003 % en moyenne.
 - **B24 ⚡** : ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.71), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.269 %, suiveur 0.052 %, 4 min 50 maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.023 % du prix par trade. Note 3.81.  Sur prix inédits : 292 trades, -0.005 % en moyenne.
 - **B25 ⚡** : ✨ jouer contre (écart aux autres cryptos 20 min plus OBV 3 min 20) si volume 10 min ≥ 0.7 (force 2.49) ; stop 0.25 %, objectif 0.13 %, suiveur 0.2 %, 1 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : -0.002 % du prix par trade. Note -1.89.  Sur prix inédits : 206 trades, -0.013 % en moyenne.
 - **B26 ⚡** : ✨ jouer contre bougie englobante 5 min si volume 5 min ≥ 1.8 (force 1.8), sort si vwap 10 min se retourne de 1 ; stop 0.18 %, objectif 0.13 %, suiveur 0.3 %, 2 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : -0.006 % du prix par trade. Note -2.94.  Sur prix inédits : 278 trades, -0.009 % en moyenne.
 - **B27 ⚡** : ✨ suivre (mèches 3 min 20 3 min 20 après divergence prix et volume 10 min) (force 1.8) ; stop 0.06 %, objectif 0.8 %, suiveur 0.12 %, 1 min maximum. Depuis son dernier réglage : 1 trades, -4.03 $. Corrections : 0. Attendu : -0.004 % du prix par trade. Note -0.10.  Sur prix inédits : 209 trades, -0.008 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.99. 4493637 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 103, réussis : 39 (38 %). Sur un faux marché, où tout est dû à la chance : 1 sur 104 (1 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.99. 4543408 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 103, réussis : 39 (38 %). Sur un faux marché, où tout est dû à la chance : 1 sur 104 (1 %).
 
 ## Banc d'essai
 
@@ -73,7 +73,7 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 | durée | 29 | -4.03 $ |
 | stop | 27 | -253.11 $ |
 | objectif | 13 | +70.86 $ |
-| stop suiveur | 18 | +57.95 $ |
+| stop suiveur | 19 | +58.17 $ |
 
 ## Journal
 
@@ -132,7 +132,8 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
-| 20:37:34 | ETH Short x100 (B27) | 0.4 min | stop | -0.00 $ | 🔴 -4.03 $ |  |
+| 20:46:22 | ETH Short x100 (B21) | 8.5 min | stop suiveur | +0.00 $ | 🟢 +0.21 $ |  |
+| 20:37:34 | ETH Short x100 (B27) | 0.4 min | stop | -0.00 $ | 🔴 -4.03 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 17:31:21 | ETH Long x100 (B15) | 0.7 min | stop suiveur | +0.00 $ | 🟢 +1.00 $ | sorti trop tôt |
 | 17:30:28 | ETH Long x100 (B15) | 0.9 min | stop | +0.00 $ | 🔴 -7.76 $ | stop trop serré, le prix est reparti du bon côté ; était en gain, gain rendu, à contre-tendance |
 | 17:29:14 | ETH Long x100 (B15) | 0.5 min | stop | +0.00 $ | 🔴 -7.53 $ | stop trop serré, le prix est reparti du bon côté ; était en gain, gain rendu, à contre-tendance |
@@ -222,5 +223,5 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 5218 relevés, 0 erreurs. Labo : 877412 essais réels, 876934 sur faux marché. 
+Technique : 5518 relevés, 0 erreurs. Labo : 927183 essais réels, 926705 sur faux marché. 
 
