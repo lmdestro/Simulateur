@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-719 refus suivis jusqu'au bout : 351.0 auraient gagné, 368.0 auraient perdu. 108 encore suivis.
+721 refus suivis jusqu'au bout : 352.0 auraient gagné, 369.0 auraient perdu. 106 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,11 +8,11 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 230 | 127.0 | +0.26 % | ➖ ça ne change presque rien |
+| filtre de volume | 231 | 127.0 | +0.25 % | ➖ ça ne change presque rien |
 | stratégie non validée sur cette crypto | 219 | 107.0 | +0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 173 | 79.0 | +0.06 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 51 | 22.0 | -0.13 % | ⏳ trop tôt (7/12 moments) |
-| confirmation absente | 26 | 13.0 | +0.16 % | ⏳ trop tôt (8/12 moments) |
+| confirmation absente | 27 | 14.0 | +0.20 % | ⏳ trop tôt (9/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | filtre de tendance | 4 | 1 | -0.03 % | ⏳ trop tôt (3/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -26,6 +26,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 06:12 | DASH Short (banc) | filtre de volume | ▇██▄▁▁ | 🔴 -18.70 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume normal |
+| 31/12 06:09 | SEI Short (banc) | confirmation absente | ▄▁▁▅▅▆▆▆▆▆▅▆▆▇██ | 🟢 +30.94 $ | il a d'abord reculé de 0.97 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 06:06 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▂▄▂▁▁█▇▅▅ | 🟢 +8.11 $ | il est monté à +1.03 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 31/12 06:06 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▂▄▂▁▁█▇▅▅ | 🟢 +8.05 $ | il a d'abord reculé de 0.33 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 06:06 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▃▄▂▁▁█▇▅▅ | 🟢 +7.57 $ | il a d'abord reculé de 0.44 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
@@ -104,5 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 03:51 | QNT Short (B26) | stratégie non validée sur cette crypto | ▇▆▇▇██▇▇▇▇▆▆▆▄▂▁ | 🔴 -31.47 $ | il a d'abord donné +0.39 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
 | 31/12 03:49 | ETHFI Long (A17) | stratégie non validée sur cette crypto | ▂▅▄▃▁▂▅▆▂▄▄▄▂█▇█ | 🟢 +14.83 $ | il est monté à +0.88 %, puis en a rendu une partie ; sans tendance, marché normal, volume fort |
 | 31/12 03:48 | ETH Short (banc) | filtre de volume | ▁▁▆██▇▆▆▆▅▅▄▄▄▆▃ | 🟢 +5.91 $ | il est monté à +1.28 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 31/12 03:48 | ETH Short (banc) | filtre de volume | ▁▁▆██▇▆▆▆▅▅▄▄▄▆▂ | 🟢 +5.56 $ | il est monté à +1.28 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 31/12 03:47 | ETH Short (banc) | filtre de volume | ▁▁▆███▆▆▆▅▄▄▄▃▅▃ | 🟢 +5.96 $ | il est monté à +1.27 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
