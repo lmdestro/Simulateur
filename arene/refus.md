@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-828 refus suivis jusqu'au bout : 395.0 auraient gagné, 433.0 auraient perdu. 53 encore suivis.
+833 refus suivis jusqu'au bout : 395.0 auraient gagné, 438.0 auraient perdu. 53 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 272 | 127.0 | +0.07 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 277 | 127.0 | +0.06 % | ➖ ça ne change presque rien |
 | filtre de volume | 255 | 139.0 | +0.23 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 191 | 86.0 | +0.04 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
@@ -26,6 +26,11 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 09:30 | ZAMA Short (banc) | stratégie non validée sur cette crypto | █▁▁ | 🔴 -22.73 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 31/12 09:30 | ZAMA Short (banc) | stratégie non validée sur cette crypto | █▁▂ | 🔴 -20.60 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 31/12 09:30 | ZAMA Short (banc) | stratégie non validée sur cette crypto | █▁▁ | 🔴 -22.18 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 31/12 09:30 | ZAMA Short (banc) | stratégie non validée sur cette crypto | █▁▂ | 🔴 -19.28 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 31/12 09:30 | ZAMA Short (B27) | stratégie non validée sur cette crypto | █▁▁ | 🔴 -26.28 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 31/12 09:22 | AVAX Short (B26) | signal un peu trop faible | ▅▄▆▁▁▃▆▄▂▂▂▄▆▃▂█ | 🟢 +5.05 $ | il a d'abord reculé de 0.61 % avant de repartir du bon côté ; sans tendance, marché agité, volume fort |
 | 31/12 09:20 | BNB Short (B26) | filtre de volume | ▄▃▁▆▁▁▃▂▁▅▄▇█▅▃▆ | 🟢 +2.84 $ | il a d'abord reculé de 0.47 % avant de repartir du bon côté ; contre la tendance, marché agité, volume normal |
 | 31/12 09:13 | BCH Long (A18) | signal un peu trop faible | █▇███▇██▅▅▄▃▃▂▁▁ | 🔴 -17.15 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
@@ -101,8 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 06:33 | PUMP Short (banc) | filtre de volume | ▁▁▁▂▅▅▅▅▆▅▆▆▆█▇ | 🟢 +36.04 $ | il est monté à +1.87 %, puis en a rendu une partie ; contre la tendance, marché agité, volume normal |
 | 31/12 06:33 | PUMP Short (banc) | filtre de volume | ▁▁▁▂▅▅▅▅▆▅▆▆▆█▇ | 🟢 +39.47 $ | il est monté à +1.88 %, puis en a rendu une partie ; contre la tendance, marché agité, volume normal |
 | 31/12 06:33 | AERO Short (banc) | stratégie non validée sur cette crypto | ▇▇█▇▇▇███▅▄▅▂▄▄▁ | 🔴 -21.80 $ | il a d'abord donné +0.44 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
-| 31/12 06:32 | ZAMA Short (banc) | signal un peu trop faible | █▇▃▁▂ | 🔴 -32.67 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume fort |
-| 31/12 06:32 | ZAMA Short (B26) | stratégie non validée sur cette crypto | █▇▃▁▂ | 🔴 -31.49 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume fort |
-| 31/12 06:32 | PUMP Short (B27) | filtre de volume | ▁▁▁▃▆▇▇▇█▇████ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
-| 31/12 06:32 | LINK Short (B26) | confirmation absente | ▅▁▆██▇▇▆██▅▅▇█▇█ | 🟢 +14.95 $ | il a d'abord reculé de 0.96 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
-| 31/12 06:31 | PUMP Short (banc) | filtre de volume | ▁▁▁▃▆▇▇▇█▇███ | 🟢 +32.24 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
