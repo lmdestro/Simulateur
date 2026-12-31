@@ -568,6 +568,7 @@ class Barjot:
         else:                                              # entre deux analyses, seulement les cryptos des trades suivis
             coins = list(dict.fromkeys([*COINS, *self.positions, *(q.split("|")[0] for q in [*self.fantomes, *self.refus.ouverts])]))
         D = L.Donnees(*self.m.aligner(QUEUE, coins), reference=COINS)
+        D.modele = self.labo.D.modele
         for c, p in list(self.positions.items()):             # à chaque minute : ce trade a-t-il encore une raison d'être ?
             if not p.get("attente") and c in D.X and self.m.t[c] > p["t"] and L.retourne(p.get("sortie"), D, c, p["sens"]):
                 self.fermer(c, (self.m.cote[c] / p["entree"] - 1) * p["sens"], "retournement")
@@ -806,6 +807,11 @@ class Barjot:
         O += ["", f"🏆 = meilleure que la chance. Note à atteindre : {max(4, 1.25 * b):.2f}. {self.labo.total} stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : {self.examens}, réussis : {self.reussis} ({self.reussis / max(1, self.examens) * 100:.0f} %). Sur un faux marché, où tout est dû à la chance : {self.chance[1]} sur {self.chance[0]} ({self.chance[1] / max(1, self.chance[0]) * 100:.0f} %).", "", "## Banc d'essai", "", f"Stratégies suivies sans argent, jugées sur 3 jours de prix cachés à la recherche, puis sur les nouveaux prix. Il faut y gagner nettement, sur au moins {EPREUVE} trades, pour jouer avec de l'argent.", "", "| Règles | Note | Prix inédits |", "|---|---|---|"]
         O += [f"| {L.decrire(z['recette'])} | {z['note']:.2f} | {z['direct'][2]} trades, {z['direct'][1]:+.3f} % |" for z in sorted(self.banc, key=lambda z: -self.merite(z))[:12]]
         O += ["", "## Apprenties (sans argent)", ""] + [f"- **{z['id']}** : {L.decrire(z['recette'])}. Examen : {z['direct'][2]} trades, {z['direct'][1]:+.3f} %. {self.dire_terrain(z)}" for z in self.apprenties]
+        if self.labo.D is not None and self.labo.D.modele:
+            m, fm = self.labo.D.modele, self.labo.F.modele
+            O += ["", "## Son modèle complet", "", f"Il pèse {len(L.MO.COLONNES)} mesures à la fois, et réapprend toutes les 15 minutes.", "", "| Il prévoit à | Justesse sur des prix inconnus | Sur un marché au hasard |", "|---|---|---|"]
+            O += [f"| {L.A.duree(h)} | {m['qualite'][h] * 100:+.1f} % | {fm['qualite'][h] * 100:+.1f} % |" for h in L.MO.HORIZONS]
+            O += ["", "0 % = aucune prévision, 100 % = parfaite. Quelques pour cent suffisent, si le mouvement paie les frais.", "", "Ce qui pèse le plus à 3 minutes : " + ", ".join(L.MO.principaux(m, 18)) + "."]
         O += ["", "## Meilleures au labo", "", "| Règles | Note | Apprentissage | Contrôle | Trades par jour |", "|---|---|---|---|---|"]
         O += [f"| {L.decrire(r)} | {j['note']:.2f} | {j['appris'][1]:+.3f} % | {j['controle'][1]:+.3f} % | {j['par_jour']:.0f} |" for r, j in self.labo.classement(8)]
         O += ["", "## Pourquoi les trades se ferment", "", "| Sortie | Nombre | Résultat |", "|---|---|---|"] + [f"| {k} | {n} | {s:+.2f} $ |" for k, (n, s) in self.par_raison.items()]
@@ -866,7 +872,8 @@ def main():
         time.sleep(1)
     a.remplir()                                          # le banc d'essai profite des 3 minutes de recherche
     m.suivre()
-    dernier = affiche = sauve = note = time.time()
+    dernier = affiche = note = time.time()
+    sauve = 0
     travail = envoi = None
     while time.time() < debut + heures * 3600 and not stop:
         t = time.time()

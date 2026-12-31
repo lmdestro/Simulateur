@@ -12,6 +12,7 @@ from pathlib import Path
 import numpy as np
 
 import atelier as A
+import modele as MO
 
 ICI = Path(__file__).parent
 FEN = (5, 10, 20, 30, 60, 120, 300, 600)
@@ -85,7 +86,7 @@ class Donnees:
         self.X, self.coins, self.meneur, self.cache, self.verrou = X, list(X), meneur, {}, threading.Lock()
         self.recentes = collections.deque()
         self.reference = [c for c in (reference or X) if c in X]      # « tout le marché » veut toujours dire les mêmes cryptos
-        self.n, self.fin = min(x.shape[1] for x in X.values()), fin
+        self.n, self.fin, self.modele = min(x.shape[1] for x in X.values()), fin, None
         # première bougie, après l'échauffement, qui se termine sur un quart d'heure
         self.debut = 1500 + (-(fin // PAS + 1 - (self.n - 1) + 1500)) % ANALYSE
         self.sigma = {}
@@ -126,6 +127,8 @@ class Donnees:
             return np.log(p / (somme((h + l + p) / 3 * v, w) / np.maximum(somme(v, w), 1e-9)).clip(l.min(), h.max())) / ech * 1.5
         if nom == "moyennes":
             return np.log(ema(p, max(2, w // 4)) / ema(p, w)) / ech * 3
+        if nom == "modele":
+            return MO.prevoir(self, c, w)
         if nom == "btc":
             return self.mesure(self.meneur, "elan", w)
         if nom == "heure":
@@ -211,7 +214,7 @@ def borner(r, cout):
     r["stop"] = round(lim(r["stop"], 0.05, 0.35), 3)          # en % du prix
     r["objectif"] = round(lim(r["objectif"], cout * 100 + 0.03, 1.2), 3)
     r["suiveur"] = round(lim(r["suiveur"], 0.03, 0.5), 3)
-    r["duree"] = int(lim(r["duree"], 3, 60))
+    r["duree"] = int(lim(r["duree"], 3, 30))
     if r["famille"].startswith("f:"):
         r["w"] = 0
     elif r["w"] not in FEN:
@@ -232,10 +235,11 @@ def surveillance():
 
 def inventer(cout):
     recul = random.choice((-1, -1, 0, 0, 0.05, 0.1, 0.2, 0.35))
-    f = "f:" + json.dumps(A.creer()) if random.random() < 0.65 else random.choice(list(A.DIRECTION))
+    u = random.random()
+    f = "modele" if u < 0.2 else "f:" + json.dumps(A.creer()) if u < 0.72 else random.choice(list(A.DIRECTION))
     r = {"recul": recul, "famille": f, "w": random.choice(FEN), "seuil": random.uniform(1, 3.5), "sens": random.choice((1, -1)),
          "stop": random.choice((0.06, 0.09, 0.13, 0.18, 0.25, 0.35)), "objectif": random.choice((0.08, 0.13, 0.2, 0.3, 0.45, 0.8)),
-         "suiveur": random.choice((0.04, 0.07, 0.12, 0.2, 0.3, 0.5)), "duree": random.choice((6, 12, 18, 30, 45, 60)),
+         "suiveur": random.choice((0.04, 0.07, 0.12, 0.2, 0.3, 0.5)), "duree": random.choice((3, 6, 9, 12, 18, 30)),
          "tendance": None, "volume": None}
     if random.random() < 0.45:
         r["tendance"] = [random.choice((120, 300, 600)), random.choice((0, 0.5, 1, -3))]      # -3 : filtre presque neutre
@@ -460,6 +464,8 @@ class Labo:
         for c, (q, g, _, _, t) in lots:
             if not len(q):
                 continue
+            neuf = t >= 1500 + (D.n - 1500) * 0.75 * (1 - EXAMEN)      # seulement ce qu'il n'a pas appris : sinon il se promet trop
+            t, g = t[neuf], g[neuf]
             f = D.mesure(c, r["famille"], r["w"])[t]
             S += situations(D.mesure(c, "elan", 60)[t] * np.sign(f) * r["sens"], D.mesure(c, "agit24", 60)[t], D.mesure(c, "volume", 60)[t])
             G += (g * 100).tolist()
@@ -503,6 +509,9 @@ class Labo:
     def charger(self, X, fin=0):
         """Nouvelles données : les meilleures stratégies connues sont toutes renotées."""
         D, F = Donnees(X, fin), Donnees(faux_marche(X), fin)
+        for Z in (D, F):                                   # le modèle complet réapprend, sur le vrai et sur le faux marché, avec les mêmes chances
+            long = Z.n - 1500
+            Z.modele = MO.apprendre(Z, 1500, int(1500 + long * 0.75 * (1 - EXAMEN)), int(1500 + long * (1 - EXAMEN)))
         with self.verrou:
             haut, basf = [r for r, _ in divers(self.vrais.values(), 150, 3)] + self.garder, [r for r, _ in divers(self.faux.values(), 150, 3)]
             if self.tests[1] >= 1500:
@@ -512,6 +521,13 @@ class Labo:
             self.essayer(r, True)
         for r in basf:
             self.essayer(r, False)
+        for w in (5, 20, 60):
+            for seuil in (1, 1.5, 2, 2.5, 3):
+                for _ in range(3):
+                    x = inventer(max(self.couts.values()))
+                    x.update(famille="modele", w=w, seuil=seuil, sens=1, confirme=None)
+                    self.essayer(x, True)
+                    self.essayer(x, False)
         for a in A.CLASSIQUES.values():                      # les classiques repassent l'examen à chaque mise à jour, sur le vrai et le faux marché
             for sens in (1, -1):
                 x = inventer(max(self.couts.values()))

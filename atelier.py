@@ -15,13 +15,17 @@ DIRECTION = {
     "macd": "MACD", "stochastique": "stochastique", "mfi": "MFI", "obv": "OBV", "chaikin": "Chaikin", "dmi": "DMI", "keltner": "Keltner", "ichimoku": "Ichimoku",
     "bougies": "suite de bougies", "pente": "pente de régression", "acceleration": "accélération", "repli": "repli dans la tendance",
     "englobante": "bougie englobante", "rond": "chiffre rond", "peloton": "écart aux autres cryptos", "delta": "accélération du flux", "divergence": "divergence prix et volume",
-    "btc": "élan du Bitcoin", "foule": "élan de tout le marché"}
+    "btc": "élan du Bitcoin", "foule": "élan de tout le marché", "modele": "modèle complet"}
 # Indicateurs qui décrivent l'ambiance, sans direction : ils servent de filtre.
 AMBIANCE = {"volume": "volume", "agitation": "volatilité (ATR)", "efficacite": "efficacité de Kaufman", "memoire": "mémoire du prix", "adx": "force de tendance (ADX)", "heure": "heure de la journée (UTC, divisée par 2)"}
 SEUILS = {"volume": (0.7, 1.2, 1.8, 3), "agitation": (0.7, 1, 1.4), "efficacite": (0.8, 1.3, 2), "memoire": (-0.7, 0, 0.7), "adx": (0.8, 1.3, 2), "heure": (3.5, 6.5, 10)}
 OPS = ("+", "-", "et", "ou", "x", "puis")
 # Grandes stratégies connues, adaptées à la seconde : des points de départ que le labo teste, déforme et mélange.
 CLASSIQUES = {
+    "Modèle complet, marché actif": ["si", ["modele", 20], ["volume", 20], 1.2, 1],
+    "Modèle complet et flux d'ordres": ["et", ["modele", 20], ["flux", 10]],
+    "Modèle rapide confirmé par le lent": ["et", ["modele", 5], ["modele", 60]],
+    "Modèle complet, marché agité": ["si", ["modele", 60], ["agitation", 60], 1.4, 1],
     "Tortues (cassure de Donchian)": ["si", ["cassure", 300], ["volume", 30], 1.2, 1],
     "Squeeze Bollinger et Keltner": ["et", ["bollinger", 60], ["compression", 60]],
     "MACD confirmé par le RSI": ["et", ["macd", 120], ["rsi", 60]],
