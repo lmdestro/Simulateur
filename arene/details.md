@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+4.46 $** en 1 trades, dont 1 gagnants. 1.2 h simulées.
+Résultat cumulé, toutes remises comprises : **-6.31 $** en 3 trades, dont 1 gagnants. 1.3 h simulées.
 
 ## Stratégies en jeu
 
@@ -13,9 +13,9 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 - **B3 ⚡** : ✨ suivre (élan de tout le marché 20 min et repli dans la tendance 10 min) (force 1.8), volume ≥ 0.7 fois la normale ; stop 0.13 %, objectif 0.45 %, suiveur 0.04 %, 3 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.009 % du prix par trade. Note 0.14.  Sur prix inédits : 201 trades, -0.009 % en moyenne.
 - **B4 ⚡** : ✨ jouer contre ((MFI 1 min 40 plus élan du Bitcoin 5 min) moins support et résistance 10 min) (force 1.47), tendance 20 min ≥ -3, volume ≥ 0.7 fois la normale ; stop 0.18 %, objectif 0.2 %, suiveur 0.2 %, 5 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : -0.001 % du prix par trade. Note -3.14.  Sur prix inédits : 239 trades, -0.003 % en moyenne.
 - **B5 ⚡** : jouer contre MACD 100 min (force 1.74), volume ≥ 0.7 fois la normale ; stop 0.18 %, objectif 0.3 %, suiveur 0.5 %, 5 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : -0.007 % du prix par trade. Note -0.80.  Sur prix inédits : 317 trades, +0.001 % en moyenne.
-- **B6 ⚡** : ✨ jouer contre (chiffre rond 10 min et accélération du flux 10 min) (force 1.93) ; stop 0.13 %, objectif 0.3 %, suiveur 0.04 %, 2 min maximum. Depuis son dernier réglage : 1 trades, +4.46 $. Corrections : 0. Attendu : -0.009 % du prix par trade. Note -3.26.  Sur prix inédits : 954 trades, -0.010 % en moyenne.
+- **B6 ⚡** : ✨ jouer contre (chiffre rond 10 min et accélération du flux 10 min) (force 1.93) ; stop 0.13 %, objectif 0.3 %, suiveur 0.04 %, 2 min maximum. Depuis son dernier réglage : 3 trades, -6.31 $. Corrections : 0. Attendu : -0.009 % du prix par trade. Note -3.26.  Sur prix inédits : 954 trades, -0.010 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.41. 867434 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 57, réussis : 30 (53 %). Sur un faux marché, où tout est dû à la chance : 0 sur 52 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.41. 917803 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 57, réussis : 30 (53 %). Sur un faux marché, où tout est dû à la chance : 0 sur 52 (0 %).
 
 ## Banc d'essai
 
@@ -60,19 +60,20 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
 | ✨ jouer contre (écart aux autres cryptos 50 s ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.53), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.257 %, suiveur 0.052 %, 5 min maximum | 4.92 | +0.004 % | +0.032 % | 97 |
+| ✨ jouer contre (écart aux autres cryptos 50 s ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.53), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.258 %, suiveur 0.052 %, 5 min maximum | 4.92 | +0.004 % | +0.032 % | 97 |
+| ✨ jouer contre (écart aux autres cryptos 50 s ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.53), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.259 %, suiveur 0.052 %, 5 min maximum | 4.92 | +0.004 % | +0.033 % | 97 |
 | ✨ jouer contre (écart aux autres cryptos 50 s ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.53), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.26 %, suiveur 0.052 %, 5 min maximum | 4.92 | +0.004 % | +0.033 % | 97 |
 | ✨ jouer contre (écart aux autres cryptos 50 s ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.53), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.261 %, suiveur 0.052 %, 5 min maximum | 4.92 | +0.004 % | +0.033 % | 97 |
 | ✨ jouer contre (écart aux autres cryptos 50 s ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.53), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.262 %, suiveur 0.052 %, 5 min maximum | 4.92 | +0.004 % | +0.033 % | 97 |
 | ✨ jouer contre (écart aux autres cryptos 50 s ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.53), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.263 %, suiveur 0.052 %, 5 min maximum | 4.92 | +0.004 % | +0.033 % | 97 |
 | ✨ jouer contre (écart aux autres cryptos 50 s ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.53), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.264 %, suiveur 0.052 %, 5 min maximum | 4.92 | +0.004 % | +0.033 % | 97 |
-| ✨ jouer contre (écart aux autres cryptos 50 s ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.53), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.265 %, suiveur 0.052 %, 5 min maximum | 4.92 | +0.005 % | +0.033 % | 97 |
-| ✨ jouer contre (écart aux autres cryptos 50 s ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.53), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.266 %, suiveur 0.052 %, 5 min maximum | 4.92 | +0.005 % | +0.033 % | 97 |
 
 ## Pourquoi les trades se ferment
 
 | Sortie | Nombre | Résultat |
 |---|---|---|
-| durée | 1 | +4.46 $ |
+| durée | 2 | +1.22 $ |
+| stop | 1 | -7.53 $ |
 
 ## Journal
 
@@ -87,9 +88,11 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
-| 14:31:32 | BTC Short x100 (B6) | 2.0 min | durée | -0.32 $ | 🟢 +4.46 $ |  |
+| 14:39:31 | BTC Long x100 (B6) | 2.0 min | durée | -0.36 $ | 🔴 -3.24 $ |  |
+| 14:38:06 | ETH Long x100 (B6) | 0.9 min | stop | -0.30 $ | 🔴 -7.53 $ |  |
+| 14:31:32 | BTC Short x100 (B6) | 2.0 min | durée | -0.32 $ | 🟢 +4.46 $ | bonne sortie, ça a encore baissé contre lui |
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 725 relevés, 0 erreurs. Labo : 131538 essais réels, 131368 sur faux marché. 
+Technique : 1025 relevés, 0 erreurs. Labo : 181907 essais réels, 181737 sur faux marché. 
 
