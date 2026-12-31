@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-558 refus suivis jusqu'au bout : 254.0 auraient gagné, 304.0 auraient perdu. 142 encore suivis.
+562 refus suivis jusqu'au bout : 255.0 auraient gagné, 307.0 auraient perdu. 138 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,10 +8,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 184 | 97.0 | +0.24 % | ➖ ça ne change presque rien |
+| filtre de volume | 185 | 98.0 | +0.24 % | ➖ ça ne change presque rien |
 | stratégie non validée sur cette crypto | 166 | 75.0 | +0.07 % | ⏳ trop tôt (11/12 moments) |
-| signal un peu trop faible | 129 | 59.0 | -0.00 % | ⏳ trop tôt (11/12 moments) |
-| stratégie pas encore admise | 39 | 12.0 | -0.33 % | ⏳ trop tôt (4/12 moments) |
+| signal un peu trop faible | 131 | 59.0 | -0.02 % | ⏳ trop tôt (11/12 moments) |
+| stratégie pas encore admise | 40 | 12.0 | -0.35 % | ⏳ trop tôt (5/12 moments) |
 | confirmation absente | 22 | 9.0 | -0.09 % | ⏳ trop tôt (7/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | filtre de tendance | 4 | 1 | -0.03 % | ⏳ trop tôt (3/12 moments) |
@@ -24,6 +24,10 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 02:24 | ADA Short (banc) | stratégie pas encore admise | ▇▅▆▅██▇▅█▇▅▅▃▄▄▁ | 🔴 -22.67 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
+| 31/12 02:24 | ADA Short (banc) | signal un peu trop faible | ▇▄▆▅██▇▅█▆▅▄▃▃▃▁ | 🔴 -20.55 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
+| 31/12 02:24 | ADA Short (banc) | signal un peu trop faible | ▇▄▆▅██▇▅█▆▅▄▃▄▄▁ | 🔴 -22.12 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
+| 31/12 02:20 | NIGHT Long (A15) | filtre de volume | ▁▁▁▁▁▃▃▅▆▇▇▇▆▇▇█ | 🟢 +38.78 $ | il est monté à +2.47 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
 | 31/12 02:19 | XRP Short (banc) | signal un peu trop faible | █▅▆▄▃▅▅▅▄▄▇▅▃▃▁▁ | 🔴 -21.87 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 31/12 02:19 | SUI Short (banc) | stratégie non validée sur cette crypto | ▇▄▄▃▃▇▆▅▅▅█▇▄▄▁▁ | 🔴 -19.80 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
 | 31/12 02:19 | XRP Short (banc) | signal un peu trop faible | █▄▆▃▂▅▅▅▄▄▆▄▃▃▁▁ | 🔴 -21.32 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
@@ -100,7 +104,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 01:55 | ADA Short (A17) | confirmation absente | ▆▄▇█▇▅▄▄▄▅▅▃▄▄▂▁ | 🔴 -23.11 $ | il a d'abord donné +0.35 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 31/12 01:54 | ZEC Short (A17) | filtre de volume | █▇▆▇▅▁▁ | 🔴 -22.26 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
 | 31/12 01:54 | AVAX Short (banc) | signal un peu trop faible | ▆▆█▇▇▇██▅▆▅▇▇▅▃▁ | 🔴 -19.81 $ | il a d'abord donné +0.35 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 31/12 01:54 | AVAX Short (banc) | signal un peu trop faible | ▆▆█▇▇▇██▆▆▆▇▇▅▃▁ | 🔴 -21.38 $ | il a d'abord donné +0.35 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 31/12 01:54 | SEI Short (B25) | stratégie non validée sur cette crypto | ▇▄▆█▆▄▅▄▂▂▅▄▂▂▂▁ | 🔴 -16.78 $ | il a d'abord donné +0.23 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 31/12 01:46 | MET Long (A18) | signal un peu trop faible | ▂▂▁▂▄▃▄▄▄▄▂▃▃▆██ | 🟢 +45.35 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; avec la tendance, marché normal, volume faible |
-| 31/12 01:43 | S Short (banc) | filtre de volume | ▅▅▅▄▄▅████▆▅▄▄▄▁ | 🔴 -29.57 $ | il a d'abord donné +0.86 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
