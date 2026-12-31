@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-789 refus suivis jusqu'au bout : 385.0 auraient gagné, 404.0 auraient perdu. 53 encore suivis.
+790 refus suivis jusqu'au bout : 385.0 auraient gagné, 405.0 auraient perdu. 52 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 253 | 123.0 | +0.12 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 254 | 123.0 | +0.12 % | ➖ ça ne change presque rien |
 | filtre de volume | 246 | 135.0 | +0.25 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 183 | 84.0 | +0.06 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 07:25 | CAKE Short (B26) | stratégie non validée sur cette crypto | █▇▆▆▅▄▃▁▂▅▅▃▄▃▂▄ | 🔴 -16.66 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume fort |
 | 31/12 07:22 | ADA Short (A15) | signal un peu trop faible | ▄▁▅█▇▇▇█▅▅▅▆▅██▇ | 🟢 +12.93 $ | il a d'abord reculé de 0.98 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 07:22 | BTC Short (A15) | filtre de volume | ▆▁▇█▇▇▇█▆▄▃▄▃▄▃▄ | 🔴 -9.83 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
 | 31/12 07:20 | MON Long (A17) | filtre de volume | █▅▇▅▇▆▆▆▇▇███▆▁▁ | 🔴 -23.17 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 06:04 | ZAMA Short (B27) | stratégie non validée sur cette crypto | ▂▃▂▁▁▇█ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 31/12 06:03 | MORPHO Short (banc) | filtre de volume | ██▇▇▆▆▆▆▅▅▄▃▃▃▂▁ | 🔴 -34.39 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
 | 31/12 06:03 | MORPHO Short (A15) | filtre de volume | ██▇▇▆▆▆▆▅▅▄▃▃▃▂▁ | 🔴 -34.39 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
-| 31/12 06:01 | BNB Short (banc) | signal un peu trop faible | ██▆█▃▄▂▃▃▁▇▇█▄▁▁ | 🔴 -13.51 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume normal |
