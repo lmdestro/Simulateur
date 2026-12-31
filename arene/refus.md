@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-851 refus suivis jusqu'au bout : 404.0 auraient gagné, 447.0 auraient perdu. 49 encore suivis.
+854 refus suivis jusqu'au bout : 405.0 auraient gagné, 449.0 auraient perdu. 46 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 279 | 128.0 | +0.06 % | ➖ ça ne change presque rien |
-| filtre de volume | 261 | 144.0 | +0.24 % | ➖ ça ne change presque rien |
+| filtre de volume | 264 | 145.0 | +0.24 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 197 | 88.0 | +0.03 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
 | confirmation absente | 35 | 18.0 | +0.18 % | ⏳ trop tôt (11/12 moments) |
@@ -26,6 +26,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 11:25 | ASTER Long (banc) | filtre de volume | ▂▁▁▁▁▇████▇▇▇█▇▇ | 🟢 +13.72 $ | il est monté à +0.84 %, puis en a rendu une partie ; avec la tendance, marché normal, volume faible |
+| 31/12 11:24 | HYPE Short (A15) | filtre de volume | ▄▄▃▄▁▃▄▃▄▅▇▇██▇▃ | 🔴 -6.15 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume normal |
+| 31/12 11:21 | NIGHT Short (banc) | filtre de volume | ▆▆▅▇███▇▄▇▇▆▄▄▃▁ | 🔴 -23.51 $ | il a d'abord donné +0.40 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 31/12 11:19 | ASTER Long (banc) | filtre de volume | ▃▃▂▁▁▂██████▇█▇▇ | 🟢 +11.73 $ | il est monté à +0.76 %, puis en a rendu une partie ; avec la tendance, marché normal, volume faible |
 | 31/12 11:08 | MET Long (A17) | confirmation absente | ▄▅▄▄▃▁▁▂▅▅▇█▇▇▇█ | 🟢 +19.65 $ | il a d'abord reculé de 0.65 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
 | 31/12 10:50 | AAVE Short (A18) | signal un peu trop faible | ███▅▄▃▃▃▃▃▃▃▃▃▂▁ | 🔴 -16.52 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
@@ -103,6 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 07:00 | ADA Short (banc) | stratégie pas encore admise | ▃█▆▆▂▆▆▂▁▁▃▅▁▄▆▄ | 🔴 -0.47 $ | il a d'abord donné +0.72 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
 | 31/12 07:00 | ETH Short (B26) | il s'entraînait sans argent | █▇▅▄▃▅▇▅▅▄▅▅▄▄▅▁ | 🔴 -31.09 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
 | 31/12 06:58 | BTC Short (banc) | filtre de volume | ▇█▆▇▅▇▇▅▄▂▃▃▂▂▃▁ | 🔴 -32.25 $ | il a d'abord donné +0.29 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
-| 31/12 06:55 | ETH Short (banc) | stratégie pas encore admise | █▆▃▃▁▅▇▆▃▃▃▄▁▃▄▁ | 🔴 -24.47 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
-| 31/12 06:51 | BCH Short (B26) | stratégie non validée sur cette crypto | ▁▆▇██▇▅▆▅▅▅▇▆▄▄▄ | 🟢 +14.12 $ | il est monté à +1.66 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 31/12 06:47 | ADA Short (B26) | pause après des pertes | ▁▁▇█▆▇▅█▇▄▄▅▆▅▆█ | 🟢 +33.89 $ | il est monté à +1.78 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |

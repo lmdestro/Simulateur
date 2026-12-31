@@ -32,6 +32,10 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Utiliser un volume ≥ 1.8 fois la normale, un déséquilibre de volume d'ordres s'installant, une période de calme récente et une moyenne mobile 10 min pour confirmer la direction, en | suivre (accélération 5 min et moyennes mobiles 10 min) | 10 % | 7 % |
+| ❌ réfutée | Utiliser un volume ≥ 1.8 fois la normale, un déséquilibre de volume d'ordres s'installant, une période de calme récente et une moyenne mobile 10 min pour confirmer la direction, en | suivre (absorption 120 min et moyennes mobiles 10 min) | 0 % | 0 % |
+| ❌ réfutée | Utiliser un volume ≥ 1.8 fois la normale, un déséquilibre de volume d'ordres s'installant, une période de calme récente et une moyenne mobile 10 min pour confirmer la direction, en | suivre (sortie de calme 5 min et moyennes mobiles 10 min) | 3 % | 3 % |
+| ❌ réfutée | Utiliser un volume ≥ 1.8 fois la normale, un déséquilibre de volume d'ordres s'installant, une période de calme récente et une moyenne mobile 10 min pour confirmer la direction. | suivre (stochastique 20 min et moyennes mobiles 10 min) | 0 % | 3 % |
 | ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par une croissance continue des volumes et une augmentation du prix. | jouer contre (sortie de calme 5 min et pente de régression 20 min) | 0 % | 0 % |
 | ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par une croissance continue des volumes. | jouer contre (sortie de calme 5 min et moyennes mobiles 10 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser des indicateurs de volatilité pour filtrer les entrées dans des périodes de forte volatilité. | suivre (accélération 5 min et VWAP 5 min) | 0 % | 0 % |
@@ -88,7 +92,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Ajuster les stop loss en fonction de la volatilité : 0.6% si la volatilité est supérieure à 2%. | jouer contre (VWAP 30 min ou élan du Bitcoin 5 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser un DMI et un flux d'ordres pour filtrer les signaux, et confirmer avec des moyennes mobiles et MACD. | jouer contre (stochastique 20 min et moyennes mobiles 120 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser une limite de temps de 60 minutes pour les trades. | suivre (accélération 5 min et élan du Bitcoin 5 min) | 5 % | 0 % |
-| ❌ réfutée | Ajuster les objectifs de profit en fonction des frais de trading. | suivre (flux d'ordres 600 min et VWAP 30 min) | 3 % | 5 % |
-| ❌ réfutée | Intégrer l'indicateur VWAP pour détecter des signaux de surachat ou de sous-achat. | suivre (VWAP 30 min et écart au Bitcoin 5 min) | 3 % | 0 % |
-| ❌ réfutée | Suivre la corrélation entre le Bitcoin et la crypto cible, en ajustant la stratégie en temps réel. | suivre (élan 300 min et flux d'ordres 600 min) | 0 % | 3 % |
-| ❌ réfutée | Suivre les bougies englobantes 30 min pour confirmer la reprise après une stabilisation de la liquidité | jouer contre (suite de bougies 30 min ou Ichimoku 60 min) | 3 % | 0 % |
