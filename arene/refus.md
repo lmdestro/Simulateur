@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-821 refus suivis jusqu'au bout : 392.0 auraient gagné, 429.0 auraient perdu. 53 encore suivis.
+822 refus suivis jusqu'au bout : 393.0 auraient gagné, 429.0 auraient perdu. 52 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 271 | 127.0 | +0.08 % | ➖ ça ne change presque rien |
-| filtre de volume | 253 | 137.0 | +0.23 % | ➖ ça ne change presque rien |
+| filtre de volume | 254 | 138.0 | +0.24 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 188 | 85.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
 | confirmation absente | 34 | 17.0 | +0.17 % | ⏳ trop tôt (10/12 moments) |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 09:02 | HYPE Short (banc) | filtre de volume | ▃▁▄▆▄▇██▅▄▁▂▆▆▆▇ | 🟢 +7.48 $ | il est monté à +0.51 %, puis en a rendu une partie ; sans tendance, marché normal, volume normal |
 | 31/12 09:00 | JST Long (banc) | stratégie non validée sur cette crypto | ▃▂▁▁▁▂▄▂▂▁▂▂▂▂▁█ | 🟢 +36.26 $ | il a d'abord reculé de 0.75 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
 | 31/12 08:59 | AVAX Short (banc) | signal un peu trop faible | ▅▄▆▃▁▁▅▄▃▂▄▁▄█▅▄ | 🔴 -4.08 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché agité, volume fort |
 | 31/12 08:57 | BNB Short (banc) | filtre de volume | ▅▂▂▆▂▁▁▂▁▁▅▅▇█▇▆ | 🟢 +0.75 $ | il est monté à +0.46 %, puis en a rendu une partie ; contre la tendance, marché agité, volume normal |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 06:26 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▃▂▂▁▂▂▁▂▂▄▃██ | 🟢 +32.24 $ | il a d'abord reculé de 0.69 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 06:26 | DASH Long (A18) | signal un peu trop faible | ▅▆█▅▅▃▃▄▃▃▂▂▁▁ | 🔴 -16.95 $ | il a d'abord donné +0.45 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 31/12 06:26 | ZAMA Short (B27) | stratégie non validée sur cette crypto | ▃▂▂▁▂▂▁▂▂▄▃██ | 🟢 +33.22 $ | il a d'abord reculé de 0.69 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
-| 31/12 06:26 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▂▂▁▅▄▃▃▃▅▆▂▁▃▃▅█ | 🟢 +45.26 $ | il a d'abord reculé de 0.36 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
