@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-780 refus suivis jusqu'au bout : 383.0 auraient gagné, 397.0 auraient perdu. 59 encore suivis.
+783 refus suivis jusqu'au bout : 383.0 auraient gagné, 400.0 auraient perdu. 56 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,11 +8,11 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 251 | 123.0 | +0.13 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 253 | 123.0 | +0.12 % | ➖ ça ne change presque rien |
 | filtre de volume | 243 | 135.0 | +0.27 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 180 | 82.0 | +0.06 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
-| confirmation absente | 31 | 17.0 | +0.28 % | ⏳ trop tôt (9/12 moments) |
+| confirmation absente | 32 | 17.0 | +0.23 % | ⏳ trop tôt (9/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | filtre de tendance | 4 | 1 | -0.03 % | ⏳ trop tôt (3/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -26,6 +26,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 07:09 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▅▇█▆▁ | 🔴 -32.95 $ | il a d'abord donné +1.13 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 31/12 07:09 | ZAMA Short (A15) | confirmation absente | ▅▇█▆▁ | 🔴 -32.95 $ | il a d'abord donné +1.13 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 31/12 07:09 | ZAMA Short (B26) | stratégie non validée sur cette crypto | ▅▇█▆▁ | 🔴 -31.78 $ | il a d'abord donné +1.13 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 31/12 07:01 | ZAMA Short (A16) | signal un peu trop faible | ▁▆██ | 🟢 +61.30 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 31/12 07:00 | ZAMA Long (banc) | signal un peu trop faible | █▁▅ | 🔴 -19.07 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume fort |
 | 31/12 07:00 | ZAMA Long (banc) | stratégie non validée sur cette crypto | █▁▄ | 🔴 -22.95 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume fort |
@@ -103,6 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 05:57 | S Short (banc) | stratégie non validée sur cette crypto | ▆▇▇▇▅▇▆▇▇█▇▇▆▆▅▁ | 🔴 -22.04 $ | il a d'abord donné +0.48 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 31/12 05:55 | MORPHO Short (B26) | filtre de volume | ██▇▇▇▆▆▆▇▆▅▄▄▃▂▁ | 🔴 -31.81 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
 | 31/12 05:55 | S Short (banc) | signal un peu trop faible | ▆▇▇█▅▇▆▇▇██▇▇▆▅▁ | 🔴 -20.73 $ | il a d'abord donné +0.48 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 31/12 05:55 | S Short (banc) | stratégie non validée sur cette crypto | ▆▇▇█▅▇▆▇▇██▇▇▆▅▁ | 🔴 -20.46 $ | il a d'abord donné +0.48 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 31/12 05:54 | AERO Short (A16) | signal un peu trop faible | ▂▃▇██▇▇▅▅▆▆▅▅▁▃▁ | 🔴 -14.79 $ | il a d'abord donné +2.38 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 31/12 05:53 | AAVE Short (A18) | signal un peu trop faible | █████▇▇▆██▇▆▅▄▄▁ | 🔴 -16.53 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume faible |
