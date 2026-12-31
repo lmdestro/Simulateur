@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-659 refus suivis jusqu'au bout : 329.0 auraient gagné, 330.0 auraient perdu. 91 encore suivis.
+662 refus suivis jusqu'au bout : 332.0 auraient gagné, 330.0 auraient perdu. 88 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,8 +8,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 206 | 117.0 | +0.29 % | ➖ ça ne change presque rien |
-| stratégie non validée sur cette crypto | 200 | 99.0 | +0.14 % | ➖ ça ne change presque rien |
+| filtre de volume | 208 | 119.0 | +0.29 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 201 | 100.0 | +0.14 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 158 | 75.0 | +0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 50 | 22.0 | -0.11 % | ⏳ trop tôt (6/12 moments) |
 | confirmation absente | 26 | 13.0 | +0.16 % | ⏳ trop tôt (8/12 moments) |
@@ -25,6 +25,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 04:24 | BTC Short (banc) | filtre de volume | ▂▅█▆▄▃▂▁▄▄▁▂▆▅▇▅ | 🟢 +5.26 $ | il est monté à +0.62 %, puis en a rendu une partie ; sans tendance, marché agité, volume fort |
+| 31/12 04:24 | BTC Short (banc) | filtre de volume | ▁▅█▆▄▃▂▁▄▄▁▂▆▅▇▅ | 🟢 +5.51 $ | il est monté à +0.63 %, puis en a rendu une partie ; sans tendance, marché agité, volume fort |
+| 31/12 04:23 | STRK Long (banc) | stratégie non validée sur cette crypto | ▁▂▁▁██▇▅▅ | 🟢 +19.76 $ | il est monté à +1.69 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
 | 31/12 04:21 | STRK Long (banc) | signal un peu trop faible | ▁▂▁▁█▇█ | 🟢 +45.27 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 31/12 04:19 | BTC Short (banc) | filtre de volume | ▂▅██▇▄▅▂▆▆▃▁▂█▇▇ | 🟢 +6.04 $ | il est monté à +0.63 %, puis en a rendu une partie ; sans tendance, marché agité, volume fort |
 | 31/12 04:13 | PENGU Short (banc) | filtre de volume | ▂▃▂▁▃▄▃▄▃▂▃▂▂▄▇█ | 🟢 +39.46 $ | il a d'abord reculé de 0.44 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
@@ -102,6 +105,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 02:43 | QNT Short (banc) | signal un peu trop faible | ▂▁▁▂▁▃▁▁▁▁▁▁▅▆▆█ | 🟢 +32.23 $ | il a d'abord reculé de 0.39 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 02:43 | SKY Short (B25) | filtre de volume | ▁▁▁▁▂▃▂▁▁▂▃▁▆▆▇█ | 🟢 +28.74 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
 | 31/12 02:42 | NIGHT Short (banc) | stratégie non validée sur cette crypto | ▁▃▄▇▆▆▆▆▆▆██ | 🟢 +40.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 31/12 02:42 | NIGHT Short (banc) | stratégie non validée sur cette crypto | ▁▃▄▇▆▆▆▆▆▆██ | 🟢 +39.47 $ | il est monté à +1.79 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
-| 31/12 02:42 | NIGHT Short (banc) | signal un peu trop faible | ▁▂▄▇▆▅▅▆▅▆██ | 🟢 +45.27 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 31/12 02:42 | NIGHT Short (banc) | stratégie non validée sur cette crypto | ▁▁▂▃▇▅▅▅▆▅▅██ | 🟢 +44.09 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
