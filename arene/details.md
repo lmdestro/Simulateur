@@ -10,7 +10,7 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 
 - **B1** : ✨ jouer contre (moyennes mobiles 1 min 40 renforcé par (cassure (Donchian) 100 min plus élan 100 min)) (force 3.89), volume ≥ 1.8 fois la normale ; stop 0.213 %, objectif 1.2 %, suiveur 0.088 %, 40 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.031 % du prix par trade. Note 2.82.  Sur prix inédits : 195 trades, +0.004 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.36. 212179 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 42, réussis : 29 (69 %). Sur un faux marché, où tout est dû à la chance : 0 sur 24 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.36. 262807 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 42, réussis : 29 (69 %). Sur un faux marché, où tout est dû à la chance : 0 sur 24 (0 %).
 
 ## Banc d'essai
 
@@ -54,14 +54,14 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ jouer contre (((sortie de calme 20 min renforcé par support et résistance 10 min) ou divergence prix et volume 1 min 40) ou DMI 50 min) (force 3.75), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 1.2 %, suiveur 0.052 %, 4 min 20 maximum | 4.22 | +0.007 % | +0.034 % | 85 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou écart au Bitcoin 10 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 1.5 ; stop 0.13 %, objectif 1.2 %, suiveur 0.052 %, 4 min 10 maximum | 4.09 | +0.011 % | +0.035 % | 68 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou écart au Bitcoin 10 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 1.5 ; stop 0.13 %, objectif 1.102 %, suiveur 0.052 %, 4 min 10 maximum | 4.09 | +0.011 % | +0.035 % | 68 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou écart au Bitcoin 10 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 1.5 ; stop 0.13 %, objectif 0.848 %, suiveur 0.052 %, 4 min 10 maximum | 4.09 | +0.011 % | +0.035 % | 68 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou écart au Bitcoin 10 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 1.5 ; stop 0.13 %, objectif 0.8 %, suiveur 0.052 %, 4 min 10 maximum | 4.09 | +0.011 % | +0.035 % | 68 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou écart au Bitcoin 10 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 1.5 ; stop 0.13 %, objectif 0.67 %, suiveur 0.052 %, 4 min 10 maximum | 4.09 | +0.011 % | +0.035 % | 68 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou écart au Bitcoin 50 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 1.5 ; stop 0.13 %, objectif 1.2 %, suiveur 0.052 %, 4 min 10 maximum | 4.09 | +0.011 % | +0.035 % | 68 |
-| ✨ jouer contre (((sortie de calme 20 min renforcé par support et résistance 10 min) ou divergence prix et volume 1 min 40) ou DMI 50 min) (force 3.75), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 1.2 %, suiveur 0.052 %, 3 min 40 maximum | 4.06 | +0.007 % | +0.034 % | 86 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) 50 s après OBV 50 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0.7 ; stop 0.13 %, objectif 0.773 %, suiveur 0.052 %, 3 min 40 maximum | 4.46 | +0.010 % | +0.033 % | 72 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) 50 s après OBV 50 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0.7 ; stop 0.13 %, objectif 1.2 %, suiveur 0.052 %, 3 min 40 maximum | 4.46 | +0.010 % | +0.033 % | 72 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) 50 s après OBV 50 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0.7 ; stop 0.13 %, objectif 0.928 %, suiveur 0.052 %, 3 min 40 maximum | 4.46 | +0.010 % | +0.033 % | 72 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) 50 s après OBV 50 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0.7 ; stop 0.13 %, objectif 1.123 %, suiveur 0.052 %, 3 min 40 maximum | 4.46 | +0.010 % | +0.033 % | 72 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) 50 s après OBV 50 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0.7 ; stop 0.13 %, objectif 0.862 %, suiveur 0.052 %, 3 min 40 maximum | 4.46 | +0.010 % | +0.033 % | 72 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) 50 s après OBV 50 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0.7 ; stop 0.13 %, objectif 0.758 %, suiveur 0.052 %, 3 min 40 maximum | 4.46 | +0.010 % | +0.033 % | 72 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) 50 s après OBV 50 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0.7 ; stop 0.13 %, objectif 0.802 %, suiveur 0.052 %, 3 min 40 maximum | 4.46 | +0.010 % | +0.033 % | 72 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) 50 s après OBV 50 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0.7 ; stop 0.13 %, objectif 0.841 %, suiveur 0.052 %, 3 min 40 maximum | 4.46 | +0.010 % | +0.033 % | 72 |
 
 ## Pourquoi les trades se ferment
 
@@ -79,5 +79,5 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 119 relevés, 0 erreurs. Labo : 30941 essais réels, 30807 sur faux marché. 
+Technique : 419 relevés, 0 erreurs. Labo : 81569 essais réels, 81436 sur faux marché. 
 
