@@ -30,6 +30,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Utiliser des indicateurs de volatilité pour filtrer les entrées dans des périodes de forte volatilité. | suivre (accélération 5 min et VWAP 5 min) | 0 % | 0 % |
+| ❌ réfutée | Utiliser l'accélération du prix comme indicateur de force pour entrer dans les positions. | suivre (pente de régression 20 min et moyennes mobiles 10 min) | 0 % | 0 % |
+| ❌ réfutée | Suivre une crypto montrant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec un filtre de volatilité. | jouer contre (pente de régression 20 min et VWAP 120 min) | 0 % | 0 % |
 | ❌ réfutée | Combinaison d'indicateurs pour générer des signaux de trade. | jouer contre (cassure (Donchian) 30 min et VWAP 5 min) | 0 % | 3 % |
 | ❌ réfutée | Utiliser des indicateurs de volatilité pour filtrer les entrées dans des périodes de forte volatilité. | jouer contre (accélération 5 min et VWAP 5 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre une crypto montrant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec un filtre de volatilité et une corrélation avec le volume | jouer contre (pente de régression 20 min et VWAP 5 min) | 0 % | 0 % |
@@ -87,6 +90,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Suivre les bougies englobantes 30 min pour confirmer la reprise après une stabilisation de la liquidité | jouer contre (suite de bougies 30 min ou Ichimoku 60 min) | 3 % | 0 % |
 | ❌ réfutée | Suivre la sortie de calme 600 min pour identifier les moments de stabilisation de la liquidité | jouer contre (cassure (Donchian) 60 min ou VWAP 60 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre l'accélération du prix pour entrer après une stabilisation de la liquidité | jouer contre (accélération 20 min ou Ichimoku 60 min) | 0 % | 0 % |
-| ❌ réfutée | Suivre l'Ichimoku 60 min pour confirmer la reprise après une stabilisation de la liquidité | jouer contre (Ichimoku 60 min ou cassure (Donchian) 60 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser l'accélération du prix comme indicateur de force pour entrer dans les positions. | suivre (pente de régression 20 min ou moyennes mobiles 10 min) | 0 % | 0 % |
-| ❌ réfutée | Filtrer les entrées pour éviter les fausses pistes et se concentrer sur les signaux forts de tendance. | suivre (cassure (Donchian) 60 min ou bougie englobante 30 min) | 3 % | 0 % |
