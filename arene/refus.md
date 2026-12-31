@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-698 refus suivis jusqu'au bout : 345.0 auraient gagné, 353.0 auraient perdu. 89 encore suivis.
+699 refus suivis jusqu'au bout : 345.0 auraient gagné, 354.0 auraient perdu. 88 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 224 | 127.0 | +0.29 % | ➖ ça ne change presque rien |
+| filtre de volume | 225 | 127.0 | +0.29 % | ⚠️ il rate des occasions |
 | stratégie non validée sur cette crypto | 209 | 101.0 | +0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 168 | 79.0 | +0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 51 | 22.0 | -0.13 % | ⏳ trop tôt (7/12 moments) |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 05:52 | ZAMA Short (banc) | filtre de volume | ▇█▇█████▁▃ | 🔴 -22.36 $ | il a d'abord donné +0.26 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 31/12 05:42 | MON Short (banc) | filtre de volume | ▆█▅███▇█▇▇▂▅▄▁ | 🔴 -19.30 $ | il a d'abord donné +0.24 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 31/12 05:42 | PENGU Short (B25) | filtre de volume | █▃▆▄▆▇▇█▆▅▄▄▃▃▁ | 🔴 -16.49 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
 | 31/12 05:41 | MON Short (B25) | filtre de volume | ▆▄███▇█▇▇▂▅▁ | 🔴 -17.20 $ | il a d'abord donné +0.26 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 03:29 | TAO Long (A17) | filtre de volume | ▁▂▁▄▃▃▄▃▄▄▃▄▄▆▆█ | 🟢 +38.78 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
 | 31/12 03:28 | AVAX Short (banc) | stratégie pas encore admise | ▃▁▁▁▂▁▅▄▇█▇███▇█ | 🟢 +18.76 $ | il a d'abord reculé de 0.49 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
 | 31/12 03:28 | LINK Short (banc) | signal un peu trop faible | ▃▁▁▁▂▁▆▆██████▇▇ | 🟢 +17.79 $ | il a d'abord reculé de 0.61 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
-| 31/12 03:28 | FLOKI Short (banc) | signal un peu trop faible | ▃▁▃▁▂▁▅▄█▇▆▆██▃▃ | 🔴 -1.72 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
