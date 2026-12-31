@@ -13,7 +13,7 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 - **B42 ⚡** : ✨ suivre modèle complet 3 min 20 si volume 3 min 20 ≥ 1.2 (force 1.8), sort si flux 10 min se retourne de 2.2 ; stop 0.13 %, objectif 0.13 %, suiveur 0.07 %, 1 min maximum. Depuis son dernier réglage : 5 trades, -2.91 $. Corrections : 0. Attendu : -0.003 % du prix par trade. Note -0.69.  Sur prix inédits : 679 trades, -0.011 % en moyenne.
 - **B43 ⚡** : ✨ jouer contre (sortie de calme 3 min 20 renforcé par stochastique 50 s) si volatilité (ATR) 5 min ≥ 0.7 (force 3.17) ; stop 0.35 %, objectif 0.3 %, suiveur 0.04 %, 1 min 30 maximum. Depuis son dernier réglage : 1 trades, -2.43 $. Corrections : 0. Attendu : -0.004 % du prix par trade. Note -1.64.  Sur prix inédits : 237 trades, -0.009 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 5.51. 5850621 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 129, réussis : 46 (36 %). Sur un faux marché, où tout est dû à la chance : 4 sur 131 (3 %).
+🏆 = meilleure que la chance. Note à atteindre : 5.51. 5896792 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 129, réussis : 46 (36 %). Sur un faux marché, où tout est dû à la chance : 4 sur 131 (3 %).
 
 ## Banc d'essai
 
@@ -60,9 +60,9 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 | ✨ jouer contre (flux d'ordres 50 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.274 %, suiveur 0.052 %, 4 min 50 maximum | 4.68 | +0.007 % | +0.030 % | 92 |
 | ✨ jouer contre (flux d'ordres 50 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.275 %, suiveur 0.052 %, 4 min 50 maximum | 4.68 | +0.007 % | +0.030 % | 92 |
 | ✨ jouer contre (flux d'ordres 50 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.276 %, suiveur 0.052 %, 4 min 50 maximum | 4.68 | +0.007 % | +0.031 % | 92 |
+| ✨ jouer contre (flux d'ordres 50 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.268 %, suiveur 0.052 %, 4 min 50 maximum | 4.68 | +0.007 % | +0.030 % | 92 |
 | ✨ jouer contre (flux d'ordres 50 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.269 %, suiveur 0.052 %, 4 min 50 maximum | 4.68 | +0.007 % | +0.030 % | 92 |
 | ✨ jouer contre (flux d'ordres 50 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.278 %, suiveur 0.052 %, 4 min 50 maximum | 4.68 | +0.007 % | +0.031 % | 92 |
-| ✨ jouer contre (flux d'ordres 50 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.282 %, suiveur 0.052 %, 4 min 50 maximum | 4.68 | +0.007 % | +0.031 % | 92 |
 
 ## Pourquoi les trades se ferment
 
@@ -261,7 +261,7 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 | 14:39:31 | BTC Long x100 (B6) | 2.0 min | durée | -0.36 $ | 🔴 -3.24 $ | sorti trop tôt ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 14:38:06 | ETH Long x100 (B6) | 0.9 min | stop | -0.30 $ | 🔴 -7.53 $ | stop trop serré, le prix est reparti du bon côté ; jamais en gain : mauvaise entrée |
 
-Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0107 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 13312 relevés, 0 erreurs. Labo : 2234396 essais réels, 2233384 sur faux marché. 
+Technique : 13612 relevés, 0 erreurs. Labo : 2280567 essais réels, 2279554 sur faux marché. 
 
