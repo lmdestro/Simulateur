@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **-130.75 $** en 91 trades, dont 44 gagnants. 8.7 h simulées.
+Résultat cumulé, toutes remises comprises : **-128.79 $** en 92 trades, dont 45 gagnants. 8.8 h simulées.
 
 ## Stratégies en jeu
 
@@ -10,10 +10,10 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 
 - **B21** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.232 %, objectif 0.259 %, suiveur 0.067 %, 9 min 30 maximum. Depuis son dernier réglage : 1 trades, +0.21 $. Corrections : 0. Attendu : +0.024 % du prix par trade. Note 3.04.  Sur prix inédits : 245 trades, +0.003 % en moyenne.
 - **B40 ⚡** : suivre modèle complet 50 s (force 2.5), volume ≥ 1.2 fois la normale ; stop 0.25 %, objectif 0.2 %, suiveur 0.07 %, 1 min 30 maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.003 % du prix par trade. Note 0.64.  Sur prix inédits : 325 trades, +0.004 % en moyenne.
-- **B41 ⚡** : ✨ jouer contre (chiffre rond 50 s plus sortie de calme 5 min) si volatilité (ATR) 50 s ≤ 1 (force 2.23), sort si moyennes 50 min se retourne de 2.2 ; stop 0.18 %, objectif 0.3 %, suiveur 0.2 %, 1 min maximum. Depuis son dernier réglage : 3 trades, -2.65 $. Corrections : 0. Attendu : -0.010 % du prix par trade. Note -4.66.  Sur prix inédits : 737 trades, -0.009 % en moyenne.
+- **B41 ⚡** : ✨ jouer contre (chiffre rond 50 s plus sortie de calme 5 min) si volatilité (ATR) 50 s ≤ 1 (force 2.23), sort si moyennes 50 min se retourne de 2.2 ; stop 0.18 %, objectif 0.3 %, suiveur 0.2 %, 1 min maximum. Depuis son dernier réglage : 4 trades, -0.69 $. Corrections : 0. Attendu : -0.010 % du prix par trade. Note -4.66.  Sur prix inédits : 737 trades, -0.009 % en moyenne.
 - **B42 ⚡** : ✨ suivre modèle complet 3 min 20 si volume 3 min 20 ≥ 1.2 (force 1.8), sort si flux 10 min se retourne de 2.2 ; stop 0.13 %, objectif 0.13 %, suiveur 0.07 %, 1 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : -0.003 % du prix par trade. Note -0.68.  Sur prix inédits : 675 trades, -0.010 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 5.01. 5405315 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 120, réussis : 41 (34 %). Sur un faux marché, où tout est dû à la chance : 4 sur 128 (3 %).
+🏆 = meilleure que la chance. Note à atteindre : 5.01. 5453539 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 120, réussis : 41 (34 %). Sur un faux marché, où tout est dû à la chance : 4 sur 128 (3 %).
 
 ## Banc d'essai
 
@@ -68,7 +68,7 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Sortie | Nombre | Résultat |
 |---|---|---|
-| durée | 32 | -6.67 $ |
+| durée | 33 | -4.72 $ |
 | stop | 27 | -253.11 $ |
 | objectif | 13 | +70.86 $ |
 | stop suiveur | 19 | +58.17 $ |
@@ -160,6 +160,7 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
+| 22:12:22 | BTC Long x100 (B41) | 1.0 min | durée | -0.00 $ | 🟢 +1.96 $ |  |
 | 22:02:12 | BTC Short x100 (B41) | 1.0 min | durée | -0.00 $ | 🟢 +1.25 $ | bonne sortie, ça a encore baissé contre lui |
 | 21:57:22 | BTC Short x100 (B41) | 1.0 min | durée | -0.00 $ | 🔴 -4.05 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée |
 | 21:54:42 | BTC Long x100 (B41) | 1.0 min | durée | -0.00 $ | 🟢 +0.15 $ | sorti trop tôt |
@@ -254,5 +255,5 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 10618 relevés, 0 erreurs. Labo : 1789090 essais réels, 1788247 sur faux marché. 
+Technique : 10918 relevés, 0 erreurs. Labo : 1837314 essais réels, 1836470 sur faux marché. 
 
