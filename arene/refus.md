@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-793 refus suivis jusqu'au bout : 386.0 auraient gagné, 407.0 auraient perdu. 56 encore suivis.
+796 refus suivis jusqu'au bout : 388.0 auraient gagné, 408.0 auraient perdu. 66 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 256 | 124.0 | +0.11 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 259 | 126.0 | +0.12 % | ➖ ça ne change presque rien |
 | filtre de volume | 247 | 135.0 | +0.25 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 183 | 84.0 | +0.06 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
@@ -26,6 +26,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 07:46 | ZAMA Long (A16) | stratégie non validée sur cette crypto | ▃▅▅▅▆▄▅▅▆▆▅▆██▂▁ | 🔴 -24.62 $ | il a d'abord donné +1.66 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
+| 31/12 07:43 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ▁▄▃▄▆▁▄▃▄▅▅▃▅▆██ | 🟢 +36.29 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
+| 31/12 07:43 | ZAMA Long (A15) | stratégie non validée sur cette crypto | ▁▄▃▄▆▁▄▃▄▅▅▃▅▆██ | 🟢 +38.79 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 31/12 07:35 | ZEC Short (banc) | stratégie non validée sur cette crypto | ▆█▆▄█▆▆▇█▇▄▆▄▇▇▁ | 🔴 -28.94 $ | il a d'abord donné +0.52 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 31/12 07:34 | ZEC Short (B26) | filtre de volume | ██▇▅▂▁ | 🔴 -31.07 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
 | 31/12 07:33 | PYTH Short (B26) | stratégie non validée sur cette crypto | ▁█▇▃▇▆▄▂▄▅▇▄▅█▃▃ | 🟢 +9.99 $ | il est monté à +1.51 %, puis en a rendu une partie ; avec la tendance, marché agité, volume fort |
@@ -103,6 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 06:06 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▂▄▂▁▁█▇▅▅ | 🟢 +8.11 $ | il est monté à +1.03 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 31/12 06:06 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▂▄▂▁▁█▇▅▅ | 🟢 +8.05 $ | il a d'abord reculé de 0.33 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 06:06 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▃▄▂▁▁█▇▅▅ | 🟢 +7.57 $ | il a d'abord reculé de 0.44 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
-| 31/12 06:06 | HYPE Short (banc) | filtre de volume | ▆▆▇▅███▇██▇█▇▃▂▁ | 🔴 -19.79 $ | il a d'abord donné +0.48 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 31/12 06:04 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▂▁▁▇█ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 31/12 06:04 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▂▃▂▁▁▇█ | 🟢 +32.25 $ | il a d'abord reculé de 0.33 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
