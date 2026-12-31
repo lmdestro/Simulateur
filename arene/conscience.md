@@ -1,6 +1,6 @@
 # Conscience du bot
 
-35 trades vécus, 21 échecs expliqués, 0 règles en vigueur.
+39 trades vécus, 25 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,7 +20,11 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 15:35 | ETH Long | -1.37 $ | il était en gain (+0.08 % du prix) et l'a rendu |  |
+| 15:45 | BTC Long | -3.16 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes |  |
+| 15:44 | ETH Long | -12.08 $ | le prix a à peine bougé en sa faveur |  |
+| 15:42 | BTC Long | -3.98 $ | il était en gain (+0.03 % du prix) et l'a rendu |  |
+| 15:42 | ETH Long | -3.82 $ | le prix a à peine bougé en sa faveur |  |
+| 15:35 | ETH Long | -1.37 $ | il était en gain (+0.08 % du prix) et l'a rendu | sorti trop tôt |
 | 15:31 | BTC Short (sans argent) | -1.00 $ | il était en gain (+0.07 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait |  |
 | 15:31 | ETH Short | -7.53 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | stop trop serré, le prix est reparti du bon côté |
 | 15:31 | BTC Short | -10.00 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | stop trop serré, le prix est reparti du bon côté |
@@ -49,24 +53,23 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| long contre la tendance | 3 | +0.093 % |
+| long contre la tendance | 4 | +0.054 % |
 | création Bollinger + pente de régression avec volume fort | 3 | +0.037 % |
 | création Bollinger + pente de régression sur ETH | 3 | +0.037 % |
 | création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sans tendance | 3 | +0.021 % |
-| long sans tendance | 6 | +0.017 % |
 | création accélération du flux + chiffre rond à contre-pied contre la tendance | 3 | +0.015 % |
-| ETH long | 12 | +0.010 % |
-| BTC long | 9 | +0.007 % |
+| volume normal contre la tendance | 6 | +0.006 % |
+| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches avec volume normal | 12 | +0.001 % |
 
 ## Ce qu'il surveille
 
 | Situation | Trades | Moyenne |
 |---|---|---|
+| création modèle complet + volatilité (ATR) sans tendance | 3 | -0.133 % |
+| création modèle complet + volatilité (ATR) avec volume fort | 4 | -0.115 % |
+| création modèle complet + volatilité (ATR) en marché normal | 4 | -0.115 % |
+| création modèle complet + volatilité (ATR) entre 12 h et 16 h | 4 | -0.115 % |
 | ETH short | 4 | -0.115 % |
+| volume fort sans tendance | 4 | -0.082 % |
 | création accélération du flux + chiffre rond à contre-pied sur ETH | 3 | -0.074 % |
 | short contre la tendance | 7 | -0.067 % |
-| volume fort avec la tendance | 4 | -0.059 % |
-| volume fort contre la tendance | 4 | -0.057 % |
-| BTC short | 10 | -0.037 % |
-| short avec la tendance | 6 | -0.035 % |
-| création accélération du flux + chiffre rond à contre-pied en marché normal | 9 | -0.031 % |
