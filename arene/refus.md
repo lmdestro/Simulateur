@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-876 refus suivis jusqu'au bout : 415.0 auraient gagné, 461.0 auraient perdu. 56 encore suivis.
+877 refus suivis jusqu'au bout : 416.0 auraient gagné, 461.0 auraient perdu. 55 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 287 | 131.0 | +0.05 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 288 | 132.0 | +0.05 % | ➖ ça ne change presque rien |
 | filtre de volume | 267 | 146.0 | +0.23 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 203 | 93.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 12:55 | LUNC Long (banc) | stratégie non validée sur cette crypto | ▁▃▆▃▁▃▆██▅▅▇▇▆▄▆ | 🟢 +7.25 $ | il est monté à +0.95 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 31/12 12:45 | VIRTUAL Short (A15) | confirmation absente | ▅▄▃▅▅▅▅▄█▇▇▇▆█▅▁ | 🔴 -33.30 $ | il a d'abord donné +0.95 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
 | 31/12 12:45 | VIRTUAL Short (B26) | confirmation absente | ▅▄▃▅▅▅▅▄█▇▇▇▆█▅▁ | 🔴 -32.12 $ | il a d'abord donné +0.95 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
 | 31/12 12:32 | AERO Short (banc) | signal un peu trop faible | ▁▁▁▂▂▂▁▁▆▇▆▆▆▆▇█ | 🟢 +45.27 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 08:07 | ICP Short (A15) | filtre de volume | ▆█▃▇▆▄▃▁▅▄▁▄▅▅▃▂ | 🔴 -15.78 $ | il a d'abord donné +0.38 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
 | 31/12 08:01 | ZAMA Long (A16) | signal un peu trop faible | █▇▁▃ | 🔴 -24.42 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 31/12 07:55 | LUNC Long (B27) | signal un peu trop faible | ██▅▅▅▅▅▁▁▁ | 🔴 -25.99 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 31/12 07:54 | LUNC Long (A17) | stratégie non validée sur cette crypto | ██▅▅▅▅▄▁▁ | 🔴 -22.87 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
