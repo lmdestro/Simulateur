@@ -1,6 +1,6 @@
 # Conscience du bot
 
-109 trades vécus, 60 échecs expliqués, 0 règles en vigueur.
+111 trades vécus, 61 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,6 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 18:26 | ETH Short (sans argent) | -4.03 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop |  |
 | 18:00 | BTC Short (sans argent) | -4.03 $ | le prix a à peine bougé en sa faveur ; le marché était agité et a touché le stop |  |
 | 18:00 | BTC Short (sans argent) | -4.00 $ | il était en gain (+0.08 % du prix) et l'a rendu ; le marché était agité et a touché le stop |  |
 | 17:47 | ETH Short (sans argent) | -4.03 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
@@ -91,12 +92,12 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 |---|---|---|
 | création sortie de calme + support et résistance + élan de tout le marché à contre-pied sur BTC | 3 | +0.094 % |
 | création Ichimoku + sortie de calme + support et résistance à contre-pied avec volume fort | 4 | +0.067 % |
-| création VWAP + élan entre 16 h et 20 h | 12 | +0.048 % |
-| création VWAP + élan avec volume normal | 12 | +0.048 % |
+| création VWAP + élan entre 16 h et 20 h | 14 | +0.056 % |
+| création VWAP + élan avec volume normal | 14 | +0.056 % |
 | création Bollinger + pente de régression avec volume fort | 4 | +0.045 % |
 | création Bollinger + pente de régression sur ETH | 4 | +0.045 % |
-| création VWAP + élan sur BTC | 11 | +0.032 % |
-| création VWAP + élan en marché agité | 21 | +0.028 % |
+| volume normal contre la tendance | 12 | +0.042 % |
+| création VWAP + élan en marché agité | 23 | +0.034 % |
 
 ## Ce qu'il surveille
 
