@@ -1,6 +1,6 @@
 # Conscience du bot
 
-17 trades vécus, 10 échecs expliqués, 0 règles en vigueur.
+20 trades vécus, 13 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,7 +20,10 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 15:08 | ETH Long | -0.70 $ | le prix a à peine bougé en sa faveur |  |
+| 15:14 | ETH Long | -0.94 $ | le prix a à peine bougé en sa faveur |  |
+| 15:12 | BTC Long | -0.13 $ | il était en gain (+0.02 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais |  |
+| 15:12 | ETH Long | -0.46 $ | il était en gain (+0.06 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais |  |
+| 15:08 | ETH Long | -0.70 $ | le prix a à peine bougé en sa faveur | sorti trop tôt |
 | 15:04 | BTC Long | -10.04 $ | le prix est parti du mauvais côté dès l'entrée | sorti trop tôt |
 | 14:59 | ETH Long | -0.82 $ | il était en gain (+0.05 % du prix) et l'a rendu | bonne sortie, ça a encore baissé contre lui |
 | 14:58 | ETH Short | -1.86 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
@@ -38,24 +41,24 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sur ETH | 3 | +0.067 % |
+| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sur ETH | 5 | +0.035 % |
+| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sans tendance | 3 | +0.021 % |
 | volume normal contre la tendance | 3 | +0.015 % |
 | marché normal contre la tendance | 3 | +0.015 % |
 | création accélération du flux + chiffre rond à contre-pied contre la tendance | 3 | +0.015 % |
-| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches entre 12 h et 16 h | 6 | +0.011 % |
-| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches en marché normal | 6 | +0.011 % |
-| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches avec volume normal | 6 | +0.011 % |
-| long sans tendance | 4 | +0.009 % |
+| long sans tendance | 5 | +0.007 % |
+| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches avec volume normal | 8 | +0.006 % |
+| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches entre 12 h et 16 h | 9 | +0.004 % |
 
 ## Ce qu'il surveille
 
 | Situation | Trades | Moyenne |
 |---|---|---|
 | création accélération du flux + chiffre rond à contre-pied sur ETH | 3 | -0.074 % |
-| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sur BTC | 3 | -0.045 % |
+| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sur BTC | 4 | -0.034 % |
 | création accélération du flux + chiffre rond à contre-pied en marché normal | 9 | -0.031 % |
 | création accélération du flux + chiffre rond à contre-pied entre 12 h et 16 h | 9 | -0.031 % |
 | création accélération du flux + chiffre rond à contre-pied avec la tendance | 4 | -0.027 % |
-| long avec la tendance | 8 | -0.027 % |
-| marché normal sans tendance | 5 | -0.023 % |
-| volume normal sans tendance | 5 | -0.023 % |
+| long avec la tendance | 10 | -0.024 % |
+| BTC short | 3 | -0.022 % |
+| marché normal sans tendance | 6 | -0.019 % |
