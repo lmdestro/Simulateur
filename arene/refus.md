@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-838 refus suivis jusqu'au bout : 398.0 auraient gagné, 440.0 auraient perdu. 49 encore suivis.
+840 refus suivis jusqu'au bout : 399.0 auraient gagné, 441.0 auraient perdu. 47 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,12 +9,12 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 277 | 127.0 | +0.06 % | ➖ ça ne change presque rien |
-| filtre de volume | 257 | 141.0 | +0.24 % | ➖ ça ne change presque rien |
+| filtre de volume | 258 | 142.0 | +0.25 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 193 | 87.0 | +0.04 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
 | confirmation absente | 34 | 17.0 | +0.17 % | ⏳ trop tôt (10/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
-| filtre de tendance | 6 | 1 | -0.25 % | ⏳ trop tôt (5/12 moments) |
+| filtre de tendance | 7 | 1 | -0.31 % | ⏳ trop tôt (5/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
 | déjà un trade sur cette crypto | 2 | 0 | -0.65 % | ⏳ trop tôt (1/12 moments) |
 | pause après des pertes | 2 | 2.0 | +1.03 % | ⏳ trop tôt (2/12 moments) |
@@ -26,6 +26,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 10:25 | LDO Long (A18) | filtre de tendance | ███▇▄▃▆▄▄▄▁▂ | 🔴 -17.23 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume faible |
+| 31/12 10:22 | BNB Short (A15) | filtre de volume | ▂▂▅▁▁▂▁▄▄▇▆▄▄▅▅█ | 🟢 +16.96 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
 | 31/12 10:20 | VIRTUAL Long (A18) | filtre de tendance | ███▂▁▁ | 🔴 -17.08 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume faible |
 | 31/12 10:20 | PYTH Long (A18) | signal un peu trop faible | ▇█▆▅▅▂▁▁ | 🔴 -17.07 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume faible |
 | 31/12 10:13 | HYPE Short (B27) | filtre de volume | ▂▂▃▃▅▃▁▄▄▆▆▇▆▇▇█ | 🟢 +24.87 $ | il est monté à +1.31 %, puis en a rendu une partie ; sans tendance, marché normal, volume normal |
@@ -104,5 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 06:40 | SUI Short (banc) | stratégie non validée sur cette crypto | ▁▂▂▃▄▄▄▃▂▃▄▅▆███ | 🟢 +31.99 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
 | 31/12 06:35 | HYPE Short (banc) | filtre de volume | ██▆▆▄▄▆▆▆▅▄▃▅▃▄▁ | 🔴 -20.06 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
 | 31/12 06:35 | SUI Short (banc) | stratégie non validée sur cette crypto | ▁▂▂▃▅▄▄▄▄▂▃▅▇▇██ | 🟢 +28.78 $ | il est monté à +1.43 %, puis en a rendu une partie ; contre la tendance, marché agité, volume normal |
-| 31/12 06:34 | AERO Short (banc) | stratégie non validée sur cette crypto | ██▇█▇▆▇▇▅▁▄ | 🔴 -20.75 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
-| 31/12 06:34 | AERO Short (banc) | stratégie non validée sur cette crypto | ▆▇▇▆▇▆▇█▇▅▅▅▃▄▂▁ | 🔴 -29.37 $ | il a d'abord donné +0.43 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
