@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-67 refus suivis jusqu'au bout : 31 auraient gagné, 36 auraient perdu. 3 encore suivis.
+79 refus suivis jusqu'au bout : 37 auraient gagné, 42 auraient perdu. 6 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,10 +8,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| déjà un trade sur cette crypto | 22 | 11 | +0.01 % | ⏳ trop tôt (4/20 moments) |
-| signal un peu trop faible | 18 | 7 | -0.03 % | ⏳ trop tôt (5/20 moments) |
-| filtre de volume | 12 | 2 | -0.03 % | ⏳ trop tôt (5/20 moments) |
-| filtre de tendance | 10 | 6 | -0.00 % | ⏳ trop tôt (2/20 moments) |
+| déjà un trade sur cette crypto | 25 | 14 | +0.02 % | ⏳ trop tôt (5/20 moments) |
+| signal un peu trop faible | 23 | 8 | -0.03 % | ⏳ trop tôt (6/20 moments) |
+| filtre de volume | 14 | 3 | -0.03 % | ⏳ trop tôt (5/20 moments) |
+| filtre de tendance | 12 | 7 | -0.01 % | ⏳ trop tôt (2/20 moments) |
 | stratégie pas encore admise | 3 | 3 | +0.15 % | ⏳ trop tôt (1/20 moments) |
 | pause après des pertes | 2 | 2 | +0.11 % | ⏳ trop tôt (1/20 moments) |
 
@@ -21,6 +21,18 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 15:25 | BTC Long (B9) | signal un peu trop faible | ▁▂▆█▇▇ | 🟢 +4.26 $ | il est monté à +0.11 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
+| 31/12 15:25 | BTC Long (B8) | déjà un trade sur cette crypto | ▅▆▄▁▄▁▄██ | 🟢 +1.44 $ | il a d'abord reculé de 0.06 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
+| 31/12 15:25 | ETH Long (B10) | signal un peu trop faible | ▅▅▆▇█▁▅▄▄ | 🔴 -0.85 $ | il a d'abord donné +0.05 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
+| 31/12 15:24 | BTC Short (B11) | déjà un trade sur cette crypto | ▁▁▂▃▄▅▇▆▇█▇▇ | 🟢 +8.26 $ | il est monté à +0.22 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
+| 31/12 15:24 | BTC Long (B8) | signal un peu trop faible | █▆▅▂▁▁ | 🔴 -7.50 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
+| 31/12 15:23 | ETH Short (B11) | filtre de tendance | ▃▇▃▂▁▁▄██▆██ | 🟢 +0.57 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume normal |
+| 31/12 15:23 | BTC Long (B8) | signal un peu trop faible | ▅██▇█▁▁▁▁ | 🔴 -1.26 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume normal |
+| 31/12 15:23 | BTC Short (B11) | déjà un trade sur cette crypto | ▁▁▁▃▇▆▆▆▆███ | 🟢 +3.94 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume normal |
+| 31/12 15:22 | BTC Long (B8) | signal un peu trop faible | ▂▅█▆▆▆▄▁▁ | 🔴 -1.33 $ | il a d'abord donné +0.09 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
+| 31/12 15:21 | ETH Short (B11) | filtre de tendance | ▂▁▄▆█▇█▄▁▁▁▁ | 🔴 -1.22 $ | il a d'abord donné +0.11 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
+| 31/12 15:21 | ETH Long (B10) | filtre de volume | ▅▃▁▂▁▅███ | 🟢 +1.64 $ | il a d'abord reculé de 0.08 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
+| 31/12 15:21 | BTC Long (B10) | filtre de volume | █▇▃▄▁▅█▆▆ | 🔴 -1.97 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 31/12 15:19 | ETH Short (B11) | filtre de tendance | ▅▅▂▅█▅▃▂▁▄██ | 🟢 +0.51 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
 | 31/12 15:19 | BTC Short (B11) | filtre de tendance | ▄▄▃▆█▆▄▃▁▄▅▅ | 🔴 -0.05 $ | il a d'abord donné +0.03 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
 | 31/12 15:18 | ETH Short (banc) | signal un peu trop faible | ▁▄▃▂▂▂▁▃▂▃▃▄▆█▇▅ | 🟢 +4.92 $ | il est monté à +0.19 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
