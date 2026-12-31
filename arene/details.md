@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **-135.29 $** en 101 trades, dont 49 gagnants. 9.2 h simulées.
+Résultat cumulé, toutes remises comprises : **-135.29 $** en 101 trades, dont 49 gagnants. 9.3 h simulées.
 
 ## Stratégies en jeu
 
@@ -13,7 +13,7 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 - **B42 ⚡** : ✨ suivre modèle complet 3 min 20 si volume 3 min 20 ≥ 1.2 (force 1.8), sort si flux 10 min se retourne de 2.2 ; stop 0.13 %, objectif 0.13 %, suiveur 0.07 %, 1 min maximum. Depuis son dernier réglage : 5 trades, -2.91 $. Corrections : 0. Attendu : -0.002 % du prix par trade. Note -0.40.  Sur prix inédits : 697 trades, -0.011 % en moyenne.
 - **B43 ⚡** : ✨ jouer contre (sortie de calme 3 min 20 renforcé par stochastique 50 s) si volatilité (ATR) 5 min ≥ 0.7 (force 3.17) ; stop 0.35 %, objectif 0.3 %, suiveur 0.04 %, 1 min 30 maximum. Depuis son dernier réglage : 1 trades, -2.43 $. Corrections : 0. Attendu : -0.004 % du prix par trade. Note -1.64.  Sur prix inédits : 237 trades, -0.009 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 5.01. 5703934 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 128, réussis : 46 (36 %). Sur un faux marché, où tout est dû à la chance : 4 sur 130 (3 %).
+🏆 = meilleure que la chance. Note à atteindre : 5.01. 5754156 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 128, réussis : 46 (36 %). Sur un faux marché, où tout est dû à la chance : 4 sur 130 (3 %).
 
 ## Banc d'essai
 
@@ -62,7 +62,7 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 | ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.284 %, suiveur 0.052 %, 4 min 40 maximum | 4.55 | +0.006 % | +0.030 % | 90 |
 | ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.289 %, suiveur 0.052 %, 4 min 40 maximum | 4.55 | +0.006 % | +0.031 % | 90 |
 | ✨ jouer contre (moyennes mobiles 10 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.263 %, suiveur 0.052 %, 4 min 40 maximum | 4.54 | +0.005 % | +0.029 % | 91 |
-| ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.285 %, suiveur 0.052 %, 4 min 40 maximum | 4.54 | +0.006 % | +0.030 % | 91 |
+| ✨ jouer contre (moyennes mobiles 10 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.265 %, suiveur 0.052 %, 4 min 40 maximum | 4.54 | +0.005 % | +0.029 % | 91 |
 
 ## Pourquoi les trades se ferment
 
@@ -160,7 +160,7 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
-| 22:37:02 | ETH Short x100 (B21) | 7.4 min | stop suiveur | +0.00 $ | 🟢 +0.44 $ |  |
+| 22:37:02 | ETH Short x100 (B21) | 7.4 min | stop suiveur | +0.00 $ | 🟢 +0.44 $ | bonne sortie, ça a encore baissé contre lui |
 | 22:28:21 | ETH Short x100 (B42) | 1.0 min | durée | -0.00 $ | 🔴 -1.08 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu, à contre-tendance |
 | 22:28:21 | BTC Short x100 (B42) | 1.0 min | durée | -0.00 $ | 🟢 +0.18 $ | sortie correcte |
 | 22:27:01 | BTC Short x100 (B42) | 1.0 min | durée | -0.00 $ | 🟢 +0.41 $ | sorti trop tôt |
@@ -263,5 +263,5 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 12416 relevés, 0 erreurs. Labo : 2087709 essais réels, 2086750 sur faux marché. 
+Technique : 12716 relevés, 0 erreurs. Labo : 2137931 essais réels, 2136972 sur faux marché. 
 
