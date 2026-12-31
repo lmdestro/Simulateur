@@ -20,7 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 16:57 | BTC Long | -7.50 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
+| 16:57 | BTC Long | -7.50 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
 | 16:55 | BTC Long | -7.50 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
 | 16:52 | BTC Long | -7.50 $ | il était en gain (+0.03 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
 | 16:28 | ETH Short | -10.03 $ | le prix a à peine bougé en sa faveur ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
