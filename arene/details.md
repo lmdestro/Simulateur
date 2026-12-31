@@ -12,7 +12,7 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 - **B44 ⚡** : ✨ suivre modèle complet 10 min si volatilité (ATR) 10 min ≥ 1.4 (force 1.8) ; stop 0.18 %, objectif 0.3 %, suiveur 0.2 %, 30 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : -0.006 % du prix par trade. Note -0.96.  Sur prix inédits : 313 trades, -0.005 % en moyenne.
 - **B45 ⚡** : jouer contre accélération du flux 50 min (force 1.25), volume ≥ 0.7 fois la normale ; stop 0.06 %, objectif 0.8 %, suiveur 0.12 %, 1 min maximum. Depuis son dernier réglage : 5 trades, -9.42 $. Corrections : 0. Attendu : -0.009 % du prix par trade. Note -1.87.  Sur prix inédits : 1161 trades, -0.009 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 5.51. 6140757 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 132, réussis : 48 (36 %). Sur un faux marché, où tout est dû à la chance : 7 sur 143 (5 %).
+🏆 = meilleure que la chance. Note à atteindre : 5.51. 6189093 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 132, réussis : 48 (36 %). Sur un faux marché, où tout est dû à la chance : 7 sur 143 (5 %).
 
 ## Banc d'essai
 
@@ -56,12 +56,12 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 |---|---|---|---|---|
 | ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.158 %, objectif 0.245 %, suiveur 0.051 %, 4 min 40 maximum | 4.55 | +0.007 % | +0.030 % | 92 |
 | ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.158 %, objectif 0.257 %, suiveur 0.051 %, 4 min 40 maximum | 4.55 | +0.008 % | +0.030 % | 92 |
+| ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.158 %, objectif 0.256 %, suiveur 0.051 %, 4 min 40 maximum | 4.55 | +0.008 % | +0.030 % | 92 |
 | ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.158 %, objectif 0.245 %, suiveur 0.052 %, 4 min 40 maximum | 4.55 | +0.007 % | +0.030 % | 92 |
+| ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.158 %, objectif 0.263 %, suiveur 0.051 %, 4 min 40 maximum | 4.55 | +0.008 % | +0.030 % | 92 |
 | ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.158 %, objectif 0.265 %, suiveur 0.051 %, 4 min 40 maximum | 4.55 | +0.009 % | +0.030 % | 92 |
 | ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.158 %, objectif 0.266 %, suiveur 0.051 %, 4 min 40 maximum | 4.55 | +0.009 % | +0.030 % | 92 |
 | ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.158 %, objectif 0.267 %, suiveur 0.051 %, 4 min 40 maximum | 4.55 | +0.009 % | +0.030 % | 92 |
-| ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.158 %, objectif 0.274 %, suiveur 0.051 %, 4 min 40 maximum | 4.54 | +0.008 % | +0.030 % | 92 |
-| ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.158 %, objectif 0.246 %, suiveur 0.051 %, 4 min 40 maximum | 4.54 | +0.007 % | +0.030 % | 92 |
 
 ## Pourquoi les trades se ferment
 
@@ -159,8 +159,8 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
-| 23:23:12 | BTC Short x100 (B21) | 9.5 min | durée | +0.00 $ | 🔴 -7.49 $ |  |
-| 23:22:56 | ETH Short x100 (B21) | 2.9 min | stop suiveur | +0.00 $ | 🟢 +0.31 $ |  |
+| 23:23:12 | BTC Short x100 (B21) | 9.5 min | durée | +0.00 $ | 🔴 -7.49 $ | sorti trop tôt ; était en gain, gain rendu, à contre-tendance |
+| 23:22:56 | ETH Short x100 (B21) | 2.9 min | stop suiveur | +0.00 $ | 🟢 +0.31 $ | sorti trop tôt |
 | 23:18:44 | ETH Short x100 (B21) | 3.4 min | stop suiveur | +0.00 $ | 🟢 +0.17 $ | bonne sortie, ça a encore baissé contre lui |
 | 23:13:22 | BTC Short x100 (B45) | 1.0 min | durée | -0.00 $ | 🔴 -0.03 $ | sortie correcte ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 23:10:52 | BTC Short x100 (B45) | 1.0 min | durée | -0.00 $ | 🟢 +2.61 $ | bonne sortie, ça a encore baissé contre lui |
@@ -262,5 +262,5 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 15112 relevés, 0 erreurs. Labo : 2524532 essais réels, 2523402 sur faux marché. 
+Technique : 15412 relevés, 0 erreurs. Labo : 2572868 essais réels, 2571739 sur faux marché. 
 
