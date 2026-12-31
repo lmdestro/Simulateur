@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-596 refus suivis jusqu'au bout : 282.0 auraient gagné, 314.0 auraient perdu. 146 encore suivis.
+597 refus suivis jusqu'au bout : 283.0 auraient gagné, 314.0 auraient perdu. 150 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 188 | 101.0 | +0.26 % | ➖ ça ne change presque rien |
+| filtre de volume | 189 | 102.0 | +0.27 % | ➖ ça ne change presque rien |
 | stratégie non validée sur cette crypto | 181 | 86.0 | +0.14 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 142 | 67.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 42 | 14.0 | -0.28 % | ⏳ trop tôt (5/12 moments) |
@@ -24,6 +24,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 02:56 | SKY Short (A17) | filtre de volume | ▁▃▂▁▂▃▁▁▂▁▆▇▇██▇ | 🟢 +23.67 $ | il est monté à +1.26 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 31/12 02:49 | LINK Short (A15) | confirmation absente | ▁▁▁▂▁▁▁▃▄▆▆▆▆███ | 🟢 +38.78 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 31/12 02:49 | JUP Short (B26) | stratégie non validée sur cette crypto | ▂▁▂▃▁▁▁▂▄▅▄▅▇▇▇█ | 🟢 +44.53 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 31/12 02:45 | QNT Short (banc) | signal un peu trop faible | ▂▂▂▂▁▂▁▂▂▁▁▄▅▅▆█ | 🟢 +36.03 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
@@ -103,4 +104,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 02:00 | S Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▂▂▂▂▃▂▅▆▆▆██ | 🟢 +45.27 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 31/12 02:00 | SOL Short (A17) | confirmation absente | ████▁▁ | 🔴 -22.33 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 31/12 02:00 | JUP Long (A15) | stratégie non validée sur cette crypto | ▁▁▁▂▂▂▂▃▄▅▅▅▅█▆ | 🟢 +38.79 $ | il est monté à +2.15 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
-| 31/12 02:00 | ONDO Long (A15) | stratégie non validée sur cette crypto | ▁▁▁▂▂▂▃▄▄▅▆▅▅█▆ | 🟢 +38.79 $ | il est monté à +2.19 %, puis en a rendu une partie ; avec la tendance, marché agité, volume normal |
