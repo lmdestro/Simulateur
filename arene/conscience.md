@@ -1,6 +1,6 @@
 # Conscience du bot
 
-141 trades vécus, 77 échecs expliqués, 0 règles en vigueur.
+150 trades vécus, 83 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,9 +20,15 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 23:40 | ETH Long | -4.03 $ | le prix est parti du mauvais côté dès l'entrée |  |
-| 23:38 | ETH Short | -4.03 $ | le prix est parti du mauvais côté dès l'entrée |  |
-| 23:38 | BTC Short | -4.00 $ | le prix est parti du mauvais côté dès l'entrée |  |
+| 23:46 | BTC Short | -0.09 $ | le prix est parti du mauvais côté dès l'entrée ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait |  |
+| 23:46 | BTC Short | -0.38 $ | le prix est parti du mauvais côté dès l'entrée ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait |  |
+| 23:45 | ETH Short | -0.41 $ | il était en gain (+0.04 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait |  |
+| 23:44 | BTC Short | -0.35 $ | le prix a à peine bougé en sa faveur ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait |  |
+| 23:44 | ETH Short | -1.93 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait |  |
+| 23:43 | ETH Short | -4.03 $ | il était en gain (+0.07 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes |  |
+| 23:40 | ETH Long | -4.03 $ | le prix est parti du mauvais côté dès l'entrée | stop trop serré, le prix est reparti du bon côté |
+| 23:38 | ETH Short | -4.03 $ | le prix est parti du mauvais côté dès l'entrée | bonne sortie, ça a encore baissé contre lui |
+| 23:38 | BTC Short | -4.00 $ | le prix est parti du mauvais côté dès l'entrée | bonne sortie, ça a encore baissé contre lui |
 | 23:35 | BTC Long | -4.00 $ | il était en gain (+0.05 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; peu de volume derrière le mouvement | stop trop serré, le prix est reparti du bon côté |
 | 23:23 | BTC Short | -7.49 $ | il était en gain (+0.05 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme | sorti trop tôt |
 | 23:13 | BTC Short | -0.03 $ | le prix est parti du mauvais côté dès l'entrée ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme | sortie correcte |
