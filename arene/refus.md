@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-11 refus suivis jusqu'au bout : 4 auraient gagné, 7 auraient perdu. 1 encore suivis.
+14 refus suivis jusqu'au bout : 4 auraient gagné, 10 auraient perdu. 1 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,8 +9,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | déjà un trade sur cette crypto | 6 | 2 | -0.02 % | ⏳ trop tôt (2/20 moments) |
+| signal un peu trop faible | 5 | 1 | -0.05 % | ⏳ trop tôt (3/20 moments) |
 | filtre de volume | 3 | 1 | -0.04 % | ⏳ trop tôt (2/20 moments) |
-| signal un peu trop faible | 2 | 1 | +0.02 % | ⏳ trop tôt (2/20 moments) |
 
 Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans ce filtre : 0 fois jusqu'ici.
 
@@ -18,6 +18,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 14:49 | BTC Short (B6) | signal un peu trop faible | ███▇▇▇▇▄▃▂▅▁ | 🔴 -7.50 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
+| 31/12 14:47 | BTC Short (B6) | signal un peu trop faible | █▇██▇▆▅▂▃▁▁▁ | 🔴 -7.50 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume normal |
+| 31/12 14:46 | ETH Long (B6) | signal un peu trop faible | ▆▆▂▃▃▃▆▁▂▁▂██▆▆ | 🔴 -0.52 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume faible |
 | 31/12 14:44 | BTC Long (B6) | déjà un trade sur cette crypto | ▅▅▃▁▁▄▅▄▆▆▆█▄▄▄ | 🔴 -0.77 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume normal |
 | 31/12 14:41 | BTC Long (B6) | déjà un trade sur cette crypto | ▁▁▁▂▄▄▄▅▆▇██▇▆▅ | 🟢 +3.19 $ | il est monté à +0.13 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 31/12 14:39 | BTC Long (B6) | déjà un trade sur cette crypto | █▆▆▆▄▃▂▃▂▁▂▂▂▃▃ | 🔴 -3.06 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
