@@ -1,6 +1,6 @@
 # Conscience du bot
 
-103 trades vécus, 56 échecs expliqués, 0 règles en vigueur.
+105 trades vécus, 58 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,6 +20,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 17:47 | ETH Short (sans argent) | -4.03 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
+| 17:46 | ETH Short (sans argent) | -4.03 $ | il était en gain (+0.03 % du prix) et l'a rendu ; le marché était agité et a touché le stop |  |
 | 17:33 | BTC Short (sans argent) | -4.01 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop |  |
 | 17:33 | BTC Short (sans argent) | -4.00 $ | il était en gain (+0.10 % du prix) et l'a rendu ; le marché était agité et a touché le stop |  |
 | 17:30 | ETH Long | -7.76 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
@@ -86,13 +88,13 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | Situation | Trades | Moyenne |
 |---|---|---|
 | création sortie de calme + support et résistance + élan de tout le marché à contre-pied sur BTC | 3 | +0.094 % |
-| création VWAP + élan entre 16 h et 20 h | 6 | +0.084 % |
-| création VWAP + élan avec volume normal | 6 | +0.084 % |
 | création Ichimoku + sortie de calme + support et résistance à contre-pied avec volume fort | 4 | +0.067 % |
-| création VWAP + élan sans tendance | 5 | +0.052 % |
 | création VWAP + élan sur BTC | 8 | +0.051 % |
 | création Bollinger + pente de régression avec volume fort | 4 | +0.045 % |
 | création Bollinger + pente de régression sur ETH | 4 | +0.045 % |
+| création VWAP + élan entre 16 h et 20 h | 8 | +0.043 % |
+| création VWAP + élan avec volume normal | 8 | +0.043 % |
+| création VWAP + élan sans tendance | 6 | +0.030 % |
 
 ## Ce qu'il surveille
 
