@@ -25,6 +25,8 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Jouer contre ((sortie de calme 120 min 90 min après élan 60 min) ou ((élan de tout le marché 30 min ou bougie englobante 20 min) 20 min après élan de tout le marché 5 min)) (force | jouer contre (stochastique 20 min renforcé par accélération 5 min) | 0 % | 0 % |
+| ❌ réfutée | Jouer contre ((sortie de calme 120 min 90 min après élan 60 min) ou ((élan de tout le marché 30 min ou bougie englobante 20 min) 20 min après élan de tout le marché 5 min)) (force | jouer contre (stochastique 20 min renforcé par accélération 5 min) | 3 % | 0 % |
 | ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 10-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, et une sortie de calme. | jouer contre (cassure (Donchian) 120 min et VWAP 60 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 10-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, sur Bitcoin. | jouer contre (élan du Bitcoin 5 min et RSI 5 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 10-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier. | jouer contre (VWAP 60 min et cassure (Donchian) 120 min) | 0 % | 0 % |
