@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-721 refus suivis jusqu'au bout : 352.0 auraient gagné, 369.0 auraient perdu. 106 encore suivis.
+734 refus suivis jusqu'au bout : 357.0 auraient gagné, 377.0 auraient perdu. 94 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,11 +8,11 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 231 | 127.0 | +0.25 % | ➖ ça ne change presque rien |
-| stratégie non validée sur cette crypto | 219 | 107.0 | +0.12 % | ➖ ça ne change presque rien |
+| filtre de volume | 232 | 128.0 | +0.25 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 230 | 111.0 | +0.11 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 173 | 79.0 | +0.06 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 51 | 22.0 | -0.13 % | ⏳ trop tôt (7/12 moments) |
-| confirmation absente | 27 | 14.0 | +0.20 % | ⏳ trop tôt (9/12 moments) |
+| confirmation absente | 28 | 14.0 | +0.17 % | ⏳ trop tôt (9/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | filtre de tendance | 4 | 1 | -0.03 % | ⏳ trop tôt (3/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -26,6 +26,19 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 06:17 | AERO Long (banc) | filtre de volume | ▄▃▃▂▂▁▁▁▁▄▅▆▇█▇▇ | 🟢 +13.40 $ | il a d'abord reculé de 0.72 % avant de repartir du bon côté ; avec la tendance, marché normal, volume normal |
+| 31/12 06:16 | ZEC Short (banc) | stratégie non validée sur cette crypto | ▅██████▅▆▅▆▅▆▆▆▁ | 🔴 -18.80 $ | il a d'abord donné +0.58 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
+| 31/12 06:16 | ZEC Short (banc) | stratégie non validée sur cette crypto | ▆██████▅▆▅▆▅▆▆▆▁ | 🔴 -21.88 $ | il a d'abord donné +0.46 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
+| 31/12 06:16 | ZEC Short (banc) | confirmation absente | ▅██████▅▆▅▆▅▆▅▅▁ | 🔴 -19.75 $ | il a d'abord donné +0.46 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
+| 31/12 06:16 | ZEC Short (banc) | stratégie non validée sur cette crypto | ▆██████▅▆▅▆▅▆▆▅▁ | 🔴 -21.33 $ | il a d'abord donné +0.46 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
+| 31/12 06:16 | ZEC Short (banc) | stratégie non validée sur cette crypto | ▅█▇████▅▆▄▅▅▅▅▅▁ | 🔴 -18.43 $ | il a d'abord donné +0.43 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
+| 31/12 06:16 | ZEC Short (banc) | stratégie non validée sur cette crypto | ▆█▇████▅▆▅▆▅▆▅▅▁ | 🔴 -22.30 $ | il a d'abord donné +0.35 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
+| 31/12 06:16 | ZEC Short (A16) | stratégie non validée sur cette crypto | ▇█▇▇▆▇▇▇▃▅▃▄▄▄▄▁ | 🔴 -24.03 $ | il a d'abord donné +0.22 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
+| 31/12 06:16 | ZEC Short (B27) | stratégie non validée sur cette crypto | ▆██████▅▆▅▆▆▆▆▆▁ | 🔴 -25.43 $ | il a d'abord donné +0.46 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
+| 31/12 06:15 | MON Short (banc) | stratégie non validée sur cette crypto | ▂▃▂▂▁▂▃▄▃▄▄▂▄▅▇█ | 🟢 +36.03 $ | il a d'abord reculé de 0.46 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
+| 31/12 06:15 | SEI Short (A15) | stratégie non validée sur cette crypto | ▃▁▁▅▅▅▅▅▅▆▅▅▆▇▇█ | 🟢 +38.67 $ | il a d'abord reculé de 0.97 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 31/12 06:14 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▂▃▂▁▁▆▅▄▄▄▃▂▃▃▆█ | 🟢 +40.22 $ | il a d'abord reculé de 0.33 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 31/12 06:14 | MON Short (banc) | stratégie non validée sur cette crypto | ▂▃▂▂▁▂▅▃▃▄▄▂▄▅▇█ | 🟢 +32.23 $ | il a d'abord reculé de 0.45 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
 | 31/12 06:12 | DASH Short (banc) | filtre de volume | ▇██▄▁▁ | 🔴 -18.70 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume normal |
 | 31/12 06:09 | SEI Short (banc) | confirmation absente | ▄▁▁▅▅▆▆▆▆▆▅▆▆▇██ | 🟢 +30.94 $ | il a d'abord reculé de 0.97 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 06:06 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▂▄▂▁▁█▇▅▅ | 🟢 +8.11 $ | il est monté à +1.03 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
@@ -93,16 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 04:13 | PENGU Short (banc) | filtre de volume | ▂▃▂▁▃▄▃▄▃▂▃▂▂▄▇█ | 🟢 +39.46 $ | il a d'abord reculé de 0.44 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 04:12 | PENGU Short (banc) | filtre de volume | ▂▃▂▁▃▅▃▄▃▄▃▂▂▃▇█ | 🟢 +32.24 $ | il a d'abord reculé de 0.44 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 04:08 | STRK Short (banc) | signal un peu trop faible | ▁▁▁▄▄▁▁▁▃██ | 🟢 +52.55 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
-| 31/12 04:08 | STRK Short (banc) | stratégie non validée sur cette crypto | ▁▁▁▄▅▁▁▁▃█▇ | 🟢 +40.22 $ | il est monté à +2.00 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 31/12 04:04 | STRK Short (banc) | stratégie non validée sur cette crypto | ▁▁▂▇█▂▃ | 🟢 +4.97 $ | il est monté à +1.02 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 31/12 04:04 | STRK Short (banc) | stratégie non validée sur cette crypto | ▁▁▂▇█▂▃ | 🟢 +4.92 $ | il est monté à +1.03 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 31/12 04:04 | STRK Short (banc) | stratégie non validée sur cette crypto | ▁▁▂▇█▂▃ | 🟢 +4.57 $ | il est monté à +1.03 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 31/12 04:04 | STRK Short (banc) | filtre de volume | ▁▁▂▇█▂▃ | 🟢 +4.44 $ | il est monté à +0.93 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 31/12 04:03 | HBAR Long (A17) | filtre de volume | ▁▂▂▆▅▅▆▆▆▃▅▆▆██▃ | 🟢 +3.80 $ | il est monté à +0.85 %, puis en a rendu une partie ; sans tendance, marché agité, volume fort |
-| 31/12 04:02 | S Long (A17) | stratégie non validée sur cette crypto | ▃▁▄▆▄▅▅▆█▄▆▅███▇ | 🟢 +13.25 $ | il a d'abord reculé de 0.41 % avant de repartir du bon côté ; sans tendance, marché normal, volume fort |
-| 31/12 03:54 | AERO Short (A15) | filtre de volume | ██████▅▆▇▇█▆▆▅▃▁ | 🔴 -32.98 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché agité, volume fort |
-| 31/12 03:52 | ETH Short (banc) | filtre de volume | ▁▁▇▇█▅▆▇▅▅▄▃▄▅▄▂ | 🟢 +3.27 $ | il est monté à +1.28 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 31/12 03:51 | PENGU Short (B25) | stratégie non validée sur cette crypto | ▆▇█▆▅▂▁ | 🔴 -16.67 $ | il a d'abord donné +0.20 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 31/12 03:51 | QNT Short (B26) | stratégie non validée sur cette crypto | ▇▆▇▇██▇▇▇▇▆▆▆▄▂▁ | 🔴 -31.47 $ | il a d'abord donné +0.39 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
-| 31/12 03:49 | ETHFI Long (A17) | stratégie non validée sur cette crypto | ▂▅▄▃▁▂▅▆▂▄▄▄▂█▇█ | 🟢 +14.83 $ | il est monté à +0.88 %, puis en a rendu une partie ; sans tendance, marché normal, volume fort |
-| 31/12 03:48 | ETH Short (banc) | filtre de volume | ▁▁▆██▇▆▆▆▅▅▄▄▄▆▃ | 🟢 +5.91 $ | il est monté à +1.28 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
