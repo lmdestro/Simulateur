@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-867 refus suivis jusqu'au bout : 409.0 auraient gagné, 458.0 auraient perdu. 56 encore suivis.
+872 refus suivis jusqu'au bout : 413.0 auraient gagné, 459.0 auraient perdu. 51 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,11 +8,11 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 284 | 129.0 | +0.04 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 286 | 130.0 | +0.05 % | ➖ ça ne change presque rien |
 | filtre de volume | 267 | 146.0 | +0.23 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 200 | 90.0 | +0.03 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 202 | 92.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
-| confirmation absente | 37 | 18.0 | +0.10 % | ⏳ trop tôt (11/12 moments) |
+| confirmation absente | 38 | 19.0 | +0.10 % | ➖ ça ne change presque rien |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | filtre de tendance | 8 | 1 | -0.36 % | ⏳ trop tôt (5/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -26,6 +26,11 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 12:25 | VIRTUAL Short (banc) | confirmation absente | ▄▃▁▂▆▄▄▅▆█▆▆▇▅█▅ | 🟢 +0.28 $ | il a d'abord reculé de 0.65 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
+| 31/12 12:24 | AERO Short (banc) | signal un peu trop faible | ▁▁▁▂▂▂▁▁██ | 🟢 +40.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 31/12 12:24 | AERO Short (B27) | stratégie non validée sur cette crypto | ▁▁▁▂▂▂▁▁█▇ | 🟢 +33.22 $ | il est monté à +1.69 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
+| 31/12 12:24 | AERO Long (A18) | signal un peu trop faible | ▁▁▂▁▂▃▂▂▄▆██▇█▇▄ | 🟢 +25.65 $ | il est monté à +2.27 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
+| 31/12 12:24 | LUNC Short (A16) | stratégie non validée sur cette crypto | ▄▄▇▁█▃▇▄▁▂▂▄▆▂▃▄ | 🔴 -2.97 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché agité, volume fort |
 | 31/12 12:17 | HYPE Short (banc) | filtre de volume | ▆▆████▆▆▄▆▇▄▂▃▂▁ | 🔴 -22.32 $ | il a d'abord donné +0.49 %, puis s'est retourné ; contre la tendance, marché normal, volume faible |
 | 31/12 12:09 | STRK Long (banc) | filtre de volume | ▁▄▃█▆▃▄ | 🟢 +8.99 $ | il est monté à +1.10 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
 | 31/12 12:07 | AERO Short (banc) | confirmation absente | ▇▇█▇▇█▇▇▅▆▆▆▇▅▃▁ | 🔴 -32.91 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
@@ -101,8 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 07:43 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ▁▄▃▄▆▁▄▃▄▅▅▃▅▆██ | 🟢 +36.29 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 31/12 07:43 | ZAMA Long (A15) | stratégie non validée sur cette crypto | ▁▄▃▄▆▁▄▃▄▅▅▃▅▆██ | 🟢 +38.79 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 31/12 07:35 | ZEC Short (banc) | stratégie non validée sur cette crypto | ▆█▆▄█▆▆▇█▇▄▆▄▇▇▁ | 🔴 -28.94 $ | il a d'abord donné +0.52 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 31/12 07:34 | ZEC Short (B26) | filtre de volume | ██▇▅▂▁ | 🔴 -31.07 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
-| 31/12 07:33 | PYTH Short (B26) | stratégie non validée sur cette crypto | ▁█▇▃▇▆▄▂▄▅▇▄▅█▃▃ | 🟢 +9.99 $ | il est monté à +1.51 %, puis en a rendu une partie ; avec la tendance, marché agité, volume fort |
-| 31/12 07:25 | CAKE Short (B26) | stratégie non validée sur cette crypto | █▇▆▆▅▄▃▁▂▅▅▃▄▃▂▄ | 🔴 -16.66 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume fort |
-| 31/12 07:22 | ADA Short (A15) | signal un peu trop faible | ▄▁▅█▇▇▇█▅▅▅▆▅██▇ | 🟢 +12.93 $ | il a d'abord reculé de 0.98 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
-| 31/12 07:22 | BTC Short (A15) | filtre de volume | ▆▁▇█▇▇▇█▆▄▃▄▃▄▃▄ | 🔴 -9.83 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
