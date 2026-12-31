@@ -25,12 +25,13 @@ DOSSIER = Path(os.environ.get("DOSSIER", "arene"))
 MISE, LEVIER = 50, 100            # mise minimum en dollars ; même levier pour tous les trades
 PART_GAINS = 0.02              # la plateforme prend 2 % des gains, rien à l'ouverture
 FRAIS = 0.0001                 # 0,01 % de la position : écart de prix de la plateforme et glissement, en plus du vrai spread
-EQUIPE, ESSAI, FENETRE, AJUSTEMENTS = 5, 10, 20, 3
+EQUIPE, ESSAI, FENETRE, AJUSTEMENTS = 8, 8, 20, 2
+RYTHME = 10                    # trades par heure visés : s'il manque de stratégies prouvées, il complète avec les plus prometteuses
 APPRENTIES = 4                 # stratégies pas encore prouvées, qui jouent en direct sans argent pour apprendre
-RISQUE, PERTE_JOUR = 0.10, 0.08       # part du solde perdue si tous les stops sautent ; perte sur 24 h qui l'arrête
+RISQUE, PERTE_JOUR = 0.10, 0.20       # part du solde perdue si tous les stops sautent ; perte sur 24 h qui l'arrête
 BANC, MEME_SENS, EPREUVE = 40, 2, 40        # stratégies suivies sans argent ; positions maximum dans le même sens
 HISTOIRE, QUEUE = 15 * 8640, 2500          # en bougies de 10 secondes : 15 jours
-PAUSE_PERTES = 300            # comme un pro : cinq minutes d'arrêt après trois pertes de suite
+PAUSE_PERTES = 60            # comme un pro : cinq minutes d'arrêt après trois pertes de suite
 TECH = []
 
 
@@ -191,7 +192,7 @@ class Barjot:
         self.trades, self.equipe, self.journal = e.get("trades", []), e.get("equipe", []), e.get("journal", [])
         self.cimetiere, self.vies, self.num = e.get("cimetiere", []), e.get("vies", []), e.get("num", 0)
         self.bannies = e.get("bannies", {})
-        self.banc = e.get("banc", [])
+        self.banc, self.actives = e.get("banc", []), []
         self.refus = R.Refus(e.get("refus"))
         self.annules, self.duo = e.get("annules", 0), Duo(e.get("duo"))
         self.recales, self.examens, self.reussis = e.get("recales", {}), e.get("examens", 0), e.get("reussis", 0)
@@ -273,7 +274,7 @@ class Barjot:
         regle = self.conscience.interdit(ctx)
         if not regle:                                      # il s'écoute : pas d'argent s'il n'y croit pas, s'il se trompe trop, ou après une mauvaise journée
             jour = sum(x["gain"] for x in self.trades if x["t"] > self.m.horloge() - 86400)
-            regle = ("!prévision" if ctx["prevision"] * lucide <= 0.01 else "!entraînement" if self.conscience.entrainement else "!journée" if jour < -PERTE_JOUR * self.total() else None)
+            regle = ("!prévision" if ctx["prevision"] <= 0 and not z.get("active") else "!journée" if jour < -PERTE_JOUR * self.total() else None)
         if not regle and self.duo.veto(z["id"]):
             regle = "!nora"
         p = self.preparer(c, z, sens, ctx, mise, lucide)
@@ -470,6 +471,19 @@ class Barjot:
     def differente(self, x, sauf=None):
         return not any(self.labo.clones(set(map(tuple, x["empreinte"])), set(map(tuple, y["empreinte"]))) for y in self.equipe if y is not sauf)
 
+    def rythme(self):
+        """Trades par heure attendus de l'équipe."""
+        return sum(z.get("par_jour", 0) for z in self.equipe) / 24
+
+    def completer(self):
+        """Pas assez de stratégies prouvées pour trader souvent : il prend la plus prometteuse des stratégies fréquentes."""
+        if self.rythme() >= RYTHME:
+            return None
+        for x in sorted(self.actives, key=lambda z: -z["espoir"]):
+            if L.idee(x["recette"]) not in self.bannies and self.differente(x):
+                return {**x, "active": True}
+        return None
+
     def recruter(self):
         """La meilleure du banc d'essai prend la place libre, si elle ne joue pas aux mêmes moments qu'une autre."""
         t = self.m.horloge()
@@ -478,13 +492,16 @@ class Barjot:
             if self.differente(x):
                 break
         else:
-            return False
+            x = self.completer()
+            if x is None:
+                return False
         self.banc = [z for z in self.banc if z is not x]
+        self.actives = [z for z in self.actives if z is not x]
         self.num += 1
         z = {**x, "id": f"B{self.num}", "n": 0, "total": 0.0, "ajuste": 0, "trades": [], "bilan": 0.0, "entree": t}
         self.equipe.append(z)
         self.duo.admises += L.idee(z["recette"]) in self.duo.signatures
-        self.noter(f"{z['id']} entre en jeu : {L.decrire(z['recette'])}. Labo : {z['appris']:+.3f} % puis {z['attendu']:+.3f} % par trade, frais déduits. Examen : {z['direct'][2]} trades, {z['direct'][1]:+.3f} %.")
+        self.noter(f"{z['id']} entre en jeu{' (mode actif, pas encore prouvée)' if z.get('active') else ''} : {L.decrire(z['recette'])}. Labo : {z['appris']:+.3f} % puis {z['attendu']:+.3f} % par trade, frais déduits. Examen : {z['direct'][2]} trades, {z['direct'][1]:+.3f} %.")
         return True
 
     def sortir(self, z, pourquoi, banc=False):
@@ -503,6 +520,14 @@ class Barjot:
             if self.occupe(z):
                 continue
             age = t - z.get("entree", 0)
+            if z.get("active"):
+                z["active"] = not self.admise(z)
+                mieux = [x["espoir"] for x in self.actives]
+                if age > 2700 and not any(x["id"] == z["id"] and x["t"] > t - 2700 for x in self.trades):
+                    self.sortir(z, "aucun trade en 45 minutes, elle bloquait une place", True)
+                elif z["total"] < 0 and age > 1800 and mieux and max(mieux) > z["espoir"] + 0.02:
+                    self.sortir(z, "une stratégie plus prometteuse prend sa place", True)
+                continue
             autres = [x for x in self.banc if self.admise(x) and self.differente(x, z)] if age > 3600 and z["total"] <= 0 else []
             if z["attendu"] <= 0 or z["appris"] <= 0:
                 self.sortir(z, "le labo ne la trouve plus rentable avec les prix récents", True)
@@ -628,8 +653,10 @@ class Barjot:
                         self.refuser(c, z, s, self.contexte(D, c, z, s), motif)
 
     def fiche(self, z, j):
+        z["par_jour"] = j["par_jour"]
         z["ailleurs"] = self.labo.ailleurs(z["recette"])
         z["souvenirs"], z["empreinte"] = self.labo.souvenirs(z["recette"]), [list(x) for x in sorted(self.labo.empreinte(z["recette"]))]
+        z["espoir"] = z["souvenirs"]["base"] * min(3, (j["par_jour"] / 60) ** 0.5)      # gain prudent par trade sur des prix non appris, avec un bonus au rythme
         z.update(note=j["note"], appris=j["appris"][1], attendu=j["controle"][1], forte=self.labo.solide(j), champion=self.labo.solide(j) and z["direct"][2] >= 20 and z["direct"][0] >= 2)
 
     def renoter(self):
@@ -746,6 +773,15 @@ class Barjot:
                     self.reussis += z["direct"][0] >= 1 and z["direct"][2] >= EPREUVE
                     banc.append(z)
         self.former(banc)
+        actives, t = [], self.m.horloge()
+        for r in self.labo.actives(24, {L.idee(z["recette"]) for z in self.equipe} | {k for k, v in self.bannies.items() if v > t}):
+            j = self.labo.essayer(r)
+            if j:
+                ne = self.labo.debut_examen()
+                z = {"recette": r, "ne": ne, "direct": list(self.labo.inedit(r, ne))}
+                self.fiche(z, j)
+                actives.append(z)
+        self.actives = actives
         self.banc, self.a_revoir = banc, True
 
     # --- Affichage
@@ -775,7 +811,7 @@ class Barjot:
             O += [f"| **{c}** {'Long' if p['sens'] > 0 else 'Short'} x{p['levier']} | {prix(p['entree'])} → {prix(self.m.cote.get(c, p['entree']))} | {p['mise']:.0f} $ | {'🟢' if g >= 0 else '🔴'} **{g:+.2f} $** ({g / p['mise'] * 100:+.0f} %) |" for c, p, g in self.lignes() if not p.get("attente")]
             O += [f"| **{c}** {'Long' if p['sens'] > 0 else 'Short'} x{p['levier']} | ordre placé à {prix(p['entree'])} | {p['mise']:.0f} $ | ⏳ en attente |" for c, p in attend]
         else:
-            O.append(f"Aucun trade ouvert. {len(self.equipe)} stratégies guettent sur BTC et ETH." if self.equipe else "Aucun trade ouvert : aucune stratégie n'a encore réussi l'examen, il cherche.")
+            O.append(f"Aucun trade ouvert. {len(self.equipe)} stratégies guettent sur BTC et ETH, environ {self.rythme():.0f} trades par heure attendus." if self.equipe else "Aucun trade ouvert : aucune stratégie n'a encore réussi l'examen, il cherche.")
         if self.trades:
             O += ["", "## Derniers trades fermés", "", "| Heure | Trade | PNL |", "|---|---|---|"]
             O += [f"| {heure(x['t'])} | **{x['coin']}** {'Long' if x['sens'] > 0 else 'Short'} x{x['levier']} | {'🟢' if x['gain'] > 0 else '🔴'} **{x['gain']:+.2f} $** ({x['gain'] / x['mise'] * 100:+.0f} %) |" for x in self.trades[-10:][::-1]]
@@ -801,9 +837,9 @@ class Barjot:
     def details(self):
         b, T = self.labo.barre(), self.trades
         O = ["# Détails", "", f"Résultat cumulé, toutes remises comprises : **{self.cumul:+.2f} $** en {self.nb} trades, dont {self.nb_gagnes} gagnants. {self.secondes / 3600:.1f} h simulées.", "",
-             "## Stratégies en jeu", "", f"Il cherche une ouverture toutes les {L.PAS} secondes sur BTC et ETH. Les trades ouverts sont surveillés chaque seconde.", "", f"✨ = stratégie qu'il a inventée, à partir de {len(L.A.DIRECTION) + len(L.A.AMBIANCE)} indicateurs et {len(L.A.CLASSIQUES)} stratégies classiques.", ""]
+             "## Stratégies en jeu", "", f"Il cherche une ouverture toutes les {L.PAS} secondes sur BTC et ETH. Les trades ouverts sont surveillés chaque seconde. Rythme attendu : environ {self.rythme():.0f} trades par heure. ⚡ = mode actif : elle joue souvent, mais n'a pas encore fait ses preuves.", "", f"✨ = stratégie qu'il a inventée, à partir de {len(L.A.DIRECTION) + len(L.A.AMBIANCE)} indicateurs et {len(L.A.CLASSIQUES)} stratégies classiques.", ""]
         for z in self.equipe:
-            O.append(f"- **{z['id']}{' 🏆' if z['champion'] else ''}** : {L.decrire(z['recette'])}. Depuis son dernier réglage : {z['n']} trades, {z['total']:+.2f} $. Corrections : {z['ajuste']}. Attendu : {z['attendu']:+.3f} % du prix par trade. Note {z['note']:.2f}. {self.dire_terrain(z)} Sur prix inédits : {z['direct'][2]} trades, {z['direct'][1]:+.3f} % en moyenne.")
+            O.append(f"- **{z['id']}{' 🏆' if z['champion'] else ' ⚡' if z.get('active') else ''}** : {L.decrire(z['recette'])}. Depuis son dernier réglage : {z['n']} trades, {z['total']:+.2f} $. Corrections : {z['ajuste']}. Attendu : {z['attendu']:+.3f} % du prix par trade. Note {z['note']:.2f}. {self.dire_terrain(z)} Sur prix inédits : {z['direct'][2]} trades, {z['direct'][1]:+.3f} % en moyenne.")
         O += ["", f"🏆 = meilleure que la chance. Note à atteindre : {max(4, 1.25 * b):.2f}. {self.labo.total} stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : {self.examens}, réussis : {self.reussis} ({self.reussis / max(1, self.examens) * 100:.0f} %). Sur un faux marché, où tout est dû à la chance : {self.chance[1]} sur {self.chance[0]} ({self.chance[1] / max(1, self.chance[0]) * 100:.0f} %).", "", "## Banc d'essai", "", f"Stratégies suivies sans argent, jugées sur 3 jours de prix cachés à la recherche, puis sur les nouveaux prix. Il faut y gagner nettement, sur au moins {EPREUVE} trades, pour jouer avec de l'argent.", "", "| Règles | Note | Prix inédits |", "|---|---|---|"]
         O += [f"| {L.decrire(z['recette'])} | {z['note']:.2f} | {z['direct'][2]} trades, {z['direct'][1]:+.3f} % |" for z in sorted(self.banc, key=lambda z: -self.merite(z))[:12]]
         O += ["", "## Apprenties (sans argent)", ""] + [f"- **{z['id']}** : {L.decrire(z['recette'])}. Examen : {z['direct'][2]} trades, {z['direct'][1]:+.3f} %. {self.dire_terrain(z)}" for z in self.apprenties]

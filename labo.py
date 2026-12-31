@@ -403,6 +403,9 @@ def resume(x, y, duree, stop):
     return float(moy.mean() / (moy.std() + 0.02) * math.sqrt(len(moy))), float(x.mean()), len(x)
 
 
+SOUVENT = 60                    # trades par jour, BTC et ETH ensemble, pour une stratégie « active »
+
+
 def divers(entrees, n, par=2):
     """Les meilleures, mais pas plus de quelques-unes par idée : sinon la recherche tourne en rond."""
     compte, res = {}, []
@@ -455,7 +458,7 @@ class Labo:
 
     @staticmethod
     def clones(a, b):
-        return len(a & b) > 0.35 * max(1, min(len(a), len(b)))
+        return len(a & b) > 0.6 * max(1, min(len(a), len(b)))
 
     def souvenirs(self, r):
         """Ce que la stratégie a vécu selon l'ambiance : base, puis correction prudente pour chaque situation."""
@@ -489,6 +492,12 @@ class Labo:
                 j = evaluer(borner({**r, k: r[k] * f}, max(self.couts.values())), self.D if vrai else self.F, self.couts)
                 notes.append(j is not None and j["appris"][1] > 0 and j["controle"][1] > 0)
         return sum(notes) >= 6
+
+    def actives(self, n, deja=()):
+        """Les stratégies fréquentes les plus prometteuses, une par idée, même si elles n'ont pas réussi l'examen."""
+        with self.verrou:
+            t = [x for x in self.vrais.values() if x[1]["par_jour"] >= SOUVENT and x[1]["idee"] not in deja]
+        return [dict(r) for r, _ in divers(t, n, 1)]
 
     def candidates(self, n, deja=(), vrai=True):
         """Stratégies rentables partout, régulières et robustes, une seule par idée."""
@@ -547,7 +556,7 @@ class Labo:
             if j:
                 table[cle(r)] = (r, j)
                 if len(table) > 1200:
-                    gardees = divers(table.values(), 700, 12)
+                    gardees = divers(table.values(), 700, 12) + divers([x for x in table.values() if x[1]["par_jour"] >= SOUVENT], 250, 8)
                     table.clear()
                     table.update({cle(x): (x, y) for x, y in gardees})
         return j
@@ -570,7 +579,7 @@ class Labo:
             if vrai not in self.parents or self.compte % 25 == 0:
                 with self.verrou:
                     t = list((self.vrais if vrai else self.faux).values())
-                self.parents[vrai] = divers(t, 80)
+                self.parents[vrai] = divers(t, 50) + divers([x for x in t if x[1]["par_jour"] >= SOUVENT], 50)      # la moitié de la recherche vise les stratégies rapides et fréquentes
             haut = self.parents[vrai]
             c = max(self.couts.values())
             u = random.random()
