@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-462 refus suivis jusqu'au bout : 235.0 auraient gagné, 227.0 auraient perdu. 115 encore suivis.
+465 refus suivis jusqu'au bout : 235.0 auraient gagné, 230.0 auraient perdu. 112 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 159 | 93.0 | +0.35 % | ⏳ trop tôt (11/12 moments) |
+| filtre de volume | 162 | 93.0 | +0.33 % | ⏳ trop tôt (11/12 moments) |
 | stratégie non validée sur cette crypto | 139 | 68.0 | +0.13 % | ⏳ trop tôt (11/12 moments) |
 | signal un peu trop faible | 106 | 53.0 | +0.05 % | ⏳ trop tôt (11/12 moments) |
 | stratégie pas encore admise | 27 | 12.0 | -0.06 % | ⏳ trop tôt (4/12 moments) |
@@ -24,6 +24,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 01:34 | STRK Long (banc) | filtre de volume | ▇██▆▁▂ | 🔴 -21.51 $ | il a d'abord donné +0.27 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
+| 31/12 01:34 | STRK Long (B25) | filtre de volume | ▇██▆▁▃ | 🔴 -16.51 $ | il a d'abord donné +0.26 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
+| 31/12 01:31 | ETH Short (banc) | filtre de volume | ▇▇███▇▆▆▇▃▃▃▂▃▁▁ | 🔴 -28.74 $ | il a d'abord donné +0.21 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 31/12 01:28 | ADA Short (banc) | signal un peu trop faible | ██▆▆█▅▃▂▂▁ | 🔴 -29.72 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
 | 31/12 01:28 | VET Long (B26) | filtre de volume | ▁▁▁▃▅▆▅▅▆▄▃▂▂▄▄█ | 🟢 +44.52 $ | il est parti du bon côté et a tenu ; sans tendance, marché agité, volume faible |
 | 31/12 01:27 | UNI Short (banc) | filtre de volume | ▇▇▇█▃▂▃▁ | 🔴 -21.96 $ | il a d'abord donné +0.22 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
@@ -101,6 +104,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 00:37 | TAO Long (banc) | filtre de volume | ▁▂▁▁▃▂▁▃▅▇▆▆▄▆▇█ | 🟢 +36.26 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume faible |
 | 31/12 00:36 | DASH Short (banc) | filtre de volume | ▁▁▄▅▅▅▅▄▅▅▅▆▆▆▅█ | 🟢 +52.53 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
 | 31/12 00:36 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▅█▅▂▅▄▃▅▅▄▃▄█▇▅▁ | 🔴 -20.04 $ | il a d'abord donné +1.00 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
-| 31/12 00:35 | DASH Short (banc) | filtre de volume | ▁▂▅▇▆▆▆▅▆▆▅▇██▇█ | 🟢 +40.21 $ | il est monté à +1.97 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 31/12 00:35 | DASH Short (banc) | filtre de volume | ▁▂▅▇▆▆▆▅▆▆▅███▇█ | 🟢 +39.46 $ | il est monté à +1.97 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 31/12 00:35 | DASH Short (banc) | filtre de volume | ▁▁▄▆▅▅▅▄▅▅▄▆▇▇▆█ | 🟢 +44.08 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
