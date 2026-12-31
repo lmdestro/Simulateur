@@ -26,6 +26,10 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec des seuils ajustés dynamiquement par rapportaux | jouer contre (mèches 30 min et suite de bougies 60 min) | 0 % | 0 % |
+| ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec des seuils ajustés dynamiquement par rapportaux | jouer contre (VWAP 5 min et mèches 30 min) | 3 % | 0 % |
+| ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec des seuils ajustés dynamiquement par rapportaux | jouer contre (moyennes mobiles 10 min et VWAP 5 min) | 0 % | 0 % |
+| ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec des seuils ajustés dynamiquement par rapportaux | jouer contre (pente de régression 20 min et moyennes mobiles 10 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre ((sortie de calme 120 min 90 min après élan 60 min) ou ((élan de tout le marché 30 min ou bougie englobante 20 min) 20 min après élan de tout le marché 5 min)) (force | jouer contre (stochastique 20 min renforcé par accélération 5 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre ((sortie de calme 120 min 90 min après élan 60 min) ou ((élan de tout le marché 30 min ou bougie englobante 20 min) 20 min après élan de tout le marché 5 min)) (force | jouer contre (stochastique 20 min renforcé par accélération 5 min) | 3 % | 0 % |
 | ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 10-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, et une sortie de calme. | jouer contre (cassure (Donchian) 120 min et VWAP 60 min) | 0 % | 0 % |
