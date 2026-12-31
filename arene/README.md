@@ -1,21 +1,24 @@
-# Solde : 865.18 $
+# Solde : 864.55 $
 
-Argent libre : **814.77 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 22:26.
+Argent libre : **814.27 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 22:31.
 
-✅ Trades gagnants : **46** &nbsp; ❌ Trades perdants : **51**
+✅ Trades gagnants : **48** &nbsp; ❌ Trades perdants : **52**
 
-Gain ou perte depuis le début, remises comprises : **-135.23 $**
+Gain ou perte depuis le début, remises comprises : **-135.73 $**
 
 ## Trades ouverts
 
 | Trade | Entrée → actuel | Misé | PNL |
 |---|---|---|---|
-| **BTC** Short x100 | 49 461.96 $ → 49 452.90 $ | 50 $ | 🟢 **+0.41 $** (+1 %) |
+| **ETH** Short x100 | 1 596.95 $ → 1 596.70 $ | 50 $ | 🟢 **+0.27 $** (+1 %) |
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 22:28 | **ETH** Short x100 | 🔴 **-1.08 $** (-2 %) |
+| 22:28 | **BTC** Short x100 | 🟢 **+0.18 $** (+0 %) |
+| 22:27 | **BTC** Short x100 | 🟢 **+0.41 $** (+1 %) |
 | 22:26 | **ETH** Short x100 | 🔴 **-2.18 $** (-4 %) |
 | 22:23 | **ETH** Short x100 | 🔴 **-2.43 $** (-5 %) |
 | 22:23 | **BTC** Short x100 | 🔴 **-1.67 $** (-3 %) |
@@ -23,9 +26,6 @@ Gain ou perte depuis le début, remises comprises : **-135.23 $**
 | 22:21 | **ETH** Short x100 | 🟢 **+0.07 $** (+0 %) |
 | 22:12 | **BTC** Long x100 | 🟢 **+1.96 $** (+4 %) |
 | 22:02 | **BTC** Short x100 | 🟢 **+1.25 $** (+2 %) |
-| 21:57 | **BTC** Short x100 | 🔴 **-4.05 $** (-8 %) |
-| 21:54 | **BTC** Long x100 | 🟢 **+0.15 $** (+0 %) |
-| 20:46 | **ETH** Short x100 | 🟢 **+0.21 $** (+0 %) |
 
 ## Entraînement sans argent
 
@@ -40,8 +40,8 @@ Gain ou perte depuis le début, remises comprises : **-135.23 $**
 | 18:00 | BTC Short (A2) | 🔴 -4.00 $ |
 | 17:51 | ETH Short (A2) | 🟢 +14.17 $ |
 
-🧠 [Sa conscience](conscience.md) : 67 échecs expliqués, 0 règles apprises, confiance en lui 0 %. Il s'entraîne sans argent.
+🧠 [Sa conscience](conscience.md) : 68 échecs expliqués, 0 règles apprises, confiance en lui 0 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 647 suivis jusqu'au bout, 355 auraient gagné, 292 auraient perdu. 14 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 664 suivis jusqu'au bout, 360 auraient gagné, 304 auraient perdu. 2 en cours.
 
 [Détails : historique, stratégies, corrections](details.md)
