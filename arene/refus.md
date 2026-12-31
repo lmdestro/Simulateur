@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-824 refus suivis jusqu'au bout : 393.0 auraient gagné, 431.0 auraient perdu. 50 encore suivis.
+826 refus suivis jusqu'au bout : 393.0 auraient gagné, 433.0 auraient perdu. 55 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 272 | 127.0 | +0.07 % | ➖ ça ne change presque rien |
 | filtre de volume | 254 | 138.0 | +0.24 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 188 | 85.0 | +0.05 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 190 | 85.0 | +0.04 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
 | confirmation absente | 34 | 17.0 | +0.17 % | ⏳ trop tôt (10/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
@@ -26,6 +26,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 09:13 | BCH Long (A18) | signal un peu trop faible | █▇███▇██▅▅▄▃▃▂▁▁ | 🔴 -17.15 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
+| 31/12 09:13 | MET Long (A15) | signal un peu trop faible | ▆▆▆▅▅▅▆▆▇▆▇█▇▄▂▁ | 🔴 -33.14 $ | il a d'abord donné +0.60 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 31/12 09:09 | QNT Long (A18) | stratégie non validée sur cette crypto | ▆▆▆▇▇▇▇▇▇▇▇█▆▆▂▁ | 🔴 -16.91 $ | il a d'abord donné +0.34 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 31/12 09:06 | PYTH Long (A18) | filtre de tendance | █▇▅▇██▅█▅▅▃▁▁▁ | 🔴 -18.01 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
 | 31/12 09:02 | HYPE Short (banc) | filtre de volume | ▃▁▄▆▄▇██▅▄▁▂▆▆▆▇ | 🟢 +7.48 $ | il est monté à +0.51 %, puis en a rendu une partie ; sans tendance, marché normal, volume normal |
@@ -104,5 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 06:31 | PUMP Short (banc) | filtre de volume | ▁▁▁▃▆▇▇▇█▇███ | 🟢 +32.24 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
 | 31/12 06:26 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▃▂▂▁▂▂▁▂▂▄▃██ | 🟢 +33.22 $ | il a d'abord reculé de 0.57 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 06:26 | PUMP Short (banc) | filtre de volume | ▁▄▇▇██ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
-| 31/12 06:26 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▃▂▂▁▂▂▁▂▂▄▃██ | 🟢 +36.04 $ | il a d'abord reculé de 0.70 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
-| 31/12 06:26 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▃▂▂▁▂▂▁▂▂▄▃██ | 🟢 +32.24 $ | il a d'abord reculé de 0.69 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
