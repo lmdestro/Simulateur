@@ -1,6 +1,6 @@
 # Conscience du bot
 
-67 trades vécus, 38 échecs expliqués, 0 règles en vigueur.
+71 trades vécus, 41 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,7 +20,10 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 16:02 | BTC Long | -0.58 $ | il était en gain (+0.14 % du prix) et l'a rendu |  |
+| 16:10 | BTC Long | -10.00 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
+| 16:09 | BTC Long | -10.00 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop |  |
+| 16:07 | BTC Long | -10.00 $ | le prix a à peine bougé en sa faveur ; le marché était agité et a touché le stop |  |
+| 16:02 | BTC Long | -0.58 $ | il était en gain (+0.14 % du prix) et l'a rendu | bonne sortie, ça a encore baissé contre lui |
 | 15:53 | ETH Long (sans argent) | -4.03 $ | il était en gain (+0.09 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
 | 15:52 | ETH Long | -12.41 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
 | 15:52 | ETH Long (sans argent) | -4.03 $ | il était en gain (+0.06 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
@@ -68,13 +71,13 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | Situation | Trades | Moyenne |
 |---|---|---|
 | création sortie de calme + support et résistance + élan de tout le marché à contre-pied sur BTC | 3 | +0.094 % |
-| création Chaikin + MFI + bougie englobante à contre-pied sur BTC | 4 | +0.050 % |
-| création Chaikin + MFI + bougie englobante à contre-pied en marché agité | 4 | +0.050 % |
-| création Chaikin + MFI + bougie englobante à contre-pied avec volume fort | 4 | +0.050 % |
 | création Bollinger + pente de régression avec volume fort | 4 | +0.045 % |
 | création Bollinger + pente de régression sur ETH | 4 | +0.045 % |
-| BTC long | 21 | +0.025 % |
 | création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sans tendance | 3 | +0.021 % |
+| création Bollinger + pente de régression entre 12 h et 16 h | 7 | +0.017 % |
+| volume normal contre la tendance | 7 | +0.015 % |
+| création accélération du flux + chiffre rond à contre-pied contre la tendance | 3 | +0.015 % |
+| création Bollinger + pente de régression en marché normal | 6 | +0.008 % |
 
 ## Ce qu'il surveille
 
@@ -86,5 +89,5 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | création modèle complet + volatilité (ATR) sans tendance | 6 | -0.108 % |
 | création modèle complet + volatilité (ATR) avec volume fort | 8 | -0.094 % |
 | création modèle complet + volatilité (ATR) entre 12 h et 16 h | 8 | -0.094 % |
+| marché agité avec la tendance | 3 | -0.075 % |
 | création accélération du flux + chiffre rond à contre-pied sur ETH | 3 | -0.074 % |
-| création modèle complet + volatilité (ATR) en marché agité | 4 | -0.072 % |
