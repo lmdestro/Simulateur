@@ -1,6 +1,6 @@
 # Solde : 1020.84 $
 
-Argent libre : **1020.84 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 03:20.
+Argent libre : **1020.84 $**. Remis à 1000 $ : **0 fois**. Relais entre deux sessions : les trades ouverts sont gardés.
 
 ✅ Trades gagnants : **28.0** &nbsp; ❌ Trades perdants : **17.0**
 
@@ -29,20 +29,20 @@ Aucun trade ouvert. 2 stratégies guettent, 92 cryptos surveillées.
 
 ## Entraînement sans argent
 
-4 apprenties, 6 trades d'essai ouverts. Terminés : 19 gagnants, 13 perdants, résultat s'ils avaient été joués : +445.97 $.
+4 apprenties, 5 trades d'essai ouverts. Terminés : 20 gagnants, 13 perdants, résultat s'ils avaient été joués : +459.46 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
+| 03:25 | ETH Short (A17) | 🟢 +13.49 $ |
 | 03:01 | ADA Short (A17) | 🟢 +28.96 $ |
 | 03:01 | SOL Short (A17) | 🟢 +29.31 $ |
 | 02:51 | ADA Short (A15) | 🟢 +38.78 $ |
 | 02:01 | ETH Short (A17) | 🔴 -22.14 $ |
 | 02:01 | BTC Short (A17) | 🔴 -22.14 $ |
-| 02:01 | XRP Long (A15) | 🟢 +38.71 $ |
 
 🧠 [Sa conscience](conscience.md) : 28 échecs expliqués, 0 règles apprises, confiance en lui 6 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 613 suivis jusqu'au bout, 296.0 auraient gagné, 317.0 auraient perdu. 108 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 615 suivis jusqu'au bout, 298.0 auraient gagné, 317.0 auraient perdu. 106 en cours.
 
 💬 [Conversations de Barjot et Nora](conversations/README.md) : 15 séances enregistrées.
 
