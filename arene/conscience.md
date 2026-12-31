@@ -1,6 +1,6 @@
 # Conscience du bot
 
-76 trades vécus, 28 échecs expliqués, 0 règles en vigueur.
+77 trades vécus, 28 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -57,21 +57,21 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume fort | 8 | +1.549 % |
 | création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied en marché normal | 11 | +1.549 % |
 | création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume normal | 3 | +1.549 % |
 | long avec la tendance | 9 | +1.549 % |
 | création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied entre 20 h et 24 h | 9 | +1.549 % |
 | création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec la tendance | 9 | +1.549 % |
 | volume fort avec la tendance | 6 | +1.549 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume fort | 9 | +1.428 % |
 | marché normal avec la tendance | 11 | +1.278 % |
 
 ## Ce qu'il surveille
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| LINK short | 3 | -0.688 % |
 | BTC short | 3 | -0.623 % |
+| LINK short | 4 | -0.402 % |
 | ETH short | 3 | -0.331 % |
 | création RSI + élan + élan de tout le marché à contre-pied entre 20 h et 24 h | 5 | -0.136 % |
 | création RSI + élan + élan de tout le marché à contre-pied en marché normal | 10 | -0.101 % |

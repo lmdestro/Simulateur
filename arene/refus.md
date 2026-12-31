@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-785 refus suivis jusqu'au bout : 384.0 auraient gagné, 401.0 auraient perdu. 57 encore suivis.
+789 refus suivis jusqu'au bout : 385.0 auraient gagné, 404.0 auraient perdu. 53 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,8 +9,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 253 | 123.0 | +0.12 % | ➖ ça ne change presque rien |
-| filtre de volume | 244 | 135.0 | +0.26 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 181 | 83.0 | +0.06 % | ➖ ça ne change presque rien |
+| filtre de volume | 246 | 135.0 | +0.25 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 183 | 84.0 | +0.06 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
 | confirmation absente | 32 | 17.0 | +0.23 % | ⏳ trop tôt (9/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
@@ -26,6 +26,10 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 07:22 | ADA Short (A15) | signal un peu trop faible | ▄▁▅█▇▇▇█▅▅▅▆▅██▇ | 🟢 +12.93 $ | il a d'abord reculé de 0.98 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 31/12 07:22 | BTC Short (A15) | filtre de volume | ▆▁▇█▇▇▇█▆▄▃▄▃▄▃▄ | 🔴 -9.83 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
+| 31/12 07:20 | MON Long (A17) | filtre de volume | █▅▇▅▇▆▆▆▇▇███▆▁▁ | 🔴 -23.17 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
+| 31/12 07:18 | AAVE Short (B26) | signal un peu trop faible | ▄▇▆▆▁▅▄▄▄▅█▄▄▅▆▄ | 🔴 -2.96 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché agité, volume fort |
 | 31/12 07:16 | JST Long (banc) | filtre de volume | █▇████▇▅▅▄▃▃▃▃▂▁ | 🔴 -22.49 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 31/12 07:16 | ZEC Short (A17) | signal un peu trop faible | ▁▁▃▆▇▆█▅▆█▇▅▃▄▅▅ | 🟢 +10.42 $ | il a d'abord reculé de 0.33 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 07:09 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▅▇█▆▁ | 🔴 -32.95 $ | il a d'abord donné +1.13 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
@@ -102,7 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 06:03 | MORPHO Short (banc) | filtre de volume | ██▇▇▆▆▆▆▅▅▄▃▃▃▂▁ | 🔴 -34.39 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
 | 31/12 06:03 | MORPHO Short (A15) | filtre de volume | ██▇▇▆▆▆▆▅▅▄▃▃▃▂▁ | 🔴 -34.39 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
 | 31/12 06:01 | BNB Short (banc) | signal un peu trop faible | ██▆█▃▄▂▃▃▁▇▇█▄▁▁ | 🔴 -13.51 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume normal |
-| 31/12 05:58 | S Short (banc) | stratégie non validée sur cette crypto | ▆▇▇▇▅▆▆▇███▇▇▆▆▁ | 🔴 -29.61 $ | il a d'abord donné +0.47 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 31/12 05:58 | S Short (banc) | stratégie non validée sur cette crypto | ▆▇▇▇▄▆▆▇███▇▇▅▅▁ | 🔴 -22.59 $ | il a d'abord donné +0.48 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 31/12 05:57 | JST Long (A17) | filtre de volume | ▇█▄▅▆▆▆▆▆▆▆▅▅▄▂▁ | 🔴 -22.78 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume normal |
-| 31/12 05:57 | S Short (banc) | stratégie non validée sur cette crypto | ▆▇▇▇▅▇▆▇▇█▇▇▆▆▅▁ | 🔴 -22.04 $ | il a d'abord donné +0.48 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
