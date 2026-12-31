@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-640 refus suivis jusqu'au bout : 313.0 auraient gagné, 327.0 auraient perdu. 85 encore suivis.
+646 refus suivis jusqu'au bout : 317.0 auraient gagné, 329.0 auraient perdu. 79 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,8 +8,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 197 | 109.0 | +0.29 % | ➖ ça ne change presque rien |
-| stratégie non validée sur cette crypto | 192 | 93.0 | +0.14 % | ➖ ça ne change presque rien |
+| filtre de volume | 200 | 112.0 | +0.29 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 195 | 94.0 | +0.13 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 156 | 73.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 50 | 22.0 | -0.11 % | ⏳ trop tôt (6/12 moments) |
 | confirmation absente | 26 | 13.0 | +0.16 % | ⏳ trop tôt (8/12 moments) |
@@ -25,6 +25,12 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 03:52 | ETH Short (banc) | filtre de volume | ▁▁▇▇█▅▆▇▅▅▄▃▄▅▄▂ | 🟢 +3.27 $ | il est monté à +1.28 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
+| 31/12 03:51 | PENGU Short (B25) | stratégie non validée sur cette crypto | ▆▇█▆▅▂▁ | 🔴 -16.67 $ | il a d'abord donné +0.20 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 31/12 03:51 | QNT Short (B26) | stratégie non validée sur cette crypto | ▇▆▇▇██▇▇▇▇▆▆▆▄▂▁ | 🔴 -31.47 $ | il a d'abord donné +0.39 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
+| 31/12 03:49 | ETHFI Long (A17) | stratégie non validée sur cette crypto | ▂▅▄▃▁▂▅▆▂▄▄▄▂█▇█ | 🟢 +14.83 $ | il est monté à +0.88 %, puis en a rendu une partie ; sans tendance, marché normal, volume fort |
+| 31/12 03:48 | ETH Short (banc) | filtre de volume | ▁▁▆██▇▆▆▆▅▅▄▄▄▆▃ | 🟢 +5.91 $ | il est monté à +1.28 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
+| 31/12 03:48 | ETH Short (banc) | filtre de volume | ▁▁▆██▇▆▆▆▅▅▄▄▄▆▂ | 🟢 +5.56 $ | il est monté à +1.28 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 31/12 03:47 | ETH Short (banc) | filtre de volume | ▁▁▆███▆▆▆▅▄▄▄▃▅▃ | 🟢 +5.96 $ | il est monté à +1.27 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 31/12 03:37 | UNI Short (banc) | stratégie non validée sur cette crypto | ▃▄▁▁▁▃▅█████▇▆█▇ | 🟢 +16.78 $ | il a d'abord reculé de 0.57 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
 | 31/12 03:37 | SOL Short (banc) | stratégie pas encore admise | ▁▁▁▁▁▂▅██▇█▇▆▆▅▆ | 🟢 +20.20 $ | il a d'abord reculé de 0.40 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
@@ -99,9 +105,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 02:33 | PYTH Long (banc) | signal un peu trop faible | ▇▂▄▅▅▂▅▆▇▄▇██▇▃▁ | 🔴 -19.38 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché agité, volume fort |
 | 31/12 02:33 | PYTH Long (banc) | stratégie non validée sur cette crypto | █▂▄▅▅▃▅▇▇▅▇██▇▃▁ | 🔴 -23.00 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché agité, volume fort |
 | 31/12 02:33 | PYTH Short (A17) | confirmation absente | ▁▂▃▇▆▆▇▆▅▄▆▅▄▅▆█ | 🟢 +38.78 $ | il est monté à +1.84 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 31/12 02:31 | BTC Long (banc) | stratégie pas encore admise | ▁▁▁▃▃▇█▇█▇██▇██▅ | 🟢 +20.19 $ | il est monté à +1.63 %, puis en a rendu une partie ; avec la tendance, marché agité, volume fort |
-| 31/12 02:30 | SEI Short (A17) | stratégie non validée sur cette crypto | █▄▃▇▅▅▃▅▄▄▃▅▄▃▃▁ | 🔴 -22.60 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 31/12 02:26 | KMNO Short (banc) | signal un peu trop faible | ▁▁▁▂▄▅▅█▅▅▅▆▄▄ | 🟢 +9.79 $ | il est monté à +1.31 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
-| 31/12 02:25 | UNI Short (B25) | stratégie non validée sur cette crypto | ▇▃▄▅█▅▅▃▅▄▂▃▄▇▄▁ | 🔴 -16.41 $ | il a d'abord donné +0.19 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 31/12 02:24 | ADA Short (banc) | stratégie pas encore admise | ▇▅▆▅██▇▅█▇▅▅▃▄▄▁ | 🔴 -22.67 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
-| 31/12 02:24 | ADA Short (banc) | signal un peu trop faible | ▇▄▆▅██▇▅█▆▅▄▃▃▃▁ | 🔴 -20.55 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
