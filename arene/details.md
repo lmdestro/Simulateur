@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **-34.96 $** en 29 trades, dont 11 gagnants. 2.2 h simulées.
+Résultat cumulé, toutes remises comprises : **-28.31 $** en 33 trades, dont 14 gagnants. 2.3 h simulées.
 
 ## Stratégies en jeu
 
@@ -8,12 +8,12 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 
 ✨ = stratégie qu'il a inventée, à partir de 38 indicateurs et 26 stratégies classiques.
 
-- **B7** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou élan de tout le marché 100 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par ichimoku 50 min ≥ -2 ; stop 0.2 %, objectif 1.097 %, suiveur 0.066 %, 10 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.025 % du prix par trade. Note 2.96.  Sur prix inédits : 204 trades, +0.006 % en moyenne.
+- **B7** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou élan de tout le marché 100 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par ichimoku 50 min ≥ -2 ; stop 0.2 %, objectif 1.097 %, suiveur 0.066 %, 10 min maximum. Depuis son dernier réglage : 1 trades, +1.20 $. Corrections : 0. Attendu : +0.025 % du prix par trade. Note 2.96.  Sur prix inédits : 204 trades, +0.006 % en moyenne.
 - **B8 ⚡** : ✨ suivre (écart aux autres cryptos 20 min moins Bollinger 20 min) (force 2.54) ; stop 0.13 %, objectif 0.8 %, suiveur 0.5 %, 1 min maximum. Depuis son dernier réglage : 2 trades, -1.61 $. Corrections : 0. Attendu : -0.005 % du prix par trade. Note -0.14.  Sur prix inédits : 240 trades, -0.000 % en moyenne.
 - **B9 ⚡** : ✨ jouer contre (flux d'ordres 10 min et OBV 50 min) (force 1.8), tendance 50 min ≥ -3 ; stop 0.18 %, objectif 0.3 %, suiveur 0.5 %, 30 s maximum. Depuis son dernier réglage : 2 trades, +1.04 $. Corrections : 0. Attendu : -0.011 % du prix par trade. Note -3.08.  Sur prix inédits : 600 trades, -0.006 % en moyenne.
-- **B10 ⚡** : ✨ suivre (pente de régression 100 min moins Bollinger 5 min) (force 1.8), volume ≥ 1.8 fois la normale ; stop 0.18 %, objectif 0.08 %, suiveur 0.5 %, 1 min maximum. Depuis son dernier réglage : 2 trades, -6.60 $. Corrections : 0. Attendu : -0.009 % du prix par trade. Note -2.35.  Sur prix inédits : 292 trades, -0.010 % en moyenne.
+- **B10 ⚡** : ✨ suivre (pente de régression 100 min moins Bollinger 5 min) (force 1.8), volume ≥ 1.8 fois la normale ; stop 0.18 %, objectif 0.08 %, suiveur 0.5 %, 1 min maximum. Depuis son dernier réglage : 5 trades, -1.15 $. Corrections : 0. Attendu : -0.009 % du prix par trade. Note -2.35.  Sur prix inédits : 292 trades, -0.010 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 5.28. 1469808 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 61, réussis : 31 (51 %). Sur un faux marché, où tout est dû à la chance : 0 sur 55 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 5.28. 1519338 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 61, réussis : 31 (51 %). Sur un faux marché, où tout est dû à la chance : 0 sur 55 (0 %).
 
 ## Banc d'essai
 
@@ -69,9 +69,10 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Sortie | Nombre | Résultat |
 |---|---|---|
-| durée | 22 | +23.05 $ |
+| durée | 23 | +21.68 $ |
 | stop | 6 | -61.41 $ |
-| objectif | 1 | +3.40 $ |
+| objectif | 3 | +10.22 $ |
+| stop suiveur | 1 | +1.20 $ |
 
 ## Journal
 
@@ -98,8 +99,12 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
-| 15:31:04 | ETH Short x100 (B8) | 0.5 min | stop | -0.13 $ | 🔴 -7.53 $ |  |
-| 15:31:04 | BTC Short x100 (B10) | 0.5 min | stop | -0.28 $ | 🔴 -10.00 $ |  |
+| 15:39:18 | BTC Short x100 (B7) | 0.3 min | stop suiveur | +0.32 $ | 🟢 +1.20 $ |  |
+| 15:36:30 | ETH Long x100 (B10) | 0.3 min | objectif | -0.27 $ | 🟢 +3.40 $ |  |
+| 15:35:58 | BTC Long x100 (B10) | 0.6 min | objectif | -0.14 $ | 🟢 +3.42 $ |  |
+| 15:35:51 | ETH Long x100 (B10) | 1.0 min | durée | -0.14 $ | 🔴 -1.37 $ |  |
+| 15:31:04 | ETH Short x100 (B8) | 0.5 min | stop | -0.13 $ | 🔴 -7.53 $ | stop trop serré, le prix est reparti du bon côté ; était en gain, gain rendu, à contre-tendance |
+| 15:31:04 | BTC Short x100 (B10) | 0.5 min | stop | -0.28 $ | 🔴 -10.00 $ | stop trop serré, le prix est reparti du bon côté ; était en gain, gain rendu, à contre-tendance |
 | 15:30:14 | BTC Short x100 (B11) | 1.4 min | stop | -0.26 $ | 🔴 -15.31 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu |
 | 15:30:12 | ETH Short x100 (B11) | 0.8 min | stop | -0.12 $ | 🔴 -13.53 $ | stop trop serré, le prix est reparti du bon côté ; était en gain, gain rendu |
 | 15:26:12 | BTC Long x100 (B8) | 1.0 min | durée | -0.31 $ | 🟢 +5.92 $ | sorti trop tôt |
@@ -128,7 +133,7 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 | 14:38:06 | ETH Long x100 (B6) | 0.9 min | stop | -0.30 $ | 🔴 -7.53 $ | stop trop serré, le prix est reparti du bon côté ; jamais en gain : mauvaise entrée |
 | 14:31:32 | BTC Short x100 (B6) | 2.0 min | durée | -0.32 $ | 🟢 +4.46 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.0101 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 4322 relevés, 0 erreurs. Labo : 733912 essais réels, 733402 sur faux marché. 
+Technique : 4621 relevés, 0 erreurs. Labo : 783442 essais réels, 782932 sur faux marché. 
 

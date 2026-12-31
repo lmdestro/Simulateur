@@ -1,32 +1,29 @@
-# Solde : 962.47 $
+# Solde : 971.69 $
 
-Argent libre : **865.04 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 15:35.
+Argent libre : **971.69 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 15:40.
 
-✅ Trades gagnants : **11** &nbsp; ❌ Trades perdants : **18**
+✅ Trades gagnants : **14** &nbsp; ❌ Trades perdants : **19**
 
-Gain ou perte depuis le début, remises comprises : **-34.96 $**
+Gain ou perte depuis le début, remises comprises : **-28.31 $**
 
 ## Trades ouverts
 
-| Trade | Entrée → actuel | Misé | PNL |
-|---|---|---|---|
-| **BTC** Long x100 | 50 922.68 $ → 50 931.04 $ | 50 $ | 🟢 **+0.31 $** (+1 %) |
-| **ETH** Long x100 | 1 644.49 $ → 1 643.72 $ | 50 $ | 🔴 **-2.87 $** (-6 %) |
+Aucun trade ouvert. 4 stratégies guettent sur BTC et ETH, environ 13 trades par heure attendus.
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 15:39 | **BTC** Short x100 | 🟢 **+1.20 $** (+2 %) |
+| 15:36 | **ETH** Long x100 | 🟢 **+3.40 $** (+7 %) |
+| 15:35 | **BTC** Long x100 | 🟢 **+3.42 $** (+7 %) |
+| 15:35 | **ETH** Long x100 | 🔴 **-1.37 $** (-3 %) |
 | 15:31 | **ETH** Short x100 | 🔴 **-7.53 $** (-15 %) |
 | 15:31 | **BTC** Short x100 | 🔴 **-10.00 $** (-20 %) |
 | 15:30 | **BTC** Short x100 | 🔴 **-15.31 $** (-31 %) |
 | 15:30 | **ETH** Short x100 | 🔴 **-13.53 $** (-27 %) |
 | 15:26 | **BTC** Long x100 | 🟢 **+5.92 $** (+12 %) |
 | 15:25 | **ETH** Long x100 | 🟢 **+3.40 $** (+7 %) |
-| 15:24 | **BTC** Short x100 | 🟢 **+10.67 $** (+21 %) |
-| 15:23 | **ETH** Short x100 | 🔴 **-0.06 $** (-0 %) |
-| 15:23 | **BTC** Short x100 | 🟢 **+2.98 $** (+6 %) |
-| 15:14 | **ETH** Long x100 | 🔴 **-0.94 $** (-2 %) |
 
 ## Entraînement sans argent
 
@@ -37,8 +34,8 @@ Gain ou perte depuis le début, remises comprises : **-34.96 $**
 | 15:31 | BTC Short (A2) | 🔴 -1.00 $ |
 | 15:31 | BTC Short (A2) | 🔴 -4.00 $ |
 
-🧠 [Sa conscience](conscience.md) : 20 échecs expliqués, 0 règles apprises, confiance en lui 60 %.
+🧠 [Sa conscience](conscience.md) : 21 échecs expliqués, 0 règles apprises, confiance en lui 75 %.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 115 suivis jusqu'au bout, 55 auraient gagné, 60 auraient perdu. 2 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 144 suivis jusqu'au bout, 78 auraient gagné, 66 auraient perdu. 2 en cours.
 
 [Détails : historique, stratégies, corrections](details.md)
