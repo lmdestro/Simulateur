@@ -1,12 +1,12 @@
 # Conscience du bot
 
-56 trades vécus, 22 échecs expliqués, 0 règles en vigueur.
+59 trades vécus, 23 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Sur ses 4 dernières prévisions, il promettait **+0.124 %** par trade et a obtenu **+0.192 %**.
-Confiance qu'il s'accorde : **87 %**. Il réduit toutes ses prévisions d'autant.
+Sur ses 5 dernières prévisions, il promettait **+0.123 %** par trade et a obtenu **+0.024 %**.
+Confiance qu'il s'accorde : **47 %**. Il réduit toutes ses prévisions d'autant.
 
 Mode actuel : **il joue avec de l'argent**.
 
@@ -20,6 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 01:21 | BTC Short | -16.17 $ | il était en gain (+0.30 % du prix) et l'a rendu |  |
 | 00:40 | ADA Short (sans argent) | -4.07 $ | il était en gain (+0.75 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 00:40 | DOGE Short (sans argent) | -3.67 $ | il était en gain (+0.52 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 00:40 | SOL Short (sans argent) | -2.55 $ | il était en gain (+0.58 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
@@ -50,6 +51,9 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied en marché normal | 3 | +1.549 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume fort | 3 | +1.549 % |
+| marché normal avec la tendance | 4 | +0.805 % |
 | long contre la tendance | 3 | +0.436 % |
 | volume fort contre la tendance | 8 | +0.079 % |
 | marché normal contre la tendance | 8 | +0.079 % |
@@ -58,6 +62,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
+| création DMI + accélération + stochastique + élan de tout le marché à contre-pied en marché normal | 3 | -0.175 % |
 | création RSI + élan + élan de tout le marché à contre-pied avec volume fort | 5 | -0.136 % |
 | création RSI + élan + élan de tout le marché à contre-pied contre la tendance | 5 | -0.136 % |
 | création RSI + élan + élan de tout le marché à contre-pied en marché normal | 5 | -0.136 % |
