@@ -8,7 +8,7 @@ NOMS = {"!prévision": "gain prévu trop faible", "!entraînement": "il s'entra�
         "occupé": "déjà un trade sur cette crypto", "servi": "ordre placé, jamais servi", "règle": "règle de sa conscience", "examen": "stratégie pas encore admise", "ailleurs": "stratégie non validée sur cette crypto",
         "tendance": "filtre de tendance", "volume": "filtre de volume", "confirme": "confirmation absente", "faible": "signal un peu trop faible"}
 FILTRES = ("tendance", "volume", "confirme", "faible")
-OUVERTS, MINI = 150, 12           # refus suivis en même temps ; moments différents avant de conclure
+OUVERTS, MINI = 40, 20           # refus suivis en même temps ; moments différents avant de conclure
 
 
 def presque(r, D, c):
@@ -42,7 +42,7 @@ def courbe(v):
 
 
 def lire_courbe(v, net, cout, stop, ctx):
-    """Ce que montre le graphique, en mots. v : gain en % minute par minute."""
+    """Ce que montre le graphique, en mots. v : gain en % bougie par bougie."""
     v = v or [0.0]
     haut, bas = max(v), min(v)
     ih, ib = v.index(haut), v.index(bas)
@@ -87,7 +87,7 @@ class Refus:
     @staticmethod
     def _ajouter(b, net, t):
         b["n"], b["gagnants"], b["somme"], b["carres"] = b["n"] + 1, b["gagnants"] + (net > 0), b["somme"] + net, b["carres"] + net * net
-        if t - b["der"] > 3600:                               # plusieurs refus au même moment = une seule expérience
+        if t - b["der"] > 600:                               # plusieurs refus au même moment = une seule expérience
             b["moments"], b["der"] = b["moments"] + 1, t
 
     @staticmethod

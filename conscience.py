@@ -61,7 +61,7 @@ class Conscience:
         if x["var"] > 0:
             P.append("le mouvement était bon mais trop petit pour payer les frais")
         if x["tendance_nom"] == "contre la tendance":
-            P.append("il jouait contre la tendance de la dernière heure")
+            P.append("il jouait contre la tendance des 10 dernières minutes")
         if x["agitation"] == "agité" and x["raison"] == "stop":
             P.append("le marché était agité et a touché le stop")
         if x["agitation"] == "calme" and x["raison"] == "durée":
@@ -78,7 +78,7 @@ class Conscience:
         r, neuves, pistes = (x["var"] - x["cout"]) * 100, [], []
         for s in ["tout"] + situations(x):
             n, t, c, fois, der = self.vecu.get(s, (0, 0.0, 0.0, 0, 0))
-            if x["t"] - der > 3600:                          # plusieurs trades au même moment = une seule expérience
+            if x["t"] - der > 600:                          # plusieurs trades au même moment = une seule expérience
                 fois, der = fois + 1, x["t"]
             self.vecu[s] = [n + 1, t + r, c + r * r, fois, der]
         N, T = self.vecu["tout"][:2]

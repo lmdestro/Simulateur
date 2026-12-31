@@ -47,6 +47,14 @@ CLASSIQUES = {
 }
 
 
+PAS = 10                        # secondes par bougie
+
+
+def duree(n):
+    s = int(n) * PAS
+    return f"{s} s" if s < 60 else f"{s // 60} min" + (f" {s % 60}" if s % 60 else "")
+
+
 def feuille():
     return [random.choice(list(DIRECTION)), random.choice(FEN)]
 
@@ -107,11 +115,11 @@ def marier(a, b):
 
 def lire(a):
     if a[0] == "si":
-        return f"{lire(a[1])} si {AMBIANCE[a[2][0]]} {a[2][1]} min {'≥' if a[4] > 0 else '≤'} {a[3]:g}"
+        return f"{lire(a[1])} si {AMBIANCE[a[2][0]]} {duree(a[2][1])} {'≥' if a[4] > 0 else '≤'} {a[3]:g}"
     if a[0] in OPS:
-        m = {"+": "plus", "-": "moins", "et": "et", "ou": "ou", "x": "renforcé par", "puis": f"{(a + [0])[3]} min après"}[a[0]]
+        m = {"+": "plus", "-": "moins", "et": "et", "ou": "ou", "x": "renforcé par", "puis": f"{duree((a + [0])[3])} après"}[a[0]]
         return f"({lire(a[1])} {m} {lire(a[2])})"
-    return f"{DIRECTION[a[0]]} {a[1]} min"
+    return f"{DIRECTION[a[0]]} {duree(a[1])}"
 
 
 def calculer(mesure, a):

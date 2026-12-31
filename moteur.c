@@ -1,4 +1,4 @@
-/* Rejoue une stratégie minute par minute, avec un ordre d'entrée placé à l'avance. Gains en fraction du prix, coûts déduits. */
+/* Rejoue une stratégie bougie par bougie, avec un ordre d'entrée placé à l'avance. Gains en fraction du prix, coûts déduits. */
 #include <math.h>
 #define TRAVERSE 0.0001     /* un ordre placé n'est servi que si le prix le dépasse nettement : on est dernier de la file */
 int rejouer(int n, const double *o, const double *h, const double *l, const double *c,
@@ -34,7 +34,8 @@ int rejouer(int n, const double *o, const double *h, const double *l, const doub
             if (sortie && i + 1 < n && sortie[i] * cote <= -smin) { r = 5; i++; break; }
         }
         if (r == 3 || r == 5) g = (o[i] / p - 1) * cote;
-        g -= (r == 2 ? cout_place : cout) + (tout_de_suite ? surcout : 0) + (r <= 1 ? 0.0001 : 0) + (i - e) * 0.0001 / 480;
+        g -= (r == 2 ? cout_place : cout) + (tout_de_suite ? surcout : 0) + (r <= 1 ? 0.0001 : 0) + (i - e) * 0.0001 / 2880;
+        if (g > 0) g *= 0.98;                                     /* part de la plateforme sur les gains */
         if (g <= -liq) { g = -liq; r = 4; }
         quand[k] = e; gain[k] = g; mieux[k] = som; raison[k] = r; signal[k] = t; k++;
         t = i + 1;

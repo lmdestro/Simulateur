@@ -1,4 +1,4 @@
-"""Le labo : mesures à la minute, stratégies, recherche et corrections."""
+"""Le labo : mesures toutes les 10 secondes, stratégies, recherche et corrections."""
 import collections
 import ctypes
 import json
@@ -16,7 +16,8 @@ import atelier as A
 ICI = Path(__file__).parent
 FEN = (5, 10, 20, 30, 60, 120, 300, 600)
 MEMOIRE = 900                       # minutes servant à mesurer l'agitation normale
-ANALYSE = 15                        # minutes entre deux recherches d'ouverture, calées sur l'horloge (h00, h15, h30, h45)
+PAS = A.PAS
+ANALYSE = 1                         # il cherche une ouverture à chaque bougie
 ATTENTE = 14                        # minutes pendant lesquelles l'ordre placé attend d'être servi
 COUT_PLACE = 0.0004                 # entrée et sortie par ordres placés : 0,02 % chacun
 CACHE = 2600                        # indicateurs gardés en mémoire, environ 0,5 Mo chacun
@@ -79,14 +80,14 @@ def ema(x, w):
 
 
 class Donnees:
-    """Bougies d'une minute : X = {coin: tableau 6 x n (ouverture, haut, bas, clôture, volume, volume acheteur)}."""
+    """Bougies de 10 secondes : X = {coin: tableau 6 x n (ouverture, haut, bas, clôture, volume, volume acheteur)}."""
     def __init__(self, X, fin=0, meneur="BTC", reference=None):
         self.X, self.coins, self.meneur, self.cache, self.verrou = X, list(X), meneur, {}, threading.Lock()
         self.recentes = collections.deque()
         self.reference = [c for c in (reference or X) if c in X]      # « tout le marché » veut toujours dire les mêmes cryptos
         self.n, self.fin = min(x.shape[1] for x in X.values()), fin
         # première bougie, après l'échauffement, qui se termine sur un quart d'heure
-        self.debut = 1500 + (-(fin // 60 + 1 - (self.n - 1) + 1500)) % ANALYSE
+        self.debut = 1500 + (-(fin // PAS + 1 - (self.n - 1) + 1500)) % ANALYSE
         self.sigma = {}
         for c, x in X.items():
             r = np.diff(np.log(x[3]), prepend=math.log(x[3, 0]))
@@ -128,7 +129,7 @@ class Donnees:
         if nom == "btc":
             return self.mesure(self.meneur, "elan", w)
         if nom == "heure":
-            return ((self.fin // 60 - (self.n - 1) + np.arange(len(p))) % 1440) / 120
+            return ((self.fin // PAS - (self.n - 1) + np.arange(len(p))) % (86400 // PAS)) * PAS / 7200
         if nom == "agit24":                                # agitation comparée à celle des dernières 24 h
             s = self.sigma[c]
             return s / np.maximum(somme(s, 1440) / np.minimum(np.arange(len(s)) + 1, 1440), 1e-9)
@@ -207,15 +208,15 @@ def borner(r, cout):
     r = dict(r)
     lim = lambda v, a, b: min(b, max(a, float(v)))
     r["seuil"] = round(lim(r["seuil"], 0.8, 6), 2)
-    r["stop"] = round(lim(r["stop"], 0.15, 1.2), 3)          # en % du prix
-    r["objectif"] = round(lim(r["objectif"], cout * 100 + 0.1, 6), 3)
-    r["suiveur"] = round(lim(r["suiveur"], 0.1, 3), 3)
-    r["duree"] = int(lim(r["duree"], 5, 480))
+    r["stop"] = round(lim(r["stop"], 0.05, 0.35), 3)          # en % du prix
+    r["objectif"] = round(lim(r["objectif"], cout * 100 + 0.03, 1.2), 3)
+    r["suiveur"] = round(lim(r["suiveur"], 0.03, 0.5), 3)
+    r["duree"] = int(lim(r["duree"], 3, 60))
     if r["famille"].startswith("f:"):
         r["w"] = 0
     elif r["w"] not in FEN:
         r["w"] = 60
-    r["recul"] = -1 if (r.get("recul") or 0) < 0 else round(lim(r.get("recul") or 0, 0, 0.6), 3)
+    r["recul"] = -1                                        # toujours une entrée immédiate : la plateforme ne la fait pas payer
     r.setdefault("confirme", None)
     r.setdefault("sortie", None)
     return r
@@ -233,8 +234,8 @@ def inventer(cout):
     recul = random.choice((-1, -1, 0, 0, 0.05, 0.1, 0.2, 0.35))
     f = "f:" + json.dumps(A.creer()) if random.random() < 0.65 else random.choice(list(A.DIRECTION))
     r = {"recul": recul, "famille": f, "w": random.choice(FEN), "seuil": random.uniform(1, 3.5), "sens": random.choice((1, -1)),
-         "stop": random.choice((0.25, 0.4, 0.6, 0.8, 1, 1.2)), "objectif": random.choice((0.35, 0.6, 1, 1.5, 2.5, 4)),
-         "suiveur": random.choice((0.2, 0.35, 0.6, 1, 1.6, 2.5)), "duree": random.choice((15, 30, 60, 120, 240, 480)),
+         "stop": random.choice((0.06, 0.09, 0.13, 0.18, 0.25, 0.35)), "objectif": random.choice((0.08, 0.13, 0.2, 0.3, 0.45, 0.8)),
+         "suiveur": random.choice((0.04, 0.07, 0.12, 0.2, 0.3, 0.5)), "duree": random.choice((6, 12, 18, 30, 45, 60)),
          "tendance": None, "volume": None}
     if random.random() < 0.45:
         r["tendance"] = [random.choice((120, 300, 600)), random.choice((0, 0.5, 1, -3))]      # -3 : filtre presque neutre
@@ -289,22 +290,22 @@ def cle(r):
 
 def decrire(r):
     if r["famille"] in FAMILLES:
-        x = f"{FAMILLES[r['famille']][0 if r['sens'] > 0 else 1]} sur {r['w']} min (force {r['seuil']:g})"
+        x = f"{FAMILLES[r['famille']][0 if r['sens'] > 0 else 1]} sur {A.duree(r['w'])} (force {r['seuil']:g})"
     else:
         x = f"{'✨ ' if r['famille'].startswith('f:') else ''}{'suivre' if r['sens'] > 0 else 'jouer contre'} {A.lire(formule(r))} (force {r['seuil']:g})"
     if r["tendance"]:
-        x += f", tendance {r['tendance'][0]} min ≥ {r['tendance'][1]:g}"
+        x += f", tendance {A.duree(r['tendance'][0])} ≥ {r['tendance'][1]:g}"
     if r["volume"]:
         x += f", volume ≥ {r['volume'][1]:g} fois la normale"
     if r.get("confirme"):
-        x += f", confirmé par {r['confirme'][0]} {r['confirme'][1]} min ≥ {r['confirme'][2]:g}"
+        x += f", confirmé par {r['confirme'][0]} {A.duree(r['confirme'][1])} ≥ {r['confirme'][2]:g}"
     if r.get("sortie"):
-        x += f", sort si {r['sortie'][0]} {r['sortie'][1]} min se retourne de {r['sortie'][2]:g}"
+        x += f", sort si {r['sortie'][0]} {A.duree(r['sortie'][1])} se retourne de {r['sortie'][2]:g}"
     if r.get("recul", 0) < 0:
-        x += ", entrée immédiate"
+        x += ""
     elif r.get("recul"):
         x += f", ordre placé {r['recul']:g} % en retrait"
-    return x + f" ; stop {r['stop']:g} %, objectif {r['objectif']:g} %, suiveur {r['suiveur']:g} %, {r['duree']} min maximum"
+    return x + f" ; stop {r['stop']:g} %, objectif {r['objectif']:g} %, suiveur {r['suiveur']:g} %, {A.duree(r['duree'])} maximum"
 
 
 def signal(r, D, c, t=-1):
@@ -346,7 +347,7 @@ def par_coin(r, D, couts, coins=None):
     for c in coins or D.coins:
         if r["famille"] == "meneur" and c == D.meneur:
             continue
-        x, M = D.X[c], 6000
+        x, M = D.X[c], 30000
         q, g, m, z, s = np.empty(M, np.int32), np.empty(M), np.empty(M), np.empty(M, np.int32), np.empty(M, np.int32)
         f = D.mesure(c, r["famille"], r["w"])
         te = D.mesure(c, "elan", r["tendance"][0]) if r["tendance"] else None
@@ -359,7 +360,7 @@ def par_coin(r, D, couts, coins=None):
                     P(vo, F) if vo is not None else None, d(r["volume"][1] if r["volume"] else 0),
                     P(co, F) if co is not None else None, d(r["confirme"][2] if co is not None else 0),
                     P(so, F) if so is not None else None, d(r["sortie"][2] if so is not None else 0),
-                    d(r["stop"] / 100), d(r["objectif"] / 100), d(r["suiveur"] / 100), d(couts[c] + ACTIVATION), r["duree"], d(couts[c]), d(COUT_PLACE), d(couts[c] - 0.0004), d(r["recul"] / 100), ATTENTE, d(1 / 50),
+                    d(r["stop"] / 100), d(r["objectif"] / 100), d(r["suiveur"] / 100), d(couts[c] + ACTIVATION), r["duree"], d(couts[c]), d(couts[c]), d(0.0), d(r["recul"] / 100), ATTENTE, d(0.009),
                     D.debut, ANALYSE, M, P(q, ctypes.c_int), P(g), P(m), P(z, ctypes.c_int), P(s, ctypes.c_int))
         lots.append((q[:k], g[:k], m[:k], z[:k], s[:k]))
     return lots
@@ -371,22 +372,22 @@ def evaluer(r, D, couts):
     long = D.n - 1500
     a, b = 1500 + long * 0.75 * (1 - EXAMEN), 1500 + long * (1 - EXAMEN)
     res = []
-    for masque, mini in ((q < a, 70), ((q >= a) & (q + r["duree"] < b), 22)):
+    for masque, mini in ((q < a, 150), ((q >= a) & (q + r["duree"] < b), 50)):
         x, y = g[masque] * 100, q[masque]
         if len(x) < mini:
             return None
         blocs = np.unique(y // max(15, r["duree"]), return_inverse=True)[1]    # trades simultanés = un seul avis
         moy = np.bincount(blocs, x) / np.bincount(blocs)
-        moy = np.append(moy, [-r["stop"] - 0.12] * 2)      # deux stops en plus : petits gains réguliers et grosse perte rare ne font plus illusion
+        moy = np.append(moy, [-r["stop"] - 0.02] * 2)      # deux stops en plus : petits gains réguliers et grosse perte rare ne font plus illusion
         if len(moy) < mini * 0.6:
             return None
-        res.append((float(moy.mean() / (moy.std() + 0.05) * math.sqrt(len(moy))), float(x.mean()), len(x), float((x > 0).mean() * 100)))
+        res.append((float(moy.mean() / (moy.std() + 0.02) * math.sqrt(len(moy))), float(x.mean()), len(x), float((x > 0).mean() * 100)))
     complexe = 0.08 * (len(A.feuilles(formule(r))) - 1 + bool(r.get("confirme")) + bool(r.get("sortie")))      # à résultat égal, la plus simple gagne
     note, pire = min(res[0][0], res[1][0]), min(res[0][1], res[1][1])
     if pire <= 0:                                          # perdante en moyenne : jamais bien notée
         note = min(note, 0) + pire * 5
     six = [g[(q >= 1500 + (b - 1500) * i / 6) & (q < 1500 + (b - 1500) * (i + 1) / 6)] for i in range(6)]
-    return {"regulier": sum(len(x) > 3 and x.mean() > 0 for x in six), "note": note - complexe, "appris": res[0], "controle": res[1], "par_jour": len(g) / max(1, long) * 1440, "idee": idee(r)}
+    return {"regulier": sum(len(x) > 3 and x.mean() > 0 for x in six), "note": note - complexe, "appris": res[0], "controle": res[1], "par_jour": len(g) / max(1, long) * (86400 // PAS), "idee": idee(r)}
 
 
 def resume(x, y, duree, stop):
@@ -394,8 +395,8 @@ def resume(x, y, duree, stop):
     if len(x) < 2:
         return 0.0, float(x.mean()) if len(x) else 0.0, len(x)
     blocs = np.unique(y // max(15, duree), return_inverse=True)[1]
-    moy = np.append(np.bincount(blocs, x) / np.bincount(blocs), [-stop - 0.12] * 2)
-    return float(moy.mean() / (moy.std() + 0.05) * math.sqrt(len(moy))), float(x.mean()), len(x)
+    moy = np.append(np.bincount(blocs, x) / np.bincount(blocs), [-stop - 0.02] * 2)
+    return float(moy.mean() / (moy.std() + 0.02) * math.sqrt(len(moy))), float(x.mean()), len(x)
 
 
 def divers(entrees, n, par=2):
@@ -425,7 +426,7 @@ class Labo:
         """Examen : résultat sur des prix que la recherche n'a jamais vus."""
         D = self.D if vrai else self.F
         q, g, _, _ = rejouer(r, D, self.couts)
-        masque = q > D.n - 1 - (self.fin - ne) / 60
+        masque = q > D.n - 1 - (self.fin - ne) / PAS
         return resume(g[masque] * 100, q[masque], r["duree"], r["stop"])
 
     def ailleurs(self, r):
@@ -439,13 +440,13 @@ class Labo:
         return list(resume(g * 100, q, r["duree"], r["stop"]))
 
     def debut_examen(self):
-        return self.fin - (self.D.n - 1500) * 60 * EXAMEN
+        return self.fin - (self.D.n - 1500) * PAS * EXAMEN
 
     def empreinte(self, r):
         """Les moments où la stratégie joue. Deux stratégies aux mêmes moments sont des clones, même si leurs formules diffèrent."""
         res, D = set(), self.D
         for i, (q, *_) in enumerate(par_coin(r, D, self.couts)):
-            res.update((i, int(t) // 60) for t in q)
+            res.update((i, int(t) // 30) for t in q)
         return res
 
     @staticmethod
