@@ -22,8 +22,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 |---|---|---|---|---|
 | 02:01 | ETH Short (sans argent) | -22.14 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance de la dernière heure |  |
 | 02:01 | BTC Short (sans argent) | -22.14 $ | il était en gain (+0.47 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
-| 02:00 | ETH Short | -16.16 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance de la dernière heure ; le marché était agité et a touché le stop |  |
-| 02:00 | LINK Short | -31.12 $ | il était en gain (+0.32 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
+| 02:00 | ETH Short | -16.16 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance de la dernière heure ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
+| 02:00 | LINK Short | -31.12 $ | il était en gain (+0.32 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure | bonne sortie, ça a encore baissé contre lui |
 | 01:55 | LINK Short (sans argent) | -22.30 $ | il était en gain (+0.29 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 01:21 | BTC Short | -16.17 $ | il était en gain (+0.30 % du prix) et l'a rendu | bonne sortie, ça a encore baissé contre lui |
 | 00:40 | ADA Short (sans argent) | -4.07 $ | il était en gain (+0.75 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |

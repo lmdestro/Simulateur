@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-562 refus suivis jusqu'au bout : 255.0 auraient gagné, 307.0 auraient perdu. 138 encore suivis.
+564 refus suivis jusqu'au bout : 256.0 auraient gagné, 308.0 auraient perdu. 150 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,8 +9,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | filtre de volume | 185 | 98.0 | +0.24 % | ➖ ça ne change presque rien |
-| stratégie non validée sur cette crypto | 166 | 75.0 | +0.07 % | ⏳ trop tôt (11/12 moments) |
-| signal un peu trop faible | 131 | 59.0 | -0.02 % | ⏳ trop tôt (11/12 moments) |
+| stratégie non validée sur cette crypto | 167 | 75.0 | +0.06 % | ⏳ trop tôt (11/12 moments) |
+| signal un peu trop faible | 132 | 60.0 | -0.01 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 40 | 12.0 | -0.35 % | ⏳ trop tôt (5/12 moments) |
 | confirmation absente | 22 | 9.0 | -0.09 % | ⏳ trop tôt (7/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
@@ -24,6 +24,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 02:26 | KMNO Short (banc) | signal un peu trop faible | ▁▁▁▂▄▅▅█▅▅▅▆▄▄ | 🟢 +9.79 $ | il est monté à +1.31 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
+| 31/12 02:25 | UNI Short (B25) | stratégie non validée sur cette crypto | ▇▃▄▅█▅▅▃▅▄▂▃▄▇▄▁ | 🔴 -16.41 $ | il a d'abord donné +0.19 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 31/12 02:24 | ADA Short (banc) | stratégie pas encore admise | ▇▅▆▅██▇▅█▇▅▅▃▄▄▁ | 🔴 -22.67 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
 | 31/12 02:24 | ADA Short (banc) | signal un peu trop faible | ▇▄▆▅██▇▅█▆▅▄▃▃▃▁ | 🔴 -20.55 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
 | 31/12 02:24 | ADA Short (banc) | signal un peu trop faible | ▇▄▆▅██▇▅█▆▅▄▃▄▄▁ | 🔴 -22.12 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
@@ -102,5 +104,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 01:56 | CAKE Short (banc) | filtre de volume | ██▇▆▆▇▆▅▆▅▄▄▅▄▃▁ | 🔴 -29.57 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume faible |
 | 31/12 01:55 | SEI Short (banc) | stratégie non validée sur cette crypto | ▆▄▆█▆▅▄▄▃▄▅▃▃▃▁▁ | 🔴 -20.21 $ | il a d'abord donné +0.24 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 31/12 01:55 | ADA Short (A17) | confirmation absente | ▆▄▇█▇▅▄▄▄▅▅▃▄▄▂▁ | 🔴 -23.11 $ | il a d'abord donné +0.35 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 31/12 01:54 | ZEC Short (A17) | filtre de volume | █▇▆▇▅▁▁ | 🔴 -22.26 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
-| 31/12 01:54 | AVAX Short (banc) | signal un peu trop faible | ▆▆█▇▇▇██▅▆▅▇▇▅▃▁ | 🔴 -19.81 $ | il a d'abord donné +0.35 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
