@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-809 refus suivis jusqu'au bout : 389.0 auraient gagné, 420.0 auraient perdu. 54 encore suivis.
+811 refus suivis jusqu'au bout : 389.0 auraient gagné, 422.0 auraient perdu. 52 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,8 +8,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 265 | 126.0 | +0.09 % | ➖ ça ne change presque rien |
-| filtre de volume | 248 | 135.0 | +0.24 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 266 | 126.0 | +0.09 % | ➖ ça ne change presque rien |
+| filtre de volume | 249 | 135.0 | +0.24 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 187 | 85.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
 | confirmation absente | 34 | 17.0 | +0.17 % | ⏳ trop tôt (10/12 moments) |
@@ -26,6 +26,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 08:35 | MET Long (A16) | stratégie non validée sur cette crypto | ▄▆█▆▃▃▄▄▃▄▁▂▃▄▁▁ | 🔴 -24.85 $ | il a d'abord donné +1.08 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
+| 31/12 08:34 | HYPE Short (banc) | filtre de volume | ▃▁▅▃▄▇▃▇▇▇█▅▆▄▂▁ | 🔴 -4.64 $ | il a d'abord donné +0.48 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
 | 31/12 08:17 | PUMP Short (A18) | signal un peu trop faible | ▃▃▅█▇▆▆▆▆▆▆▇▆▄▂▁ | 🔴 -16.74 $ | il a d'abord donné +1.02 %, puis s'est retourné ; avec la tendance, marché agité, volume normal |
 | 31/12 08:18 | AERO Short (banc) | stratégie non validée sur cette crypto | ██▆▆▅▅▅▆▃▂▆█▇▇█▁ | 🔴 -32.90 $ | il a d'abord donné +0.22 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 31/12 08:18 | AERO Short (A15) | stratégie non validée sur cette crypto | ██▆▆▅▅▅▆▃▂▆█▇▇█▁ | 🔴 -32.90 $ | il a d'abord donné +0.22 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
@@ -104,5 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 06:17 | AERO Long (banc) | filtre de volume | ▄▃▃▂▂▁▁▁▁▄▅▆▇█▇▇ | 🟢 +13.40 $ | il a d'abord reculé de 0.72 % avant de repartir du bon côté ; avec la tendance, marché normal, volume normal |
 | 31/12 06:16 | ZEC Short (banc) | stratégie non validée sur cette crypto | ▅██████▅▆▅▆▅▆▆▆▁ | 🔴 -18.80 $ | il a d'abord donné +0.58 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 31/12 06:16 | ZEC Short (banc) | stratégie non validée sur cette crypto | ▆██████▅▆▅▆▅▆▆▆▁ | 🔴 -21.88 $ | il a d'abord donné +0.46 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 31/12 06:16 | ZEC Short (banc) | confirmation absente | ▅██████▅▆▅▆▅▆▅▅▁ | 🔴 -19.75 $ | il a d'abord donné +0.46 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 31/12 06:16 | ZEC Short (banc) | stratégie non validée sur cette crypto | ▆██████▅▆▅▆▅▆▆▅▁ | 🔴 -21.33 $ | il a d'abord donné +0.46 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
