@@ -1,6 +1,6 @@
 # Conscience du bot
 
-73 trades vécus, 28 échecs expliqués, 0 règles en vigueur.
+75 trades vécus, 28 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -70,11 +70,11 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| création RSI + élan + élan de tout le marché à contre-pied entre 0 h et 4 h | 3 | -0.888 % |
 | LINK short | 3 | -0.688 % |
 | BTC short | 3 | -0.623 % |
-| création RSI + élan + élan de tout le marché à contre-pied avec volume fort | 8 | -0.418 % |
-| création RSI + élan + élan de tout le marché à contre-pied contre la tendance | 8 | -0.418 % |
-| création RSI + élan + élan de tout le marché à contre-pied en marché normal | 8 | -0.418 % |
-| short contre la tendance | 12 | -0.212 % |
 | création RSI + élan + élan de tout le marché à contre-pied entre 20 h et 24 h | 5 | -0.136 % |
+| création RSI + élan + élan de tout le marché à contre-pied avec volume fort | 10 | -0.101 % |
+| création RSI + élan + élan de tout le marché à contre-pied contre la tendance | 10 | -0.101 % |
+| création RSI + élan + élan de tout le marché à contre-pied en marché normal | 10 | -0.101 % |
+| création RSI + élan + élan de tout le marché à contre-pied entre 0 h et 4 h | 5 | -0.066 % |
+| création DMI + accélération + stochastique + élan de tout le marché à contre-pied avec volume fort | 3 | -0.051 % |
