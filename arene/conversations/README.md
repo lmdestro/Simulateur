@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [31/12 à 11:15 : le volume et le flux d'ordres](2026-12-31_11h15.md)
 - [31/12 à 10:04 : le retour après un excès](2026-12-31_10h04.md)
 - [31/12 à 08:54 : suivre la tendance](2026-12-31_08h54.md)
 - [31/12 à 08:06 : les frais et l'exécution](2026-12-31_08h06.md)
