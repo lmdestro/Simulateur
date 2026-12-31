@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+0.00 $** en 0 trades, dont 0 gagnants. 0.2 h simulées.
+Résultat cumulé, toutes remises comprises : **+0.00 $** en 0 trades, dont 0 gagnants. 0.3 h simulées.
 
 ## Stratégies en jeu
 
@@ -10,7 +10,7 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 
 - **B1** : ✨ jouer contre (moyennes mobiles 1 min 40 renforcé par (cassure (Donchian) 100 min plus élan 100 min)) (force 3.89), volume ≥ 1.8 fois la normale ; stop 0.213 %, objectif 1.2 %, suiveur 0.088 %, 40 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.031 % du prix par trade. Note 3.31.  Sur prix inédits : 195 trades, +0.004 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.84. 126486 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 12, réussis : 5 (42 %). Sur un faux marché, où tout est dû à la chance : 0 sur 12 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.84. 173786 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 12, réussis : 5 (42 %). Sur un faux marché, où tout est dû à la chance : 0 sur 12 (0 %).
 
 ## Banc d'essai
 
@@ -38,14 +38,14 @@ Stratégies suivies sans argent, jugées sur 3 jours de prix cachés à la reche
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 10 min)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.243 %, objectif 0.257 %, suiveur 0.067 %, 9 min 30 maximum | 4.60 | +0.007 % | +0.033 % | 95 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 10 min)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.201 %, objectif 0.268 %, suiveur 0.067 %, 9 min 30 maximum | 4.56 | +0.004 % | +0.030 % | 103 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 10 min)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.201 %, objectif 0.273 %, suiveur 0.067 %, 9 min 30 maximum | 4.55 | +0.005 % | +0.030 % | 103 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 10 min)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.201 %, objectif 0.277 %, suiveur 0.067 %, 9 min 30 maximum | 4.55 | +0.005 % | +0.030 % | 103 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 10 min)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.243 %, objectif 0.288 %, suiveur 0.067 %, 9 min 30 maximum | 4.55 | +0.009 % | +0.033 % | 95 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 10 min)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.243 %, objectif 0.257 %, suiveur 0.066 %, 9 min 30 maximum | 4.54 | +0.005 % | +0.031 % | 96 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 10 min)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.201 %, objectif 0.268 %, suiveur 0.066 %, 9 min 30 maximum | 4.52 | +0.003 % | +0.029 % | 103 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 10 min)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.235 %, objectif 0.268 %, suiveur 0.067 %, 9 min 30 maximum | 4.49 | +0.007 % | +0.032 % | 97 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.232 %, objectif 0.259 %, suiveur 0.067 %, 9 min 30 maximum | 4.65 | +0.006 % | +0.037 % | 90 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.232 %, objectif 0.268 %, suiveur 0.067 %, 9 min 30 maximum | 4.64 | +0.006 % | +0.038 % | 89 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.207 %, objectif 0.283 %, suiveur 0.067 %, 9 min 30 maximum | 4.64 | +0.005 % | +0.036 % | 93 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.232 %, objectif 0.273 %, suiveur 0.067 %, 9 min 30 maximum | 4.63 | +0.007 % | +0.038 % | 89 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 10 min)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.251 %, objectif 0.268 %, suiveur 0.067 %, 9 min 30 maximum | 4.63 | +0.007 % | +0.034 % | 94 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.251 %, objectif 0.268 %, suiveur 0.067 %, 9 min 30 maximum | 4.62 | +0.006 % | +0.039 % | 88 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.194 %, objectif 0.283 %, suiveur 0.067 %, 9 min 30 maximum | 4.62 | +0.004 % | +0.035 % | 95 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 10 min)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.251 %, objectif 0.272 %, suiveur 0.067 %, 9 min 30 maximum | 4.62 | +0.007 % | +0.033 % | 94 |
 
 ## Pourquoi les trades se ferment
 
@@ -63,5 +63,5 @@ Stratégies suivies sans argent, jugées sur 3 jours de prix cachés à la reche
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 716 relevés, 0 erreurs. Labo : 126486 essais réels, 126465 sur faux marché. 
+Technique : 1016 relevés, 0 erreurs. Labo : 173786 essais réels, 173765 sur faux marché. 
 
