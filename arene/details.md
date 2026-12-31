@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+0.00 $** en 0 trades, dont 0 gagnants. 0.9 h simulées.
+Résultat cumulé, toutes remises comprises : **+0.00 $** en 0 trades, dont 0 gagnants. 1.0 h simulées.
 
 ## Stratégies en jeu
 
@@ -11,7 +11,7 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 - **B1** : ✨ jouer contre (moyennes mobiles 1 min 40 renforcé par (cassure (Donchian) 100 min plus élan 100 min)) (force 3.89), volume ≥ 1.8 fois la normale ; stop 0.213 %, objectif 1.2 %, suiveur 0.088 %, 40 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.026 % du prix par trade. Note 2.80.  Sur prix inédits : 195 trades, +0.004 % en moyenne.
 - **B2 ⚡** : ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou (sortie de calme 20 min renforcé par support et résistance 20 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.388 %, suiveur 0.052 %, 4 min 20 maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.033 % du prix par trade. Note 4.49.  Sur prix inédits : 258 trades, -0.001 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.56. 629444 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 54, réussis : 30 (56 %). Sur un faux marché, où tout est dû à la chance : 0 sur 38 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.56. 682623 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 54, réussis : 30 (56 %). Sur un faux marché, où tout est dû à la chance : 0 sur 38 (0 %).
 
 ## Banc d'essai
 
@@ -55,14 +55,14 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan du Bitcoin 1 min 40)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.3 %, suiveur 0.052 %, 4 min 50 maximum | 4.73 | +0.006 % | +0.030 % | 93 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan du Bitcoin 1 min 40)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.4 %, suiveur 0.052 %, 4 min 50 maximum | 4.73 | +0.007 % | +0.029 % | 93 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan du Bitcoin 1 min 40)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.791 %, suiveur 0.052 %, 4 min 50 maximum | 4.73 | +0.007 % | +0.029 % | 93 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan du Bitcoin 1 min 40)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.937 %, suiveur 0.052 %, 4 min 50 maximum | 4.73 | +0.007 % | +0.029 % | 93 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan du Bitcoin 1 min 40)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 1.012 %, suiveur 0.052 %, 4 min 50 maximum | 4.73 | +0.007 % | +0.029 % | 93 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan du Bitcoin 1 min 40)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.819 %, suiveur 0.052 %, 4 min 50 maximum | 4.73 | +0.007 % | +0.029 % | 93 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan du Bitcoin 1 min 40)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 1.2 %, suiveur 0.052 %, 4 min 50 maximum | 4.73 | +0.007 % | +0.029 % | 93 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan du Bitcoin 1 min 40)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 1.003 %, suiveur 0.052 %, 4 min 50 maximum | 4.73 | +0.007 % | +0.029 % | 93 |
+| ✨ jouer contre ((RSI 1 min 40 renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.395 %, suiveur 0.052 %, 4 min 50 maximum | 4.92 | +0.006 % | +0.029 % | 112 |
+| ✨ jouer contre ((RSI 1 min 40 renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.403 %, suiveur 0.052 %, 4 min 50 maximum | 4.92 | +0.006 % | +0.029 % | 112 |
+| ✨ jouer contre ((RSI 1 min 40 renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.4 %, suiveur 0.052 %, 4 min 50 maximum | 4.92 | +0.006 % | +0.029 % | 112 |
+| ✨ jouer contre ((RSI 1 min 40 renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.808 %, suiveur 0.052 %, 4 min 50 maximum | 4.92 | +0.006 % | +0.030 % | 112 |
+| ✨ jouer contre ((RSI 1 min 40 renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.803 %, suiveur 0.052 %, 4 min 50 maximum | 4.92 | +0.006 % | +0.030 % | 112 |
+| ✨ jouer contre ((RSI 1 min 40 renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.789 %, suiveur 0.052 %, 4 min 50 maximum | 4.92 | +0.006 % | +0.030 % | 112 |
+| ✨ jouer contre ((RSI 1 min 40 renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.392 %, suiveur 0.052 %, 4 min 50 maximum | 4.92 | +0.005 % | +0.029 % | 112 |
+| ✨ jouer contre ((RSI 1 min 40 renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou flux d'ordres 50 min)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.397 %, suiveur 0.052 %, 4 min 50 maximum | 4.92 | +0.006 % | +0.029 % | 112 |
 
 ## Pourquoi les trades se ferment
 
@@ -81,5 +81,5 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 1314 relevés, 0 erreurs. Labo : 251840 essais réels, 251579 sur faux marché. 
+Technique : 1614 relevés, 0 erreurs. Labo : 305019 essais réels, 304759 sur faux marché. 
 

@@ -1,6 +1,6 @@
 # Solde : 1000.00 $
 
-Argent libre : **1000.00 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 14:10.
+Argent libre : **1000.00 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 14:15.
 
 ✅ Trades gagnants : **0** &nbsp; ❌ Trades perdants : **0**
 
