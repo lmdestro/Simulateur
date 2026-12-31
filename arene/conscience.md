@@ -1,6 +1,6 @@
 # Conscience du bot
 
-27 trades vécus, 16 échecs expliqués, 0 règles en vigueur.
+31 trades vécus, 20 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,8 +20,12 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 15:30 | BTC Short | -15.31 $ | il était en gain (+0.04 % du prix) et l'a rendu |  |
-| 15:30 | ETH Short | -13.53 $ | il était en gain (+0.03 % du prix) et l'a rendu |  |
+| 15:31 | BTC Short (sans argent) | -1.00 $ | il était en gain (+0.07 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait |  |
+| 15:31 | ETH Short | -7.53 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes |  |
+| 15:31 | BTC Short | -10.00 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes |  |
+| 15:31 | BTC Short (sans argent) | -4.00 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes |  |
+| 15:30 | BTC Short | -15.31 $ | il était en gain (+0.04 % du prix) et l'a rendu | bonne sortie, ça a encore baissé contre lui |
+| 15:30 | ETH Short | -13.53 $ | il était en gain (+0.03 % du prix) et l'a rendu | stop trop serré, le prix est reparti du bon côté |
 | 15:23 | ETH Short | -0.06 $ | il était en gain (+0.04 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais | bonne sortie, ça a encore baissé contre lui |
 | 15:14 | ETH Long | -0.94 $ | le prix a à peine bougé en sa faveur | bonne sortie, ça a encore baissé contre lui |
 | 15:12 | BTC Long | -0.13 $ | il était en gain (+0.02 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais | bonne sortie, ça a encore baissé contre lui |
@@ -45,23 +49,22 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | Situation | Trades | Moyenne |
 |---|---|---|
 | long contre la tendance | 3 | +0.093 % |
-| volume normal contre la tendance | 5 | +0.047 % |
-| marché normal contre la tendance | 5 | +0.047 % |
 | création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sans tendance | 3 | +0.021 % |
 | création accélération du flux + chiffre rond à contre-pied contre la tendance | 3 | +0.015 % |
 | ETH long | 10 | +0.008 % |
 | long sans tendance | 5 | +0.007 % |
+| volume normal contre la tendance | 6 | +0.006 % |
 | création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches avec volume normal | 12 | +0.001 % |
 
 ## Ce qu'il surveille
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| ETH short | 3 | -0.103 % |
+| ETH short | 4 | -0.115 % |
+| volume fort contre la tendance | 3 | -0.084 % |
+| short contre la tendance | 6 | -0.083 % |
 | création accélération du flux + chiffre rond à contre-pied sur ETH | 3 | -0.074 % |
+| BTC short | 9 | -0.044 % |
 | short avec la tendance | 6 | -0.035 % |
 | création accélération du flux + chiffre rond à contre-pied en marché normal | 9 | -0.031 % |
 | création accélération du flux + chiffre rond à contre-pied entre 12 h et 16 h | 9 | -0.031 % |
-| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches avec la tendance | 11 | -0.030 % |
-| marché normal avec la tendance | 16 | -0.028 % |
-| création accélération du flux + chiffre rond à contre-pied avec la tendance | 4 | -0.027 % |
