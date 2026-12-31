@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [31/12 à 08:06 : les frais et l'exécution](2026-12-31_08h06.md)
 - [31/12 à 07:02 : les erreurs de jugement](2026-12-31_07h02.md)
 - [31/12 à 05:59 : les sorties](2026-12-31_05h59.md)
 - [31/12 à 04:56 : les niveaux de prix](2026-12-31_04h56.md)

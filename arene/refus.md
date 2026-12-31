@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-799 refus suivis jusqu'au bout : 388.0 auraient gagné, 411.0 auraient perdu. 58 encore suivis.
+800 refus suivis jusqu'au bout : 388.0 auraient gagné, 412.0 auraient perdu. 57 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 260 | 126.0 | +0.12 % | ➖ ça ne change presque rien |
-| filtre de volume | 247 | 135.0 | +0.25 % | ➖ ça ne change presque rien |
+| filtre de volume | 248 | 135.0 | +0.24 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 185 | 84.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
 | confirmation absente | 32 | 17.0 | +0.23 % | ⏳ trop tôt (9/12 moments) |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 08:07 | ICP Short (A15) | filtre de volume | ▆█▃▇▆▄▃▁▅▄▁▄▅▅▃▂ | 🔴 -15.78 $ | il a d'abord donné +0.38 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
 | 31/12 08:01 | ZAMA Long (A16) | signal un peu trop faible | █▇▁▃ | 🔴 -24.42 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 31/12 07:55 | LUNC Long (B27) | signal un peu trop faible | ██▅▅▅▅▅▁▁▁ | 🔴 -25.99 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 31/12 07:54 | LUNC Long (A17) | stratégie non validée sur cette crypto | ██▅▅▅▅▄▁▁ | 🔴 -22.87 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 06:14 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▂▃▂▁▁▆▅▄▄▄▃▂▃▃▆█ | 🟢 +40.22 $ | il a d'abord reculé de 0.33 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 06:14 | MON Short (banc) | stratégie non validée sur cette crypto | ▂▃▂▂▁▂▅▃▃▄▄▂▄▅▇█ | 🟢 +32.23 $ | il a d'abord reculé de 0.45 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
 | 31/12 06:12 | DASH Short (banc) | filtre de volume | ▇██▄▁▁ | 🔴 -18.70 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume normal |
-| 31/12 06:09 | SEI Short (banc) | confirmation absente | ▄▁▁▅▅▆▆▆▆▆▅▆▆▇██ | 🟢 +30.94 $ | il a d'abord reculé de 0.97 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
