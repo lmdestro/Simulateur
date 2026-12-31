@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-539 refus suivis jusqu'au bout : 250.0 auraient gagné, 289.0 auraient perdu. 101 encore suivis.
+540 refus suivis jusqu'au bout : 251.0 auraient gagné, 289.0 auraient perdu. 100 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | filtre de volume | 181 | 96.0 | +0.24 % | ➖ ça ne change presque rien |
 | stratégie non validée sur cette crypto | 158 | 74.0 | +0.10 % | ⏳ trop tôt (11/12 moments) |
-| signal un peu trop faible | 123 | 58.0 | +0.03 % | ⏳ trop tôt (11/12 moments) |
+| signal un peu trop faible | 124 | 59.0 | +0.03 % | ⏳ trop tôt (11/12 moments) |
 | stratégie pas encore admise | 38 | 12.0 | -0.32 % | ⏳ trop tôt (4/12 moments) |
 | confirmation absente | 21 | 8.0 | -0.17 % | ⏳ trop tôt (7/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
@@ -24,6 +24,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 02:06 | DASH Short (banc) | signal un peu trop faible | ▁▁▄▅▅▅█▁▂ | 🟢 +2.06 $ | il est monté à +1.10 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 31/12 02:04 | AERO Short (A15) | filtre de volume | █▅▄▅▆▁▁ | 🔴 -32.73 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 31/12 02:03 | ENA Short (banc) | filtre de volume | █▄▄▄▂▁ | 🔴 -20.53 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume normal |
 | 31/12 02:03 | ENA Short (banc) | filtre de volume | █▄▄▄▃▁ | 🔴 -22.10 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume normal |
@@ -103,4 +104,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 01:31 | ETH Short (banc) | filtre de volume | ▇▇███▇▆▆▇▃▃▃▂▃▁▁ | 🔴 -28.74 $ | il a d'abord donné +0.21 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 31/12 01:28 | ADA Short (banc) | signal un peu trop faible | ██▆▆█▅▃▂▂▁ | 🔴 -29.72 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
 | 31/12 01:28 | VET Long (B26) | filtre de volume | ▁▁▁▃▅▆▅▅▆▄▃▂▂▄▄█ | 🟢 +44.52 $ | il est parti du bon côté et a tenu ; sans tendance, marché agité, volume faible |
-| 31/12 01:27 | UNI Short (banc) | filtre de volume | ▇▇▇█▃▂▃▁ | 🔴 -21.96 $ | il a d'abord donné +0.22 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
