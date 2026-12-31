@@ -1,6 +1,6 @@
-# Solde : 864.55 $
+# Solde : 866.20 $
 
-Argent libre : **814.27 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 22:31.
+Argent libre : **814.27 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 22:36.
 
 ✅ Trades gagnants : **48** &nbsp; ❌ Trades perdants : **52**
 
@@ -10,7 +10,7 @@ Gain ou perte depuis le début, remises comprises : **-135.73 $**
 
 | Trade | Entrée → actuel | Misé | PNL |
 |---|---|---|---|
-| **ETH** Short x100 | 1 596.95 $ → 1 596.70 $ | 50 $ | 🟢 **+0.27 $** (+1 %) |
+| **ETH** Short x100 | 1 596.95 $ → 1 596.16 $ | 50 $ | 🟢 **+1.93 $** (+4 %) |
 
 ## Derniers trades fermés
 
@@ -42,6 +42,6 @@ Gain ou perte depuis le début, remises comprises : **-135.73 $**
 
 🧠 [Sa conscience](conscience.md) : 68 échecs expliqués, 0 règles apprises, confiance en lui 0 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 664 suivis jusqu'au bout, 360 auraient gagné, 304 auraient perdu. 2 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 666 suivis jusqu'au bout, 361 auraient gagné, 305 auraient perdu. 0 en cours.
 
 [Détails : historique, stratégies, corrections](details.md)
