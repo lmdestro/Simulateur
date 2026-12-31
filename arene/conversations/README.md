@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [31/12 à 07:02 : les erreurs de jugement](2026-12-31_07h02.md)
 - [31/12 à 05:59 : les sorties](2026-12-31_05h59.md)
 - [31/12 à 04:56 : les niveaux de prix](2026-12-31_04h56.md)
 - [31/12 à 03:52 : les heures de la journée](2026-12-31_03h52.md)
@@ -27,6 +28,8 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Combinaison d'indicateurs pour générer des signaux de trade. | jouer contre (cassure (Donchian) 30 min et VWAP 5 min) | 0 % | 3 % |
+| ❌ réfutée | Utiliser des indicateurs de volatilité pour filtrer les entrées dans des périodes de forte volatilité. | jouer contre (accélération 5 min et VWAP 5 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre une crypto montrant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec un filtre de volatilité et une corrélation avec le volume | jouer contre (pente de régression 20 min et VWAP 5 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre une crypto montrant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec un filtre de volatilité. | jouer contre (pente de régression 20 min et flux d'ordres 120 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre une crypto montrant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier. | jouer contre (pente de régression 20 min et moyennes mobiles 120 min) | 0 % | 0 % |
@@ -85,5 +88,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Suivre l'Ichimoku 60 min pour confirmer la reprise après une stabilisation de la liquidité | jouer contre (Ichimoku 60 min ou cassure (Donchian) 60 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser l'accélération du prix comme indicateur de force pour entrer dans les positions. | suivre (pente de régression 20 min ou moyennes mobiles 10 min) | 0 % | 0 % |
 | ❌ réfutée | Filtrer les entrées pour éviter les fausses pistes et se concentrer sur les signaux forts de tendance. | suivre (cassure (Donchian) 60 min ou bougie englobante 30 min) | 3 % | 0 % |
-| ❌ réfutée | Utiliser des indicateurs pour identifier les moments propices à entrer dans la tendance haussière du Bitcoin. | suivre (suite de bougies 30 min ou accélération du flux 10 min) | 0 % | 0 % |
-| ❌ réfutée | Diversifier les actifs pour réduire les risques et profiter des tendances haussières de différentes cryptomonnaies. | suivre (divergence prix et volume 30 min ou Ichimoku 60 min) | 0 % | 0 % |
