@@ -1,6 +1,6 @@
 # Solde : 864.71 $
 
-Argent libre : **864.71 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 22:47.
+Argent libre : **864.71 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 22:52.
 
 ✅ Trades gagnants : **49** &nbsp; ❌ Trades perdants : **52**
 
@@ -8,7 +8,7 @@ Gain ou perte depuis le début, remises comprises : **-135.29 $**
 
 ## Trades ouverts
 
-Aucun trade ouvert. 4 stratégies guettent sur BTC et ETH, environ 16 trades par heure attendus.
+Aucun trade ouvert. 4 stratégies guettent sur BTC et ETH, environ 15 trades par heure attendus.
 
 ## Derniers trades fermés
 
