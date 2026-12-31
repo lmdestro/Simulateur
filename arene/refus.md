@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-646 refus suivis jusqu'au bout : 317.0 auraient gagné, 329.0 auraient perdu. 79 encore suivis.
+647 refus suivis jusqu'au bout : 317.0 auraient gagné, 330.0 auraient perdu. 78 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 200 | 112.0 | +0.29 % | ➖ ça ne change presque rien |
+| filtre de volume | 201 | 112.0 | +0.28 % | ➖ ça ne change presque rien |
 | stratégie non validée sur cette crypto | 195 | 94.0 | +0.13 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 156 | 73.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 50 | 22.0 | -0.11 % | ⏳ trop tôt (6/12 moments) |
@@ -25,6 +25,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 03:54 | AERO Short (A15) | filtre de volume | ██████▅▆▇▇█▆▆▅▃▁ | 🔴 -32.98 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché agité, volume fort |
 | 31/12 03:52 | ETH Short (banc) | filtre de volume | ▁▁▇▇█▅▆▇▅▅▄▃▄▅▄▂ | 🟢 +3.27 $ | il est monté à +1.28 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 31/12 03:51 | PENGU Short (B25) | stratégie non validée sur cette crypto | ▆▇█▆▅▂▁ | 🔴 -16.67 $ | il a d'abord donné +0.20 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 31/12 03:51 | QNT Short (B26) | stratégie non validée sur cette crypto | ▇▆▇▇██▇▇▇▇▆▆▆▄▂▁ | 🔴 -31.47 $ | il a d'abord donné +0.39 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
@@ -104,4 +105,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 02:33 | FIL Long (A18) | signal un peu trop faible | ██▅▃▁▁ | 🔴 -16.65 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
 | 31/12 02:33 | PYTH Long (banc) | signal un peu trop faible | ▇▂▄▅▅▂▅▆▇▄▇██▇▃▁ | 🔴 -19.38 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché agité, volume fort |
 | 31/12 02:33 | PYTH Long (banc) | stratégie non validée sur cette crypto | █▂▄▅▅▃▅▇▇▅▇██▇▃▁ | 🔴 -23.00 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché agité, volume fort |
-| 31/12 02:33 | PYTH Short (A17) | confirmation absente | ▁▂▃▇▆▆▇▆▅▄▆▅▄▅▆█ | 🟢 +38.78 $ | il est monté à +1.84 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
