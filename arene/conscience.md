@@ -1,14 +1,14 @@
 # Conscience du bot
 
-39 trades vécus, 25 échecs expliqués, 0 règles en vigueur.
+50 trades vécus, 29 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Sur ses 1 dernières prévisions, il promettait **+0.011 %** par trade et a obtenu **+0.024 %**.
-Confiance qu'il s'accorde : **75 %**. Il réduit toutes ses prévisions d'autant.
+Sur ses 3 dernières prévisions, il promettait **+0.013 %** par trade et a obtenu **-0.056 %**.
+Confiance qu'il s'accorde : **0 %**. Il réduit toutes ses prévisions d'autant.
 
-Mode actuel : **il joue avec de l'argent**.
+Mode actuel : **entraînement sans argent, le temps de redevenir fiable**.
 
 C'est sa mémoire : il note pourquoi il perd, en tire des règles, puis vérifie qu'elles étaient justes.
 
@@ -20,10 +20,14 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 15:45 | BTC Long | -3.16 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes |  |
-| 15:44 | ETH Long | -12.08 $ | le prix a à peine bougé en sa faveur |  |
-| 15:42 | BTC Long | -3.98 $ | il était en gain (+0.03 % du prix) et l'a rendu |  |
-| 15:42 | ETH Long | -3.82 $ | le prix a à peine bougé en sa faveur |  |
+| 15:50 | ETH Long | -7.53 $ | il était en gain (+0.06 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
+| 15:48 | BTC Long | -2.08 $ | le prix a à peine bougé en sa faveur |  |
+| 15:48 | ETH Long (sans argent) | -4.03 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
+| 15:48 | ETH Long | -18.53 $ | il était en gain (+0.03 % du prix) et l'a rendu ; le marché était agité et a touché le stop |  |
+| 15:45 | BTC Long | -3.16 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
+| 15:44 | ETH Long | -12.08 $ | le prix a à peine bougé en sa faveur | bonne sortie, ça a encore baissé contre lui |
+| 15:42 | BTC Long | -3.98 $ | il était en gain (+0.03 % du prix) et l'a rendu | bonne sortie, ça a encore baissé contre lui |
+| 15:42 | ETH Long | -3.82 $ | le prix a à peine bougé en sa faveur | bonne sortie, ça a encore baissé contre lui |
 | 15:35 | ETH Long | -1.37 $ | il était en gain (+0.08 % du prix) et l'a rendu | sorti trop tôt |
 | 15:31 | BTC Short (sans argent) | -1.00 $ | il était en gain (+0.07 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait |  |
 | 15:31 | ETH Short | -7.53 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | stop trop serré, le prix est reparti du bon côté |
@@ -48,28 +52,30 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 ## Ce qui a changé dans sa tête
 
+- 15:50 : Je me trompe trop : mes promesses ne tiennent plus (0 %). Je continue sans argent jusqu'à redevenir fiable.
 
 ## Ce qui lui réussit
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| long contre la tendance | 4 | +0.054 % |
-| création Bollinger + pente de régression avec volume fort | 3 | +0.037 % |
-| création Bollinger + pente de régression sur ETH | 3 | +0.037 % |
-| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sans tendance | 3 | +0.021 % |
-| création accélération du flux + chiffre rond à contre-pied contre la tendance | 3 | +0.015 % |
-| volume normal contre la tendance | 6 | +0.006 % |
-| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches avec volume normal | 12 | +0.001 % |
+| création VWAP + élan sur ETH | 4 | +0.102 % |
+| création VWAP + élan en marché agité | 4 | +0.102 % |
+| marché agité contre la tendance | 6 | +0.055 % |
+| long contre la tendance | 10 | +0.054 % |
+| création VWAP + élan entre 12 h et 16 h | 6 | +0.051 % |
+| création VWAP + élan contre la tendance | 6 | +0.051 % |
+| création VWAP + élan avec volume fort | 6 | +0.051 % |
+| création Bollinger + pente de régression avec volume fort | 4 | +0.045 % |
 
 ## Ce qu'il surveille
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| création modèle complet + volatilité (ATR) sans tendance | 3 | -0.133 % |
-| création modèle complet + volatilité (ATR) avec volume fort | 4 | -0.115 % |
+| création modèle complet + volatilité (ATR) sur ETH | 3 | -0.230 % |
 | création modèle complet + volatilité (ATR) en marché normal | 4 | -0.115 % |
-| création modèle complet + volatilité (ATR) entre 12 h et 16 h | 4 | -0.115 % |
 | ETH short | 4 | -0.115 % |
-| volume fort sans tendance | 4 | -0.082 % |
+| création modèle complet + volatilité (ATR) sans tendance | 6 | -0.108 % |
+| création modèle complet + volatilité (ATR) avec volume fort | 8 | -0.094 % |
+| création modèle complet + volatilité (ATR) entre 12 h et 16 h | 8 | -0.094 % |
+| marché agité sans tendance | 3 | -0.083 % |
 | création accélération du flux + chiffre rond à contre-pied sur ETH | 3 | -0.074 % |
-| short contre la tendance | 7 | -0.067 % |
