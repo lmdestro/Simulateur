@@ -1,6 +1,6 @@
 # Conscience du bot
 
-77 trades vécus, 44 échecs expliqués, 0 règles en vigueur.
+79 trades vécus, 44 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,9 +20,9 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 16:28 | ETH Short | -10.03 $ | le prix a à peine bougé en sa faveur ; le marché était agité et a touché le stop |  |
-| 16:28 | BTC Short | -7.50 $ | il était en gain (+0.04 % du prix) et l'a rendu ; le marché était agité et a touché le stop |  |
-| 16:27 | BTC Short | -7.50 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop |  |
+| 16:28 | ETH Short | -10.03 $ | le prix a à peine bougé en sa faveur ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
+| 16:28 | BTC Short | -7.50 $ | il était en gain (+0.04 % du prix) et l'a rendu ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
+| 16:27 | BTC Short | -7.50 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
 | 16:10 | BTC Long | -10.00 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
 | 16:09 | BTC Long | -10.00 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
 | 16:07 | BTC Long | -10.00 $ | le prix a à peine bougé en sa faveur ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
@@ -77,10 +77,10 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | création Bollinger + pente de régression avec volume fort | 4 | +0.045 % |
 | création Bollinger + pente de régression sur ETH | 4 | +0.045 % |
 | création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sans tendance | 3 | +0.021 % |
-| création Bollinger + pente de régression entre 12 h et 16 h | 7 | +0.017 % |
-| volume normal contre la tendance | 7 | +0.015 % |
-| création accélération du flux + chiffre rond à contre-pied contre la tendance | 3 | +0.015 % |
-| création Bollinger + pente de régression en marché normal | 6 | +0.008 % |
+| Chaikin à contre-pied sur BTC | 7 | +0.021 % |
+| Chaikin à contre-pied entre 16 h et 20 h | 7 | +0.021 % |
+| Chaikin à contre-pied en marché agité | 7 | +0.021 % |
+| Chaikin à contre-pied avec volume fort | 7 | +0.021 % |
 
 ## Ce qu'il surveille
 
