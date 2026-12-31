@@ -13,7 +13,7 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 - **B20** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou Ichimoku 50 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par ichimoku 50 min ≥ -2 ; stop 0.195 %, objectif 0.269 %, suiveur 0.067 %, 5 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.025 % du prix par trade. Note 2.96.  Sur prix inédits : 223 trades, +0.001 % en moyenne.
 - **B21** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.232 %, objectif 0.259 %, suiveur 0.067 %, 9 min 30 maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.023 % du prix par trade. Note 3.20.  Sur prix inédits : 242 trades, +0.005 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 5.38. 3420577 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 87, réussis : 32 (37 %). Sur un faux marché, où tout est dû à la chance : 0 sur 80 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 5.38. 3470338 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 87, réussis : 32 (37 %). Sur un faux marché, où tout est dû à la chance : 0 sur 80 (0 %).
 
 ## Banc d'essai
 
@@ -56,14 +56,14 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.13 %, objectif 0.818 %, suiveur 0.052 %, 4 min 30 maximum | 4.64 | +0.008 % | +0.033 % | 94 |
+| ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.13 %, objectif 0.816 %, suiveur 0.052 %, 4 min 30 maximum | 4.64 | +0.008 % | +0.033 % | 94 |
 | ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.13 %, objectif 0.814 %, suiveur 0.052 %, 4 min 30 maximum | 4.64 | +0.008 % | +0.033 % | 94 |
+| ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.13 %, objectif 0.811 %, suiveur 0.052 %, 4 min 30 maximum | 4.64 | +0.008 % | +0.033 % | 94 |
 | ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.13 %, objectif 0.807 %, suiveur 0.052 %, 4 min 30 maximum | 4.64 | +0.008 % | +0.033 % | 94 |
+| ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.13 %, objectif 0.792 %, suiveur 0.052 %, 4 min 30 maximum | 4.64 | +0.008 % | +0.033 % | 94 |
 | ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.13 %, objectif 0.776 %, suiveur 0.052 %, 4 min 30 maximum | 4.64 | +0.008 % | +0.033 % | 94 |
 | ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.13 %, objectif 0.621 %, suiveur 0.052 %, 4 min 30 maximum | 4.64 | +0.008 % | +0.033 % | 94 |
-| ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.13 %, objectif 1.108 %, suiveur 0.052 %, 4 min 30 maximum | 4.64 | +0.008 % | +0.033 % | 94 |
-| ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.13 %, objectif 1.12 %, suiveur 0.052 %, 4 min 30 maximum | 4.64 | +0.008 % | +0.033 % | 94 |
-| ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.13 %, objectif 1.2 %, suiveur 0.052 %, 4 min 30 maximum | 4.64 | +0.008 % | +0.033 % | 94 |
-| ✨ jouer contre (absorption 100 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.13 %, objectif 1.192 %, suiveur 0.052 %, 4 min 30 maximum | 4.64 | +0.008 % | +0.033 % | 94 |
 
 ## Pourquoi les trades se ferment
 
@@ -210,5 +210,5 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 16013 relevés, 0 erreurs. Labo : 2684681 essais réels, 2683236 sur faux marché. 
+Technique : 16313 relevés, 0 erreurs. Labo : 2734442 essais réels, 2732998 sur faux marché. 
 
