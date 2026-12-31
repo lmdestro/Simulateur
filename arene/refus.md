@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-846 refus suivis jusqu'au bout : 401.0 auraient gagné, 445.0 auraient perdu. 53 encore suivis.
+847 refus suivis jusqu'au bout : 402.0 auraient gagné, 445.0 auraient perdu. 52 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 279 | 128.0 | +0.06 % | ➖ ça ne change presque rien |
-| filtre de volume | 259 | 142.0 | +0.24 % | ➖ ça ne change presque rien |
+| filtre de volume | 260 | 143.0 | +0.24 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 195 | 88.0 | +0.04 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
 | confirmation absente | 34 | 17.0 | +0.17 % | ⏳ trop tôt (10/12 moments) |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 10:39 | CAKE Short (A15) | filtre de volume | ▁▃▁▂▁▁▁▂▅▆▃▄█▇▅█ | 🟢 +22.32 $ | il est monté à +1.27 %, puis en a rendu une partie ; sans tendance, marché normal, volume normal |
 | 31/12 10:35 | ZAMA Long (banc) | signal un peu trop faible | ▂▁▂▂▅▄▅▅██ | 🟢 +32.25 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 10:34 | STRK Short (banc) | stratégie non validée sur cette crypto | █▅▇▇▁▂ | 🔴 -18.67 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
 | 31/12 10:34 | STRK Short (banc) | filtre de volume | █▄▆▆▁▁ | 🔴 -22.54 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 06:47 | BTC Short (B26) | signal un peu trop faible | ▁▄██▇▇▆█▇▅▃▃▄▂▃▄ | 🟢 +12.35 $ | il est monté à +1.58 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 31/12 06:46 | ZAMA Short (banc) | filtre de volume | ██▁▅ | 🔴 -32.74 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 31/12 06:46 | ZAMA Short (B26) | filtre de volume | ██▁▅ | 🔴 -31.57 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 31/12 06:45 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▄▂▂▁▃▄██▄▄▃▄▅▄▄▁ | 🔴 -22.57 $ | il a d'abord donné +1.44 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
