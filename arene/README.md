@@ -1,0 +1,22 @@
+# Solde : 1000.00 $
+
+Argent libre : **1000.00 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 13:10.
+
+✅ Trades gagnants : **0** &nbsp; ❌ Trades perdants : **0**
+
+Gain ou perte depuis le début, remises comprises : **+0.00 $**
+
+## Trades ouverts
+
+Aucun trade ouvert. 1 stratégies guettent sur BTC et ETH.
+
+## Entraînement sans argent
+
+3 apprenties, 0 trades d'essai ouverts. Terminés : 0 gagnants, 0 perdants, résultat s'ils avaient été joués : +0.00 $.
+
+
+🧠 [Sa conscience](conscience.md) : 0 échecs expliqués, 0 règles apprises, confiance en lui 60 %.
+
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 0 suivis jusqu'au bout, 0 auraient gagné, 0 auraient perdu. 0 en cours.
+
+[Détails : historique, stratégies, corrections](details.md)
