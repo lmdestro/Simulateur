@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-605 refus suivis jusqu'au bout : 337 auraient gagné, 268 auraient perdu. 1 encore suivis.
+608 refus suivis jusqu'au bout : 339 auraient gagné, 269 auraient perdu. 0 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,20 +8,23 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| signal un peu trop faible | 293 | 160 | -0.01 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 295 | 161 | -0.01 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 108 | 66 | -0.00 % | ⏳ trop tôt (9/20 moments) |
-| déjà un trade sur cette crypto | 100 | 47 | -0.03 % | ⏳ trop tôt (15/20 moments) |
+| déjà un trade sur cette crypto | 101 | 48 | -0.03 % | ⏳ trop tôt (15/20 moments) |
 | filtre de volume | 55 | 30 | -0.02 % | ⏳ trop tôt (16/20 moments) |
 | filtre de tendance | 22 | 10 | -0.03 % | ⏳ trop tôt (6/20 moments) |
 | confirmation absente | 14 | 12 | +0.03 % | ⏳ trop tôt (5/20 moments) |
 | pause après des pertes | 13 | 12 | +0.10 % | ⏳ trop tôt (4/20 moments) |
 
-Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans ce filtre : 0 fois jusqu'ici.
+Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans ce filtre : 1 fois jusqu'ici.
 
 ## Derniers refus
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 22:06 | BTC Long (B41) | signal un peu trop faible | █▆▁▁▂▂▂▂▂ | 🔴 -2.28 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché calme, volume normal |
+| 31/12 22:03 | ETH Long (B42) | signal un peu trop faible | ▄▃▂▁▂▃███ | 🟢 +1.44 $ | il est parti du bon côté et a tenu ; avec la tendance, marché calme, volume normal |
+| 31/12 22:02 | BTC Short (B41) | déjà un trade sur cette crypto | ▁▂▂▇█▂▅██ | 🟢 +1.40 $ | il est parti du bon côté et a tenu ; contre la tendance, marché calme, volume normal |
 | 31/12 21:57 | BTC Short (B41) | déjà un trade sur cette crypto | █▇▁▃▃▄▄▁▁ | 🔴 -4.76 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché calme, volume normal |
 | 31/12 21:55 | BTC Long (B39) | signal un peu trop faible | ▁▁▁▂▁▁▄▅▄▄▄▆██▆▃ | 🟢 +1.34 $ | il est monté à +0.13 %, puis en a rendu une partie ; contre la tendance, marché calme, volume normal |
 | 31/12 21:55 | BTC Long (B41) | déjà un trade sur cette crypto | ▂▁▁▁▁▃▆██ | 🟢 +2.88 $ | il est parti du bon côté et a tenu ; contre la tendance, marché calme, volume normal |
@@ -99,6 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 17:48 | ETH Short (A2) | signal un peu trop faible | ▅▃▅█▃▅▅▅▄▂▁ | 🔴 -4.03 $ | il a d'abord donné +0.05 %, puis s'est retourné ; sans tendance, marché agité, volume normal |
 | 31/12 17:46 | ETH Long (B7) | signal un peu trop faible | ▁▂▄▅▅▇▆█▄ | 🟢 +4.70 $ | il est monté à +0.21 %, puis en a rendu une partie ; contre la tendance, marché agité, volume normal |
 | 31/12 17:46 | ETH Short (A2) | signal un peu trop faible | █▁▁ | 🔴 -4.03 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché agité, volume normal |
-| 31/12 17:45 | ETH Short (A2) | signal un peu trop faible | ▁▂▃██▆▅▄▄▃▃▂▆██▆ | 🟢 +5.10 $ | il est monté à +0.18 %, puis en a rendu une partie ; sans tendance, marché agité, volume normal |
-| 31/12 17:38 | ETH Long (banc) | signal un peu trop faible | ▁▁▅▄▅▇█▇▇▆ | 🟢 +7.08 $ | il est monté à +0.23 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 31/12 17:36 | BTC Short (A2) | signal un peu trop faible | ▁▁▁▁▁▁▁▁▂▄▄▃▆█▇ | 🟢 +14.21 $ | il est monté à +0.37 %, puis en a rendu une partie ; sans tendance, marché agité, volume normal |
