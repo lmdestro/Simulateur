@@ -1,6 +1,6 @@
 # Conscience du bot
 
-111 trades vécus, 61 échecs expliqués, 0 règles en vigueur.
+112 trades vécus, 62 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,6 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 20:37 | ETH Short | -4.03 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes |  |
 | 18:26 | ETH Short (sans argent) | -4.03 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop |  |
 | 18:00 | BTC Short (sans argent) | -4.03 $ | le prix a à peine bougé en sa faveur ; le marché était agité et a touché le stop |  |
 | 18:00 | BTC Short (sans argent) | -4.00 $ | il était en gain (+0.08 % du prix) et l'a rendu ; le marché était agité et a touché le stop |  |
@@ -96,8 +97,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | création VWAP + élan avec volume normal | 14 | +0.056 % |
 | création Bollinger + pente de régression avec volume fort | 4 | +0.045 % |
 | création Bollinger + pente de régression sur ETH | 4 | +0.045 % |
-| volume normal contre la tendance | 12 | +0.042 % |
 | création VWAP + élan en marché agité | 23 | +0.034 % |
+| volume normal contre la tendance | 13 | +0.033 % |
 
 ## Ce qu'il surveille
 

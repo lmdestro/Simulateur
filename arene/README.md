@@ -1,19 +1,22 @@
-# Solde : 875.71 $
+# Solde : 867.75 $
 
-Argent libre : **875.71 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 20:36.
+Argent libre : **821.68 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 20:41.
 
-✅ Trades gagnants : **41** &nbsp; ❌ Trades perdants : **45**
+✅ Trades gagnants : **41** &nbsp; ❌ Trades perdants : **46**
 
-Gain ou perte depuis le début, remises comprises : **-124.29 $**
+Gain ou perte depuis le début, remises comprises : **-128.32 $**
 
 ## Trades ouverts
 
-Aucun trade ouvert. 6 stratégies guettent sur BTC et ETH, environ 13 trades par heure attendus.
+| Trade | Entrée → actuel | Misé | PNL |
+|---|---|---|---|
+| **ETH** Short x100 | 1 589.47 $ → 1 590.55 $ | 50 $ | 🔴 **-3.93 $** (-8 %) |
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 20:37 | **ETH** Short x100 | 🔴 **-4.03 $** (-8 %) |
 | 17:31 | **ETH** Long x100 | 🟢 **+1.00 $** (+2 %) |
 | 17:30 | **ETH** Long x100 | 🔴 **-7.76 $** (-16 %) |
 | 17:29 | **ETH** Long x100 | 🔴 **-7.53 $** (-15 %) |
@@ -23,7 +26,6 @@ Aucun trade ouvert. 6 stratégies guettent sur BTC et ETH, environ 13 trades par
 | 17:08 | **BTC** Long x100 | 🟢 **+7.79 $** (+16 %) |
 | 17:08 | **ETH** Long x100 | 🟢 **+4.86 $** (+10 %) |
 | 17:07 | **BTC** Long x100 | 🟢 **+0.34 $** (+1 %) |
-| 17:07 | **BTC** Long x100 | 🟢 **+0.21 $** (+0 %) |
 
 ## Entraînement sans argent
 
@@ -38,8 +40,8 @@ Aucun trade ouvert. 6 stratégies guettent sur BTC et ETH, environ 13 trades par
 | 18:00 | BTC Short (A2) | 🔴 -4.00 $ |
 | 17:51 | ETH Short (A2) | 🟢 +14.17 $ |
 
-🧠 [Sa conscience](conscience.md) : 61 échecs expliqués, 0 règles apprises, confiance en lui 0 %. Il s'entraîne sans argent.
+🧠 [Sa conscience](conscience.md) : 62 échecs expliqués, 0 règles apprises, confiance en lui 0 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 567 suivis jusqu'au bout, 315 auraient gagné, 252 auraient perdu. 5 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 582 suivis jusqu'au bout, 320 auraient gagné, 262 auraient perdu. 6 en cours.
 
 [Détails : historique, stratégies, corrections](details.md)
