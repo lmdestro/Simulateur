@@ -1,14 +1,14 @@
 # Conscience du bot
 
-65 trades vécus, 24 échecs expliqués, 0 règles en vigueur.
+68 trades vécus, 26 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Sur ses 5 dernières prévisions, il promettait **+0.123 %** par trade et a obtenu **+0.024 %**.
-Confiance qu'il s'accorde : **47 %**. Il réduit toutes ses prévisions d'autant.
+Sur ses 7 dernières prévisions, il promettait **+0.134 %** par trade et a obtenu **-0.253 %**.
+Confiance qu'il s'accorde : **0 %**. Il réduit toutes ses prévisions d'autant.
 
-Mode actuel : **il joue avec de l'argent**.
+Mode actuel : **entraînement sans argent, le temps de redevenir fiable**.
 
 C'est sa mémoire : il note pourquoi il perd, en tire des règles, puis vérifie qu'elles étaient justes.
 
@@ -20,6 +20,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 02:00 | ETH Short | -16.16 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance de la dernière heure ; le marché était agité et a touché le stop |  |
+| 02:00 | LINK Short | -31.12 $ | il était en gain (+0.32 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 01:55 | LINK Short (sans argent) | -22.30 $ | il était en gain (+0.29 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 01:21 | BTC Short | -16.17 $ | il était en gain (+0.30 % du prix) et l'a rendu | bonne sortie, ça a encore baissé contre lui |
 | 00:40 | ADA Short (sans argent) | -4.07 $ | il était en gain (+0.75 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
@@ -47,29 +49,30 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 ## Ce qui a changé dans sa tête
 
+- 02:00 : Je me trompe trop : mes promesses ne tiennent plus (0 %). Je continue sans argent jusqu'à redevenir fiable.
 
 ## Ce qui lui réussit
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume fort | 5 | +1.549 % |
-| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied en marché normal | 8 | +1.549 % |
-| volume fort avec la tendance | 4 | +1.549 % |
-| long avec la tendance | 7 | +1.549 % |
-| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied entre 20 h et 24 h | 7 | +1.549 % |
-| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec la tendance | 7 | +1.549 % |
 | création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume normal | 3 | +1.549 % |
-| marché normal avec la tendance | 9 | +1.218 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied en marché normal | 9 | +1.549 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume fort | 6 | +1.549 % |
+| long avec la tendance | 8 | +1.549 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied entre 20 h et 24 h | 8 | +1.549 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec la tendance | 8 | +1.549 % |
+| volume fort avec la tendance | 5 | +1.549 % |
+| marché normal avec la tendance | 10 | +1.251 % |
 
 ## Ce qu'il surveille
 
 | Situation | Trades | Moyenne |
 |---|---|---|
+| LINK short | 3 | -0.688 % |
+| short contre la tendance | 8 | -0.433 % |
 | création RSI + élan + élan de tout le marché à contre-pied avec volume fort | 6 | -0.262 % |
 | création RSI + élan + élan de tout le marché à contre-pied contre la tendance | 6 | -0.262 % |
 | création RSI + élan + élan de tout le marché à contre-pied en marché normal | 6 | -0.262 % |
-| short contre la tendance | 6 | -0.262 % |
+| volume fort contre la tendance | 11 | -0.196 % |
 | création DMI + accélération + stochastique + élan de tout le marché à contre-pied en marché normal | 3 | -0.175 % |
-| création RSI + élan + élan de tout le marché à contre-pied entre 20 h et 24 h | 5 | -0.136 % |
-| marché normal contre la tendance | 9 | -0.029 % |
-| volume fort contre la tendance | 9 | -0.029 % |
+| marché normal contre la tendance | 10 | -0.151 % |
