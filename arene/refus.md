@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-816 refus suivis jusqu'au bout : 389.0 auraient gagné, 427.0 auraient perdu. 62 encore suivis.
+817 refus suivis jusqu'au bout : 389.0 auraient gagné, 428.0 auraient perdu. 61 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 269 | 126.0 | +0.07 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 270 | 126.0 | +0.07 % | ➖ ça ne change presque rien |
 | filtre de volume | 251 | 135.0 | +0.23 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 187 | 85.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 08:48 | SEI Long (banc) | stratégie non validée sur cette crypto | ▆▆▇▆▆▄▁▅▆▅▄██▇▅▆ | 🔴 -2.94 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume fort |
 | 31/12 08:45 | BCH Short (banc) | filtre de volume | ▇▆▆██▆▆▆▆▅▄▅▄▆▇▁ | 🔴 -32.91 $ | il a d'abord donné +0.47 %, puis s'est retourné ; sans tendance, marché agité, volume normal |
 | 31/12 08:45 | BCH Short (A15) | filtre de volume | ▇▆▆██▆▆▆▆▅▄▅▄▆▇▁ | 🔴 -32.91 $ | il a d'abord donné +0.47 %, puis s'est retourné ; sans tendance, marché agité, volume normal |
 | 31/12 08:41 | MET Long (banc) | stratégie non validée sur cette crypto | ▅▇█▄▄▅▅▅▃▄▅▅▃▃▂▁ | 🔴 -33.13 $ | il a d'abord donné +1.14 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 06:24 | MON Short (banc) | stratégie non validée sur cette crypto | ▁▂▂▁▁▂▃▂▂▁▂▄▅▆▇█ | 🟢 +52.52 $ | il a d'abord reculé de 0.45 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
 | 31/12 06:24 | SEI Short (B26) | confirmation absente | ▃▁▁▅▄▄▅▄▆▅▅▅▆▇▆█ | 🟢 +44.41 $ | il a d'abord reculé de 0.97 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 06:23 | MON Short (banc) | filtre de volume | ▂▃▂▁▃▄▃▃▄▃▃▄▆▇▇█ | 🟢 +44.07 $ | il a d'abord reculé de 0.56 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 31/12 06:21 | MON Short (banc) | stratégie non validée sur cette crypto | ▂▃▃▁▂▄▃▃▄▃▃▄▆▇▇█ | 🟢 +40.20 $ | il a d'abord reculé de 0.45 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
