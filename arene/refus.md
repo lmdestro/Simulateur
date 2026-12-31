@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-592 refus suivis jusqu'au bout : 278.0 auraient gagné, 314.0 auraient perdu. 150 encore suivis.
+596 refus suivis jusqu'au bout : 282.0 auraient gagné, 314.0 auraient perdu. 146 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,10 +9,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | filtre de volume | 188 | 101.0 | +0.26 % | ➖ ça ne change presque rien |
-| stratégie non validée sur cette crypto | 179 | 84.0 | +0.12 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 141 | 66.0 | +0.04 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 181 | 86.0 | +0.14 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 142 | 67.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 42 | 14.0 | -0.28 % | ⏳ trop tôt (5/12 moments) |
-| confirmation absente | 24 | 11.0 | +0.05 % | ⏳ trop tôt (7/12 moments) |
+| confirmation absente | 25 | 12.0 | +0.11 % | ⏳ trop tôt (7/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | filtre de tendance | 4 | 1 | -0.03 % | ⏳ trop tôt (3/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -24,6 +24,10 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 02:49 | LINK Short (A15) | confirmation absente | ▁▁▁▂▁▁▁▃▄▆▆▆▆███ | 🟢 +38.78 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 31/12 02:49 | JUP Short (B26) | stratégie non validée sur cette crypto | ▂▁▂▃▁▁▁▂▄▅▄▅▇▇▇█ | 🟢 +44.53 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 31/12 02:45 | QNT Short (banc) | signal un peu trop faible | ▂▂▂▂▁▂▁▂▂▁▁▄▅▅▆█ | 🟢 +36.03 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 31/12 02:45 | SUI Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▁▁▂▁▁▁▁▁▄▆▅▆█ | 🟢 +32.23 $ | il a d'abord reculé de 0.61 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
 | 31/12 02:44 | NIGHT Short (banc) | signal un peu trop faible | ▁▂▃▆▅▅▅▅▅▅▇███ | 🟢 +52.54 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 31/12 02:44 | S Long (banc) | stratégie non validée sur cette crypto | ██▇█▅▅▃▃▇▆▃▅▅▄▂▁ | 🔴 -22.63 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume fort |
 | 31/12 02:44 | SOL Short (banc) | stratégie pas encore admise | ▂▁▁▂▁▃▂▁▁▁▂▄▆▅▇█ | 🟢 +32.23 $ | il a d'abord reculé de 0.39 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
@@ -100,7 +104,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 02:00 | SOL Short (A17) | confirmation absente | ████▁▁ | 🔴 -22.33 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 31/12 02:00 | JUP Long (A15) | stratégie non validée sur cette crypto | ▁▁▁▂▂▂▂▃▄▅▅▅▅█▆ | 🟢 +38.79 $ | il est monté à +2.15 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
 | 31/12 02:00 | ONDO Long (A15) | stratégie non validée sur cette crypto | ▁▁▁▂▂▂▃▄▄▅▆▅▅█▆ | 🟢 +38.79 $ | il est monté à +2.19 %, puis en a rendu une partie ; avec la tendance, marché agité, volume normal |
-| 31/12 02:00 | LINK Short (A15) | confirmation absente | ▇████▆▇▆▆▄▅▄▃▃▃▁ | 🔴 -32.29 $ | il a d'abord donné +0.25 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 31/12 02:00 | AAVE Short (B26) | stratégie non validée sur cette crypto | █▇████▇▇█▆▆▅▅▆▇▁ | 🔴 -31.11 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 31/12 02:00 | ETH Short (B25) | signal un peu trop faible | ██▆▅▆▆▁▄ | 🔴 -16.16 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
-| 31/12 02:00 | LTC Long (B25) | ordre placé, jamais servi | ▁▁▁▁▁▁▂▁▁▂▃▄▄▅▅█ | 🟢 +37.61 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
