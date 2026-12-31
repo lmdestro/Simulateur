@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+0.00 $** en 0 trades, dont 0 gagnants. 0.7 h simulées.
+Résultat cumulé, toutes remises comprises : **+0.00 $** en 0 trades, dont 0 gagnants. 0.8 h simulées.
 
 ## Stratégies en jeu
 
@@ -10,7 +10,7 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 
 - **B1** : ✨ jouer contre (moyennes mobiles 1 min 40 renforcé par (cassure (Donchian) 100 min plus élan 100 min)) (force 3.89), volume ≥ 1.8 fois la normale ; stop 0.213 %, objectif 1.2 %, suiveur 0.088 %, 40 s maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.029 % du prix par trade. Note 3.27.  Sur prix inédits : 195 trades, +0.004 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.43. 520486 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 52, réussis : 30 (58 %). Sur un faux marché, où tout est dû à la chance : 0 sur 36 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.56. 575498 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 52, réussis : 30 (58 %). Sur un faux marché, où tout est dû à la chance : 0 sur 36 (0 %).
 
 ## Banc d'essai
 
@@ -54,14 +54,14 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après Bollinger 3 min 20)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.257 %, suiveur 0.052 %, 4 min 20 maximum | 4.76 | +0.005 % | +0.035 % | 93 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après Bollinger 3 min 20)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.269 %, suiveur 0.052 %, 4 min 20 maximum | 4.76 | +0.005 % | +0.036 % | 93 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après Bollinger 3 min 20)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.266 %, suiveur 0.052 %, 4 min 20 maximum | 4.76 | +0.005 % | +0.036 % | 93 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après Bollinger 3 min 20)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.269 %, suiveur 0.052 %, 4 min 20 maximum | 4.76 | +0.005 % | +0.036 % | 93 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après Bollinger 3 min 20)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.28 %, suiveur 0.052 %, 4 min 20 maximum | 4.76 | +0.004 % | +0.036 % | 93 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après Bollinger 3 min 20)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.278 %, suiveur 0.052 %, 4 min 20 maximum | 4.76 | +0.004 % | +0.036 % | 93 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après Bollinger 3 min 20)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.283 %, suiveur 0.052 %, 4 min 20 maximum | 4.75 | +0.005 % | +0.036 % | 93 |
 | ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après Bollinger 3 min 20)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.266 %, suiveur 0.052 %, 4 min 20 maximum | 4.75 | +0.005 % | +0.036 % | 93 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après Bollinger 3 min 20)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.236 %, suiveur 0.052 %, 4 min 20 maximum | 4.75 | +0.003 % | +0.034 % | 93 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après Bollinger 3 min 20)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.233 %, suiveur 0.052 %, 4 min 20 maximum | 4.74 | +0.003 % | +0.034 % | 93 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après Bollinger 3 min 20)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.263 %, suiveur 0.052 %, 4 min 20 maximum | 4.74 | +0.004 % | +0.036 % | 93 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après Bollinger 3 min 20)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.245 %, suiveur 0.052 %, 4 min 20 maximum | 4.74 | +0.004 % | +0.035 % | 93 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après Bollinger 3 min 20)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.313 %, suiveur 0.052 %, 4 min 20 maximum | 4.74 | +0.005 % | +0.036 % | 93 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après Bollinger 3 min 20)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.242 %, suiveur 0.052 %, 4 min 20 maximum | 4.73 | +0.004 % | +0.034 % | 93 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après Bollinger 3 min 20)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.248 %, suiveur 0.052 %, 4 min 20 maximum | 4.73 | +0.004 % | +0.035 % | 93 |
 
 ## Pourquoi les trades se ferment
 
@@ -79,5 +79,5 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 714 relevés, 0 erreurs. Labo : 142882 essais réels, 142689 sur faux marché. 
+Technique : 1014 relevés, 0 erreurs. Labo : 197894 essais réels, 197702 sur faux marché. 
 
