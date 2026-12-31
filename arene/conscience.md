@@ -1,6 +1,6 @@
 # Conscience du bot
 
-79 trades vécus, 44 échecs expliqués, 0 règles en vigueur.
+84 trades vécus, 46 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,6 +20,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 16:55 | BTC Long | -7.50 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
+| 16:52 | BTC Long | -7.50 $ | il était en gain (+0.03 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
 | 16:28 | ETH Short | -10.03 $ | le prix a à peine bougé en sa faveur ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
 | 16:28 | BTC Short | -7.50 $ | il était en gain (+0.04 % du prix) et l'a rendu ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
 | 16:27 | BTC Short | -7.50 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
@@ -74,13 +76,13 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | Situation | Trades | Moyenne |
 |---|---|---|
 | création sortie de calme + support et résistance + élan de tout le marché à contre-pied sur BTC | 3 | +0.094 % |
+| Chaikin à contre-pied contre la tendance | 6 | +0.059 % |
 | création Bollinger + pente de régression avec volume fort | 4 | +0.045 % |
 | création Bollinger + pente de régression sur ETH | 4 | +0.045 % |
+| volume normal contre la tendance | 8 | +0.028 % |
+| Chaikin à contre-pied entre 16 h et 20 h | 11 | +0.024 % |
+| Chaikin à contre-pied en marché agité | 11 | +0.024 % |
 | création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sans tendance | 3 | +0.021 % |
-| Chaikin à contre-pied sur BTC | 7 | +0.021 % |
-| Chaikin à contre-pied entre 16 h et 20 h | 7 | +0.021 % |
-| Chaikin à contre-pied en marché agité | 7 | +0.021 % |
-| Chaikin à contre-pied avec volume fort | 7 | +0.021 % |
 
 ## Ce qu'il surveille
 
