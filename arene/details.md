@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **-130.75 $** en 91 trades, dont 44 gagnants. 8.6 h simulées.
+Résultat cumulé, toutes remises comprises : **-130.75 $** en 91 trades, dont 44 gagnants. 8.7 h simulées.
 
 ## Stratégies en jeu
 
@@ -13,7 +13,7 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 - **B41 ⚡** : ✨ jouer contre (chiffre rond 50 s plus sortie de calme 5 min) si volatilité (ATR) 50 s ≤ 1 (force 2.23), sort si moyennes 50 min se retourne de 2.2 ; stop 0.18 %, objectif 0.3 %, suiveur 0.2 %, 1 min maximum. Depuis son dernier réglage : 3 trades, -2.65 $. Corrections : 0. Attendu : -0.010 % du prix par trade. Note -4.66.  Sur prix inédits : 737 trades, -0.009 % en moyenne.
 - **B42 ⚡** : ✨ suivre modèle complet 3 min 20 si volume 3 min 20 ≥ 1.2 (force 1.8), sort si flux 10 min se retourne de 2.2 ; stop 0.13 %, objectif 0.13 %, suiveur 0.07 %, 1 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : -0.003 % du prix par trade. Note -0.68.  Sur prix inédits : 675 trades, -0.010 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 5.01. 5356967 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 120, réussis : 41 (34 %). Sur un faux marché, où tout est dû à la chance : 4 sur 128 (3 %).
+🏆 = meilleure que la chance. Note à atteindre : 5.01. 5405315 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 120, réussis : 41 (34 %). Sur un faux marché, où tout est dû à la chance : 4 sur 128 (3 %).
 
 ## Banc d'essai
 
@@ -58,11 +58,11 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 | ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.285 %, suiveur 0.052 %, 4 min 30 maximum | 4.59 | +0.007 % | +0.030 % | 89 |
 | ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.292 %, suiveur 0.052 %, 4 min 30 maximum | 4.59 | +0.007 % | +0.030 % | 89 |
 | ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.287 %, suiveur 0.052 %, 4 min 30 maximum | 4.59 | +0.007 % | +0.031 % | 89 |
+| ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.284 %, suiveur 0.052 %, 4 min 30 maximum | 4.59 | +0.007 % | +0.030 % | 89 |
+| ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.294 %, suiveur 0.052 %, 4 min 30 maximum | 4.59 | +0.007 % | +0.030 % | 89 |
 | ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.286 %, suiveur 0.052 %, 4 min 30 maximum | 4.58 | +0.007 % | +0.030 % | 89 |
 | ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.291 %, suiveur 0.052 %, 4 min 30 maximum | 4.58 | +0.007 % | +0.030 % | 89 |
 | ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.288 %, suiveur 0.052 %, 4 min 30 maximum | 4.58 | +0.007 % | +0.031 % | 89 |
-| ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.295 %, suiveur 0.052 %, 4 min 30 maximum | 4.57 | +0.007 % | +0.031 % | 89 |
-| ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 20 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.158 %, objectif 0.326 %, suiveur 0.052 %, 4 min 30 maximum | 4.57 | +0.007 % | +0.031 % | 89 |
 
 ## Pourquoi les trades se ferment
 
@@ -160,7 +160,7 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
-| 22:02:12 | BTC Short x100 (B41) | 1.0 min | durée | -0.00 $ | 🟢 +1.25 $ |  |
+| 22:02:12 | BTC Short x100 (B41) | 1.0 min | durée | -0.00 $ | 🟢 +1.25 $ | bonne sortie, ça a encore baissé contre lui |
 | 21:57:22 | BTC Short x100 (B41) | 1.0 min | durée | -0.00 $ | 🔴 -4.05 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée |
 | 21:54:42 | BTC Long x100 (B41) | 1.0 min | durée | -0.00 $ | 🟢 +0.15 $ | sorti trop tôt |
 | 20:46:22 | ETH Short x100 (B21) | 8.5 min | stop suiveur | +0.00 $ | 🟢 +0.21 $ | sortie correcte |
@@ -254,5 +254,5 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 10318 relevés, 0 erreurs. Labo : 1740742 essais réels, 1739899 sur faux marché. 
+Technique : 10618 relevés, 0 erreurs. Labo : 1789090 essais réels, 1788247 sur faux marché. 
 
