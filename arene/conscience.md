@@ -1,11 +1,11 @@
 # Conscience du bot
 
-61 trades vécus, 37 échecs expliqués, 0 règles en vigueur.
+65 trades vécus, 37 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Sur ses 9 dernières prévisions, il promettait **+0.020 %** par trade et a obtenu **-0.074 %**.
+Sur ses 11 dernières prévisions, il promettait **+0.020 %** par trade et a obtenu **-0.024 %**.
 Confiance qu'il s'accorde : **0 %**. Il réduit toutes ses prévisions d'autant.
 
 Mode actuel : **entraînement sans argent, le temps de redevenir fiable**.
@@ -21,13 +21,13 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
 | 15:53 | ETH Long (sans argent) | -4.03 $ | il était en gain (+0.09 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
-| 15:52 | ETH Long | -12.41 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
+| 15:52 | ETH Long | -12.41 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
 | 15:52 | ETH Long (sans argent) | -4.03 $ | il était en gain (+0.06 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
-| 15:52 | ETH Long | -11.53 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
+| 15:52 | ETH Long | -11.53 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
 | 15:51 | ETH Long (sans argent) | -4.03 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
 | 15:51 | ETH Long (sans argent) | -4.03 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
 | 15:51 | ETH Long (sans argent) | -4.03 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
-| 15:51 | ETH Long | -11.03 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
+| 15:51 | ETH Long | -11.03 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
 | 15:50 | ETH Long | -7.53 $ | il était en gain (+0.06 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
 | 15:48 | BTC Long | -2.08 $ | le prix a à peine bougé en sa faveur | bonne sortie, ça a encore baissé contre lui |
 | 15:48 | ETH Long (sans argent) | -4.03 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
@@ -66,14 +66,14 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
+| création sortie de calme + support et résistance + élan de tout le marché à contre-pied sur BTC | 3 | +0.094 % |
 | création Bollinger + pente de régression avec volume fort | 4 | +0.045 % |
 | création Bollinger + pente de régression sur ETH | 4 | +0.045 % |
+| BTC long | 19 | +0.028 % |
 | création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sans tendance | 3 | +0.021 % |
 | création Bollinger + pente de régression entre 12 h et 16 h | 7 | +0.017 % |
 | volume normal contre la tendance | 7 | +0.015 % |
 | création accélération du flux + chiffre rond à contre-pied contre la tendance | 3 | +0.015 % |
-| création Bollinger + pente de régression en marché normal | 6 | +0.008 % |
-| BTC long | 16 | +0.007 % |
 
 ## Ce qu'il surveille
 
@@ -83,7 +83,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | création modèle complet + volatilité (ATR) en marché normal | 4 | -0.115 % |
 | ETH short | 4 | -0.115 % |
 | création modèle complet + volatilité (ATR) sans tendance | 6 | -0.108 % |
-| création sortie de calme + support et résistance + élan de tout le marché à contre-pied sur ETH | 5 | -0.105 % |
 | création modèle complet + volatilité (ATR) avec volume fort | 8 | -0.094 % |
 | création modèle complet + volatilité (ATR) entre 12 h et 16 h | 8 | -0.094 % |
 | marché agité sans tendance | 3 | -0.083 % |
+| création accélération du flux + chiffre rond à contre-pied sur ETH | 3 | -0.074 % |
