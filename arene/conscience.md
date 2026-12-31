@@ -1,6 +1,6 @@
 # Conscience du bot
 
-150 trades vécus, 83 échecs expliqués, 0 règles en vigueur.
+152 trades vécus, 85 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,12 +20,14 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 23:46 | BTC Short | -0.09 $ | le prix est parti du mauvais côté dès l'entrée ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait |  |
-| 23:46 | BTC Short | -0.38 $ | le prix est parti du mauvais côté dès l'entrée ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait |  |
-| 23:45 | ETH Short | -0.41 $ | il était en gain (+0.04 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait |  |
-| 23:44 | BTC Short | -0.35 $ | le prix a à peine bougé en sa faveur ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait |  |
-| 23:44 | ETH Short | -1.93 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait |  |
-| 23:43 | ETH Short | -4.03 $ | il était en gain (+0.07 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes |  |
+| 23:49 | ETH Short | -1.31 $ | le prix a à peine bougé en sa faveur ; il est sorti parce que le marché se retournait |  |
+| 23:48 | ETH Long | -4.03 $ | il était en gain (+0.06 % du prix) et l'a rendu |  |
+| 23:46 | BTC Short | -0.09 $ | le prix est parti du mauvais côté dès l'entrée ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait | sorti trop tôt |
+| 23:46 | BTC Short | -0.38 $ | le prix est parti du mauvais côté dès l'entrée ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait | sorti trop tôt |
+| 23:45 | ETH Short | -0.41 $ | il était en gain (+0.04 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait | sorti trop tôt |
+| 23:44 | BTC Short | -0.35 $ | le prix a à peine bougé en sa faveur ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait | sorti trop tôt |
+| 23:44 | ETH Short | -1.93 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait | sorti trop tôt |
+| 23:43 | ETH Short | -4.03 $ | il était en gain (+0.07 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | stop trop serré, le prix est reparti du bon côté |
 | 23:40 | ETH Long | -4.03 $ | le prix est parti du mauvais côté dès l'entrée | stop trop serré, le prix est reparti du bon côté |
 | 23:38 | ETH Short | -4.03 $ | le prix est parti du mauvais côté dès l'entrée | bonne sortie, ça a encore baissé contre lui |
 | 23:38 | BTC Short | -4.00 $ | le prix est parti du mauvais côté dès l'entrée | bonne sortie, ça a encore baissé contre lui |
