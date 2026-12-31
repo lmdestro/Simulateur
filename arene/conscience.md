@@ -1,11 +1,11 @@
 # Conscience du bot
 
-85 trades vécus, 47 échecs expliqués, 0 règles en vigueur.
+92 trades vécus, 49 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Sur ses 11 dernières prévisions, il promettait **+0.020 %** par trade et a obtenu **-0.024 %**.
+Sur ses 16 dernières prévisions, il promettait **+0.020 %** par trade et a obtenu **-0.014 %**.
 Confiance qu'il s'accorde : **0 %**. Il réduit toutes ses prévisions d'autant.
 
 Mode actuel : **entraînement sans argent, le temps de redevenir fiable**.
@@ -20,6 +20,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 17:10 | ETH Long | -7.60 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
+| 17:06 | BTC Long | -10.75 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
 | 16:57 | BTC Long | -7.50 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
 | 16:55 | BTC Long | -7.50 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
 | 16:52 | BTC Long | -7.50 $ | il était en gain (+0.03 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
@@ -77,10 +79,10 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | Situation | Trades | Moyenne |
 |---|---|---|
 | création sortie de calme + support et résistance + élan de tout le marché à contre-pied sur BTC | 3 | +0.094 % |
+| création Ichimoku + sortie de calme + support et résistance à contre-pied avec volume fort | 4 | +0.067 % |
 | création Bollinger + pente de régression avec volume fort | 4 | +0.045 % |
 | création Bollinger + pente de régression sur ETH | 4 | +0.045 % |
-| Chaikin à contre-pied contre la tendance | 7 | +0.029 % |
-| volume normal contre la tendance | 8 | +0.028 % |
+| Chaikin à contre-pied sur ETH | 3 | +0.029 % |
 | création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sans tendance | 3 | +0.021 % |
 | création Bollinger + pente de régression entre 12 h et 16 h | 7 | +0.017 % |
 | création accélération du flux + chiffre rond à contre-pied contre la tendance | 3 | +0.015 % |
@@ -90,10 +92,10 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | Situation | Trades | Moyenne |
 |---|---|---|
 | création modèle complet + volatilité (ATR) sur ETH | 3 | -0.230 % |
-| ETH short | 5 | -0.132 % |
 | création modèle complet + volatilité (ATR) en marché normal | 4 | -0.115 % |
 | création modèle complet + volatilité (ATR) sans tendance | 6 | -0.108 % |
-| marché agité avec la tendance | 4 | -0.094 % |
 | création modèle complet + volatilité (ATR) avec volume fort | 8 | -0.094 % |
 | création modèle complet + volatilité (ATR) entre 12 h et 16 h | 8 | -0.094 % |
-| volume fort avec la tendance | 8 | -0.077 % |
+| ETH short | 6 | -0.090 % |
+| création accélération du flux + chiffre rond à contre-pied sur ETH | 3 | -0.074 % |
+| création modèle complet + volatilité (ATR) en marché agité | 4 | -0.072 % |
