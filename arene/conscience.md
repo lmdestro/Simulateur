@@ -1,6 +1,6 @@
 # Conscience du bot
 
-99 trades vécus, 54 échecs expliqués, 0 règles en vigueur.
+102 trades vécus, 56 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,8 +20,10 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 17:30 | ETH Long | -7.76 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
-| 17:29 | ETH Long | -7.53 $ | il était en gain (+0.02 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
+| 17:33 | BTC Short (sans argent) | -4.01 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop |  |
+| 17:33 | BTC Short (sans argent) | -4.00 $ | il était en gain (+0.10 % du prix) et l'a rendu ; le marché était agité et a touché le stop |  |
+| 17:30 | ETH Long | -7.76 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
+| 17:29 | ETH Long | -7.53 $ | il était en gain (+0.02 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
 | 17:24 | ETH Long | -7.91 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
 | 17:19 | BTC Short (sans argent) | -4.00 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop |  |
 | 17:10 | ETH Long | -7.53 $ | il était en gain (+0.03 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
@@ -83,24 +85,24 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| création VWAP + élan entre 16 h et 20 h | 3 | +0.125 % |
-| création VWAP + élan avec volume normal | 3 | +0.125 % |
 | création sortie de calme + support et résistance + élan de tout le marché à contre-pied sur BTC | 3 | +0.094 % |
 | création Ichimoku + sortie de calme + support et résistance à contre-pied avec volume fort | 4 | +0.067 % |
-| création VWAP + élan sur BTC | 5 | +0.055 % |
 | création Bollinger + pente de régression avec volume fort | 4 | +0.045 % |
 | création Bollinger + pente de régression sur ETH | 4 | +0.045 % |
-| création VWAP + élan en marché agité | 12 | +0.032 % |
+| création VWAP + élan entre 16 h et 20 h | 5 | +0.043 % |
+| création VWAP + élan avec volume normal | 5 | +0.043 % |
+| création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sans tendance | 3 | +0.021 % |
+| création Bollinger + pente de régression entre 12 h et 16 h | 7 | +0.017 % |
 
 ## Ce qu'il surveille
 
 | Situation | Trades | Moyenne |
 |---|---|---|
 | création modèle complet + volatilité (ATR) sur ETH | 3 | -0.230 % |
-| modèle complet suivi sur ETH | 3 | -0.155 % |
-| modèle complet suivi avec volume fort | 4 | -0.154 % |
-| modèle complet suivi contre la tendance | 4 | -0.154 % |
-| modèle complet suivi en marché agité | 4 | -0.154 % |
-| modèle complet suivi entre 16 h et 20 h | 4 | -0.154 % |
+| modèle complet suivi avec volume fort | 5 | -0.119 % |
+| modèle complet suivi contre la tendance | 5 | -0.119 % |
+| modèle complet suivi en marché agité | 5 | -0.119 % |
+| modèle complet suivi entre 16 h et 20 h | 5 | -0.119 % |
 | création modèle complet + volatilité (ATR) en marché normal | 4 | -0.115 % |
+| modèle complet suivi sur ETH | 4 | -0.111 % |
 | création modèle complet + volatilité (ATR) sans tendance | 6 | -0.108 % |
