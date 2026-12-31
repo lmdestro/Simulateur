@@ -1,6 +1,6 @@
 # Conscience du bot
 
-0 trades vécus, 0 échecs expliqués, 0 règles en vigueur.
+1 trades vécus, 0 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
