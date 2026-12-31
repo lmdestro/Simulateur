@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-772 refus suivis jusqu'au bout : 381.0 auraient gagné, 391.0 auraient perdu. 62 encore suivis.
+773 refus suivis jusqu'au bout : 382.0 auraient gagné, 391.0 auraient perdu. 61 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 249 | 122.0 | +0.13 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 250 | 123.0 | +0.14 % | ➖ ça ne change presque rien |
 | filtre de volume | 242 | 135.0 | +0.27 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 178 | 81.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 51 | 22.0 | -0.13 % | ⏳ trop tôt (7/12 moments) |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 06:51 | BCH Short (B26) | stratégie non validée sur cette crypto | ▁▆▇██▇▅▆▅▅▅▇▆▄▄▄ | 🟢 +14.12 $ | il est monté à +1.66 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 31/12 06:47 | ADA Short (B26) | pause après des pertes | ▁▁▇█▆▇▅█▇▄▄▅▆▅▆█ | 🟢 +33.89 $ | il est monté à +1.78 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 31/12 06:47 | XRP Short (B26) | signal un peu trop faible | ▁▂██▆▆▄█▆▆▄▅▆▅▆█ | 🟢 +27.74 $ | il est monté à +1.33 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 31/12 06:47 | BTC Short (B26) | signal un peu trop faible | ▁▄██▇▇▆█▇▅▃▃▄▂▃▄ | 🟢 +12.35 $ | il est monté à +1.58 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 05:41 | MON Short (B25) | filtre de volume | ▆▄███▇█▇▇▂▅▁ | 🔴 -17.20 $ | il a d'abord donné +0.26 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 31/12 05:41 | AVAX Short (A18) | signal un peu trop faible | █▆▆▆▄▆█▄▆▄▆▇▇▇▅▁ | 🔴 -16.64 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume normal |
 | 31/12 05:24 | AERO Long (A18) | signal un peu trop faible | ██▅▅▄▄▅▄▄▃▁▁ | 🔴 -17.04 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
-| 31/12 05:22 | STRK Short (banc) | signal un peu trop faible | ▁▄▆▄▅▅▅▆██ | 🟢 +36.05 $ | il est monté à +1.64 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
