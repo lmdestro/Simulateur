@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **-124.29 $** en 86 trades, dont 41 gagnants. 4.6 h simulées.
+Résultat cumulé, toutes remises comprises : **-124.29 $** en 86 trades, dont 41 gagnants. 4.7 h simulées.
 
 ## Stratégies en jeu
 
@@ -13,7 +13,7 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 - **B18** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou Ichimoku 50 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par ichimoku 50 min ≥ -2 ; stop 0.195 %, objectif 0.269 %, suiveur 0.067 %, 5 min maximum. Depuis son dernier réglage : 5 trades, +2.45 $. Corrections : 0. Attendu : +0.025 % du prix par trade. Note 2.96.  Sur prix inédits : 223 trades, +0.001 % en moyenne.
 - **B19** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.232 %, objectif 0.259 %, suiveur 0.067 %, 9 min 30 maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.023 % du prix par trade. Note 3.20.  Sur prix inédits : 242 trades, +0.005 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 5.38. 2914690 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 81, réussis : 32 (40 %). Sur un faux marché, où tout est dû à la chance : 0 sur 70 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 5.38. 2964501 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 81, réussis : 32 (40 %). Sur un faux marché, où tout est dû à la chance : 0 sur 70 (0 %).
 
 ## Banc d'essai
 
@@ -56,14 +56,14 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.72), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.501 %, suiveur 0.052 %, 3 min 40 maximum | 4.90 | +0.008 % | +0.026 % | 104 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.72), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.66 %, suiveur 0.052 %, 3 min 40 maximum | 4.90 | +0.008 % | +0.026 % | 104 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.72), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.583 %, suiveur 0.052 %, 3 min 40 maximum | 4.90 | +0.008 % | +0.026 % | 104 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.72), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.714 %, suiveur 0.052 %, 3 min 40 maximum | 4.90 | +0.008 % | +0.026 % | 104 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.72), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.593 %, suiveur 0.052 %, 3 min 40 maximum | 4.90 | +0.008 % | +0.026 % | 104 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.72), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.607 %, suiveur 0.052 %, 3 min 40 maximum | 4.90 | +0.008 % | +0.026 % | 104 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.72), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.759 %, suiveur 0.052 %, 3 min 40 maximum | 4.90 | +0.008 % | +0.026 % | 104 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.72), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.584 %, suiveur 0.052 %, 3 min 40 maximum | 4.90 | +0.008 % | +0.026 % | 104 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.66 %, suiveur 0.052 %, 3 min 40 maximum | 4.91 | +0.008 % | +0.025 % | 105 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.922 %, suiveur 0.052 %, 3 min 40 maximum | 4.91 | +0.008 % | +0.025 % | 105 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.534 %, suiveur 0.052 %, 3 min 40 maximum | 4.91 | +0.008 % | +0.025 % | 105 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.809 %, suiveur 0.052 %, 3 min 40 maximum | 4.91 | +0.009 % | +0.025 % | 105 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.566 %, suiveur 0.052 %, 3 min 40 maximum | 4.91 | +0.008 % | +0.025 % | 105 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.862 %, suiveur 0.052 %, 3 min 40 maximum | 4.91 | +0.008 % | +0.025 % | 105 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.893 %, suiveur 0.052 %, 3 min 40 maximum | 4.91 | +0.008 % | +0.025 % | 105 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après élan 1 min 40)) (force 3.68), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.128 %, objectif 0.818 %, suiveur 0.052 %, 3 min 40 maximum | 4.91 | +0.009 % | +0.025 % | 105 |
 
 ## Pourquoi les trades se ferment
 
@@ -204,7 +204,7 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 | 14:38:06 | ETH Long x100 (B6) | 0.9 min | stop | -0.30 $ | 🔴 -7.53 $ | stop trop serré, le prix est reparti du bon côté ; jamais en gain : mauvaise entrée |
 | 14:31:32 | BTC Short x100 (B6) | 2.0 min | durée | -0.32 $ | 🟢 +4.46 $ | bonne sortie, ça a encore baissé contre lui |
 
-Coût compté par trade, aller-retour : BTC 0.0101 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
+Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0107 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 13013 relevés, 0 erreurs. Labo : 2178794 essais réels, 2177523 sur faux marché. 
+Technique : 13313 relevés, 0 erreurs. Labo : 2228605 essais réels, 2227333 sur faux marché. 
 
