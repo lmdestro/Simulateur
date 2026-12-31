@@ -1,6 +1,6 @@
 # Conscience du bot
 
-77 trades vécus, 28 échecs expliqués, 0 règles en vigueur.
+78 trades vécus, 29 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,6 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 09:38 | BNB Short (sans argent) | -8.78 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance de la dernière heure |  |
 | 02:01 | ETH Short (sans argent) | -22.14 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance de la dernière heure |  |
 | 02:01 | BTC Short (sans argent) | -22.14 $ | il était en gain (+0.47 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
 | 02:00 | ETH Short | -16.16 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance de la dernière heure ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
@@ -58,13 +59,13 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | Situation | Trades | Moyenne |
 |---|---|---|
 | création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied en marché normal | 11 | +1.549 % |
-| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume normal | 3 | +1.549 % |
 | long avec la tendance | 9 | +1.549 % |
 | création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied entre 20 h et 24 h | 9 | +1.549 % |
 | création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec la tendance | 9 | +1.549 % |
 | volume fort avec la tendance | 6 | +1.549 % |
 | création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume fort | 9 | +1.428 % |
 | marché normal avec la tendance | 11 | +1.278 % |
+| création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume normal | 4 | +1.074 % |
 
 ## Ce qu'il surveille
 

@@ -1,6 +1,6 @@
 # Solde : 1020.84 $
 
-Argent libre : **1020.84 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 09:36.
+Argent libre : **1020.84 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 09:41.
 
 ✅ Trades gagnants : **28.0** &nbsp; ❌ Trades perdants : **17.0**
 
@@ -29,18 +29,18 @@ Aucun trade ouvert. 2 stratégies guettent, 93 cryptos surveillées.
 
 ## Entraînement sans argent
 
-4 apprenties, 3 trades d'essai ouverts. Terminés : 22.0 gagnants, 16.0 perdants, résultat s'ils avaient été joués : +408.37 $.
+4 apprenties, 2 trades d'essai ouverts. Terminés : 22.0 gagnants, 17.0 perdants, résultat s'ils avaient été joués : +399.59 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
+| 09:38 | BNB Short (A15) | 🔴 -8.78 $ |
 | 07:24 | LINK Short (B26) | 🔴 -1.60 $ |
 | 07:24 | ADA Short (B26) | 🟢 +1.44 $ |
 | 07:23 | LINK Short (A15) | 🟢 +11.42 $ |
 | 07:01 | ETH Short (B26) | 🔴 -31.09 $ |
 | 04:32 | BNB Short (B26) | 🔴 -31.27 $ |
-| 03:25 | ETH Short (A17) | 🟢 +13.49 $ |
 
-🧠 [Sa conscience](conscience.md) : 28 échecs expliqués, 0 règles apprises, confiance en lui 0 %. Il s'entraîne sans argent.
+🧠 [Sa conscience](conscience.md) : 29 échecs expliqués, 0 règles apprises, confiance en lui 0 %. Il s'entraîne sans argent.
 
 🚫 [Les trades qu'il n'a pas pris](refus.md) : 834 suivis jusqu'au bout, 396.0 auraient gagné, 438.0 auraient perdu. 52 en cours.
 
