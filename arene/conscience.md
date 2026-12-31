@@ -1,12 +1,12 @@
 # Conscience du bot
 
-152 trades vécus, 85 échecs expliqués, 0 règles en vigueur.
+154 trades vécus, 85 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Sur ses 19 dernières prévisions, il promettait **+0.019 %** par trade et a obtenu **-0.011 %**.
-Confiance qu'il s'accorde : **0 %**. Il réduit toutes ses prévisions d'autant.
+Sur ses 21 dernières prévisions, il promettait **+0.018 %** par trade et a obtenu **-0.004 %**.
+Confiance qu'il s'accorde : **6 %**. Il réduit toutes ses prévisions d'autant.
 
 Mode actuel : **entraînement sans argent, le temps de redevenir fiable**.
 
@@ -121,7 +121,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | création Bollinger + pente de régression avec volume fort | 4 | +0.045 % |
 | création Bollinger + pente de régression sur ETH | 4 | +0.045 % |
 | création VWAP + élan en marché agité | 23 | +0.034 % |
-| création VWAP + élan sur BTC | 11 | +0.032 % |
+| création Keltner + sortie de calme + support et résistance + élan de tout le marché à contre-pied en marché normal | 4 | +0.034 % |
 
 ## Ce qu'il surveille
 
