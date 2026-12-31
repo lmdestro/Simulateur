@@ -12,7 +12,7 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 - **B15 ⚡** : suivre modèle complet 50 s (force 3), volume ≥ 1.2 fois la normale ; stop 0.13 %, objectif 0.3 %, suiveur 0.04 %, 5 min maximum. Depuis son dernier réglage : 5 trades, -29.70 $. Corrections : 0. Attendu : +0.004 % du prix par trade. Note 0.94.  Sur prix inédits : 253 trades, -0.011 % en moyenne.
 - **B18** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou Ichimoku 50 min) (force 3.59), volume ≥ 1.2 fois la normale, confirmé par ichimoku 50 min ≥ -2 ; stop 0.195 %, objectif 0.269 %, suiveur 0.067 %, 5 min maximum. Depuis son dernier réglage : 5 trades, +2.45 $. Corrections : 0. Attendu : +0.025 % du prix par trade. Note 2.96.  Sur prix inédits : 223 trades, +0.001 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 5.38. 2815428 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 78, réussis : 32 (41 %). Sur un faux marché, où tout est dû à la chance : 0 sur 69 (0 %).
+🏆 = meilleure que la chance. Note à atteindre : 5.38. 2865588 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 78, réussis : 32 (41 %). Sur un faux marché, où tout est dû à la chance : 0 sur 69 (0 %).
 
 ## Banc d'essai
 
@@ -55,14 +55,14 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.819 %, suiveur 0.048 %, 4 min 20 maximum | 4.61 | +0.007 % | +0.025 % | 110 |
 | ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.819 %, suiveur 0.048 %, 4 min 20 maximum | 4.60 | +0.008 % | +0.025 % | 110 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 0.783 %, suiveur 0.048 %, 4 min 20 maximum | 4.60 | +0.007 % | +0.025 % | 110 |
 | ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.805 %, suiveur 0.048 %, 4 min 20 maximum | 4.60 | +0.008 % | +0.025 % | 110 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 1.2 %, suiveur 0.048 %, 4 min 20 maximum | 4.60 | +0.008 % | +0.025 % | 110 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.951 %, suiveur 0.048 %, 4 min 20 maximum | 4.60 | +0.008 % | +0.025 % | 110 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 0.932 %, suiveur 0.048 %, 4 min 20 maximum | 4.60 | +0.008 % | +0.025 % | 110 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 1.047 %, suiveur 0.048 %, 4 min 20 maximum | 4.60 | +0.008 % | +0.025 % | 110 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 1.043 %, suiveur 0.048 %, 4 min 20 maximum | 4.60 | +0.008 % | +0.025 % | 110 |
-| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.129 %, objectif 1.006 %, suiveur 0.048 %, 4 min 20 maximum | 4.60 | +0.008 % | +0.025 % | 110 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 1.066 %, suiveur 0.048 %, 4 min 20 maximum | 4.60 | +0.007 % | +0.025 % | 110 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 1.2 %, suiveur 0.048 %, 4 min 20 maximum | 4.60 | +0.007 % | +0.025 % | 110 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 1.145 %, suiveur 0.048 %, 4 min 20 maximum | 4.60 | +0.007 % | +0.025 % | 110 |
+| ✨ jouer contre ((sortie de calme 20 min renforcé par VWAP 20 min) ou ((sortie de calme 20 min renforcé par support et résistance 20 min) 3 min 20 après DMI 50 s)) (force 3.59), volume ≥ 0.7 fois la normale, confirmé par modele 50 s ≥ 0 ; stop 0.13 %, objectif 1.042 %, suiveur 0.048 %, 4 min 20 maximum | 4.60 | +0.007 % | +0.025 % | 110 |
 
 ## Pourquoi les trades se ferment
 
@@ -204,5 +204,5 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 12413 relevés, 0 erreurs. Labo : 2079532 essais réels, 2078317 sur faux marché. 
+Technique : 12713 relevés, 0 erreurs. Labo : 2129692 essais réels, 2128477 sur faux marché. 
 

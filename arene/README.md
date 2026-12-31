@@ -1,6 +1,6 @@
 # Solde : 875.71 $
 
-Argent libre : **875.71 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 17:50.
+Argent libre : **875.71 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 17:55.
 
 ✅ Trades gagnants : **41** &nbsp; ❌ Trades perdants : **45**
 
@@ -27,19 +27,19 @@ Aucun trade ouvert. 3 stratégies guettent sur BTC et ETH, environ 14 trades par
 
 ## Entraînement sans argent
 
-1 apprenties, 1 trades d'essai ouverts. Terminés : 6 gagnants, 13 perdants, résultat s'ils avaient été joués : +11.24 $.
+1 apprenties, 0 trades d'essai ouverts. Terminés : 7 gagnants, 13 perdants, résultat s'ils avaient été joués : +25.42 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
+| 17:51 | ETH Short (A2) | 🟢 +14.17 $ |
 | 17:47 | ETH Short (A2) | 🔴 -4.03 $ |
 | 17:46 | ETH Short (A2) | 🔴 -4.03 $ |
 | 17:36 | BTC Short (A2) | 🟢 +14.20 $ |
 | 17:33 | BTC Short (A2) | 🔴 -4.01 $ |
 | 17:33 | BTC Short (A2) | 🔴 -4.00 $ |
-| 17:24 | BTC Short (A2) | 🟢 +10.20 $ |
 
 🧠 [Sa conscience](conscience.md) : 58 échecs expliqués, 0 règles apprises, confiance en lui 0 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 531 suivis jusqu'au bout, 295 auraient gagné, 236 auraient perdu. 2 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 542 suivis jusqu'au bout, 303 auraient gagné, 239 auraient perdu. 1 en cours.
 
 [Détails : historique, stratégies, corrections](details.md)
