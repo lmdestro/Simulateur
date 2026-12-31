@@ -1,6 +1,6 @@
 # Conscience du bot
 
-71 trades vécus, 41 échecs expliqués, 0 règles en vigueur.
+77 trades vécus, 44 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,6 +20,9 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 16:28 | ETH Short | -10.03 $ | le prix a à peine bougé en sa faveur ; le marché était agité et a touché le stop |  |
+| 16:28 | BTC Short | -7.50 $ | il était en gain (+0.04 % du prix) et l'a rendu ; le marché était agité et a touché le stop |  |
+| 16:27 | BTC Short | -7.50 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop |  |
 | 16:10 | BTC Long | -10.00 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
 | 16:09 | BTC Long | -10.00 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
 | 16:07 | BTC Long | -10.00 $ | le prix a à peine bougé en sa faveur ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
@@ -84,10 +87,10 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | Situation | Trades | Moyenne |
 |---|---|---|
 | création modèle complet + volatilité (ATR) sur ETH | 3 | -0.230 % |
+| ETH short | 5 | -0.132 % |
 | création modèle complet + volatilité (ATR) en marché normal | 4 | -0.115 % |
-| ETH short | 4 | -0.115 % |
 | création modèle complet + volatilité (ATR) sans tendance | 6 | -0.108 % |
+| marché agité avec la tendance | 4 | -0.094 % |
 | création modèle complet + volatilité (ATR) avec volume fort | 8 | -0.094 % |
 | création modèle complet + volatilité (ATR) entre 12 h et 16 h | 8 | -0.094 % |
-| marché agité avec la tendance | 3 | -0.075 % |
-| création accélération du flux + chiffre rond à contre-pied sur ETH | 3 | -0.074 % |
+| volume fort avec la tendance | 8 | -0.077 % |
