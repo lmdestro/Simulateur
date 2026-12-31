@@ -1,6 +1,6 @@
-# Solde : 1035.10 $
+# Solde : 1026.44 $
 
-Argent libre : **939.61 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 01:50.
+Argent libre : **939.61 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 01:55.
 
 ✅ Trades gagnants : **27.0** &nbsp; ❌ Trades perdants : **15.0**
 
@@ -12,7 +12,7 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **+3.06 $** en 5 trades
 
 | Trade | Entrée → actuel | Misé | PNL |
 |---|---|---|---|
-| **LINK** Short x50 | 7.7958 $ → 7.8035 $ | 50 $ | 🔴 **-4.51 $** (-9 %) |
+| **LINK** Short x50 | 7.7958 $ → 7.8305 $ | 50 $ | 🔴 **-13.17 $** (-26 %) |
 | **LTC** Long x50 | ordre placé à 40.325 $ | 50 $ | ⏳ en attente |
 
 ## Derniers trades fermés
@@ -32,21 +32,21 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **+3.06 $** en 5 trades
 
 ## Entraînement sans argent
 
-4 apprenties, 5 trades d'essai ouverts. Terminés : 14 gagnants, 10 perdants, résultat s'ils avaient été joués : +338.06 $.
+4 apprenties, 4 trades d'essai ouverts. Terminés : 14 gagnants, 11 perdants, résultat s'ils avaient été joués : +315.76 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
+| 01:55 | LINK Short (A17) | 🔴 -22.30 $ |
 | 01:27 | AVAX Long (A15) | 🟢 +38.73 $ |
 | 01:27 | DOGE Long (A15) | 🟢 +38.73 $ |
 | 01:27 | SOL Long (A15) | 🟢 +38.73 $ |
 | 01:27 | ETH Long (A15) | 🟢 +38.73 $ |
 | 01:26 | LINK Long (A15) | 🟢 +38.73 $ |
-| 01:23 | ADA Long (A15) | 🟢 +38.73 $ |
 
-🧠 [Sa conscience](conscience.md) : 23 échecs expliqués, 0 règles apprises, confiance en lui 47 %.
+🧠 [Sa conscience](conscience.md) : 24 échecs expliqués, 0 règles apprises, confiance en lui 47 %.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 480 suivis jusqu'au bout, 240.0 auraient gagné, 240.0 auraient perdu. 133 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 484 suivis jusqu'au bout, 240.0 auraient gagné, 244.0 auraient perdu. 129 en cours.
 
-💬 [Conversations de Barjot et Nora](conversations/README.md) : 13 séances enregistrées.
+💬 [Conversations de Barjot et Nora](conversations/README.md) : 14 séances enregistrées.
 
 [Détails : historique, stratégies, corrections](details.md)
