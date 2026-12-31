@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-9 refus suivis jusqu'au bout : 3 auraient gagné, 6 auraient perdu. 1 encore suivis.
+11 refus suivis jusqu'au bout : 4 auraient gagné, 7 auraient perdu. 1 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| déjà un trade sur cette crypto | 4 | 1 | -0.04 % | ⏳ trop tôt (1/20 moments) |
+| déjà un trade sur cette crypto | 6 | 2 | -0.02 % | ⏳ trop tôt (2/20 moments) |
 | filtre de volume | 3 | 1 | -0.04 % | ⏳ trop tôt (2/20 moments) |
 | signal un peu trop faible | 2 | 1 | +0.02 % | ⏳ trop tôt (2/20 moments) |
 
@@ -18,6 +18,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 14:44 | BTC Long (B6) | déjà un trade sur cette crypto | ▅▅▃▁▁▄▅▄▆▆▆█▄▄▄ | 🔴 -0.77 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume normal |
+| 31/12 14:41 | BTC Long (B6) | déjà un trade sur cette crypto | ▁▁▁▂▄▄▄▅▆▇██▇▆▅ | 🟢 +3.19 $ | il est monté à +0.13 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 31/12 14:39 | BTC Long (B6) | déjà un trade sur cette crypto | █▆▆▆▄▃▂▃▂▁▂▂▂▃▃ | 🔴 -3.06 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
 | 31/12 14:38 | ETH Long (B6) | déjà un trade sur cette crypto | █▇▅▄▄▃▂▁ | 🔴 -7.53 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume faible |
 | 31/12 14:37 | ETH Long (B4) | filtre de volume | ▄▂▃▂▅▁▁▂▅▄▄▇█▇▆▂ | 🔴 -1.74 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume faible |

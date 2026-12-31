@@ -1,6 +1,6 @@
 # Conscience du bot
 
-3 trades vécus, 2 échecs expliqués, 0 règles en vigueur.
+5 trades vécus, 3 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,8 +20,9 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 14:39 | BTC Long | -3.24 $ | le prix est parti du mauvais côté dès l'entrée |  |
-| 14:38 | ETH Long | -7.53 $ | le prix est parti du mauvais côté dès l'entrée ; peu de volume derrière le mouvement |  |
+| 14:44 | BTC Long | -0.77 $ | il était en gain (+0.03 % du prix) et l'a rendu |  |
+| 14:39 | BTC Long | -3.24 $ | le prix est parti du mauvais côté dès l'entrée | sorti trop tôt |
+| 14:38 | ETH Long | -7.53 $ | le prix est parti du mauvais côté dès l'entrée ; peu de volume derrière le mouvement | stop trop serré, le prix est reparti du bon côté |
 
 ## Ce qui a changé dans sa tête
 
@@ -30,10 +31,15 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Situation | Trades | Moyenne |
 |---|---|---|
+| création accélération du flux + chiffre rond à contre-pied sur BTC | 4 | +0.025 % |
+| création accélération du flux + chiffre rond à contre-pied avec volume normal | 4 | +0.025 % |
+| BTC long | 3 | +0.003 % |
 
 ## Ce qu'il surveille
 
 | Situation | Trades | Moyenne |
 |---|---|---|
-| création accélération du flux + chiffre rond à contre-pied en marché normal | 3 | -0.041 % |
-| création accélération du flux + chiffre rond à contre-pied entre 12 h et 16 h | 3 | -0.041 % |
+| création accélération du flux + chiffre rond à contre-pied avec la tendance | 3 | -0.025 % |
+| marché normal avec la tendance | 3 | -0.025 % |
+| création accélération du flux + chiffre rond à contre-pied en marché normal | 5 | -0.010 % |
+| création accélération du flux + chiffre rond à contre-pied entre 12 h et 16 h | 5 | -0.010 % |
