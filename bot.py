@@ -25,8 +25,8 @@ DOSSIER = Path(os.environ.get("DOSSIER", "arene"))
 MISE, LEVIER = 50, 100            # mise minimum en dollars ; même levier pour tous les trades
 PART_GAINS = 0.02              # la plateforme prend 2 % des gains, rien à l'ouverture
 FRAIS = 0.0001                 # 0,01 % de la position : écart de prix de la plateforme et glissement, en plus du vrai spread
-EQUIPE, ESSAI, FENETRE, AJUSTEMENTS = 8, 8, 20, 2
-RYTHME = 10                    # trades par heure visés : s'il manque de stratégies prouvées, il complète avec les plus prometteuses
+EQUIPE, ESSAI, FENETRE, AJUSTEMENTS = 12, 8, 20, 2
+RYTHME = 12                    # trades par heure visés : s'il manque de stratégies prouvées, il complète avec les plus prometteuses
 APPRENTIES = 4                 # stratégies pas encore prouvées, qui jouent en direct sans argent pour apprendre
 RISQUE, PERTE_JOUR = 0.10, 0.20       # part du solde perdue si tous les stops sautent ; perte sur 24 h qui l'arrête
 BANC, MEME_SENS, EPREUVE = 40, 2, 40        # stratégies suivies sans argent ; positions maximum dans le même sens
@@ -473,7 +473,7 @@ class Barjot:
 
     def rythme(self):
         """Trades par heure attendus de l'équipe."""
-        return sum(z.get("par_jour", 0) for z in self.equipe) / 24
+        return sum(z.get("cadence", 0) for z in self.equipe)
 
     def completer(self):
         """Pas assez de stratégies prouvées pour trader souvent : il prend la plus prometteuse des stratégies fréquentes."""
@@ -523,8 +523,8 @@ class Barjot:
             if z.get("active"):
                 z["active"] = not self.admise(z)
                 mieux = [x["espoir"] for x in self.actives]
-                if age > 2700 and not any(x["id"] == z["id"] and x["t"] > t - 2700 for x in self.trades):
-                    self.sortir(z, "aucun trade en 45 minutes, elle bloquait une place", True)
+                if age > 1500 and not any(x["id"] == z["id"] and x["t"] > t - 1500 for x in self.trades):
+                    self.sortir(z, "aucun trade en 25 minutes, elle bloquait une place", True)
                 elif z["total"] < 0 and age > 1800 and mieux and max(mieux) > z["espoir"] + 0.02:
                     self.sortir(z, "une stratégie plus prometteuse prend sa place", True)
                 continue
@@ -653,10 +653,10 @@ class Barjot:
                         self.refuser(c, z, s, self.contexte(D, c, z, s), motif)
 
     def fiche(self, z, j):
-        z["par_jour"] = j["par_jour"]
+        z["par_jour"], z["cadence"] = j["par_jour"], self.labo.cadence(z["recette"])
         z["ailleurs"] = self.labo.ailleurs(z["recette"])
         z["souvenirs"], z["empreinte"] = self.labo.souvenirs(z["recette"]), [list(x) for x in sorted(self.labo.empreinte(z["recette"]))]
-        z["espoir"] = z["souvenirs"]["base"] * min(3, (j["par_jour"] / 60) ** 0.5)      # gain prudent par trade sur des prix non appris, avec un bonus au rythme
+        z["espoir"] = z["souvenirs"]["base"] * min(3, (j["par_jour"] / 60) ** 0.5) if z["souvenirs"]["base"] > 0 else z["souvenirs"]["base"]      # gain prudent par trade sur des prix non appris, avec un bonus au rythme
         z.update(note=j["note"], appris=j["appris"][1], attendu=j["controle"][1], forte=self.labo.solide(j), champion=self.labo.solide(j) and z["direct"][2] >= 20 and z["direct"][0] >= 2)
 
     def renoter(self):
@@ -909,7 +909,7 @@ def main():
     a.remplir()                                          # le banc d'essai profite des 3 minutes de recherche
     m.suivre()
     dernier = affiche = note = time.time()
-    sauve = 0
+    sauve = appoint = 0
     travail = envoi = None
     while time.time() < debut + heures * 3600 and not stop:
         t = time.time()
@@ -919,7 +919,9 @@ def main():
         if t - affiche >= 10:
             affiche = t
             a.ecran()
-        if t - note >= 900 and (travail is None or travail.done()):
+        if a.rythme() < RYTHME and t - max(note, appoint) >= 180 and t - note < 840 and (travail is None or travail.done()):
+            appoint, travail = t, fils.submit(a.remplir)     # pas assez de trades : il cherche du renfort toutes les 3 minutes
+        elif t - note >= 900 and (travail is None or travail.done()):
             if travail and travail.exception():
                 fond(f"labo : {travail.exception()}")
             note, travail = t, fils.submit(a.renoter)

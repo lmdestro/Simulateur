@@ -493,11 +493,27 @@ class Labo:
                 notes.append(j is not None and j["appris"][1] > 0 and j["controle"][1] > 0)
         return sum(notes) >= 6
 
+    def cadence(self, r, heures=4):
+        """Trades par heure sur les dernières heures de vrais prix : le marché du moment, pas la moyenne de deux semaines."""
+        q = rejouer(r, self.D, self.couts)[0]
+        return float((q > self.D.n - 1 - heures * 3600 // PAS).sum() / heures)
+
     def actives(self, n, deja=()):
-        """Les stratégies fréquentes les plus prometteuses, une par idée, même si elles n'ont pas réussi l'examen."""
+        """Les stratégies fréquentes les plus prometteuses qui jouent en ce moment, et à des moments différents les unes des autres."""
         with self.verrou:
             t = [x for x in self.vrais.values() if x[1]["par_jour"] >= SOUVENT and x[1]["idee"] not in deja]
-        return [dict(r) for r, _ in divers(t, n, 1)]
+        res, vues = [], []
+        for r, _ in divers(t, 250, 1):
+            if self.cadence(r) < 1:
+                continue
+            e = self.empreinte(r)
+            if any(self.clones(e, v) for v in vues):
+                continue
+            vues.append(e)
+            res.append(dict(r))
+            if len(res) >= n:
+                break
+        return res
 
     def candidates(self, n, deja=(), vrai=True):
         """Stratégies rentables partout, régulières et robustes, une seule par idée."""
