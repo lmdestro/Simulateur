@@ -1,6 +1,6 @@
 # Conscience du bot
 
-97 trades vécus, 52 échecs expliqués, 0 règles en vigueur.
+99 trades vécus, 54 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,7 +20,9 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 17:24 | ETH Long | -7.91 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
+| 17:30 | ETH Long | -7.76 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
+| 17:29 | ETH Long | -7.53 $ | il était en gain (+0.02 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
+| 17:24 | ETH Long | -7.91 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
 | 17:19 | BTC Short (sans argent) | -4.00 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop |  |
 | 17:10 | ETH Long | -7.53 $ | il était en gain (+0.03 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
 | 17:10 | ETH Long | -7.60 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
@@ -95,10 +97,10 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | Situation | Trades | Moyenne |
 |---|---|---|
 | création modèle complet + volatilité (ATR) sur ETH | 3 | -0.230 % |
+| modèle complet suivi sur ETH | 3 | -0.155 % |
+| modèle complet suivi avec volume fort | 4 | -0.154 % |
+| modèle complet suivi contre la tendance | 4 | -0.154 % |
+| modèle complet suivi en marché agité | 4 | -0.154 % |
+| modèle complet suivi entre 16 h et 20 h | 4 | -0.154 % |
 | création modèle complet + volatilité (ATR) en marché normal | 4 | -0.115 % |
 | création modèle complet + volatilité (ATR) sans tendance | 6 | -0.108 % |
-| création modèle complet + volatilité (ATR) avec volume fort | 8 | -0.094 % |
-| création modèle complet + volatilité (ATR) entre 12 h et 16 h | 8 | -0.094 % |
-| ETH short | 6 | -0.090 % |
-| création accélération du flux + chiffre rond à contre-pied sur ETH | 3 | -0.074 % |
-| création modèle complet + volatilité (ATR) en marché agité | 4 | -0.072 % |
