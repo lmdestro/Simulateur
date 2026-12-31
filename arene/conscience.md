@@ -1,6 +1,6 @@
 # Conscience du bot
 
-93 trades vécus, 50 échecs expliqués, 0 règles en vigueur.
+95 trades vécus, 51 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,7 +20,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 17:10 | ETH Long | -7.53 $ | il était en gain (+0.03 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop |  |
+| 17:19 | BTC Short (sans argent) | -4.00 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était agité et a touché le stop |  |
+| 17:10 | ETH Long | -7.53 $ | il était en gain (+0.03 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
 | 17:10 | ETH Long | -7.60 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | stop trop serré, le prix est reparti du bon côté |
 | 17:06 | BTC Long | -10.75 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
 | 16:57 | BTC Long | -7.50 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes ; le marché était agité et a touché le stop | bonne sortie, ça a encore baissé contre lui |
@@ -85,8 +86,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | création Bollinger + pente de régression sur ETH | 4 | +0.045 % |
 | création Bollinger + Ichimoku + heure de la journée (UTC, divisée par 2) + mèches sans tendance | 3 | +0.021 % |
 | création Bollinger + pente de régression entre 12 h et 16 h | 7 | +0.017 % |
-| création accélération du flux + chiffre rond à contre-pied contre la tendance | 3 | +0.015 % |
-| Chaikin à contre-pied sans tendance | 4 | +0.014 % |
+| création VWAP + élan sur BTC | 4 | +0.017 % |
+| volume normal avec la tendance | 14 | +0.016 % |
 
 ## Ce qu'il surveille
 
