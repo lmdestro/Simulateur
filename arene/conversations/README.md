@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [31/12 à 05:59 : les sorties](2026-12-31_05h59.md)
 - [31/12 à 04:56 : les niveaux de prix](2026-12-31_04h56.md)
 - [31/12 à 03:52 : les heures de la journée](2026-12-31_03h52.md)
 - [31/12 à 03:08 : le Bitcoin et les autres cryptos](2026-12-31_03h08.md)
@@ -26,6 +27,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Suivre une crypto montrant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec un filtre de volatilité et une corrélation avec le volume | jouer contre (pente de régression 20 min et VWAP 5 min) | 0 % | 0 % |
+| ❌ réfutée | Suivre une crypto montrant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec un filtre de volatilité. | jouer contre (pente de régression 20 min et flux d'ordres 120 min) | 0 % | 0 % |
+| ❌ réfutée | Suivre une crypto montrant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier. | jouer contre (pente de régression 20 min et moyennes mobiles 120 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec des seuils ajustés dynamiquement par rapportaux | jouer contre (mèches 30 min et suite de bougies 60 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec des seuils ajustés dynamiquement par rapportaux | jouer contre (VWAP 5 min et mèches 30 min) | 3 % | 0 % |
 | ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec des seuils ajustés dynamiquement par rapportaux | jouer contre (moyennes mobiles 10 min et VWAP 5 min) | 0 % | 0 % |
@@ -83,6 +87,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Filtrer les entrées pour éviter les fausses pistes et se concentrer sur les signaux forts de tendance. | suivre (cassure (Donchian) 60 min ou bougie englobante 30 min) | 3 % | 0 % |
 | ❌ réfutée | Utiliser des indicateurs pour identifier les moments propices à entrer dans la tendance haussière du Bitcoin. | suivre (suite de bougies 30 min ou accélération du flux 10 min) | 0 % | 0 % |
 | ❌ réfutée | Diversifier les actifs pour réduire les risques et profiter des tendances haussières de différentes cryptomonnaies. | suivre (divergence prix et volume 30 min ou Ichimoku 60 min) | 0 % | 0 % |
-| ❌ réfutée | Tester la stratégie sur XRP et DOT pour diversifier les tests et valider la pertinence de la stratégie. | jouer contre (élan du Bitcoin 60 min ou écart au Bitcoin 30 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser l'Ichimoku pour détecter les signaux de retournement de tendance plus précis lors de la diminution du volume. | jouer contre (Ichimoku 60 min ou accélération du flux 30 min) | 3 % | 0 % |
-| ❌ réfutée | Test sur des actifs comme BTC et ETH, avec des objectifs de profit plus élevés (1.5%) et des seuils de stop et suiveur ajustés (stop 0.8%, suiveur 1.2%). | jouer contre (élan du Bitcoin 60 min ou bougie englobante 30 min) | 0 % | 0 % |
