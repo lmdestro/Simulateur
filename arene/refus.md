@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-710 refus suivis jusqu'au bout : 345.0 auraient gagné, 365.0 auraient perdu. 117 encore suivis.
+719 refus suivis jusqu'au bout : 351.0 auraient gagné, 368.0 auraient perdu. 108 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,8 +8,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| filtre de volume | 227 | 127.0 | +0.27 % | ➖ ça ne change presque rien |
-| stratégie non validée sur cette crypto | 213 | 101.0 | +0.10 % | ➖ ça ne change presque rien |
+| filtre de volume | 230 | 127.0 | +0.26 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 219 | 107.0 | +0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 173 | 79.0 | +0.06 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 51 | 22.0 | -0.13 % | ⏳ trop tôt (7/12 moments) |
 | confirmation absente | 26 | 13.0 | +0.16 % | ⏳ trop tôt (8/12 moments) |
@@ -26,6 +26,15 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 06:06 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▂▄▂▁▁█▇▅▅ | 🟢 +8.11 $ | il est monté à +1.03 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
+| 31/12 06:06 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▂▄▂▁▁█▇▅▅ | 🟢 +8.05 $ | il a d'abord reculé de 0.33 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 31/12 06:06 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▃▄▂▁▁█▇▅▅ | 🟢 +7.57 $ | il a d'abord reculé de 0.44 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 31/12 06:06 | HYPE Short (banc) | filtre de volume | ▆▆▇▅███▇██▇█▇▃▂▁ | 🔴 -19.79 $ | il a d'abord donné +0.48 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
+| 31/12 06:04 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▂▁▁▇█ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 31/12 06:04 | ZAMA Short (banc) | stratégie non validée sur cette crypto | ▂▃▂▁▁▇█ | 🟢 +32.25 $ | il a d'abord reculé de 0.33 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 31/12 06:04 | ZAMA Short (B27) | stratégie non validée sur cette crypto | ▂▃▂▁▁▇█ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 31/12 06:03 | MORPHO Short (banc) | filtre de volume | ██▇▇▆▆▆▆▅▅▄▃▃▃▂▁ | 🔴 -34.39 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
+| 31/12 06:03 | MORPHO Short (A15) | filtre de volume | ██▇▇▆▆▆▆▅▅▄▃▃▃▂▁ | 🔴 -34.39 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
 | 31/12 06:01 | BNB Short (banc) | signal un peu trop faible | ██▆█▃▄▂▃▃▁▇▇█▄▁▁ | 🔴 -13.51 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume normal |
 | 31/12 05:58 | S Short (banc) | stratégie non validée sur cette crypto | ▆▇▇▇▅▆▆▇███▇▇▆▆▁ | 🔴 -29.61 $ | il a d'abord donné +0.47 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 31/12 05:58 | S Short (banc) | stratégie non validée sur cette crypto | ▆▇▇▇▄▆▆▇███▇▇▅▅▁ | 🔴 -22.59 $ | il a d'abord donné +0.48 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
@@ -97,12 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 03:48 | ETH Short (banc) | filtre de volume | ▁▁▆██▇▆▆▆▅▅▄▄▄▆▃ | 🟢 +5.91 $ | il est monté à +1.28 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 31/12 03:48 | ETH Short (banc) | filtre de volume | ▁▁▆██▇▆▆▆▅▅▄▄▄▆▂ | 🟢 +5.56 $ | il est monté à +1.28 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 31/12 03:47 | ETH Short (banc) | filtre de volume | ▁▁▆███▆▆▆▅▄▄▄▃▅▃ | 🟢 +5.96 $ | il est monté à +1.27 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 31/12 03:37 | UNI Short (banc) | stratégie non validée sur cette crypto | ▃▄▁▁▁▃▅█████▇▆█▇ | 🟢 +16.78 $ | il a d'abord reculé de 0.57 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
-| 31/12 03:37 | SOL Short (banc) | stratégie pas encore admise | ▁▁▁▁▁▂▅██▇█▇▆▆▅▆ | 🟢 +20.20 $ | il a d'abord reculé de 0.40 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
-| 31/12 03:36 | TRX Long (banc) | signal un peu trop faible | ▇▆▂▂▂▃▃▁▃▄██▄▅▆▆ | 🔴 -3.42 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume normal |
-| 31/12 03:34 | BTC Short (B25) | filtre de volume | ▁▂▃▅▇█▆▄▆▂▂▂▃▁▁▄ | 🟢 +3.46 $ | il est monté à +0.62 %, puis en a rendu une partie ; sans tendance, marché agité, volume fort |
-| 31/12 03:33 | UNI Short (banc) | stratégie non validée sur cette crypto | ▃▄▁▁▁▁▄▆▇▇██▇▆▅█ | 🟢 +16.53 $ | il a d'abord reculé de 0.58 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
-| 31/12 03:33 | LINK Short (banc) | stratégie pas encore admise | ▃▃▁▁▁▂▆▇█▇██▇▇▇▇ | 🟢 +14.69 $ | il a d'abord reculé de 0.62 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
-| 31/12 03:33 | XRP Short (banc) | signal un peu trop faible | ▄▃▂▁▁▁▅▇█▇██▇▇▆▆ | 🟢 +3.16 $ | il a d'abord reculé de 0.83 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
-| 31/12 03:33 | UNI Short (banc) | stratégie non validée sur cette crypto | ▃▄▁▁▁▁▄▆▇▇██▇▆▅█ | 🟢 +16.78 $ | il a d'abord reculé de 0.57 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
-| 31/12 03:33 | LINK Short (banc) | stratégie pas encore admise | ▃▃▁▁▁▂▆▇█▇██▇▇▇▇ | 🟢 +14.94 $ | il a d'abord reculé de 0.61 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
