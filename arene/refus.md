@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-849 refus suivis jusqu'au bout : 402.0 auraient gagné, 447.0 auraient perdu. 49 encore suivis.
+850 refus suivis jusqu'au bout : 403.0 auraient gagné, 447.0 auraient perdu. 48 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -12,7 +12,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | filtre de volume | 260 | 143.0 | +0.24 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 197 | 88.0 | +0.03 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
-| confirmation absente | 34 | 17.0 | +0.17 % | ⏳ trop tôt (10/12 moments) |
+| confirmation absente | 35 | 18.0 | +0.18 % | ⏳ trop tôt (11/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | filtre de tendance | 8 | 1 | -0.36 % | ⏳ trop tôt (5/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 31/12 11:08 | MET Long (A17) | confirmation absente | ▄▅▄▄▃▁▁▂▅▅▇█▇▇▇█ | 🟢 +19.65 $ | il a d'abord reculé de 0.65 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
 | 31/12 10:50 | AAVE Short (A18) | signal un peu trop faible | ███▅▄▃▃▃▃▃▃▃▃▃▂▁ | 🔴 -16.52 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
 | 31/12 10:47 | LDO Long (B27) | signal un peu trop faible | ▆█▇▆██▆▅▆▅▅▅▅▇▃▁ | 🔴 -26.03 $ | il a d'abord donné +0.58 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 31/12 10:39 | CAKE Short (A15) | filtre de volume | ▁▃▁▂▁▁▁▂▅▆▃▄█▇▅█ | 🟢 +22.32 $ | il est monté à +1.27 %, puis en a rendu une partie ; sans tendance, marché normal, volume normal |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 06:51 | BCH Short (B26) | stratégie non validée sur cette crypto | ▁▆▇██▇▅▆▅▅▅▇▆▄▄▄ | 🟢 +14.12 $ | il est monté à +1.66 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 31/12 06:47 | ADA Short (B26) | pause après des pertes | ▁▁▇█▆▇▅█▇▄▄▅▆▅▆█ | 🟢 +33.89 $ | il est monté à +1.78 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 31/12 06:47 | XRP Short (B26) | signal un peu trop faible | ▁▂██▆▆▄█▆▆▄▅▆▅▆█ | 🟢 +27.74 $ | il est monté à +1.33 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 31/12 06:47 | BTC Short (B26) | signal un peu trop faible | ▁▄██▇▇▆█▇▅▃▃▄▂▃▄ | 🟢 +12.35 $ | il est monté à +1.58 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
