@@ -1,21 +1,23 @@
-# Solde : 863.10 $
+# Solde : 859.96 $
 
-Argent libre : **812.66 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 04:37.
+Argent libre : **812.91 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 04:42.
 
-✅ Trades gagnants : **75** &nbsp; ❌ Trades perdants : **81**
+✅ Trades gagnants : **76** &nbsp; ❌ Trades perdants : **82**
 
-Gain ou perte depuis le début, remises comprises : **-137.34 $**
+Gain ou perte depuis le début, remises comprises : **-137.09 $**
 
 ## Trades ouverts
 
 | Trade | Entrée → actuel | Misé | PNL |
 |---|---|---|---|
-| **ETH** Long x100 | 1 593.20 $ → 1 593.51 $ | 50 $ | 🟢 **+0.43 $** (+1 %) |
+| **ETH** Long x100 | 1 592.49 $ → 1 591.72 $ | 50 $ | 🔴 **-2.95 $** (-6 %) |
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 04:40 | **ETH** Long x100 | 🟢 **+0.48 $** (+1 %) |
+| 04:37 | **ETH** Long x100 | 🔴 **-0.23 $** (-0 %) |
 | 04:33 | **BTC** Short x100 | 🟢 **+4.27 $** (+9 %) |
 | 04:32 | **ETH** Long x100 | 🔴 **-4.22 $** (-8 %) |
 | 04:30 | **ETH** Long x100 | 🔴 **-2.87 $** (-6 %) |
@@ -24,8 +26,6 @@ Gain ou perte depuis le début, remises comprises : **-137.34 $**
 | 04:12 | **ETH** Long x100 | 🟢 **+0.26 $** (+1 %) |
 | 04:11 | **BTC** Long x100 | 🔴 **-4.00 $** (-8 %) |
 | 03:50 | **BTC** Short x100 | 🔴 **-2.81 $** (-6 %) |
-| 03:37 | **BTC** Long x100 | 🟢 **+1.71 $** (+3 %) |
-| 03:04 | **BTC** Short x100 | 🔴 **-0.04 $** (-0 %) |
 
 ## Entraînement sans argent
 
@@ -40,8 +40,8 @@ Gain ou perte depuis le début, remises comprises : **-137.34 $**
 | 18:00 | BTC Short (A2) | 🔴 -4.00 $ |
 | 17:51 | ETH Short (A2) | 🟢 +14.17 $ |
 
-🧠 [Sa conscience](conscience.md) : 97 échecs expliqués, 0 règles apprises, confiance en lui 34 %. Il s'entraîne sans argent.
+🧠 [Sa conscience](conscience.md) : 98 échecs expliqués, 0 règles apprises, confiance en lui 34 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 990 suivis jusqu'au bout, 537 auraient gagné, 453 auraient perdu. 4 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 995 suivis jusqu'au bout, 541 auraient gagné, 454 auraient perdu. 4 en cours.
 
 [Détails : historique, stratégies, corrections](details.md)
