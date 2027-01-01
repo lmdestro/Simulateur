@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1501 refus suivis jusqu'au bout : 556.0 auraient gagné, 945.0 auraient perdu. 120 encore suivis.
+1509 refus suivis jusqu'au bout : 557.0 auraient gagné, 952.0 auraient perdu. 146 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,12 +8,12 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 521 | 188.0 | -0.18 % | ➖ ça ne change presque rien |
-| filtre de volume | 414 | 177.0 | -0.03 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 523 | 189.0 | -0.18 % | ➖ ça ne change presque rien |
+| filtre de volume | 415 | 177.0 | -0.03 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 334 | 127.0 | -0.15 % | ➖ ça ne change presque rien |
-| stratégie pas encore admise | 103 | 28.0 | -0.43 % | ✅ il a raison de refuser |
+| stratégie pas encore admise | 107 | 28.0 | -0.45 % | ✅ il a raison de refuser |
 | confirmation absente | 74 | 32.0 | -0.04 % | ➖ ça ne change presque rien |
-| gain prévu trop faible | 27 | 0 | -0.74 % | ⏳ trop tôt (3/12 moments) |
+| gain prévu trop faible | 28 | 0 | -0.75 % | ⏳ trop tôt (3/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -27,6 +27,14 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 00:16 | ETH Long (banc) | stratégie pas encore admise | ▄▅▅▆▇▇▇██▇▆▄▅▄▃▁ | 🔴 -24.43 $ | il a d'abord donné +0.90 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 00:16 | SOL Long (banc) | stratégie pas encore admise | ▄▆▅▆▇▇▇██▇▇▄▄▃▃▁ | 🔴 -22.56 $ | il a d'abord donné +0.89 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 00:16 | ETH Long (banc) | stratégie pas encore admise | ▆█▅▅▆▇▇▇█▇▇▃▅▄▃▁ | 🔴 -32.19 $ | il a d'abord donné +0.55 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 00:16 | ETH Long (B27) | gain prévu trop faible | ▅▅▅▆▇▇▇██▇▆▄▅▄▃▁ | 🔴 -25.31 $ | il a d'abord donné +0.90 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 00:13 | SKY Long (banc) | filtre de volume | ▅▇▄▆▆▆▄██▆▅▁▂▃▁▁ | 🔴 -15.74 $ | il a d'abord donné +0.57 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 00:13 | UNI Long (banc) | stratégie non validée sur cette crypto | ▃▃▃▅▆▄▁██▃█▁▃▃▃▂ | 🔴 -5.84 $ | il a d'abord donné +0.84 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 00:13 | ETH Long (banc) | stratégie pas encore admise | ▄▅▄▆▇▆▆█▇▆▆▃▅▄▂▁ | 🔴 -17.96 $ | il a d'abord donné +0.89 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 00:13 | BCH Long (banc) | stratégie non validée sur cette crypto | ▁▃▂▅█▇▄██▆▇▁▃▁▁▂ | 🟢 +1.53 $ | il est monté à +1.00 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 02/01 00:08 | BCH Long (banc) | stratégie non validée sur cette crypto | ▁▃▂▅█▅▆██▆▇▇▂▃▁▁ | 🔴 -5.42 $ | il a d'abord donné +1.00 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 02/01 00:07 | CAKE Long (B28) | stratégie non validée sur cette crypto | ▆▇█▇▇▆██▇▅▅▃▃▃▃▁ | 🔴 -24.13 $ | il a d'abord donné +0.51 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 02/01 00:07 | DOGE Long (B28) | confirmation absente | █▇▆▆▆█▅▇▆▅▅▄▄▃▄▁ | 🔴 -21.74 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
@@ -99,11 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 23:42 | NIGHT Long (banc) | filtre de volume | ▅▇▇▇███▇▄▃▆▇▇▃▄▁ | 🔴 -23.15 $ | il a d'abord donné +0.81 %, puis s'est retourné ; contre la tendance, marché calme, volume faible |
 | 01/01 23:42 | WLD Long (banc) | signal un peu trop faible | ▄▆▆▄▆███▆▅▇▇▇▄▇▁ | 🔴 -22.90 $ | il a d'abord donné +0.95 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 23:42 | SUI Long (banc) | stratégie non validée sur cette crypto | ▁▂▂▂▃█▇▅▄▄███▄▇▂ | 🟢 +1.53 $ | il est monté à +1.11 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
-| 01/01 23:42 | NEAR Long (banc) | filtre de volume | ▅▄▆▅▇██▇▅▄▇▇▅▄▆▁ | 🔴 -22.81 $ | il a d'abord donné +0.76 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 01/01 23:42 | BTC Long (banc) | stratégie pas encore admise | ▆▅▄▄▅▇▇▆▆▆███▆▇▁ | 🔴 -22.33 $ | il a d'abord donné +0.50 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 01/01 23:42 | DOGE Long (banc) | stratégie pas encore admise | ▆█▄▅▄▆▇▆▆▅▆▇▆▅▅▁ | 🔴 -32.44 $ | il a d'abord donné +0.46 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 01/01 23:42 | BTC Long (banc) | signal un peu trop faible | █▅▅▄▆██▇▆▆███▆▇▁ | 🔴 -32.16 $ | il a d'abord donné +0.15 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 01/01 23:42 | NEAR Long (banc) | filtre de volume | ▅▅▆▆▇███▅▄▇█▆▄▆▁ | 🔴 -29.24 $ | il a d'abord donné +0.74 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 01/01 23:42 | NIGHT Long (banc) | filtre de volume | ▅▇▇▇███▇▄▃▆▇▆▃▄▁ | 🔴 -22.55 $ | il a d'abord donné +0.81 %, puis s'est retourné ; contre la tendance, marché calme, volume faible |
-| 01/01 23:42 | NEAR Long (banc) | filtre de volume | ▅▄▆▅▇██▇▅▃▇▇▅▄▆▁ | 🔴 -22.21 $ | il a d'abord donné +0.75 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 01/01 23:42 | BTC Long (banc) | stratégie pas encore admise | ▅▅▄▄▅▇▇▆▆▆███▆▇▁ | 🔴 -21.73 $ | il a d'abord donné +0.49 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
