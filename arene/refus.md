@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-911 refus suivis jusqu'au bout : 425.0 auraient gagné, 486.0 auraient perdu. 84 encore suivis.
+918 refus suivis jusqu'au bout : 425.0 auraient gagné, 493.0 auraient perdu. 77 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,10 +9,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 296 | 135.0 | +0.04 % | ➖ ça ne change presque rien |
-| filtre de volume | 275 | 149.0 | +0.22 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 217 | 95.0 | +0.00 % | ➖ ça ne change presque rien |
+| filtre de volume | 278 | 149.0 | +0.21 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 220 | 95.0 | -0.01 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
-| confirmation absente | 42 | 20.0 | +0.02 % | ➖ ça ne change presque rien |
+| confirmation absente | 43 | 20.0 | -0.01 % | ➖ ça ne change presque rien |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -26,6 +26,13 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 12:19 | ENA Short (banc) | filtre de volume | █▆█▆▄▃▂▃▁ | 🔴 -22.68 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
+| 01/01 12:19 | ENA Short (banc) | filtre de volume | █▅█▅▄▂▁▃▁ | 🔴 -20.55 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
+| 01/01 12:19 | ENA Short (banc) | filtre de volume | █▅█▅▄▂▂▃▁ | 🔴 -22.13 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
+| 01/01 12:16 | NEAR Short (banc) | confirmation absente | ▆▆▆▆▅▇█████▅▆▄▄▁ | 🔴 -22.78 $ | il a d'abord donné +0.40 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 01/01 12:16 | ICP Short (banc) | signal un peu trop faible | █▇▇█▇▇▇▇█▅▃▂▄▃▂▁ | 🔴 -22.60 $ | il a d'abord donné +0.23 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
+| 01/01 12:16 | ICP Short (banc) | signal un peu trop faible | █▇▇█▇▇▇▇█▅▃▂▄▃▂▁ | 🔴 -22.05 $ | il a d'abord donné +0.23 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
+| 01/01 12:15 | ICP Short (banc) | signal un peu trop faible | █▆▆█▆▆▇▆█▅▂▂▂▂▂▁ | 🔴 -20.47 $ | il a d'abord donné +0.23 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
 | 01/01 12:14 | LDO Short (B27) | signal un peu trop faible | █▇▃▆▆█▆▆▅▆▄▃▅▃▃▁ | 🔴 -27.25 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché calme, volume fort |
 | 01/01 12:11 | LDO Short (banc) | signal un peu trop faible | █▇▆▅▅▆▇▆▆▅▅▃▂▅▂▁ | 🔴 -22.84 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché calme, volume fort |
 | 01/01 12:11 | LDO Short (banc) | signal un peu trop faible | █▇▆▅▅▆▇▆▆▅▅▃▂▅▂▁ | 🔴 -22.84 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché calme, volume fort |
@@ -99,10 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 10:27 | INJ Long (A18) | filtre de tendance | ██▇▆▄▆▄▆▅▂▂▄▁ | 🔴 -16.62 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
 | 31/12 10:25 | LDO Long (A18) | filtre de tendance | ███▇▄▃▆▄▄▄▁▂ | 🔴 -17.23 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume faible |
 | 31/12 10:22 | BNB Short (A15) | filtre de volume | ▂▂▅▁▁▂▁▄▄▇▆▄▄▅▅█ | 🟢 +16.96 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
-| 31/12 10:20 | VIRTUAL Long (A18) | filtre de tendance | ███▂▁▁ | 🔴 -17.08 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume faible |
-| 31/12 10:20 | PYTH Long (A18) | signal un peu trop faible | ▇█▆▅▅▂▁▁ | 🔴 -17.07 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume faible |
-| 31/12 10:13 | HYPE Short (B27) | filtre de volume | ▂▂▃▃▅▃▁▄▄▆▆▇▆▇▇█ | 🟢 +24.87 $ | il est monté à +1.31 %, puis en a rendu une partie ; sans tendance, marché normal, volume normal |
-| 31/12 10:12 | AVAX Short (A15) | signal un peu trop faible | ▅▅▅▁▁▆▃▂▃▄▇▃▂█▆█ | 🟢 +9.82 $ | il a d'abord reculé de 0.61 % avant de repartir du bon côté ; sans tendance, marché agité, volume fort |
-| 31/12 09:33 | ZAMA Long (banc) | filtre de volume | ▁▁▁▆▅▇▅█ | 🟢 +44.10 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
-| 31/12 09:30 | ZAMA Short (banc) | stratégie non validée sur cette crypto | █▁▁ | 🔴 -22.73 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 31/12 09:30 | ZAMA Short (banc) | stratégie non validée sur cette crypto | █▁▂ | 🔴 -20.60 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
