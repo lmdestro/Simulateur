@@ -16,7 +16,7 @@ Chaque idée est jugée sur 8 ans de vrais prix, avec les frais d'OKX. La derni�
 | À l'ouverture de Londres, le prix sort de la fourchette de la nuit puis y rentre : jouer le retour 6 h. | 🪦 perdante une fois les frais payés | 1638 | 47 % | rien encore |
 | Mouvement de plus de 3 % pendant le week-end : jouer le retour 24 h à partir du dimanche soir. | 🪦 perdante une fois les frais payés | 322 | 50 % | rien encore |
 | Le prix du dimanche soir est à plus de 1 % de la clôture de Chicago du vendredi : jouer le retour 24 h. | 🪦 perdante une fois les frais payés | 281 | 45 % | rien encore |
-| Le prix dépasse un nombre rond puis clôture de l'autre côté : jouer le retour 8 h. | 🪦 perdante une fois les frais payés | 2585 | 47 % | rien encore |
+| Le prix dépasse un nombre rond puis clôture de l'autre côté : jouer le retour 8 h. | 🪦 perdante une fois les frais payés | 2585 | 47 % | 1 trades, -4.98 $ |
 | Le prix casse franchement un nombre rond avec du volume : suivre 12 h. | 🪦 perdante une fois les frais payés | 2272 | 43 % | rien encore |
 | Nouveau plus haut de 20 jours en fin de journée : suivre 5 jours. | ⏳ seulement 14 cas cachés sur 30 | 145 | 52 % | rien encore |
 | Nouveau plus bas de 20 jours en fin de journée : vendre 5 jours. | 🪦 pas assez de cas : 85 sur 90 | 85 | 48 % | rien encore |
