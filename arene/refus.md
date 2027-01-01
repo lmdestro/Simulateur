@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1543 refus suivis jusqu'au bout : 577.0 auraient gagné, 966.0 auraient perdu. 144 encore suivis.
+1548 refus suivis jusqu'au bout : 577.0 auraient gagné, 971.0 auraient perdu. 139 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,9 +8,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 539 | 202.0 | -0.16 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 543 | 202.0 | -0.16 % | ➖ ça ne change presque rien |
 | filtre de volume | 426 | 180.0 | -0.04 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 339 | 131.0 | -0.15 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 340 | 131.0 | -0.15 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 108 | 28.0 | -0.45 % | ✅ il a raison de refuser |
 | confirmation absente | 74 | 32.0 | -0.04 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 29 | 0 | -0.76 % | ⏳ trop tôt (3/12 moments) |
@@ -27,6 +27,11 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 00:55 | LUNC Long (banc) | signal un peu trop faible | ██▇▅███▅▅▆▆▄▅▄▅▁ | 🔴 -23.46 $ | il a d'abord donné +0.23 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
+| 02/01 00:54 | LUNC Long (banc) | stratégie non validée sur cette crypto | ██▇▅███▅▅▆▆▄▅▄▅▁ | 🔴 -22.88 $ | il a d'abord donné +0.23 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
+| 02/01 00:54 | LUNC Long (banc) | stratégie non validée sur cette crypto | ██▇▄███▄▅▅▆▄▅▄▅▁ | 🔴 -22.28 $ | il a d'abord donné +0.23 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
+| 02/01 00:54 | LUNC Long (banc) | stratégie non validée sur cette crypto | ██▇▄███▄▅▅▆▃▅▃▅▁ | 🔴 -21.73 $ | il a d'abord donné +0.23 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
+| 02/01 00:54 | LUNC Long (banc) | stratégie non validée sur cette crypto | ██▆▄███▄▄▅▅▃▄▃▄▁ | 🔴 -20.22 $ | il a d'abord donné +0.20 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 02/01 00:44 | HYPE Short (banc) | stratégie non validée sur cette crypto | ▁▁▁▄▅▅▄▆▃▄▅█████ | 🟢 +32.22 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume normal |
 | 02/01 00:38 | UNI Short (banc) | stratégie non validée sur cette crypto | ▁▁▂▂▃▂▅▃▅▇▂▂▇█▇▇ | 🟢 +11.98 $ | il est monté à +0.74 %, puis en a rendu une partie ; sans tendance, marché agité, volume fort |
 | 02/01 00:37 | QNT Short (banc) | signal un peu trop faible | ▂▄▂▁▄▆█▆▅▆▆▄▅██▆ | 🟢 +13.88 $ | il a d'abord reculé de 0.49 % avant de repartir du bon côté ; avec la tendance, marché agité, volume fort |
@@ -102,8 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 23:43 | LINK Long (B27) | gain prévu trop faible | ▅▅▅▅▆██▇▆▆███▆▇▁ | 🔴 -25.45 $ | il a d'abord donné +0.75 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 23:43 | BNB Long (B27) | gain prévu trop faible | ▆▆▅▅▅█▇▆▆▇███▇█▁ | 🔴 -25.56 $ | il a d'abord donné +0.42 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 23:42 | DOGE Long (banc) | signal un peu trop faible | ▇████▁▂ | 🔴 -24.66 $ | il a d'abord donné +0.29 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
-| 01/01 23:42 | AVAX Long (banc) | filtre de volume | ▆▆▇▇▇██▇▇▇▇▇▁▁ | 🔴 -22.53 $ | il a d'abord donné +0.48 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 01/01 23:42 | XPL Long (banc) | stratégie non validée sur cette crypto | █▇▆█▆▇██▇▇▇▆▆▁▃ | 🔴 -32.67 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 01/01 23:42 | DOGE Long (banc) | signal un peu trop faible | ▆▆▇▇▇██▇▇█▇▇▁▁ | 🔴 -29.01 $ | il a d'abord donné +0.46 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
-| 01/01 23:42 | AVAX Long (banc) | filtre de volume | ▅▆▇▇▇██▇▇▇▇▇▁▁ | 🔴 -21.93 $ | il a d'abord donné +0.48 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 01/01 23:42 | DOGE Long (banc) | signal un peu trop faible | ▇████▁▂ | 🔴 -21.98 $ | il a d'abord donné +0.29 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
