@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1172 refus suivis jusqu'au bout : 522.0 auraient gagné, 650.0 auraient perdu. 48 encore suivis.
+1173 refus suivis jusqu'au bout : 522.0 auraient gagné, 651.0 auraient perdu. 64 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 411 | 177.0 | -0.04 % | ➖ ça ne change presque rien |
 | filtre de volume | 344 | 171.0 | +0.12 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 270 | 115.0 | -0.04 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 271 | 115.0 | -0.04 % | ➖ ça ne change presque rien |
 | confirmation absente | 62 | 30.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 57 | 25.0 | -0.11 % | ⏳ trop tôt (10/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 20:32 | QNT Short (B28) | signal un peu trop faible | ▄█▁▄ | 🔴 -2.22 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
 | 01/01 20:28 | INJ Short (banc) | signal un peu trop faible | ▁▂▃▂▄▄▂▁▄▇▅██▇▇▆ | 🟢 +10.06 $ | il est monté à +0.80 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
 | 01/01 20:23 | QNT Short (banc) | stratégie non validée sur cette crypto | █▁▃ | 🔴 -23.02 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
 | 01/01 20:23 | QNT Short (banc) | stratégie non validée sur cette crypto | █▁▁ | 🔴 -29.45 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 17:11 | DASH Long (banc) | signal un peu trop faible | ▁▁▃▁▁▃▂▄▇▄▆▄▄▆▅█ | 🟢 +33.17 $ | il a d'abord reculé de 0.39 % avant de repartir du bon côté ; contre la tendance, marché calme, volume normal |
 | 01/01 17:11 | AAVE Short (banc) | stratégie non validée sur cette crypto | ▅█▇▇▇▆▆▅▅▄▅▄▄▃▃▁ | 🔴 -32.33 $ | il a d'abord donné +1.02 %, puis s'est retourné ; avec la tendance, marché calme, volume fort |
 | 01/01 17:09 | HYPE Short (banc) | signal un peu trop faible | ▁▃▇█▆▇▄▃▃▅▅▄▄▄▄▃ | 🟢 +7.53 $ | il est monté à +1.09 %, puis en a rendu une partie ; avec la tendance, marché calme, volume fort |
-| 01/01 17:02 | AAVE Long (banc) | signal un peu trop faible | ▁▁▃▂▂▃▃▄▅▆▅▆▇▆▇█ | 🟢 +33.18 $ | il a d'abord reculé de 0.48 % avant de repartir du bon côté ; contre la tendance, marché calme, volume fort |
