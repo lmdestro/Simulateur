@@ -1,21 +1,22 @@
-# Solde : 865.02 $
+# Solde : 864.76 $
 
-Argent libre : **813.58 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 05:28.
+Argent libre : **814.73 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 05:33.
 
-✅ Trades gagnants : **78** &nbsp; ❌ Trades perdants : **85**
+✅ Trades gagnants : **79** &nbsp; ❌ Trades perdants : **85**
 
-Gain ou perte depuis le début, remises comprises : **-136.42 $**
+Gain ou perte depuis le début, remises comprises : **-135.27 $**
 
 ## Trades ouverts
 
 | Trade | Entrée → actuel | Misé | PNL |
 |---|---|---|---|
-| **ETH** Short x100 | 1 592.95 $ → 1 592.32 $ | 50 $ | 🟢 **+1.44 $** (+3 %) |
+| **ETH** Short x100 | 1 591.55 $ → 1 591.38 $ | 50 $ | 🟢 **+0.03 $** (+0 %) |
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 05:30 | **ETH** Short x100 | 🟢 **+1.15 $** (+2 %) |
 | 05:24 | **ETH** Short x100 | 🔴 **-0.02 $** (-0 %) |
 | 05:19 | **BTC** Short x100 | 🔴 **-2.66 $** (-5 %) |
 | 04:54 | **ETH** Short x100 | 🟢 **+1.95 $** (+4 %) |
@@ -25,7 +26,6 @@ Gain ou perte depuis le début, remises comprises : **-136.42 $**
 | 04:37 | **ETH** Long x100 | 🔴 **-0.23 $** (-0 %) |
 | 04:33 | **BTC** Short x100 | 🟢 **+4.27 $** (+9 %) |
 | 04:32 | **ETH** Long x100 | 🔴 **-4.22 $** (-8 %) |
-| 04:30 | **ETH** Long x100 | 🔴 **-2.87 $** (-6 %) |
 
 ## Entraînement sans argent
 
@@ -42,6 +42,6 @@ Gain ou perte depuis le début, remises comprises : **-136.42 $**
 
 🧠 [Sa conscience](conscience.md) : 101 échecs expliqués, 0 règles apprises, confiance en lui 34 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 1022 suivis jusqu'au bout, 557 auraient gagné, 465 auraient perdu. 2 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 1026 suivis jusqu'au bout, 560 auraient gagné, 466 auraient perdu. 4 en cours.
 
 [Détails : historique, stratégies, corrections](details.md)
