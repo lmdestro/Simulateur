@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [01/01 à 15:13 : les sorties](2027-01-01_15h13.md)
 - [01/01 à 14:01 : les niveaux de prix](2027-01-01_14h01.md)
 - [01/01 à 12:48 : les heures de la journée](2027-01-01_12h48.md)
 - [01/01 à 11:34 : le Bitcoin et les autres cryptos](2027-01-01_11h34.md)
