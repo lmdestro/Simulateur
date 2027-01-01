@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [01/01 à 14:01 : les niveaux de prix](2027-01-01_14h01.md)
 - [01/01 à 12:48 : les heures de la journée](2027-01-01_12h48.md)
 - [01/01 à 11:34 : le Bitcoin et les autres cryptos](2027-01-01_11h34.md)
 - [31/12 à 12:25 : la volatilité](2026-12-31_12h25.md)
@@ -35,6 +36,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | jouer contre (cassure (Donchian) 10 min et Bollinger 60 min) | 0 % | 0 % |
+| ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | jouer contre (cassure (Donchian) 10 min et VWAP 120 min) | 0 % | 0 % |
+| ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec des seuils ajustés dynamiquement par rapport (j | jouer contre (chiffre rond 30 min et moyennes mobiles 10 min) | 0 % | 3 % |
 | ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | suivre (Bollinger 60 min ou écart au Bitcoin 600 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | suivre (RSI 60 min ou écart au Bitcoin 600 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | suivre (Chaikin 300 min ou écart au Bitcoin 600 min) | 0 % | 0 % |
@@ -92,6 +96,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Combiner des indicateurs de tendance et de volume pour confirmer la direction de la tendance et ajuster les objectifs de profit. | suivre (moyennes mobiles 120 min ou Chaikin 300 min) | 0 % | 0 % |
 | ❌ réfutée | Intégrer le volume importants (Chaikin Money Flow) pour confirmer la direction de la tendance et ajuster les objectifs de profit. | suivre (Chaikin 300 min ou moyennes mobiles 120 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser l'Ichimoku et les moyennes mobiles pour confirmer la direction de la tendance et ajuster les objectifs de profit en fonction de la volatilité. | suivre (DMI 300 min ou Ichimoku 20 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser la pente de régression des bougies pour déterminer les supports et résistances. | jouer contre (pente de régression 30 min et Bollinger 20 min) | 3 % | 0 % |
-| ❌ réfutée | Utiliser l'ADL (Accumulation Distribution Line) pour confirmer les supports et résistances. | jouer contre (moyennes mobiles 120 min et VWAP 5 min) | 0 % | 0 % |
-| ❌ réfutée | Identifier dynamiquement les supports et résistances à l'aide de l'Ichimoku et du RSI. | jouer contre (bougie englobante 120 min et pente de régression 5 min) | 0 % | 0 % |
