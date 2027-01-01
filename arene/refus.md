@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1125 refus suivis jusqu'au bout : 509.0 auraient gagné, 616.0 auraient perdu. 91 encore suivis.
+1129 refus suivis jusqu'au bout : 510.0 auraient gagné, 619.0 auraient perdu. 61 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,8 +8,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 386 | 173.0 | +0.01 % | ➖ ça ne change presque rien |
-| filtre de volume | 334 | 166.0 | +0.12 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 389 | 174.0 | +0.00 % | ➖ ça ne change presque rien |
+| filtre de volume | 335 | 166.0 | +0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 260 | 112.0 | -0.02 % | ➖ ça ne change presque rien |
 | confirmation absente | 60 | 29.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 57 | 25.0 | -0.11 % | ⏳ trop tôt (10/12 moments) |
@@ -26,6 +26,10 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 18:29 | QNT Short (banc) | stratégie non validée sur cette crypto | ▇▅█▆▇▅▅▇▅▆▆▇▇▇▃▁ | 🔴 -22.75 $ | il a d'abord donné +0.19 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 01/01 18:29 | QNT Short (banc) | stratégie non validée sur cette crypto | ▇▆█▇▇▆▆▇▆▆▆▇▇▇▄▁ | 🔴 -29.17 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
+| 01/01 18:29 | NEAR Short (banc) | filtre de volume | ▅▅▇█▆█▇▇▇▅▅▆▅▂▁ | 🔴 -18.72 $ | il a d'abord donné +0.41 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
+| 01/01 18:29 | TRX Short (banc) | stratégie non validée sur cette crypto | ▁▅▇▇▇▇▇▇▇███▇▆▇▇ | 🟢 +11.29 $ | il est monté à +0.72 %, puis en a rendu une partie ; sans tendance, marché agité, volume fort |
 | 01/01 18:21 | TRX Short (banc) | stratégie non validée sur cette crypto | ▁▅▆▇▇▇▆▇▇████▇▆▆ | 🟢 +9.26 $ | il est monté à +0.71 %, puis en a rendu une partie ; sans tendance, marché agité, volume fort |
 | 01/01 18:18 | ENA Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▁▁▁▁▂▅▃▆▆▆▆▆█ | 🟢 +45.26 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 01/01 18:15 | LTC Short (B28) | signal un peu trop faible | ██▇██▅▆▄▃▄▃▂▁▁ | 🔴 -19.97 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
@@ -102,7 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 15:59 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▇▄▅▃█▅▄▂▁▁ | 🔴 -18.66 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume fort |
 | 01/01 15:48 | STRK Long (banc) | stratégie non validée sur cette crypto | ▁▁▃▂▂▃▄▄▆█▇█▇▅▅▄ | 🟢 +10.39 $ | il est monté à +1.28 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 01/01 15:48 | STRK Long (banc) | stratégie non validée sur cette crypto | ▃▄▄▆▁▁▅▃▄▁▃▄██▇▃ | 🟢 +0.23 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; contre la tendance, marché calme, volume fort |
-| 01/01 15:48 | STRK Long (banc) | stratégie non validée sur cette crypto | ▃▄▄▆▁▁▅▃▄▁▃▄██▇▃ | 🟢 +0.58 $ | il est monté à +0.97 %, puis en a rendu une partie ; contre la tendance, marché calme, volume fort |
-| 01/01 15:48 | STRK Long (banc) | stratégie non validée sur cette crypto | ▃▄▄▆▁▁▅▃▄▁▃▄██▇▃ | 🟢 +0.18 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; contre la tendance, marché calme, volume fort |
-| 01/01 15:41 | HYPE Short (banc) | confirmation absente | ▁▁▁▂▄▅▃▃▄▄▄▃▃▇█▄ | 🟢 +3.77 $ | il est monté à +1.18 %, puis en a rendu une partie ; contre la tendance, marché calme, volume fort |
-| 01/01 15:37 | WIF Short (banc) | signal un peu trop faible | ▂▁▄▇▅▄▃▆▆██▅▅▃▃█ | 🟢 +9.33 $ | il est monté à +1.24 %, puis en a rendu une partie ; contre la tendance, marché calme, volume fort |
