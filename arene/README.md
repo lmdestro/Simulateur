@@ -1,21 +1,20 @@
-# Solde : 874.00 $
+# Solde : 869.56 $
 
-Argent libre : **822.37 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 03:47.
+Argent libre : **869.56 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 03:52.
 
-✅ Trades gagnants : **72** &nbsp; ❌ Trades perdants : **76**
+✅ Trades gagnants : **72** &nbsp; ❌ Trades perdants : **77**
 
-Gain ou perte depuis le début, remises comprises : **-127.63 $**
+Gain ou perte depuis le début, remises comprises : **-130.44 $**
 
 ## Trades ouverts
 
-| Trade | Entrée → actuel | Misé | PNL |
-|---|---|---|---|
-| **BTC** Short x100 | 49 283.51 $ → 49 262.18 $ | 50 $ | 🟢 **+1.63 $** (+3 %) |
+Aucun trade ouvert. 4 stratégies guettent sur BTC et ETH, environ 14 trades par heure attendus.
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 03:50 | **BTC** Short x100 | 🔴 **-2.81 $** (-6 %) |
 | 03:37 | **BTC** Long x100 | 🟢 **+1.71 $** (+3 %) |
 | 03:04 | **BTC** Short x100 | 🔴 **-0.04 $** (-0 %) |
 | 03:03 | **BTC** Short x100 | 🔴 **-8.03 $** (-16 %) |
@@ -25,7 +24,6 @@ Gain ou perte depuis le début, remises comprises : **-127.63 $**
 | 02:22 | **ETH** Long x100 | 🟢 **+12.37 $** (+25 %) |
 | 02:17 | **BTC** Short x100 | 🟢 **+11.49 $** (+23 %) |
 | 01:58 | **ETH** Short x100 | 🔴 **-0.71 $** (-1 %) |
-| 01:55 | **BTC** Long x100 | 🟢 **+0.39 $** (+1 %) |
 
 ## Entraînement sans argent
 
@@ -40,8 +38,8 @@ Gain ou perte depuis le début, remises comprises : **-127.63 $**
 | 18:00 | BTC Short (A2) | 🔴 -4.00 $ |
 | 17:51 | ETH Short (A2) | 🟢 +14.17 $ |
 
-🧠 [Sa conscience](conscience.md) : 92 échecs expliqués, 0 règles apprises, confiance en lui 34 %. Il s'entraîne sans argent.
+🧠 [Sa conscience](conscience.md) : 93 échecs expliqués, 0 règles apprises, confiance en lui 34 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 933 suivis jusqu'au bout, 513 auraient gagné, 420 auraient perdu. 4 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 935 suivis jusqu'au bout, 513 auraient gagné, 422 auraient perdu. 2 en cours.
 
 [Détails : historique, stratégies, corrections](details.md)

@@ -1,6 +1,6 @@
 # Conscience du bot
 
-173 trades vécus, 92 échecs expliqués, 0 règles en vigueur.
+174 trades vécus, 93 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,6 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 03:50 | BTC Short | -2.81 $ | il était en gain (+0.09 % du prix) et l'a rendu |  |
 | 03:04 | BTC Short | -0.04 $ | le prix a à peine bougé en sa faveur ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes | sorti trop tôt |
 | 03:03 | BTC Short | -8.03 $ | il était en gain (+0.08 % du prix) et l'a rendu | sortie correcte |
 | 02:51 | ETH Short | -6.44 $ | il était en gain (+0.03 % du prix) et l'a rendu | sorti trop tôt |
@@ -122,13 +123,13 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | Situation | Trades | Moyenne |
 |---|---|---|
 | création sortie de calme + support et résistance + élan de tout le marché à contre-pied sur BTC | 3 | +0.094 % |
-| OBV à contre-pied sans tendance | 3 | +0.072 % |
 | création Ichimoku + sortie de calme + support et résistance à contre-pied avec volume fort | 4 | +0.067 % |
 | création Keltner + sortie de calme + support et résistance + élan de tout le marché à contre-pied entre 0 h et 4 h | 5 | +0.062 % |
 | OBV à contre-pied contre la tendance | 4 | +0.058 % |
 | création VWAP + élan entre 16 h et 20 h | 14 | +0.056 % |
 | création VWAP + élan avec volume normal | 14 | +0.056 % |
 | création Keltner + sortie de calme + support et résistance + élan de tout le marché à contre-pied en marché normal | 7 | +0.045 % |
+| création Bollinger + pente de régression avec volume fort | 4 | +0.045 % |
 
 ## Ce qu'il surveille
 
