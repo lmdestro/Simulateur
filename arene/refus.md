@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1063 refus suivis jusqu'au bout : 582 auraient gagné, 481 auraient perdu. 4 encore suivis.
+1067 refus suivis jusqu'au bout : 584 auraient gagné, 483 auraient perdu. 2 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,8 +9,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | signal un peu trop faible | 452 | 235 | -0.01 % | ➖ ça ne change presque rien |
-| déjà un trade sur cette crypto | 169 | 78 | -0.02 % | ➖ ça ne change presque rien |
-| filtre de volume | 168 | 99 | +0.01 % | ➖ ça ne change presque rien |
+| filtre de volume | 171 | 100 | +0.01 % | ➖ ça ne change presque rien |
+| déjà un trade sur cette crypto | 170 | 79 | -0.02 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 154 | 99 | +0.00 % | ⏳ trop tôt (17/20 moments) |
 | filtre de tendance | 82 | 40 | -0.00 % | ⏳ trop tôt (19/20 moments) |
 | pause après des pertes | 21 | 17 | +0.07 % | ⏳ trop tôt (7/20 moments) |
@@ -22,6 +22,10 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 06:02 | BTC Short (banc) | filtre de volume | █▆▆▆▅▁▂▄▇▃▅█▇▇██ | 🔴 -0.36 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché calme, volume faible |
+| 01/01 06:02 | BTC Short (banc) | filtre de volume | █▆▆▆▅▁▂▄▇▃▅█▇▇██ | 🔴 -0.36 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché calme, volume faible |
+| 01/01 05:59 | ETH Long (B80) | déjà un trade sur cette crypto | ▂▁▁▁▂█▇▇▇██▇▃▅▅ | 🟢 +0.05 $ | il est monté à +0.03 %, puis en a rendu une partie ; avec la tendance, marché calme, volume normal |
+| 01/01 05:58 | BTC Short (B79) | filtre de volume | ▁█████ | 🟢 +0.39 $ | il est parti du bon côté et a tenu ; contre la tendance, marché calme, volume faible |
 | 01/01 05:52 | BTC Long (B80) | signal un peu trop faible | ▆▆██▇▇███▄▁▁▁▁▁ | 🔴 -2.10 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché calme, volume faible |
 | 01/01 05:52 | BTC Short (banc) | filtre de volume | ▃▃▂▄▂▂▄███▅▄▁▁▁▄ | 🔴 -0.11 $ | il a d'abord donné +0.06 %, puis s'est retourné ; avec la tendance, marché calme, volume normal |
 | 01/01 05:52 | BTC Short (banc) | filtre de volume | ▃▃▂▄▂▂▄███▅▄▁▁▁▄ | 🔴 -0.11 $ | il a d'abord donné +0.06 %, puis s'est retourné ; avec la tendance, marché calme, volume normal |
@@ -98,7 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 04:36 | BTC Short (B69) | filtre de tendance | ███▆████▁▁▁▁ | 🔴 -1.68 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
 | 01/01 04:33 | BTC Short (B61) | déjà un trade sur cette crypto | ▁▁▂▃▃▃▃▅▅▆█▆▇▇▇▇ | 🟢 +4.27 $ | il est monté à +0.13 %, puis en a rendu une partie ; sans tendance, marché normal, volume fort |
 | 01/01 04:33 | ETH Long (B69) | filtre de tendance | ▁▁▄▄▄▄▅▅█▇▆▆ | 🟢 +1.40 $ | il est monté à +0.05 %, puis en a rendu une partie ; contre la tendance, marché normal, volume faible |
-| 01/01 04:32 | BTC Short (banc) | signal un peu trop faible | ▁▁▂▂▃▄▃▃▃▄▃▃▄▅▆█ | 🟢 +8.36 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
-| 01/01 04:32 | BTC Short (banc) | signal un peu trop faible | ▁▁▂▂▃▄▃▃▃▄▃▃▄▅▆█ | 🟢 +8.36 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
-| 01/01 04:32 | ETH Long (B69) | déjà un trade sur cette crypto | ███▅▄▄▂▁ | 🔴 -4.03 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume faible |
-| 01/01 04:30 | ETH Long (B69) | déjà un trade sur cette crypto | ██▇▄▂▂▂▂▂▁▁▁ | 🔴 -2.87 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume faible |
