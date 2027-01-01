@@ -34,7 +34,7 @@ jobs:
           if [ "$(date +%s)" -ge "$FIN" ]; then echo "FINI=1" >> "$GITHUB_ENV"; exit 0; fi
           gh workflow run simulateur.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f mode=bot -f heures=4.8
       - name: Installer
-        run: pip install --quiet --upgrade --break-system-packages websockets numpy
+        run: pip install --quiet --upgrade --break-system-packages websockets numpy scikit-learn
       - name: Essai
         if: inputs.mode == 'essai'
         run: |
