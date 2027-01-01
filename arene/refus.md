@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1118 refus suivis jusqu'au bout : 504.0 auraient gagné, 614.0 auraient perdu. 50 encore suivis.
+1121 refus suivis jusqu'au bout : 506.0 auraient gagné, 615.0 auraient perdu. 47 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,10 +8,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 382 | 169.0 | -0.01 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 384 | 171.0 | +0.00 % | ➖ ça ne change presque rien |
 | filtre de volume | 334 | 166.0 | +0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 258 | 111.0 | -0.02 % | ➖ ça ne change presque rien |
-| confirmation absente | 59 | 29.0 | +0.06 % | ➖ ça ne change presque rien |
+| confirmation absente | 60 | 29.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 57 | 25.0 | -0.11 % | ⏳ trop tôt (10/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
@@ -26,6 +26,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 18:12 | ENA Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▁▁▁▁▁▃▃▄▆▆███ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
+| 01/01 18:12 | ENA Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▁▁▁▁▁▃▃▄▆▅▇▇█ | 🟢 +36.04 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
+| 01/01 18:09 | HYPE Short (banc) | confirmation absente | ▅▆▇▇██▇▇███▇▇▆▃▁ | 🔴 -22.50 $ | il a d'abord donné +0.92 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 18:07 | VET Short (B28) | filtre de volume | ▆▇█▆▅▇▇▇▆▇▆▄▅▄▅▁ | 🔴 -24.00 $ | il a d'abord donné +0.30 %, puis s'est retourné ; avec la tendance, marché calme, volume fort |
 | 01/01 18:04 | HYPE Short (B27) | signal un peu trop faible | ▄▆█▇▆▆▆▆▆▆▆▄▅▄▅▁ | 🔴 -25.50 $ | il a d'abord donné +1.09 %, puis s'est retourné ; avec la tendance, marché calme, volume fort |
 | 01/01 18:02 | FF Short (banc) | filtre de volume | ▇▆▆▆▇██▃▃▃▄▂▁▁ | 🔴 -23.85 $ | il a d'abord donné +0.27 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
@@ -103,6 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 15:35 | LINK Long (banc) | confirmation absente | ██▄▂▁ | 🔴 -22.47 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume normal |
 | 01/01 15:34 | INJ Long (banc) | stratégie non validée sur cette crypto | ██▂▁ | 🔴 -22.64 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
 | 01/01 15:34 | PUMP Short (banc) | stratégie non validée sur cette crypto | ▁▂▂▁▅██ | 🟢 +36.30 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
-| 01/01 15:34 | ENA Long (banc) | stratégie non validée sur cette crypto | █▆▁▂ | 🔴 -19.23 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 15:34 | SKY Long (banc) | signal un peu trop faible | █▇▄▂▁ | 🔴 -22.48 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 01/01 15:34 | ICP Long (banc) | signal un peu trop faible | ██▇▆▇▇▄▁▃ | 🔴 -23.18 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume normal |
