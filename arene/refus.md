@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1137 refus suivis jusqu'au bout : 516.0 auraient gagné, 621.0 auraient perdu. 61 encore suivis.
+1138 refus suivis jusqu'au bout : 517.0 auraient gagné, 621.0 auraient perdu. 60 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 394 | 177.0 | +0.00 % | ➖ ça ne change presque rien |
 | filtre de volume | 337 | 168.0 | +0.13 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 260 | 112.0 | -0.02 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 261 | 113.0 | -0.02 % | ➖ ça ne change presque rien |
 | confirmation absente | 61 | 30.0 | +0.07 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 57 | 25.0 | -0.11 % | ⏳ trop tôt (10/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 19:36 | STRK Long (banc) | signal un peu trop faible | ▂█▇▁▂▃▃▂▄▆▁▆█▇█▄ | 🟢 +5.08 $ | il est monté à +0.90 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 01/01 19:20 | NEAR Short (banc) | filtre de volume | ▁▁▂▁▃▃▁▁▃▄▅▃▃▆▆█ | 🟢 +36.02 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
 | 01/01 19:18 | ZEC Short (banc) | confirmation absente | ▁▁▂▃▃▄▅▄▃▁▂▂▃▄▅█ | 🟢 +33.21 $ | il est parti du bon côté et a tenu ; contre la tendance, marché calme, volume fort |
 | 01/01 19:14 | NEAR Short (B27) | filtre de volume | ▁▃▂▁▁▂▃▁▁▃▄▅▃▄▆█ | 🟢 +33.20 $ | il a d'abord reculé de 0.40 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 16:16 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▄▆███▇█▇▇▆▅▄▂▃▂▁ | 🔴 -21.51 $ | il a d'abord donné +0.79 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 16:15 | QNT Short (banc) | filtre de volume | ██▇█▆▆▆▅▅▅▅▅▄▄▃▁ | 🔴 -32.48 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume fort |
 | 01/01 16:11 | JST Short (banc) | signal un peu trop faible | ▁▂▄▆▅▅▅▄▄▃▆▇▆▇█▇ | 🟢 +14.87 $ | il est monté à +0.81 %, puis en a rendu une partie ; contre la tendance, marché calme, volume normal |
-| 01/01 16:10 | WIF Short (banc) | signal un peu trop faible | ▁▄▇▄▄▅█▅▃▄█▅▇█▄█ | 🟢 +12.18 $ | il est monté à +1.35 %, puis en a rendu une partie ; contre la tendance, marché calme, volume fort |
