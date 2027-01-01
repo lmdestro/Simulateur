@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1222 refus suivis jusqu'au bout : 535.0 auraient gagné, 687.0 auraient perdu. 110 encore suivis.
+1223 refus suivis jusqu'au bout : 535.0 auraient gagné, 688.0 auraient perdu. 109 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 442 | 184.0 | -0.06 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 443 | 184.0 | -0.06 % | ➖ ça ne change presque rien |
 | filtre de volume | 353 | 175.0 | +0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 279 | 117.0 | -0.05 % | ➖ ça ne change presque rien |
 | confirmation absente | 62 | 30.0 | +0.05 % | ➖ ça ne change presque rien |
@@ -27,6 +27,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 22:01 | PUMP Long (banc) | stratégie non validée sur cette crypto | █▂▁ | 🔴 -18.59 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 01/01 21:53 | KMNO Long (B27) | stratégie non validée sur cette crypto | ▇▅▇▄▄▆▅█▇▆█▂▄▄▄▁ | 🔴 -26.04 $ | il a d'abord donné +0.28 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 01/01 21:50 | QNT Short (banc) | signal un peu trop faible | █▆▁▂ | 🔴 -22.69 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché agité, volume fort |
 | 01/01 21:50 | QNT Short (banc) | stratégie non validée sur cette crypto | ▇████▄▁▂ | 🔴 -32.52 $ | il a d'abord donné +0.26 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
@@ -106,4 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 19:43 | STRK Long (banc) | signal un peu trop faible | ▄█▇▅▆▇▅▅▇▄▇█▇▇▆▁ | 🔴 -22.51 $ | il a d'abord donné +0.93 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 01/01 19:43 | STRK Long (banc) | stratégie non validée sur cette crypto | ▄█▇▅▆▆▄▅▇▄▇█▇▇▆▁ | 🔴 -21.91 $ | il a d'abord donné +0.93 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 01/01 19:43 | STRK Long (banc) | stratégie non validée sur cette crypto | ▄█▇▅▆▆▄▅▇▄▇█▇▇▆▁ | 🔴 -19.79 $ | il a d'abord donné +0.93 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 01/01 19:43 | STRK Long (banc) | stratégie non validée sur cette crypto | ▄█▇▅▆▆▄▅▇▄▇█▇▇▆▁ | 🔴 -21.36 $ | il a d'abord donné +0.93 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
