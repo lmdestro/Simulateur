@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1116 refus suivis jusqu'au bout : 504.0 auraient gagné, 612.0 auraient perdu. 52 encore suivis.
+1118 refus suivis jusqu'au bout : 504.0 auraient gagné, 614.0 auraient perdu. 50 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,8 +9,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 382 | 169.0 | -0.01 % | ➖ ça ne change presque rien |
-| filtre de volume | 333 | 166.0 | +0.13 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 257 | 111.0 | -0.02 % | ➖ ça ne change presque rien |
+| filtre de volume | 334 | 166.0 | +0.12 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 258 | 111.0 | -0.02 % | ➖ ça ne change presque rien |
 | confirmation absente | 59 | 29.0 | +0.06 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 57 | 25.0 | -0.11 % | ⏳ trop tôt (10/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -26,6 +26,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 18:07 | VET Short (B28) | filtre de volume | ▆▇█▆▅▇▇▇▆▇▆▄▅▄▅▁ | 🔴 -24.00 $ | il a d'abord donné +0.30 %, puis s'est retourné ; avec la tendance, marché calme, volume fort |
+| 01/01 18:04 | HYPE Short (B27) | signal un peu trop faible | ▄▆█▇▆▆▆▆▆▆▆▄▅▄▅▁ | 🔴 -25.50 $ | il a d'abord donné +1.09 %, puis s'est retourné ; avec la tendance, marché calme, volume fort |
 | 01/01 18:02 | FF Short (banc) | filtre de volume | ▇▆▆▆▇██▃▃▃▄▂▁▁ | 🔴 -23.85 $ | il a d'abord donné +0.27 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
 | 01/01 17:42 | STRK Long (banc) | signal un peu trop faible | ▇▄▇▇██▄▁▂ | 🔴 -23.06 $ | il a d'abord donné +0.22 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 01/01 17:42 | STRK Long (B27) | signal un peu trop faible | ▆▅▆▆▆▆▆███▆▁▄▅▁▁ | 🔴 -25.47 $ | il a d'abord donné +0.47 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
@@ -104,5 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 15:34 | ENA Long (banc) | stratégie non validée sur cette crypto | █▆▁▂ | 🔴 -19.23 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 01/01 15:34 | SKY Long (banc) | signal un peu trop faible | █▇▄▂▁ | 🔴 -22.48 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 15:34 | ICP Long (banc) | signal un peu trop faible | ██▇▆▇▇▄▁▃ | 🔴 -23.18 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume normal |
-| 01/01 15:34 | JUP Short (banc) | stratégie non validée sur cette crypto | ▂▁▁▃▄▄▄▇██ | 🟢 +36.05 $ | il est monté à +1.73 %, puis en a rendu une partie ; avec la tendance, marché calme, volume fort |
-| 01/01 15:34 | JUP Short (banc) | stratégie non validée sur cette crypto | ▂▁▁▃▄▄▄▇██ | 🟢 +40.22 $ | il a d'abord reculé de 0.36 % avant de repartir du bon côté ; avec la tendance, marché calme, volume fort |
