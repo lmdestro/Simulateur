@@ -1,38 +1,38 @@
-# Solde : 92.22 $
+# Solde : 90.86 $
 
-Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 23:46.
+Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 23:56.
 
-✅ Trades gagnants : **9** &nbsp; ❌ Trades perdants : **30**
+✅ Trades gagnants : **10** &nbsp; ❌ Trades perdants : **36**
 
 ## Trades ouverts
 
 | Jeton | Misé | PNL | Depuis | Idée |
 |---|---|---|---|---|
-| **Jimothy** | 6 $ | 🔴 **-0.10 $** | 26 min | Entrer quand le volume explose avant le prix |
-| **TATER** | 6 $ | 🔴 **-0.62 $** | 11 min | Entrer quand le volume explose avant le prix |
-| **SHARKI** | 6 $ | 🔴 **-0.11 $** | 7 min | Suivre un nouveau plus haut d'une heure |
-| **RONALDO** | 6 $ | 🔴 **-0.28 $** | 7 min | Suivre un nouveau plus haut d'une heure |
-| **SOCK** | 6 $ | 🔴 **-0.23 $** | 5 min | Suivre un nouveau plus haut d'une heure |
-| **CLAUDIA** | 6 $ | 🔴 **-0.16 $** | 5 min | Entrer quand le volume explose avant le prix |
-| **swordcat** | 6 $ | 🔴 **-0.17 $** | 4 min | Entrer quand le volume explose avant le prix |
-| **LM** | 6 $ | 🔴 **-0.08 $** | 0 min | Copier les portefeuilles qui gagnent souvent |
+| **TATER** | 6 $ | 🔴 **-0.55 $** | 21 min | Entrer quand le volume explose avant le prix |
+| **CLAUDIA** | 6 $ | 🔴 **-0.17 $** | 15 min | Entrer quand le volume explose avant le prix |
+| **swordcat** | 6 $ | 🔴 **-0.23 $** | 14 min | Entrer quand le volume explose avant le prix |
+| **AINN** | 6 $ | 🟢 **+0.00 $** | 8 min | Suivre une hausse régulière avec beaucoup d'acheteurs |
+| **CHURRO** | 6 $ | 🔴 **-0.35 $** | 6 min | Entrer quand le volume explose avant le prix |
+| **NIO** | 6 $ | 🔴 **-0.17 $** | 6 min | Suivre plusieurs gros achats rapprochés |
+| **free** | 6 $ | 🟢 **+0.27 $** | 4 min | Suivre un nouveau plus haut d'une heure |
+| **LOVEYDOVEY** | 5 $ | 🔴 **-0.28 $** | 1 min | Suivre un nouveau plus haut d'une heure |
 
 ## Derniers trades fermés
 
 | Heure | Jeton | PNL | Tenu | Pourquoi |
 |---|---|---|---|---|
+| 23:55 | BABYSIR | 🔴 **-0.91 $** (-16 %) | 3 min | stop |
+| 23:51 | SOCK | 🔴 **-0.28 $** (-5 %) | 10 min | durée |
+| 23:50 | Jimothy | 🔴 **-0.10 $** (-2 %) | 30 min | durée |
+| 23:50 | QUANT | 🔴 **-0.74 $** (-13 %) | 2 min | stop |
+| 23:49 | SHARKI | 🔴 **-0.14 $** (-3 %) | 10 min | durée |
+| 23:47 | RONALDO | 🟢 **+1.11 $** (+20 %) | 7 min | objectif |
+| 23:47 | LM | 🔴 **-0.62 $** (-11 %) | 1 min | stop |
 | 23:46 | VIRUS | 🟢 **+0.54 $** (+10 %) | 3 min | objectif |
 | 23:42 | 5Chan | 🔴 **-0.16 $** (-3 %) | 0 min | stop |
 | 23:42 | Max | 🔴 **-0.38 $** (-7 %) | 1 min | stop |
 | 23:40 | faucet | 🔴 **-0.52 $** (-9 %) | 30 min | durée |
 | 23:40 | PRIME | 🟢 **+0.20 $** (+4 %) | 30 min | durée |
-| 23:38 | P27 | 🔴 **-0.05 $** (-1 %) | 30 min | durée |
-| 23:38 | FCR | 🔴 **-0.03 $** (-1 %) | 30 min | durée |
-| 23:37 | P27 | 🔴 **-0.04 $** (-1 %) | 30 min | durée |
-| 23:37 | TENEO | 🔴 **-0.18 $** (-3 %) | 10 min | durée |
-| 23:35 | sapijiju | 🔴 **-0.54 $** (-10 %) | 1 min | stop |
-| 23:33 | XPAY | 🟢 **+0.04 $** (+1 %) | 30 min | durée |
-| 23:26 | SOLC | 🔴 **-0.07 $** (-1 %) | 10 min | durée |
 
 ## Ses idées
 
@@ -40,14 +40,14 @@ Chaque idée est testée sans argent en continu. Il mise un peu sur celles à l'
 
 | Idée | Statut | Essais | Gagnants | Par trade |
 |---|---|---|---|---|
-| Acheter le rebond après une chute brutale | 🧪 à l'essai | 6 | 50 % | +2.0 % |
-| Suivre plusieurs gros achats rapprochés | 🧪 à l'essai | 18 | 44 % | +0.9 % |
+| Acheter le rebond après une chute brutale | 🧪 à l'essai | 7 | 57 % | +5.2 % |
 | Copier le trader repéré dans l'application, achat et vente | 👀 observée | 0 | 0 % | +0.0 % |
 | Ce que son modèle a appris de tous les essais | 🧪 à l'essai | 0 | 0 % | +0.0 % |
-| Entrer quand le volume explose avant le prix | 🧪 à l'essai | 10 | 20 % | -3.8 % |
-| Suivre un nouveau plus haut d'une heure | 🧪 à l'essai | 13 | 23 % | -3.9 % |
-| Copier les portefeuilles qui gagnent souvent | 🧪 à l'essai | 26 | 35 % | -3.1 % |
-| Acheter au hasard (repère, jamais joué) | 🎲 repère | 397 | 18 % | -2.0 % |
-| Suivre une hausse régulière avec beaucoup d'acheteurs | 🧪 à l'essai | 29 | 41 % | -3.8 % |
+| Entrer quand le volume explose avant le prix | 🧪 à l'essai | 11 | 36 % | -0.6 % |
+| Suivre un nouveau plus haut d'une heure | 🧪 à l'essai | 21 | 29 % | -0.6 % |
+| Suivre plusieurs gros achats rapprochés | 🧪 à l'essai | 26 | 31 % | -1.5 % |
+| Copier les portefeuilles qui gagnent souvent | 🧪 à l'essai | 28 | 32 % | -3.5 % |
+| Acheter au hasard (repère, jamais joué) | 🎲 repère | 458 | 17 % | -2.3 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | ⛔ écartée | 34 | 35 % | -4.5 % |
 
-126 jetons suivis en ce moment. [Détails](details.md)
+146 jetons suivis en ce moment. [Détails](details.md)
