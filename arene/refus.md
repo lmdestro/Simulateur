@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1157 refus suivis jusqu'au bout : 521.0 auraient gagné, 636.0 auraient perdu. 68 encore suivis.
+1164 refus suivis jusqu'au bout : 521.0 auraient gagné, 643.0 auraient perdu. 61 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,10 +8,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 401 | 177.0 | -0.01 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 404 | 177.0 | -0.02 % | ➖ ça ne change presque rien |
 | filtre de volume | 344 | 171.0 | +0.12 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 266 | 114.0 | -0.03 % | ➖ ça ne change presque rien |
-| confirmation absente | 61 | 30.0 | +0.07 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 269 | 114.0 | -0.04 % | ➖ ça ne change presque rien |
+| confirmation absente | 62 | 30.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 57 | 25.0 | -0.11 % | ⏳ trop tôt (10/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
@@ -26,6 +26,13 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 20:08 | QNT Short (banc) | signal un peu trop faible | ██▇▇▄▂▅▆▁▁ | 🔴 -29.38 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 20:08 | QNT Short (B27) | stratégie non validée sur cette crypto | ██▇▇▄▂▅▆▁▂ | 🔴 -25.90 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 20:07 | ZEC Long (banc) | confirmation absente | █▅▇▆▇▇▃▁ | 🔴 -22.44 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
+| 01/01 20:05 | QNT Short (banc) | stratégie non validée sur cette crypto | ██▇▇▃▁▁ | 🔴 -22.95 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 20:05 | QNT Short (banc) | stratégie non validée sur cette crypto | ██▇▇▃▁▁ | 🔴 -22.35 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 20:05 | QNT Short (banc) | signal un peu trop faible | ██▇▇▃▁▁ | 🔴 -21.80 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 20:04 | QNT Short (banc) | signal un peu trop faible | ██▇▆▂▁ | 🔴 -20.23 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 20:03 | ASTER Short (B28) | signal un peu trop faible | ▇▆▆▅▄▄▅▆▅▃▁▁▂▅▄█ | 🟢 +1.25 $ | il a d'abord reculé de 0.76 % avant de repartir du bon côté ; sans tendance, marché calme, volume normal |
 | 01/01 20:00 | STRK Long (banc) | stratégie non validée sur cette crypto | ▅█▆▅▇▅▇▅▇██▅▅▃▃▁ | 🔴 -28.95 $ | il a d'abord donné +0.92 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 01/01 20:00 | STRK Long (B27) | stratégie non validée sur cette crypto | ▅█▅▅▇▅▇▅▇██▅▅▃▂▁ | 🔴 -25.47 $ | il a d'abord donné +0.93 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
@@ -99,10 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 16:46 | PUMP Short (banc) | filtre de volume | ▁▂▂▂▂▁▃▃▃▃▄▄▄▆▇█ | 🟢 +36.04 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 01/01 16:46 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▁▁▂▄▅▅▃▄▆██▇▇▇██ | 🟢 +40.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 01/01 16:46 | PUMP Short (banc) | filtre de volume | ▁▂▂▂▂▁▃▃▃▃▄▄▄▇██ | 🟢 +32.24 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
-| 01/01 16:46 | PUMP Short (B27) | filtre de volume | ▁▂▂▂▂▁▃▃▃▃▄▄▄▇██ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
-| 01/01 16:43 | AVAX Short (B27) | filtre de volume | ▅▁▂▁▁▁▁▁▂█▆▇▆▆▅▆ | 🟢 +2.63 $ | il a d'abord reculé de 0.83 % avant de repartir du bon côté ; contre la tendance, marché calme, volume normal |
-| 01/01 16:39 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▁▁▂▄▅▅▁▃▅▆██ | 🟢 +36.62 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 01/01 16:39 | PENGU Short (B27) | stratégie non validée sur cette crypto | ▁▁▂▄▅▅▁▃▅▆█▇ | 🟢 +33.22 $ | il est monté à +1.58 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
-| 01/01 16:35 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▁▁▃▇█▇▂▃ | 🟢 +4.31 $ | il est monté à +0.96 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
-| 01/01 16:35 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▁▁▃▇█▇▂▃ | 🟢 +4.25 $ | il est monté à +0.97 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
-| 01/01 16:34 | NIGHT Long (banc) | filtre de volume | ▁▁▄▄▃▅▄▅▅▅▅██▆▅▆ | 🟢 +16.73 $ | il est monté à +1.18 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
