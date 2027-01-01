@@ -1,0 +1,55 @@
+name: Simulateur memecoins
+run-name: "Pump.fun (départ 109 $)${{ inputs.mode == 'bot' && '' || ' : essai' }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      heures:
+        default: "4.8"
+      mode:
+        default: "bot"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: pump-${{ inputs.mode }}
+
+jobs:
+  simuler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Réserver la session suivante
+        if: inputs.mode == 'bot'
+        run: |
+          FIN=$(head -c 10 fin.txt)
+          [[ "$FIN" =~ ^[0-9]{10}$ ]] || exit 1
+          if [ "$(date +%s)" -ge "$FIN" ]; then echo "FINI=1" >> "$GITHUB_ENV"; exit 0; fi
+          gh workflow run simulateur.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f mode=bot -f heures=4.8
+      - name: Installer
+        run: pip install --quiet --upgrade --break-system-packages websockets numpy
+      - name: Essai
+        if: inputs.mode == 'essai'
+        run: |
+          python3 sonde.py 2>&1 | tee arene/essai.txt
+          git config user.name "simulateur"; git config user.email "simulateur@users.noreply.github.com"
+          git add arene; git commit -qm "Essai"; git pull -q --rebase; git push -q
+      - name: Simuler
+        if: inputs.mode == 'bot' && env.FINI != '1'
+        env:
+          HEURES: ${{ inputs.heures }}
+          PUBLIER: "1"
+        run: |
+          git config user.name "simulateur"
+          git config user.email "simulateur@users.noreply.github.com"
+          exec python3 bot.py
+      - name: Pause après une panne
+        if: failure()
+        run: sleep 300
