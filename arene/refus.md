@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1351 refus suivis jusqu'au bout : 537.0 auraient gagné, 814.0 auraient perdu. 46 encore suivis.
+1360 refus suivis jusqu'au bout : 537.0 auraient gagné, 823.0 auraient perdu. 37 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,10 +8,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 482 | 184.0 | -0.13 % | ➖ ça ne change presque rien |
-| filtre de volume | 379 | 175.0 | +0.05 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 305 | 119.0 | -0.11 % | ➖ ça ne change presque rien |
-| stratégie pas encore admise | 83 | 25.0 | -0.34 % | ⏳ trop tôt (11/12 moments) |
+| stratégie non validée sur cette crypto | 485 | 184.0 | -0.14 % | ➖ ça ne change presque rien |
+| filtre de volume | 380 | 175.0 | +0.05 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 306 | 119.0 | -0.12 % | ➖ ça ne change presque rien |
+| stratégie pas encore admise | 87 | 25.0 | -0.37 % | ⏳ trop tôt (11/12 moments) |
 | confirmation absente | 64 | 30.0 | +0.03 % | ➖ ça ne change presque rien |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | gain prévu trop faible | 10 | 0 | -0.92 % | ⏳ trop tôt (2/12 moments) |
@@ -27,6 +27,15 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 22:25 | SOL Long (banc) | stratégie pas encore admise | █▆▃▃▄▆▆▄▁▃▁ | 🔴 -23.09 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 22:25 | SOL Long (banc) | stratégie pas encore admise | █▆▃▃▄▆▆▄▁▃▁ | 🔴 -22.51 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 22:25 | SOL Long (banc) | stratégie pas encore admise | █▆▃▃▄▆▆▃▁▃▁ | 🔴 -21.91 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 22:24 | BNB Long (banc) | filtre de volume | █▆▃▃▃▅▅▃▁▁ | 🔴 -23.15 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
+| 01/01 22:24 | PENGU Long (banc) | signal un peu trop faible | █▅▄▄▃▆▅▃▁▁ | 🔴 -29.12 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
+| 01/01 22:24 | NEAR Long (banc) | stratégie non validée sur cette crypto | █▇▅▅▅▆▅▃▁▂ | 🔴 -29.21 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
+| 01/01 22:24 | ZEC Long (banc) | stratégie non validée sur cette crypto | █▇▄▅▄▇▆▃▁▂ | 🔴 -28.85 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume normal |
+| 01/01 22:24 | ETH Long (banc) | stratégie pas encore admise | █▇▃▃▃▅▅▃▁▁ | 🔴 -28.74 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 22:23 | ZEC Long (B27) | stratégie non validée sur cette crypto | █▇▃▄▃▆▅▁▁ | 🔴 -25.38 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume normal |
 | 01/01 22:19 | ETH Long (banc) | stratégie pas encore admise | █▇▂▂▁ | 🔴 -22.88 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 22:19 | PENGU Long (banc) | signal un peu trop faible | █▄▂▃▁ | 🔴 -22.69 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
 | 01/01 22:19 | NEAR Long (banc) | stratégie non validée sur cette crypto | █▇▂▂▁ | 🔴 -22.78 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
@@ -98,12 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 22:17 | ASTER Long (banc) | stratégie non validée sur cette crypto | ███▇▇█▇█▇▅▆▁▁ | 🔴 -19.89 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
 | 01/01 22:17 | BNB Long (banc) | filtre de volume | █▇▆▅▅▆▆▇▆▆▆▁▃ | 🔴 -19.85 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 01/01 22:17 | XRP Long (banc) | stratégie pas encore admise | █▇▇▆▆▆▆▇▇▅▅▁▁ | 🔴 -19.75 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 22:17 | BTC Long (banc) | stratégie pas encore admise | █▆▆▅▅▅▅▆▅▅▅▁▃ | 🔴 -19.58 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 22:17 | ASTER Long (banc) | stratégie non validée sur cette crypto | ███▇▇█▇█▇▆▆▁▁ | 🔴 -21.47 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
-| 01/01 22:17 | BNB Long (banc) | filtre de volume | █▇▆▅▅▆▆▇▆▆▆▁▂ | 🔴 -21.43 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 22:17 | BTC Long (banc) | stratégie pas encore admise | █▆▆▅▅▅▅▆▅▅▅▁▃ | 🔴 -21.16 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 22:17 | ASTER Long (banc) | signal un peu trop faible | ██▇▇▇▇▆█▇▅▆▁▁ | 🔴 -18.57 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
-| 01/01 22:17 | BNB Long (B27) | filtre de volume | █▇▆▅▅▆▆▇▆▆▆▁▁ | 🔴 -25.53 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 22:17 | SOL Long (B27) | filtre de volume | █▆▆▄▄▄▄▅▅▄▄▁▃ | 🔴 -25.46 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 22:17 | AVAX Long (B27) | gain prévu trop faible | █▆▆▅▅▄▄▆▅▅▄▁▃ | 🔴 -25.48 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 22:17 | ETH Long (B27) | gain prévu trop faible | █▅▅▄▄▄▃▅▄▄▃▁▂ | 🔴 -25.26 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
