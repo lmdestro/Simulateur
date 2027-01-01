@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1497 refus suivis jusqu'au bout : 555.0 auraient gagné, 942.0 auraient perdu. 93 encore suivis.
+1498 refus suivis jusqu'au bout : 556.0 auraient gagné, 942.0 auraient perdu. 92 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 519 | 188.0 | -0.18 % | ➖ ça ne change presque rien |
 | filtre de volume | 414 | 177.0 | -0.03 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 333 | 126.0 | -0.16 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 334 | 127.0 | -0.15 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 103 | 28.0 | -0.43 % | ✅ il a raison de refuser |
 | confirmation absente | 73 | 32.0 | -0.03 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 27 | 0 | -0.74 % | ⏳ trop tôt (3/12 moments) |
@@ -27,6 +27,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 23:53 | LUNC Short (banc) | signal un peu trop faible | ▁▁▁▂▃▅█ | 🟢 +36.62 $ | il est parti du bon côté et a tenu ; avec la tendance, marché agité, volume fort |
 | 01/01 23:43 | AVAX Long (banc) | filtre de volume | ▆▆▇▇▇██▇▇▇▇▇▁▂▁ | 🔴 -24.61 $ | il a d'abord donné +0.48 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 01/01 23:43 | AVAX Long (banc) | filtre de volume | ▆▇█▇▇██▇▇█▇▇▂▃▁ | 🔴 -28.96 $ | il a d'abord donné +0.47 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 01/01 23:43 | KAIA Long (banc) | filtre de volume | ▆▆███▂▃▁ | 🔴 -22.72 $ | il a d'abord donné +0.28 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
@@ -106,4 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 23:42 | NEAR Long (banc) | filtre de volume | ▅▄▆▅▇██▇▅▃▇▇▅▄▆▁ | 🔴 -21.66 $ | il a d'abord donné +0.75 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 01/01 23:42 | BTC Long (banc) | stratégie pas encore admise | ▅▅▄▄▅▇▇▆▆▆███▆▇▁ | 🔴 -21.18 $ | il a d'abord donné +0.49 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 23:42 | TAO Long (B27) | signal un peu trop faible | ▅▄▇▆▆▇▇█▄▃▇▆▅▃▃▁ | 🔴 -26.14 $ | il a d'abord donné +0.99 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 01/01 23:42 | NEAR Long (B27) | filtre de volume | ▅▄▆▅▇███▅▄▇█▆▄▆▁ | 🔴 -25.76 $ | il a d'abord donné +0.75 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
