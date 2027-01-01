@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1534 refus suivis jusqu'au bout : 570.0 auraient gagné, 964.0 auraient perdu. 121 encore suivis.
+1540 refus suivis jusqu'au bout : 574.0 auraient gagné, 966.0 auraient perdu. 123 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,9 +8,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 533 | 197.0 | -0.16 % | ➖ ça ne change presque rien |
-| filtre de volume | 425 | 180.0 | -0.04 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 337 | 129.0 | -0.15 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 537 | 200.0 | -0.16 % | ➖ ça ne change presque rien |
+| filtre de volume | 426 | 180.0 | -0.04 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 338 | 130.0 | -0.15 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 108 | 28.0 | -0.45 % | ✅ il a raison de refuser |
 | confirmation absente | 74 | 32.0 | -0.04 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 29 | 0 | -0.76 % | ⏳ trop tôt (3/12 moments) |
@@ -27,6 +27,12 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 00:32 | CAKE Long (B28) | signal un peu trop faible | ▁▂▂█ | 🟢 +0.45 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 02/01 00:30 | SUI Long (banc) | stratégie non validée sur cette crypto | ▁▂▆▆███▇▇▆▆▄▃▃▃▂ | 🟢 +5.00 $ | il est monté à +1.22 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
+| 02/01 00:30 | CAKE Long (B28) | filtre de volume | ▅▄▆▆▇█▇▇▆▅▅▃▃▁▁ | 🔴 -15.30 $ | il a d'abord donné +0.44 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
+| 02/01 00:29 | AAVE Long (banc) | stratégie non validée sur cette crypto | ▁▂▅▆▇█▇▆▆▆▅▃▃▃▂ | 🟢 +4.45 $ | il est monté à +1.12 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
+| 02/01 00:29 | AAVE Long (banc) | stratégie non validée sur cette crypto | ▁▂▅▆▇█▇▆▆▆▅▃▃▃▂ | 🟢 +4.05 $ | il est monté à +1.13 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
+| 02/01 00:28 | CAKE Long (banc) | stratégie non validée sur cette crypto | ▇▇█▇▇██▇▆▄▄▄▄▄▂▁ | 🔴 -33.04 $ | il a d'abord donné +0.52 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 02/01 00:26 | MORPHO Short (banc) | signal un peu trop faible | ▂▁▁▂▁▁▂▂▃▄▃▄▆▅▄█ | 🟢 +36.28 $ | il est parti du bon côté et a tenu ; avec la tendance, marché agité, volume fort |
 | 02/01 00:26 | MORPHO Short (banc) | stratégie non validée sur cette crypto | ▁▁▂▂▂▁▃▄▃▃▅▆▅▃▅█ | 🟢 +45.26 $ | il est parti du bon côté et a tenu ; avec la tendance, marché agité, volume fort |
 | 02/01 00:25 | MORPHO Short (banc) | stratégie non validée sur cette crypto | ▁▁▂▃▂▂▃▄▄▃▅▇▅▆▅█ | 🟢 +36.61 $ | il est parti du bon côté et a tenu ; avec la tendance, marché agité, volume fort |
@@ -101,9 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 23:42 | AVAX Long (banc) | filtre de volume | ▅▆▇▇▇██▇▇▇▇▇▁▁ | 🔴 -21.38 $ | il a d'abord donné +0.48 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 01/01 23:42 | DOGE Long (banc) | signal un peu trop faible | ▇████▁▂ | 🔴 -21.43 $ | il a d'abord donné +0.29 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
 | 01/01 23:42 | TAO Long (banc) | confirmation absente | ▅▅████▇▆▇▆▆▄▆▅▅▁ | 🔴 -33.00 $ | il a d'abord donné +1.13 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 01/01 23:42 | XPL Short (banc) | stratégie non validée sur cette crypto | ▁▂▁▁▁▁▂▂▄▃▄▃▄▄▄█ | 🟢 +45.26 $ | il est monté à +2.27 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
-| 01/01 23:42 | XPL Long (B28) | confirmation absente | ▅▄▇▇███▇▆▄▅▄▆▄▃▁ | 🔴 -23.78 $ | il a d'abord donné +0.70 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 01/01 23:42 | CFX Long (B28) | signal un peu trop faible | ▅▆█████▇▇▄▅▅▅▄▅▁ | 🔴 -24.04 $ | il a d'abord donné +0.55 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 01/01 23:42 | AAVE Long (B28) | confirmation absente | ▅▅██████▇▆▆▆█▆▅▁ | 🔴 -23.42 $ | il a d'abord donné +0.84 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 01/01 23:42 | TAO Long (B28) | confirmation absente | ▄▄████▇▆▆▆▅▃▆▅▅▁ | 🔴 -24.10 $ | il a d'abord donné +1.12 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 01/01 23:42 | PYTH Long (banc) | stratégie non validée sur cette crypto | ▄▄▃▇▇█▆▇▅▅▄▅▆▅▅▁ | 🔴 -23.31 $ | il a d'abord donné +0.89 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
