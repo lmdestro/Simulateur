@@ -16,23 +16,23 @@ Jetons avec au moins 10 acheteurs après 30 secondes, et la porte qui les arrêt
 
 | Porte | Éliminés |
 |---|---|
-| 1. Créateur qui garde trop ou qui a vendu | 915 |
-| 2. Achats groupés au lancement | 351 |
-| 3. Pas assez de gros ou de bons portefeuilles | 321 |
+| 1. Créateur qui garde trop ou qui a vendu | 938 |
+| 2. Achats groupés au lancement | 361 |
+| 3. Pas assez de gros ou de bons portefeuilles | 334 |
 | 4. Volume qui n'accélère pas | 54 |
 | **Achats demandés** | 75 |
 
-557 bons portefeuilles repérés sur 20887 suivis.
+553 bons portefeuilles repérés sur 21587 suivis.
 
 ## Pourquoi les trades se ferment
 
 | Joueur | Raison | Nombre | Résultat |
 |---|---|---|---|
-| Ta règle 50 → 100 | jeton mort | 63 | -231.48 $ |
+| Ta règle 50 → 100 | jeton mort | 68 | -256.36 $ |
 | Ta règle 50 → 100 | durée | 4 | -10.81 $ |
 | Ta règle 50 → 100 | 100 détenteurs | 72 | +112.77 $ |
-| Ta règle 50 → 100 | achat raté, prix parti trop vite | 31 | -1.89 $ |
-| Ta règle + stop 30 % | stop | 93 | -260.10 $ |
+| Ta règle 50 → 100 | achat raté, prix parti trop vite | 31 | -1.88 $ |
+| Ta règle + stop 30 % | stop | 94 | -261.72 $ |
 | Ta règle + stop 30 % | jeton mort | 10 | -7.08 $ |
 | Ta règle + stop 30 % | durée | 1 | -0.63 $ |
 | Ta règle + stop 30 % | 100 détenteurs | 79 | +89.32 $ |
@@ -44,39 +44,39 @@ Jetons avec au moins 10 acheteurs après 30 secondes, et la porte qui les arrêt
 | Copie du post | achat raté, prix parti trop vite | 7 | -0.43 $ |
 | Notre bot | achat raté, prix parti trop vite | 0 | -0.00 $ |
 | Hasard | stop | 41 | -87.60 $ |
-| Hasard | durée | 8 | -4.02 $ |
+| Hasard | durée | 9 | -4.29 $ |
 | Hasard | changement de session | 4 | -2.97 $ |
 | Hasard | recul du sommet | 7 | +11.13 $ |
 | Hasard | achat raté, prix parti trop vite | 5 | -0.30 $ |
 
 ## Ce que notre bot a appris
 
-Appris sur 2258 essais, vérifié sur 1110 plus récents. Sortie choisie : post.
+Appris sur 2319 essais, vérifié sur 1136 plus récents. Sortie choisie : post.
 
 | Mesure | Effet |
 |---|---|
 | prix | 📈 +26.7 |
-| argent entré | 📉 -6.2 |
-| remplissage | 📉 -2.3 |
-| part des 10 plus gros | 📉 -2.3 |
-| recul du sommet | 📈 +1.4 |
+| argent entré | 📉 -6.0 |
+| remplissage | 📉 -2.5 |
+| part des 10 plus gros | 📉 -2.1 |
+| recul du sommet | 📈 +2.0 |
+| hausse 30 s | 📈 +1.6 |
 | part de ventes | 📈 +1.3 |
-| hausse 30 s | 📈 +1.2 |
 | achats 30 s | 📈 +0.9 |
-| part du créateur | 📈 +0.8 |
-| acheteurs | 📉 -0.7 |
+| part du créateur | 📈 +0.9 |
+| acheteurs | 📉 -0.9 |
 
 ## Et si on achetait tout ?
 
 | Sortie | Essais | Gagnants | Moyenne |
 |---|---|---|---|
-| post | 3716 | 10 % | -17.4 % |
-| court | 3888 | 14 % | -16.4 % |
-| large | 3516 | 12 % | -19.6 % |
+| post | 3803 | 10 % | -17.6 % |
+| court | 3978 | 13 % | -16.5 % |
+| large | 3610 | 12 % | -19.2 % |
 
 ## Journal
 
 - 01/01 17:59 : Ta règle 50 → 100 est ruiné. Il repart avec 109 $ (fois n° 1).
 - 01/01 17:10 : Ta règle + stop 30 % est ruiné. Il repart avec 109 $ (fois n° 1).
 
-Technique : 0 coupures du flux. api.mainnet-beta.solana.com 28761741, solana-rpc.publicnode.com 7906587, solana.drpc.org 0
+Technique : 0 coupures du flux. api.mainnet-beta.solana.com 29931139, solana-rpc.publicnode.com 8093191, solana.drpc.org 0
