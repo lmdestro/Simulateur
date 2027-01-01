@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-949 refus suivis jusqu'au bout : 436.0 auraient gagné, 513.0 auraient perdu. 95 encore suivis.
+950 refus suivis jusqu'au bout : 436.0 auraient gagné, 514.0 auraient perdu. 94 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 309 | 140.0 | +0.03 % | ➖ ça ne change presque rien |
-| filtre de volume | 286 | 150.0 | +0.20 % | ➖ ça ne change presque rien |
+| filtre de volume | 287 | 150.0 | +0.19 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 228 | 99.0 | -0.00 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 55 | 23.0 | -0.14 % | ⏳ trop tôt (9/12 moments) |
 | confirmation absente | 43 | 20.0 | -0.01 % | ➖ ça ne change presque rien |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 14:09 | PUMP Short (banc) | filtre de volume | ▅▇██▆▆▆▄▄▇▇▅▅▃▆▁ | 🔴 -22.49 $ | il a d'abord donné +0.76 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
 | 01/01 13:57 | ENA Short (banc) | stratégie non validée sur cette crypto | ▃▅▁▆▂▂▁▂▂▂▂▃▄▂▆█ | 🟢 +10.09 $ | il est parti du bon côté et a tenu ; contre la tendance, marché calme, volume fort |
 | 01/01 13:46 | ENA Short (banc) | filtre de volume | █▁▅▅▆▃▂▂▃▄▂▄▃▄▆▇ | 🔴 -5.75 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
 | 01/01 13:34 | HYPE Short (banc) | filtre de volume | ▄▄▂▁▇▇▇██▆▆▆▂▁▂▁ | 🔴 -10.60 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché calme, volume fort |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 12:32 | AERO Short (banc) | stratégie non validée sur cette crypto | ▂▁▁▂▂▂▁▁▆▆▆▆▆▆▇█ | 🟢 +44.09 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 31/12 12:25 | VIRTUAL Short (banc) | confirmation absente | ▄▃▁▂▆▄▄▅▆█▆▆▇▅█▅ | 🟢 +0.28 $ | il a d'abord reculé de 0.65 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
 | 31/12 12:24 | AERO Short (banc) | signal un peu trop faible | ▁▁▁▂▂▂▁▁██ | 🟢 +40.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 31/12 12:24 | AERO Short (B27) | stratégie non validée sur cette crypto | ▁▁▁▂▂▂▁▁█▇ | 🟢 +33.22 $ | il est monté à +1.69 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
