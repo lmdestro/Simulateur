@@ -1,10 +1,10 @@
 # Pump.fun, argent fictif
 
-Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 19:17.
+Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 19:22.
 
 | Joueur | Solde | Gain total | ✅ Gagnants | ❌ Perdants | Ruiné |
 |---|---|---|---|---|---|
-| **Ta règle 50 → 100** | **42.75 $** | 🔴 **-172.11 $** | 58 | 86 | 1 fois |
+| **Ta règle 50 → 100** | **42.51 $** | 🔴 **-172.35 $** | 58 | 90 | 1 fois |
 | **Ta règle + stop 30 %** | **31.42 $** | 🔴 **-182.13 $** | 63 | 121 | 1 fois |
 | **Copie du post** | **111.97 $** | 🟢 **+2.84 $** | 14 | 54 | 0 fois |
 | **Notre bot** | **109.00 $** | ⚪ **+0.00 $** | 0 | 0 | 0 fois |
@@ -12,21 +12,20 @@ Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 19:17.
 
 ## Où en est notre bot
 
-**Il n'achète pas encore.** Sur les jetons récents qu'il n'avait pas étudiés, son meilleur choix donne +14.8 % par trade en 75 essais : pas assez solide. Acheter tout donnerait -16.5 %. 3797 essais notés.
+**Il n'achète pas encore.** Sur les jetons récents qu'il n'avait pas étudiés, son meilleur choix donne +15.2 % par trade en 73 essais : pas assez solide. Acheter tout donnerait -17.6 %. 3848 essais notés.
 
 ## Trades ouverts
 
-| Joueur | Jeton | Misé | PNL |
-|---|---|---|---|
-| Ta règle 50 → 100 | uptimus (34 détenteurs) | 6 $ | 🔴 **-3.44 $** |
-| Ta règle 50 → 100 | uptimus (53 détenteurs) | 6 $ | 🔴 **-4.14 $** |
-| Ta règle 50 → 100 | uptimus (58 détenteurs) | 5 $ | 🔴 **-4.39 $** |
-| Ta règle 50 → 100 | AAA (65 détenteurs) | 5 $ | 🔴 **-3.86 $** |
+Aucun.
 
 ## Derniers trades fermés
 
 | Heure | Joueur | Jeton | PNL | Tenu | Pourquoi |
 |---|---|---|---|---|---|
+| 19:22 | Ta règle 50 → 100 | uptimus | 🔴 **-4.20 $** (-72 %) | 20.0 min | changement de session |
+| 19:21 | Ta règle 50 → 100 | AAA | 🔴 **-3.92 $** (-79 %) | 14.2 min | jeton mort |
+| 19:21 | Ta règle 50 → 100 | uptimus | 🔴 **-3.49 $** (-61 %) | 18.6 min | jeton mort |
+| 19:19 | Ta règle 50 → 100 | uptimus | 🔴 **-4.45 $** (-83 %) | 15.8 min | jeton mort |
 | 19:16 | Ta règle 50 → 100 | BONZI | 🔴 **-4.79 $** (-66 %) | 18.5 min | jeton mort |
 | 19:16 | Ta règle 50 → 100 | James | 🔴 **-4.49 $** (-86 %) | 9.7 min | jeton mort |
 | 19:14 | Ta règle 50 → 100 | STOW | 🔴 **-5.21 $** (-69 %) | 26.3 min | jeton mort |
@@ -43,11 +42,7 @@ Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 19:17.
 | 19:05 | Ta règle 50 → 100 | James | 🟢 **+0.59 $** (+11 %) | 0.4 min | 100 détenteurs |
 | 19:05 | Ta règle + stop 30 % | James | 🟢 **+0.57 $** (+11 %) | 0.4 min | 100 détenteurs |
 | 19:04 | Ta règle + stop 30 % | uptimus | 🔴 **-2.48 $** (-50 %) | 0.4 min | stop |
-| 19:03 | Ta règle + stop 30 % | uptimus | 🔴 **-2.05 $** (-41 %) | 0.6 min | stop |
-| 19:03 | Ta règle + stop 30 % | uptimus | 🔴 **-2.24 $** (-45 %) | 1.1 min | stop |
-| 19:02 | Ta règle + stop 30 % | CoinCat | 🔴 **-2.13 $** (-43 %) | 1.2 min | stop |
-| 19:02 | Hasard | 大钱 | 🔴 **-0.52 $** (-10 %) | 1.3 min | stop |
 
-8490 lancements vus. 83 jetons sur 7897 terminés ont rempli leur courbe (1.1 %).
+8689 lancements vus. 85 jetons sur 8021 terminés ont rempli leur courbe (1.1 %).
 
 [Détails](details.md)
