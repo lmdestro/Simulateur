@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1063 refus suivis jusqu'au bout : 480.0 auraient gagné, 583.0 auraient perdu. 82 encore suivis.
+1064 refus suivis jusqu'au bout : 480.0 auraient gagné, 584.0 auraient perdu. 81 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 363 | 162.0 | +0.01 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 364 | 162.0 | +0.01 % | ➖ ça ne change presque rien |
 | filtre de volume | 318 | 158.0 | +0.13 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 244 | 105.0 | -0.01 % | ➖ ça ne change presque rien |
 | confirmation absente | 55 | 28.0 | +0.11 % | ➖ ça ne change presque rien |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 16:21 | NEAR Short (banc) | stratégie non validée sur cette crypto | ▆▆▅▇▆█████▇▄▅▅▁▁ | 🔴 -20.05 $ | il a d'abord donné +0.29 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
 | 01/01 16:16 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▅▆███▇█▇▇▆▆▄▃▃▂▁ | 🔴 -22.66 $ | il a d'abord donné +0.79 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 16:16 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▄▆███▇█▇▇▆▅▄▂▃▂▁ | 🔴 -19.94 $ | il a d'abord donné +0.79 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 16:16 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▄▆███▇█▇▇▆▅▄▂▃▂▁ | 🔴 -21.51 $ | il a d'abord donné +0.79 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 14:46 | PUMP Short (banc) | stratégie non validée sur cette crypto | █▇▁ | 🔴 -22.02 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 14:46 | PUMP Short (banc) | stratégie non validée sur cette crypto | █▇▁ | 🔴 -19.90 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 14:46 | PUMP Short (banc) | stratégie non validée sur cette crypto | █▇▁ | 🔴 -21.47 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 01/01 14:46 | PUMP Short (B27) | stratégie non validée sur cette crypto | █▇▁ | 🔴 -25.57 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
