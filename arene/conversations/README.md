@@ -39,6 +39,10 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❔ incertaine | Jouer contre les crypto-monnaies montrant une divergence volume-prix, confirmée par une moyenne mobile simple (MMS) 50 en croissance, avec un volume important et une volatilité baï | jouer contre (divergence prix et volume 5 min et moyennes mobiles 5 min) | 0 % | 0 % |
+| ❔ incertaine | Jouer contre les crypto-monnaies montrant une divergence volume-prix, confirmée par une moyenne mobile simple (MMS) 50 en croissance, avec un volume important et une volatilité baï | jouer contre (divergence prix et volume 5 min et moyennes mobiles 5 min) | 0 % | 0 % |
+| ❔ incertaine | Jouer contre les crypto-monnaies montrant une divergence volume-prix, confirmée par une moyenne mobile simple (MMS) 50 en croissance, avec un volume important et une volatilité baï | jouer contre (divergence prix et volume 5 min et moyennes mobiles 5 min) | 0 % | 0 % |
+| ❔ incertaine | Jouer contre les crypto-monnaies montrant une divergence volume-prix, confirmée par une moyenne mobile simple (MMS) 50 en croissance, avec un volume important et une volatilité baï | jouer contre (divergence prix et volume 5 min et moyennes mobiles 5 min) | 0 % | 0 % |
 | ❌ réfutée | Filtrer les cryptomonnaies en utilisant une divergence volume-prix et une forte volatilité. | jouer contre (divergence prix et volume 5 min et accélération 5 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser un volume minimum de 1000 unités par minute pour réduire le risque. | jouer contre (cassure (Donchian) 10 min et VWAP 5 min) | 0 % | 3 % |
 | ❌ réfutée | Utiliser des sorties de calme, confirmées par une forte volatilité et un volume élevé. | jouer contre (cassure (Donchian) 10 min et accélération 5 min) | 0 % | 5 % |
@@ -95,7 +99,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Test sur diverses crypto-monnaies pour valider la stratégie. | suivre (élan du Bitcoin 60 min et Ichimoku 60 min) | 0 % | 0 % |
 | ❌ réfutée | Optimiser les stratégies en fonction de la volatilité pour réduire les coûts de trading. | suivre (RSI 20 min et VWAP 60 min) | 3 % | 0 % |
 | ❌ réfutée | Filtrer dynamiquement les signaux de volume en augmentant progressivement les seuils. | suivre (Ichimoku 60 min et Bollinger 30 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser des signaux de volume inférieur à la normale, mais les filtrer dynamiquement pour minimiser les coûts de trading et maximiser la rentabilité. | jouer contre (VWAP 60 min et MACD 120 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser l'Ichimoku Cloud et les moyennes mobiles pour confirmer la direction de la tendance et ajuster les objectifs de profit en fonction de la volatilité. | suivre (Ichimoku 20 min plus moyennes mobiles 120 min) | 0 % | 0 % |
-| ❌ réfutée | Jouer contre des signaux de surachat ou survente sur le RSI, confirmés par des volumes supérieurs à la moyenne. | jouer contre (RSI 120 min et Chaikin 300 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser les volumes importants (CMF) pour confirmer la direction de la tendance et ajuster les objectifs de profit. | suivre (Chaikin 300 min plus moyennes mobiles 120 min) | 0 % | 0 % |

@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1110 refus suivis jusqu'au bout : 504.0 auraient gagné, 606.0 auraient perdu. 51 encore suivis.
+1111 refus suivis jusqu'au bout : 504.0 auraient gagné, 607.0 auraient perdu. 50 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 380 | 169.0 | -0.00 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 381 | 169.0 | -0.00 % | ➖ ça ne change presque rien |
 | filtre de volume | 332 | 166.0 | +0.13 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 254 | 111.0 | -0.01 % | ➖ ça ne change presque rien |
 | confirmation absente | 59 | 29.0 | +0.06 % | ➖ ça ne change presque rien |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 17:26 | NIGHT Short (B28) | stratégie non validée sur cette crypto | ▆█▆▆▇▆▅▃▅▃▃▆▅▆▇▁ | 🔴 -23.74 $ | il a d'abord donné +0.74 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 01/01 17:22 | DASH Short (banc) | confirmation absente | ▇▇▅▅█▂▃▁ | 🔴 -22.96 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché calme, volume normal |
 | 01/01 17:22 | AERO Long (banc) | signal un peu trop faible | ▁▂▅▃▆▆▆▄▃▃▁▁▁▂██ | 🟢 +25.76 $ | il est parti du bon côté et a tenu ; contre la tendance, marché calme, volume fort |
 | 01/01 17:18 | STRK Short (banc) | confirmation absente | █▆▅▁▄ | 🔴 -22.51 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 15:34 | TIA Short (B28) | stratégie non validée sur cette crypto | ▁▁▂▂▁▃▄▄▃▃▃▄▂▄▄█ | 🟢 +40.51 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 01/01 15:34 | WIF Short (banc) | signal un peu trop faible | ▁▁▃▃▃▂▂▃▃▄▄▄▃▂▃█ | 🟢 +36.02 $ | il est parti du bon côté et a tenu ; contre la tendance, marché calme, volume fort |
 | 01/01 15:34 | HYPE Long (banc) | stratégie non validée sur cette crypto | ▆▆▆▇▇▇▇▆▆▆▇▇█▅▄▁ | 🔴 -18.45 $ | il a d'abord donné +0.33 %, puis s'est retourné ; avec la tendance, marché calme, volume fort |
-| 01/01 15:34 | HYPE Long (banc) | stratégie non validée sur cette crypto | ▇▆▆▇▇▇▇▇▆▆▇▇█▆▄▁ | 🔴 -22.32 $ | il a d'abord donné +0.25 %, puis s'est retourné ; avec la tendance, marché calme, volume fort |
