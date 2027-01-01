@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1009 refus suivis jusqu'au bout : 450.0 auraient gagné, 559.0 auraient perdu. 95 encore suivis.
+1011 refus suivis jusqu'au bout : 451.0 auraient gagné, 560.0 auraient perdu. 120 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,11 +8,11 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 328 | 144.0 | -0.00 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 329 | 144.0 | -0.01 % | ➖ ça ne change presque rien |
 | filtre de volume | 314 | 155.0 | +0.13 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 235 | 100.0 | -0.01 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 55 | 23.0 | -0.14 % | ⏳ trop tôt (9/12 moments) |
-| confirmation absente | 49 | 24.0 | +0.07 % | ➖ ça ne change presque rien |
+| confirmation absente | 50 | 25.0 | +0.10 % | ➖ ça ne change presque rien |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -26,6 +26,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 15:26 | RAY Short (banc) | confirmation absente | ▁▁▁▁▁▂▂▂▃▄▅▃▂▃▃█ | 🟢 +33.21 $ | il est parti du bon côté et a tenu ; contre la tendance, marché calme, volume fort |
+| 01/01 15:26 | RAY Long (banc) | stratégie non validée sur cette crypto | ▆▅▇▇████▇▇▆▆▆▇▇▁ | 🔴 -32.71 $ | il a d'abord donné +0.64 %, puis s'est retourné ; avec la tendance, marché calme, volume fort |
 | 01/01 15:22 | STRK Long (banc) | stratégie non validée sur cette crypto | ▅▄▆▆▇▇█▆▄▁ | 🔴 -19.89 $ | il a d'abord donné +0.51 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 01/01 15:22 | STRK Long (banc) | stratégie non validée sur cette crypto | ▅▄▆▅▇▆█▆▃▁ | 🔴 -18.57 $ | il a d'abord donné +0.48 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 01/01 15:22 | STRK Long (banc) | stratégie non validée sur cette crypto | ▆▄▆▆▇▆█▆▄▁ | 🔴 -22.44 $ | il a d'abord donné +0.40 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
@@ -104,5 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 13:21 | ADA Long (banc) | stratégie pas encore admise | ▆▅▅▁▂▁▁▂▁▁▁▃▃██▅ | 🔴 -4.22 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché calme, volume fort |
 | 01/01 13:17 | TIA Short (B28) | signal un peu trop faible | ▇▇█▇▆▆▇▇▅▅▅▅██▄▁ | 🔴 -24.06 $ | il a d'abord donné +0.47 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 13:15 | TIA Short (banc) | stratégie non validée sur cette crypto | ▄▁▃▅▇██▇▇▆▇▅▆▆█▄ | 🟢 +0.17 $ | il a d'abord reculé de 0.50 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
-| 01/01 13:13 | TAO Long (banc) | signal un peu trop faible | ▄▄▁▄▅▄▆▆▆▆▆▆▆▅▆█ | 🟢 +9.74 $ | il a d'abord reculé de 0.61 % avant de repartir du bon côté ; contre la tendance, marché calme, volume normal |
-| 01/01 13:09 | LINK Short (banc) | filtre de volume | ▇▆▆▄▃▃▁▁▃▅▄▅▅▇█▆ | 🔴 -3.01 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché calme, volume normal |
