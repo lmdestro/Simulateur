@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **-149.68 $** en 139 trades, dont 67 gagnants. 12.4 h simulées.
+Résultat cumulé, toutes remises comprises : **-150.39 $** en 140 trades, dont 67 gagnants. 12.5 h simulées.
 
 ## Stratégies en jeu
 
@@ -11,10 +11,10 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 - **B21** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.229 %, objectif 0.259 %, suiveur 0.067 %, 5 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 1. Attendu : +0.026 % du prix par trade. Note 3.45.  Sur prix inédits : 233 trades, -0.005 % en moyenne.
 - **B60** : ✨ jouer contre (flux d'ordres 50 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.156 %, objectif 0.389 %, suiveur 0.051 %, 4 min 40 maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.031 % du prix par trade. Note 3.96.  Sur prix inédits : 275 trades, -0.001 % en moyenne.
 - **B61 ⚡** : jouer contre OBV 1 min 40 (force 2.74) ; stop 0.13 %, objectif 0.8 %, suiveur 0.12 %, 5 min maximum. Depuis son dernier réglage : 3 trades, -8.57 $. Corrections : 0. Attendu : -0.005 % du prix par trade. Note -0.02.  Sur prix inédits : 297 trades, -0.003 % en moyenne.
-- **B62 ⚡** : ✨ jouer contre ((bougie englobante 20 min moins Keltner 5 min) moins cassure (Donchian) 20 min) si volume 3 min 20 ≤ 1.8 (force 1.72), tendance 20 min ≥ 1, sort si moyennes 20 min se retourne de 1 ; stop 0.18 %, objectif 0.8 %, suiveur 0.2 %, 5 min maximum. Depuis son dernier réglage : 1 trades, +7.47 $. Corrections : 0. Attendu : -0.006 % du prix par trade. Note -1.53.  Sur prix inédits : 239 trades, +0.000 % en moyenne.
+- **B62 ⚡** : ✨ jouer contre ((bougie englobante 20 min moins Keltner 5 min) moins cassure (Donchian) 20 min) si volume 3 min 20 ≤ 1.8 (force 1.72), tendance 20 min ≥ 1, sort si moyennes 20 min se retourne de 1 ; stop 0.18 %, objectif 0.8 %, suiveur 0.2 %, 5 min maximum. Depuis son dernier réglage : 2 trades, +6.76 $. Corrections : 0. Attendu : -0.006 % du prix par trade. Note -1.53.  Sur prix inédits : 239 trades, +0.000 % en moyenne.
 - **B63** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.232 %, objectif 0.259 %, suiveur 0.067 %, 9 min 30 maximum. Depuis son dernier réglage : 2 trades, +1.85 $. Corrections : 0. Attendu : +0.025 % du prix par trade. Note 3.41.  Sur prix inédits : 256 trades, +0.003 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.96. 7934744 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 143, réussis : 52 (36 %). Sur un faux marché, où tout est dû à la chance : 7 sur 173 (4 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.96. 7999222 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 143, réussis : 52 (36 %). Sur un faux marché, où tout est dû à la chance : 7 sur 173 (4 %).
 
 ## Banc d'essai
 
@@ -56,20 +56,20 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.193 %, objectif 0.287 %, suiveur 0.051 %, 5 min maximum | 4.64 | +0.011 % | +0.033 % | 88 |
 | ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.193 %, objectif 0.292 %, suiveur 0.051 %, 5 min maximum | 4.64 | +0.011 % | +0.032 % | 88 |
+| ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.193 %, objectif 0.292 %, suiveur 0.051 %, 5 min maximum | 4.64 | +0.011 % | +0.032 % | 88 |
 | ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.193 %, objectif 0.285 %, suiveur 0.051 %, 5 min maximum | 4.64 | +0.011 % | +0.032 % | 88 |
 | ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.193 %, objectif 0.294 %, suiveur 0.051 %, 5 min maximum | 4.63 | +0.011 % | +0.033 % | 88 |
 | ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.193 %, objectif 0.291 %, suiveur 0.051 %, 5 min maximum | 4.63 | +0.011 % | +0.032 % | 88 |
-| ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.193 %, objectif 0.281 %, suiveur 0.051 %, 5 min maximum | 4.62 | +0.010 % | +0.033 % | 88 |
-| ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.193 %, objectif 0.292 %, suiveur 0.052 %, 5 min maximum | 4.61 | +0.011 % | +0.032 % | 88 |
-| ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.193 %, objectif 0.285 %, suiveur 0.052 %, 5 min maximum | 4.61 | +0.011 % | +0.032 % | 88 |
-| ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.193 %, objectif 0.304 %, suiveur 0.051 %, 5 min maximum | 4.61 | +0.011 % | +0.033 % | 88 |
+| ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.193 %, objectif 0.284 %, suiveur 0.051 %, 5 min maximum | 4.63 | +0.011 % | +0.032 % | 88 |
+| ✨ jouer contre (élan 10 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.61), volume ≥ 1.2 fois la normale, confirmé par modele 5 min ≥ 0 ; stop 0.193 %, objectif 0.288 %, suiveur 0.051 %, 5 min maximum | 4.63 | +0.011 % | +0.033 % | 88 |
 
 ## Pourquoi les trades se ferment
 
 | Sortie | Nombre | Résultat |
 |---|---|---|
-| durée | 54 | +14.82 $ |
+| durée | 55 | +14.11 $ |
 | stop | 38 | -304.31 $ |
 | objectif | 15 | +82.59 $ |
 | stop suiveur | 24 | +60.62 $ |
@@ -162,7 +162,8 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
-| 01:55:22 | BTC Long x100 (B63) | 9.5 min | durée | +0.08 $ | 🟢 +0.39 $ |  |
+| 01:58:32 | ETH Short x100 (B62) | 5.0 min | durée | +0.02 $ | 🔴 -0.71 $ |  |
+| 01:55:22 | BTC Long x100 (B63) | 9.5 min | durée | +0.08 $ | 🟢 +0.39 $ | sorti trop tôt |
 | 01:51:52 | ETH Short x100 (B62) | 5.0 min | durée | +0.02 $ | 🟢 +7.47 $ | sortie correcte |
 | 01:45:37 | BTC Long x100 (B63) | 1.3 min | stop suiveur | +0.04 $ | 🟢 +1.46 $ | bonne sortie, ça a encore baissé contre lui |
 | 01:44:04 | BTC Long x100 (B61) | 1.2 min | stop | -0.03 $ | 🔴 -7.52 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
@@ -261,9 +262,8 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 | 15:49:35 | BTC Long x100 (B10) | 0.2 min | objectif | -0.20 $ | 🟢 +3.41 $ | bonne sortie, ça a encore baissé contre lui |
 | 15:48:41 | BTC Long x100 (B12) | 1.5 min | durée | +0.60 $ | 🔴 -2.08 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu |
 | 15:48:09 | ETH Long x100 (B12) | 1.1 min | stop | +0.31 $ | 🔴 -18.53 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu |
-| 15:46:55 | BTC Long x100 (B12) | 0.4 min | stop suiveur | +0.31 $ | 🟢 +3.23 $ | bonne sortie, ça a encore baissé contre lui |
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 6726 relevés, 0 erreurs. Labo : 1445401 essais réels, 1444711 sur faux marché. 
+Technique : 7026 relevés, 0 erreurs. Labo : 1509879 essais réels, 1509189 sur faux marché. 
 

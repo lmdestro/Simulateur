@@ -1,21 +1,20 @@
-# Solde : 847.93 $
+# Solde : 849.61 $
 
-Argent libre : **800.32 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 01:57.
+Argent libre : **849.61 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 02:02.
 
-✅ Trades gagnants : **67** &nbsp; ❌ Trades perdants : **72**
+✅ Trades gagnants : **67** &nbsp; ❌ Trades perdants : **73**
 
-Gain ou perte depuis le début, remises comprises : **-149.68 $**
+Gain ou perte depuis le début, remises comprises : **-150.39 $**
 
 ## Trades ouverts
 
-| Trade | Entrée → actuel | Misé | PNL |
-|---|---|---|---|
-| **ETH** Short x100 | 1 593.59 $ → 1 594.18 $ | 50 $ | 🔴 **-2.39 $** (-5 %) |
+Aucun trade ouvert. 5 stratégies guettent sur BTC et ETH, environ 20 trades par heure attendus.
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 01:58 | **ETH** Short x100 | 🔴 **-0.71 $** (-1 %) |
 | 01:55 | **BTC** Long x100 | 🟢 **+0.39 $** (+1 %) |
 | 01:51 | **ETH** Short x100 | 🟢 **+7.47 $** (+15 %) |
 | 01:45 | **BTC** Long x100 | 🟢 **+1.46 $** (+3 %) |
@@ -25,7 +24,6 @@ Gain ou perte depuis le début, remises comprises : **-149.68 $**
 | 00:35 | **ETH** Long x100 | 🟢 **+3.79 $** (+8 %) |
 | 00:33 | **BTC** Long x100 | 🔴 **-0.95 $** (-2 %) |
 | 00:31 | **ETH** Long x100 | 🟢 **+1.03 $** (+2 %) |
-| 00:31 | **BTC** Long x100 | 🟢 **+0.65 $** (+1 %) |
 
 ## Entraînement sans argent
 
@@ -40,8 +38,8 @@ Gain ou perte depuis le début, remises comprises : **-149.68 $**
 | 18:00 | BTC Short (A2) | 🔴 -4.00 $ |
 | 17:51 | ETH Short (A2) | 🟢 +14.17 $ |
 
-🧠 [Sa conscience](conscience.md) : 88 échecs expliqués, 0 règles apprises, confiance en lui 11 %. Il s'entraîne sans argent.
+🧠 [Sa conscience](conscience.md) : 89 échecs expliqués, 0 règles apprises, confiance en lui 11 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 885 suivis jusqu'au bout, 478 auraient gagné, 407 auraient perdu. 6 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 894 suivis jusqu'au bout, 482 auraient gagné, 412 auraient perdu. 3 en cours.
 
 [Détails : historique, stratégies, corrections](details.md)
