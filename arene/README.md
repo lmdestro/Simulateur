@@ -1,31 +1,39 @@
 # Pump.fun, argent fictif
 
-Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 21:15.
+Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 21:25.
 
 | Joueur | Solde | Gain total | ✅ Gagnants | ❌ Perdants | Ruiné |
 |---|---|---|---|---|---|
-| **Ta règle 50 → 100** | **8.31 $** | 🔴 **-206.60 $** | 77 | 117 | 1 fois |
-| **Ta règle + stop 30 %** | **101.07 $** | 🔴 **-217.09 $** | 92 | 159 | 2 fois |
+| **Ta règle 50 → 100** | **4.37 $** | 🔴 **-210.53 $** | 77 | 119 | 1 fois |
+| **Ta règle + stop 30 %** | **95.58 $** | 🔴 **-222.55 $** | 94 | 164 | 2 fois |
 | **Copie du post** | **110.77 $** | 🟢 **+1.64 $** | 15 | 57 | 0 fois |
 | **Notre bot** | **109.00 $** | ⚪ **+0.00 $** | 0 | 0 | 0 fois |
 | **Hasard** | **22.11 $** | 🔴 **-87.02 $** | 9 | 56 | 0 fois |
 
 ## Où en est notre bot
 
-**Il n'achète pas encore.** Sur les jetons récents qu'il n'avait pas étudiés, son meilleur choix donne -7.8 % par trade en 58 essais : pas assez solide. Acheter tout donnerait -20.2 %. 4747 essais notés.
+**Il n'achète pas encore.** Sur les jetons récents qu'il n'avait pas étudiés, son meilleur choix donne -7.6 % par trade en 56 essais : pas assez solide. Acheter tout donnerait -20.5 %. 4863 essais notés.
 
 ## Trades ouverts
 
 | Joueur | Jeton | Misé | PNL |
 |---|---|---|---|
-| Ta règle 50 → 100 | GROK (97 détenteurs) | 5 $ | 🔴 **-1.82 $** |
-| Ta règle 50 → 100 | BUDDHA (102 détenteurs) | 5 $ | 🔴 **-1.00 $** |
-| Ta règle + stop 30 % | BUDDHA (102 détenteurs) | 10 $ | 🔴 **-2.02 $** |
+| Ta règle 50 → 100 | Wizcat (51 détenteurs) | 5 $ | 🔴 **-2.80 $** |
+| Ta règle + stop 30 % | KAI (35 détenteurs) | 9 $ | 🔴 **-1.51 $** |
 
 ## Derniers trades fermés
 
 | Heure | Joueur | Jeton | PNL | Tenu | Pourquoi |
 |---|---|---|---|---|---|
+| 21:25 | Ta règle + stop 30 % | Arcade64 | 🔴 **-1.36 $** (-14 %) | 0.4 min | stop |
+| 21:24 | Ta règle + stop 30 % | SKULLINU | 🟢 **+3.60 $** (+38 %) | 0.7 min | 100 détenteurs |
+| 21:21 | Ta règle + stop 30 % | HOLD | 🟢 **+0.52 $** (+6 %) | 0.2 min | 100 détenteurs |
+| 21:19 | Ta règle + stop 30 % | Wizcat | 🔴 **-3.26 $** (-33 %) | 4.4 min | stop |
+| 21:19 | Ta règle + stop 30 % | FLOW | 🔴 **-1.41 $** (-14 %) | 0.1 min | 100 détenteurs |
+| 21:17 | Ta règle + stop 30 % | ValEngine | 🔴 **-0.77 $** (-8 %) | 1.0 min | 100 détenteurs |
+| 21:17 | Ta règle 50 → 100 | GROK | 🔴 **-2.24 $** (-45 %) | 6.7 min | 100 détenteurs |
+| 21:15 | Ta règle 50 → 100 | BUDDHA | 🔴 **-1.58 $** (-32 %) | 0.2 min | 100 détenteurs |
+| 21:15 | Ta règle + stop 30 % | BUDDHA | 🔴 **-3.17 $** (-31 %) | 0.2 min | 100 détenteurs |
 | 21:14 | Ta règle 50 → 100 | NEMOTRON | 🟢 **+1.27 $** (+26 %) | 0.5 min | 100 détenteurs |
 | 21:14 | Ta règle + stop 30 % | NEMOTRON | 🟢 **+2.74 $** (+27 %) | 0.5 min | 100 détenteurs |
 | 21:12 | Ta règle + stop 30 % | GROK | 🔴 **-1.63 $** (-16 %) | 1.1 min | stop |
@@ -37,16 +45,7 @@ Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 21:15.
 | 21:09 | Hasard | SELF | 🔴 **-0.43 $** (-9 %) | 0.1 min | stop |
 | 21:09 | Ta règle 50 → 100 | SOLY | 🟢 **+2.78 $** (+56 %) | 0.6 min | 100 détenteurs |
 | 21:09 | Ta règle + stop 30 % | SOLY | 🟢 **+5.14 $** (+57 %) | 0.6 min | 100 détenteurs |
-| 21:07 | Ta règle 50 → 100 | sam | 🔴 **-0.27 $** (-5 %) | 10.8 min | jeton mort |
-| 21:07 | Ta règle + stop 30 % | sam | 🔴 **-0.52 $** (-5 %) | 10.8 min | jeton mort |
-| 21:05 | Ta règle + stop 30 % | ENTROPIC | 🔴 **-2.18 $** (-23 %) | 0.3 min | stop |
-| 21:05 | Ta règle + stop 30 % | DexPaid | 🔴 **-3.42 $** (-32 %) | 2.3 min | stop |
-| 21:04 | Hasard | gayman | 🔴 **-0.91 $** (-18 %) | 1.0 min | stop |
-| 21:04 | Copie du post | Hemmy | 🔴 **-1.20 $** (-10 %) | 1.0 min | stop |
-| 21:04 | Ta règle + stop 30 % | SPREADING | 🔴 **-3.47 $** (-32 %) | 1.2 min | stop |
-| 21:04 | Ta règle + stop 30 % | gib | 🔴 **-4.58 $** (-44 %) | 0.4 min | stop |
-| 20:59 | Ta règle 50 → 100 | LUMEN | 🔴 **-3.24 $** (-65 %) | 22.5 min | jeton mort |
 
-11863 lancements vus. 102 jetons sur 10859 terminés ont rempli leur courbe (0.9 %).
+12162 lancements vus. 103 jetons sur 11151 terminés ont rempli leur courbe (0.9 %).
 
 [Détails](details.md)
