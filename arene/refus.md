@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1499 refus suivis jusqu'au bout : 556.0 auraient gagné, 943.0 auraient perdu. 122 encore suivis.
+1501 refus suivis jusqu'au bout : 556.0 auraient gagné, 945.0 auraient perdu. 120 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 519 | 188.0 | -0.18 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 521 | 188.0 | -0.18 % | ➖ ça ne change presque rien |
 | filtre de volume | 414 | 177.0 | -0.03 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 334 | 127.0 | -0.15 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 103 | 28.0 | -0.43 % | ✅ il a raison de refuser |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 00:08 | BCH Long (banc) | stratégie non validée sur cette crypto | ▁▃▂▅█▅▆██▆▇▇▂▃▁▁ | 🔴 -5.42 $ | il a d'abord donné +1.00 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 00:07 | CAKE Long (B28) | stratégie non validée sur cette crypto | ▆▇█▇▇▆██▇▅▅▃▃▃▃▁ | 🔴 -24.13 $ | il a d'abord donné +0.51 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 02/01 00:07 | DOGE Long (B28) | confirmation absente | █▇▆▆▆█▅▇▆▅▅▄▄▃▄▁ | 🔴 -21.74 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
 | 01/01 23:53 | LUNC Short (banc) | signal un peu trop faible | ▁▁▁▂▃▅█ | 🟢 +36.62 $ | il est parti du bon côté et a tenu ; avec la tendance, marché agité, volume fort |
 | 01/01 23:43 | AVAX Long (banc) | filtre de volume | ▆▆▇▇▇██▇▇▇▇▇▁▂▁ | 🔴 -24.61 $ | il a d'abord donné +0.48 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 23:42 | NIGHT Long (banc) | filtre de volume | ▅▇▇▇███▇▄▃▆▇▆▃▄▁ | 🔴 -22.55 $ | il a d'abord donné +0.81 %, puis s'est retourné ; contre la tendance, marché calme, volume faible |
 | 01/01 23:42 | NEAR Long (banc) | filtre de volume | ▅▄▆▅▇██▇▅▃▇▇▅▄▆▁ | 🔴 -22.21 $ | il a d'abord donné +0.75 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 01/01 23:42 | BTC Long (banc) | stratégie pas encore admise | ▅▅▄▄▅▇▇▆▆▆███▆▇▁ | 🔴 -21.73 $ | il a d'abord donné +0.49 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 01/01 23:42 | NEAR Long (banc) | filtre de volume | ▅▄▆▅▇██▇▅▃▇▇▅▄▆▁ | 🔴 -21.66 $ | il a d'abord donné +0.75 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 01/01 23:42 | BTC Long (banc) | stratégie pas encore admise | ▅▅▄▄▅▇▇▆▆▆███▆▇▁ | 🔴 -21.18 $ | il a d'abord donné +0.49 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
