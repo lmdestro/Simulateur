@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1382 refus suivis jusqu'au bout : 539.0 auraient gagné, 843.0 auraient perdu. 148 encore suivis.
+1395 refus suivis jusqu'au bout : 543.0 auraient gagné, 852.0 auraient perdu. 149 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,11 +8,11 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 488 | 184.0 | -0.14 % | ➖ ça ne change presque rien |
-| filtre de volume | 384 | 175.0 | +0.04 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 310 | 120.0 | -0.12 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 496 | 184.0 | -0.15 % | ➖ ça ne change presque rien |
+| filtre de volume | 385 | 175.0 | +0.04 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 313 | 123.0 | -0.12 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 87 | 25.0 | -0.37 % | ⏳ trop tôt (11/12 moments) |
-| confirmation absente | 67 | 31.0 | +0.03 % | ➖ ça ne change presque rien |
+| confirmation absente | 68 | 32.0 | +0.05 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 18 | 0 | -0.61 % | ⏳ trop tôt (2/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
@@ -27,6 +27,19 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 23:15 | ENA Long (banc) | filtre de volume | ▅▃▄▃▅▄▆▄▇██▇▆▆▃▁ | 🔴 -25.38 $ | il a d'abord donné +0.60 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 01/01 23:11 | XPL Long (banc) | stratégie non validée sur cette crypto | ██▇██▆▅▇▅▁▂ | 🔴 -22.84 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
+| 01/01 23:11 | XPL Long (banc) | stratégie non validée sur cette crypto | ▄▄▄▅▃▅███▇▆▇▅▄▄▁ | 🔴 -18.80 $ | il a d'abord donné +0.84 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 01/01 23:11 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▆▆▇█▇▇▆█▆█▇▇▇▇▆▁ | 🔴 -24.52 $ | il a d'abord donné +0.47 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
+| 01/01 23:11 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▆▆▇█▇▇▆█▆█▇▇▇▇▆▁ | 🔴 -23.02 $ | il a d'abord donné +0.47 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
+| 01/01 23:11 | TAO Long (banc) | signal un peu trop faible | ▂▁▁▅▆▄▃▆▃▃█▇▇█▇▃ | 🟢 +0.06 $ | il est monté à +0.99 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
+| 01/01 23:11 | ZEC Short (banc) | confirmation absente | ▂▁▃▆▅▄▆▆▄▇▄▅▅▅▆█ | 🟢 +33.21 $ | il est monté à +1.90 %, puis en a rendu une partie ; avec la tendance, marché calme, volume normal |
+| 01/01 23:11 | TAO Long (banc) | signal un peu trop faible | ▂▁▁▅▆▄▃▆▃▃█▇▇█▇▃ | 🟢 +0.40 $ | il est monté à +0.98 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
+| 01/01 23:11 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▆▇▇█▇▇▇█▆█▇▇▇▇▆▁ | 🔴 -28.87 $ | il a d'abord donné +0.46 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
+| 01/01 23:11 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▆▆▇█▇▇▆█▆█▇▇▆▇▆▁ | 🔴 -21.85 $ | il a d'abord donné +0.47 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
+| 01/01 23:11 | TAO Long (banc) | signal un peu trop faible | ▂▁▁▅▆▄▃▆▃▃█▇▇█▇▃ | 🔴 +0.01 $ | il a d'abord reculé de 0.31 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 01/01 23:11 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▅▆▇█▇▆▆█▆█▇▇▆▇▆▁ | 🔴 -21.30 $ | il a d'abord donné +0.47 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
+| 01/01 23:11 | ZEC Long (B27) | stratégie non validée sur cette crypto | ▆▆▇█▇▇▆█▆█▇▇▇▇▆▁ | 🔴 -25.40 $ | il a d'abord donné +0.47 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
 | 01/01 23:07 | HYPE Long (banc) | filtre de volume | ██▆▇▆▅▅▅▇▅▇████▁ | 🔴 -24.56 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 01/01 23:07 | HYPE Long (B27) | filtre de volume | ██▆▇▆▅▅▅▇▅▇████▁ | 🔴 -25.44 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 01/01 22:49 | DOGE Long (B28) | gain prévu trop faible | ▇██▁ | 🔴 -2.37 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
@@ -94,16 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 22:18 | ETH Long (banc) | stratégie pas encore admise | █▇▁▁ | 🔴 -19.58 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 22:18 | PENGU Long (banc) | signal un peu trop faible | █▄▁▁ | 🔴 -21.54 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
 | 01/01 22:18 | BCH Long (banc) | stratégie non validée sur cette crypto | █▄▁▁ | 🔴 -21.84 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 01/01 22:18 | ETH Long (banc) | stratégie pas encore admise | █▇▁▁ | 🔴 -21.16 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 01/01 22:18 | PENGU Long (banc) | signal un peu trop faible | █▃▁▁ | 🔴 -18.64 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
-| 01/01 22:18 | QNT Long (banc) | signal un peu trop faible | █▆▁▂ | 🔴 -18.70 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
-| 01/01 22:18 | UNI Long (banc) | stratégie non validée sur cette crypto | █▄▁▂ | 🔴 -18.52 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 01/01 22:18 | NEAR Long (banc) | signal un peu trop faible | █▆▁▁ | 🔴 -18.73 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 22:18 | BCH Long (banc) | stratégie non validée sur cette crypto | █▄▁▂ | 🔴 -18.94 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 01/01 22:18 | ZEC Long (banc) | stratégie non validée sur cette crypto | █▆▁▁ | 🔴 -18.37 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume normal |
-| 01/01 22:18 | SOL Long (banc) | stratégie pas encore admise | █▅▁▁ | 🔴 -18.46 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 01/01 22:18 | ETH Long (banc) | stratégie pas encore admise | █▇▁▁ | 🔴 -18.26 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 01/01 22:18 | BTC Long (banc) | stratégie pas encore admise | █▅▁▁ | 🔴 -18.25 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 01/01 22:18 | DOGE Long (B27) | gain prévu trop faible | █▅▁▁ | 🔴 -25.53 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 01/01 22:18 | XRP Long (banc) | filtre de volume | █▇▇▆▆▆▆█▇▆▆▃▁▁ | 🔴 -23.05 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 22:18 | CAKE Long (banc) | signal un peu trop faible | ██▆▆▅▆▆▇▆▆▅▂▁▂ | 🔴 -22.56 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
