@@ -1,14 +1,14 @@
 # Conscience du bot
 
-191 trades vécus, 102 échecs expliqués, 0 règles en vigueur.
+193 trades vécus, 102 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Sur ses 24 dernières prévisions, il promettait **+0.018 %** par trade et a obtenu **+0.004 %**.
-Confiance qu'il s'accorde : **34 %**. Il réduit toutes ses prévisions d'autant.
+Sur ses 26 dernières prévisions, il promettait **+0.017 %** par trade et a obtenu **+0.010 %**.
+Confiance qu'il s'accorde : **58 %**. Il réduit toutes ses prévisions d'autant.
 
-Mode actuel : **entraînement sans argent, le temps de redevenir fiable**.
+Mode actuel : **il joue avec de l'argent**.
 
 C'est sa mémoire : il note pourquoi il perd, en tire des règles, puis vérifie qu'elles étaient justes.
 
@@ -20,7 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 05:40 | ETH Long | -7.59 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes |  |
+| 05:40 | ETH Long | -7.59 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | stop trop serré, le prix est reparti du bon côté |
 | 05:24 | ETH Short | -0.02 $ | il était en gain (+0.03 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais ; le marché était trop calme ; peu de volume derrière le mouvement | sortie correcte |
 | 05:19 | BTC Short | -2.66 $ | le prix est parti du mauvais côté dès l'entrée ; peu de volume derrière le mouvement | sortie correcte |
 | 04:42 | ETH Long | -4.03 $ | le prix est parti du mauvais côté dès l'entrée ; peu de volume derrière le mouvement | stop trop serré, le prix est reparti du bon côté |
@@ -123,6 +123,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 ## Ce qui a changé dans sa tête
 
+- 05:45 : Mes prévisions sont redevenues fiables (47 %). Je rejoue avec de l'argent.
 - 15:50 : Je me trompe trop : mes promesses ne tiennent plus (0 %). Je continue sans argent jusqu'à redevenir fiable.
 
 ## Ce qui lui réussit
