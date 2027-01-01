@@ -1,25 +1,28 @@
-# Solde : 89.40 $
+# Solde : 87.76 $
 
-Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 00:36.
+Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 00:46.
 
-✅ Trades gagnants : **12** &nbsp; ❌ Trades perdants : **45**
+✅ Trades gagnants : **13** &nbsp; ❌ Trades perdants : **48**
 
 ## Trades ouverts
 
 | Jeton | Misé | PNL | Depuis | Idée |
 |---|---|---|---|---|
-| **Opium** | 5 $ | 🟢 **+0.82 $** | 25 min | Acheter le rebond après une chute brutale |
-| **dINU** | 5 $ | 🔴 **-0.60 $** | 24 min | Entrer quand le volume explose avant le prix |
-| **ANSEM** | 5 $ | 🟢 **+0.01 $** | 21 min | Entrer quand le volume explose avant le prix |
-| ** 豆豆** | 5 $ | 🔴 **-0.33 $** | 20 min | Entrer quand le volume explose avant le prix |
-| **TinyWorld** | 5 $ | 🟢 **+0.32 $** | 18 min | Ce que son modèle a appris de tous les essais |
-| **BLOOD** | 5 $ | 🟢 **+0.68 $** | 16 min | Ce que son modèle a appris de tous les essais |
-| **RAT** | 5 $ | 🔴 **-0.12 $** | 13 min | Ce que son modèle a appris de tous les essais |
+| **TinyWorld** | 5 $ | 🟢 **+0.23 $** | 28 min | Ce que son modèle a appris de tous les essais |
+| **BLOOD** | 5 $ | 🟢 **+0.86 $** | 26 min | Ce que son modèle a appris de tous les essais |
+| **RAT** | 5 $ | 🔴 **-0.77 $** | 23 min | Ce que son modèle a appris de tous les essais |
+| **RATTLE** | 5 $ | 🔴 **-0.14 $** | 10 min | Entrer quand le volume explose avant le prix |
+| **JIMMY** | 5 $ | 🔴 **-0.25 $** | 6 min | Entrer quand le volume explose avant le prix |
+| **FCR** | 5 $ | 🔴 **-0.05 $** | 4 min | Entrer quand le volume explose avant le prix |
 
 ## Derniers trades fermés
 
 | Heure | Jeton | PNL | Tenu | Pourquoi |
 |---|---|---|---|---|
+| 00:46 |  豆豆 | 🔴 **-0.52 $** (-10 %) | 30 min | durée |
+| 00:45 | ANSEM | 🔴 **-0.03 $** (-1 %) | 30 min | durée |
+| 00:42 | Opium | 🟢 **+0.54 $** (+10 %) | 30 min | durée |
+| 00:40 | dINU | 🔴 **-0.83 $** (-16 %) | 28 min | stop |
 | 00:35 | AINN | 🔴 **-0.13 $** (-2 %) | 30 min | durée |
 | 00:22 | free | 🔴 **-0.19 $** (-4 %) | 30 min | durée |
 | 00:20 | CHURRO | 🔴 **-0.12 $** (-2 %) | 30 min | durée |
@@ -28,10 +31,6 @@ Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 00:36.
 | 00:05 | TATER | 🔴 **-0.62 $** (-11 %) | 30 min | durée |
 | 00:02 | po | 🔴 **-0.84 $** (-15 %) | 1 min | stop |
 | 00:00 | LOVEYDOVEY | 🔴 **-1.13 $** (-21 %) | 4 min | stop |
-| 23:59 | CLAUDETERM | 🟢 **+0.50 $** (+9 %) | 0 min | objectif |
-| 23:58 | NIO | 🔴 **-0.48 $** (-9 %) | 8 min | stop |
-| 23:58 | AINN | 🟢 **+0.11 $** (+2 %) | 10 min | durée |
-| 23:55 | BABYSIR | 🔴 **-0.91 $** (-16 %) | 3 min | stop |
 
 ## Ses idées
 
@@ -40,13 +39,13 @@ Chaque idée est testée sans argent en continu. Il mise un peu sur celles à l'
 | Idée | Statut | Essais | Gagnants | Par trade |
 |---|---|---|---|---|
 | Copier le trader repéré dans l'application, achat et vente | 👀 observée | 0 | 0 % | +0.0 % |
-| Ce que son modèle a appris de tous les essais | 🧪 à l'essai | 0 | 0 % | +0.0 % |
-| Acheter le rebond après une chute brutale | 🧪 à l'essai | 14 | 36 % | -0.1 % |
-| Suivre plusieurs gros achats rapprochés | ⛔ écartée | 35 | 29 % | -2.0 % |
-| Entrer quand le volume explose avant le prix | 🧪 à l'essai | 22 | 23 % | -3.1 % |
-| Copier les portefeuilles qui gagnent souvent | ⛔ écartée | 46 | 33 % | -2.6 % |
-| Acheter au hasard (repère, jamais joué) | 🎲 repère | 635 | 16 % | -2.5 % |
-| Suivre un nouveau plus haut d'une heure | ⛔ écartée | 43 | 23 % | -4.0 % |
-| Suivre une hausse régulière avec beaucoup d'acheteurs | ⛔ écartée | 49 | 35 % | -4.4 % |
+| Acheter le rebond après une chute brutale | 🧪 à l'essai | 15 | 33 % | -1.0 % |
+| Ce que son modèle a appris de tous les essais | 🧪 à l'essai | 1 | 0 % | -15.0 % |
+| Suivre plusieurs gros achats rapprochés | ⛔ écartée | 37 | 27 % | -2.2 % |
+| Copier les portefeuilles qui gagnent souvent | ⛔ écartée | 54 | 37 % | -2.1 % |
+| Entrer quand le volume explose avant le prix | ⛔ écartée | 32 | 22 % | -3.7 % |
+| Acheter au hasard (repère, jamais joué) | 🎲 repère | 674 | 16 % | -2.5 % |
+| Suivre un nouveau plus haut d'une heure | ⛔ écartée | 51 | 20 % | -3.5 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | ⛔ écartée | 53 | 36 % | -4.2 % |
 
-129 jetons suivis en ce moment. [Détails](details.md)
+151 jetons suivis en ce moment. [Détails](details.md)
