@@ -24,7 +24,7 @@ Chaque idée est jugée sur 8 ans de vrais prix, avec les frais d'OKX. La derni�
 | Le bitcoin casse son plus haut de 7 jours avec du volume : l'acheter 48 h. | ⏳ seulement 29 cas cachés sur 30 | 259 | 46 % | rien encore |
 | Le bitcoin bouge fort en 1 h et une autre crypto n'a pas encore suivi : la jouer 3 h. | 🪦 gains trop faibles face aux pertes (1.04 pour 1, il faut 1,20) | 521 | 46 % | rien encore |
 | Après 24 h très calmes, le prix sort de sa fourchette avec du volume : suivre 12 h. | 🪦 gains trop faibles face aux pertes (1.15 pour 1, il faut 1,20) | 1138 | 46 % | rien encore |
-| Acheter le bitcoin à 21 h UTC pendant 2 h. | 🪦 perdante une fois les frais payés | 2524 | 42 % | rien encore |
+| Acheter le bitcoin à 21 h UTC pendant 2 h. | 🪦 perdante une fois les frais payés | 2524 | 42 % | 1 trades, -4.97 $ |
 | Crypto en hausse sur 30 jours qui perd 5 % en 24 h : acheter le repli 48 h. | 🪦 un faux signal décalé fait aussi bien | 456 | 52 % | rien encore |
 | Une crypto a perdu 12 % de plus que le bitcoin en 7 jours : l'acheter 3 jours. | 🪦 perdante une fois les frais payés | 238 | 48 % | rien encore |
 | Une crypto prend 15 % en 24 h : la vendre 24 h. | 🪦 perdante une fois les frais payés | 386 | 52 % | rien encore |
