@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **-182.27 $** en 185 trades, dont 84 gagnants. 19.9 h simulées.
+Résultat cumulé, toutes remises comprises : **-182.27 $** en 185 trades, dont 84 gagnants. 20.0 h simulées.
 
 ## Stratégies en jeu
 
@@ -14,7 +14,7 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 - **B96** : ✨ jouer contre (élan 10 min plus ((sortie de calme 20 min renforcé par support et résistance 10 min) ou OBV 100 min)) (force 3.45), volume ≥ 1.2 fois la normale, confirmé par modele 1 min 40 ≥ 0 ; stop 0.201 %, objectif 0.305 %, suiveur 0.092 %, 1 min 40 maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.030 % du prix par trade. Note 4.20.  Sur prix inédits : 311 trades, +0.004 % en moyenne.
 - **B97** : ✨ jouer contre (élan 10 min plus ((sortie de calme 20 min renforcé par support et résistance 10 min) ou OBV 100 min)) (force 3.45), volume ≥ 1.2 fois la normale, confirmé par modele 1 min 40 ≥ 0 ; stop 0.201 %, objectif 0.305 %, suiveur 0.092 %, 1 min 40 maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.030 % du prix par trade. Note 4.20.  Sur prix inédits : 311 trades, +0.004 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 5.34. 13261572 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 179, réussis : 66 (37 %). Sur un faux marché, où tout est dû à la chance : 7 sur 218 (3 %).
+🏆 = meilleure que la chance. Note à atteindre : 5.34. 13316376 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 179, réussis : 66 (37 %). Sur un faux marché, où tout est dû à la chance : 7 sur 218 (3 %).
 
 ## Banc d'essai
 
@@ -56,14 +56,14 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre (élan 10 min plus ((sortie de calme 20 min renforcé par support et résistance 10 min) ou MFI 10 min)) (force 3.46), volume ≥ 1.2 fois la normale, confirmé par modele 1 min 40 ≥ 0.7 ; stop 0.175 %, objectif 0.289 %, suiveur 0.082 %, 3 min maximum | 4.67 | +0.005 % | +0.033 % | 103 |
 | ✨ jouer contre (élan 10 min plus ((sortie de calme 20 min renforcé par support et résistance 10 min) ou MFI 10 min)) (force 3.46), volume ≥ 1.2 fois la normale, confirmé par modele 1 min 40 ≥ 0.7 ; stop 0.175 %, objectif 0.287 %, suiveur 0.082 %, 3 min maximum | 4.66 | +0.005 % | +0.033 % | 103 |
+| ✨ jouer contre (élan 10 min plus ((sortie de calme 20 min renforcé par support et résistance 10 min) ou MFI 10 min)) (force 3.46), volume ≥ 1.2 fois la normale, confirmé par modele 1 min 40 ≥ 0.7 ; stop 0.175 %, objectif 0.286 %, suiveur 0.082 %, 3 min maximum | 4.66 | +0.005 % | +0.033 % | 103 |
 | ✨ jouer contre (élan 10 min plus ((sortie de calme 20 min renforcé par support et résistance 10 min) ou MFI 10 min)) (force 3.46), volume ≥ 1.2 fois la normale, confirmé par modele 1 min 40 ≥ 0.7 ; stop 0.175 %, objectif 0.285 %, suiveur 0.082 %, 3 min maximum | 4.66 | +0.005 % | +0.033 % | 103 |
+| ✨ jouer contre (élan 10 min plus ((sortie de calme 20 min renforcé par support et résistance 10 min) ou MFI 10 min)) (force 3.46), volume ≥ 1.2 fois la normale, confirmé par modele 1 min 40 ≥ 0.7 ; stop 0.178 %, objectif 0.289 %, suiveur 0.082 %, 3 min maximum | 4.65 | +0.005 % | +0.033 % | 102 |
 | ✨ jouer contre (élan 10 min plus ((sortie de calme 20 min renforcé par support et résistance 10 min) ou MFI 10 min)) (force 3.46), volume ≥ 1.2 fois la normale, confirmé par modele 1 min 40 ≥ 0.7 ; stop 0.178 %, objectif 0.287 %, suiveur 0.082 %, 3 min maximum | 4.65 | +0.005 % | +0.033 % | 102 |
+| ✨ jouer contre (élan 10 min plus ((sortie de calme 20 min renforcé par support et résistance 10 min) ou MFI 10 min)) (force 3.46), volume ≥ 1.2 fois la normale, confirmé par modele 1 min 40 ≥ 0.7 ; stop 0.175 %, objectif 0.281 %, suiveur 0.082 %, 3 min maximum | 4.65 | +0.005 % | +0.033 % | 103 |
 | ✨ jouer contre (élan 10 min plus ((sortie de calme 20 min renforcé par support et résistance 10 min) ou MFI 10 min)) (force 3.45), volume ≥ 1.2 fois la normale, confirmé par modele 1 min 40 ≥ 0.7 ; stop 0.175 %, objectif 0.285 %, suiveur 0.082 %, 3 min maximum | 4.64 | +0.005 % | +0.033 % | 104 |
-| ✨ jouer contre (élan 10 min plus ((sortie de calme 20 min renforcé par support et résistance 10 min) ou MFI 10 min)) (force 3.46), volume ≥ 1.2 fois la normale, confirmé par modele 1 min 40 ≥ 0.7 ; stop 0.175 %, objectif 0.343 %, suiveur 0.082 %, 3 min maximum | 4.64 | +0.006 % | +0.033 % | 103 |
-| ✨ jouer contre (élan 10 min plus ((sortie de calme 20 min renforcé par support et résistance 10 min) ou MFI 10 min)) (force 3.46), volume ≥ 1.2 fois la normale, confirmé par modele 1 min 40 ≥ 0.7 ; stop 0.175 %, objectif 0.342 %, suiveur 0.082 %, 3 min maximum | 4.64 | +0.006 % | +0.034 % | 103 |
-| ✨ jouer contre (élan 10 min plus ((sortie de calme 20 min renforcé par support et résistance 10 min) ou MFI 10 min)) (force 3.46), volume ≥ 1.2 fois la normale, confirmé par modele 1 min 40 ≥ 0.7 ; stop 0.175 %, objectif 0.796 %, suiveur 0.082 %, 3 min maximum | 4.64 | +0.007 % | +0.033 % | 103 |
-| ✨ jouer contre (élan 10 min plus ((sortie de calme 20 min renforcé par support et résistance 10 min) ou MFI 10 min)) (force 3.46), volume ≥ 1.2 fois la normale, confirmé par modele 1 min 40 ≥ 0.7 ; stop 0.175 %, objectif 0.364 %, suiveur 0.082 %, 3 min maximum | 4.63 | +0.006 % | +0.033 % | 103 |
 
 ## Pourquoi les trades se ferment
 
@@ -265,5 +265,5 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 16608 relevés, 0 erreurs. Labo : 3122611 essais réels, 3121164 sur faux marché. 
+Technique : 16908 relevés, 0 erreurs. Labo : 3177415 essais réels, 3175968 sur faux marché. 
 
