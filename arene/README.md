@@ -1,24 +1,29 @@
-# Solde : 96.74 $
+# Solde : 96.46 $
 
-Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 22:56.
+Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 23:06.
 
-✅ Trades gagnants : **2** &nbsp; ❌ Trades perdants : **11**
+✅ Trades gagnants : **4** &nbsp; ❌ Trades perdants : **14**
 
 ## Trades ouverts
 
 | Jeton | Misé | PNL | Depuis | Idée |
 |---|---|---|---|---|
-| **NIO** | 6 $ | 🟢 **+0.06 $** | 30 min | Suivre plusieurs gros achats rapprochés |
-| **TROLL** | 7 $ | 🔴 **-0.20 $** | 22 min | Suivre plusieurs gros achats rapprochés |
-| **QUANT** | 6 $ | 🔴 **-0.60 $** | 18 min | Suivre une hausse régulière avec beaucoup d'acheteurs |
-| **Geeked** | 6 $ | 🔴 **-0.46 $** | 15 min | Copier les portefeuilles qui gagnent souvent |
-| **FLAPITO** | 6 $ | 🔴 **-0.29 $** | 1 min | Copier les portefeuilles qui gagnent souvent |
-| **Max** | 6 $ | 🔴 **-0.11 $** | 0 min | Copier les portefeuilles qui gagnent souvent |
+| **QUANT** | 6 $ | 🔴 **-0.62 $** | 28 min | Suivre une hausse régulière avec beaucoup d'acheteurs |
+| **Geeked** | 6 $ | 🔴 **-0.19 $** | 25 min | Copier les portefeuilles qui gagnent souvent |
+| **Max** | 6 $ | 🟢 **+0.02 $** | 10 min | Copier les portefeuilles qui gagnent souvent |
+| **XPAY** | 6 $ | 🔴 **-0.14 $** | 3 min | Suivre un nouveau plus haut d'une heure |
+| **SIR** | 6 $ | 🔴 **-0.43 $** | 0 min | Suivre une hausse régulière avec beaucoup d'acheteurs |
+| **BABYSIR** | 6 $ | 🔴 **-0.23 $** | 0 min | Suivre une hausse régulière avec beaucoup d'acheteurs |
 
 ## Derniers trades fermés
 
 | Heure | Jeton | PNL | Tenu | Pourquoi |
 |---|---|---|---|---|
+| 23:04 | TROLL | 🔴 **-0.18 $** (-3 %) | 30 min | durée |
+| 23:03 | LM | 🔴 **-0.60 $** (-10 %) | 3 min | stop |
+| 23:01 | AGENT4 | 🟢 **+0.88 $** (+15 %) | 2 min | objectif |
+| 22:58 | FLAPITO | 🔴 **-0.52 $** (-9 %) | 3 min | stop |
+| 22:56 | NIO | 🟢 **+0.06 $** (+1 %) | 30 min | durée |
 | 22:56 | LEANBOY | 🔴 **-0.91 $** (-15 %) | 4 min | stop |
 | 22:55 | FART | 🔴 **-0.83 $** (-12 %) | 23 min | stop |
 | 22:53 | PEPEF | 🔴 **-0.56 $** (-9 %) | 5 min | stop |
@@ -26,11 +31,6 @@ Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 22:56.
 | 22:51 | AINN | 🔴 **-0.05 $** (-1 %) | 30 min | durée |
 | 22:47 | po | 🔴 **-0.71 $** (-12 %) | 9 min | stop |
 | 22:40 | Hemmy | 🔴 **-1.13 $** (-17 %) | 16 min | stop |
-| 22:36 | XPAY | 🔴 **-6.34 $** (-98 %) | 22 min | stop |
-| 22:36 | CHARMER | 🔴 **-0.84 $** (-13 %) | 4 min | stop |
-| 22:33 | NITE | 🟢 **+1.05 $** (+16 %) | 1 min | recul du sommet |
-| 22:32 | SII | 🟢 **+1.64 $** (+25 %) | 8 min | recul du sommet |
-| 22:28 | RONALDO | 🔴 **-1.08 $** (-17 %) | 8 min | stop |
 
 ## Ses idées
 
@@ -38,14 +38,14 @@ Chaque idée est testée sans argent en continu. Il mise un peu sur celles à l'
 
 | Idée | Statut | Essais | Gagnants | Par trade |
 |---|---|---|---|---|
+| Suivre plusieurs gros achats rapprochés | 🧪 à l'essai | 6 | 50 % | +5.3 % |
 | Acheter le rebond après une chute brutale | 🧪 à l'essai | 4 | 50 % | +5.5 % |
-| Suivre plusieurs gros achats rapprochés | 🧪 à l'essai | 2 | 50 % | +8.4 % |
 | Entrer quand le volume explose avant le prix | 🧪 à l'essai | 0 | 0 % | +0.0 % |
-| Suivre un nouveau plus haut d'une heure | 🧪 à l'essai | 0 | 0 % | +0.0 % |
 | Copier le trader repéré dans l'application, achat et vente | 👀 observée | 0 | 0 % | +0.0 % |
 | Ce que son modèle a appris de tous les essais | 🧪 à l'essai | 0 | 0 % | +0.0 % |
-| Copier les portefeuilles qui gagnent souvent | 🧪 à l'essai | 10 | 40 % | -2.6 % |
-| Acheter au hasard (repère, jamais joué) | 🎲 repère | 183 | 15 % | -3.0 % |
-| Suivre une hausse régulière avec beaucoup d'acheteurs | 🧪 à l'essai | 17 | 24 % | -8.4 % |
+| Suivre un nouveau plus haut d'une heure | 🧪 à l'essai | 1 | 0 % | -9.8 % |
+| Copier les portefeuilles qui gagnent souvent | 🧪 à l'essai | 13 | 31 % | -4.7 % |
+| Acheter au hasard (repère, jamais joué) | 🎲 repère | 219 | 16 % | -2.9 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | 🧪 à l'essai | 19 | 32 % | -6.2 % |
 
-119 jetons suivis en ce moment. [Détails](details.md)
+134 jetons suivis en ce moment. [Détails](details.md)
