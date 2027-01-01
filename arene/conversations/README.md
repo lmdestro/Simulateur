@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [01/01 à 11:34 : le Bitcoin et les autres cryptos](2027-01-01_11h34.md)
 - [31/12 à 12:25 : la volatilité](2026-12-31_12h25.md)
 - [31/12 à 11:15 : le volume et le flux d'ordres](2026-12-31_11h15.md)
 - [31/12 à 10:04 : le retour après un excès](2026-12-31_10h04.md)
