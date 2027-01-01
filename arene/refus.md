@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1115 refus suivis jusqu'au bout : 504.0 auraient gagné, 611.0 auraient perdu. 61 encore suivis.
+1116 refus suivis jusqu'au bout : 504.0 auraient gagné, 612.0 auraient perdu. 52 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 382 | 169.0 | -0.01 % | ➖ ça ne change presque rien |
-| filtre de volume | 332 | 166.0 | +0.13 % | ➖ ça ne change presque rien |
+| filtre de volume | 333 | 166.0 | +0.13 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 257 | 111.0 | -0.02 % | ➖ ça ne change presque rien |
 | confirmation absente | 59 | 29.0 | +0.06 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 57 | 25.0 | -0.11 % | ⏳ trop tôt (10/12 moments) |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 18:02 | FF Short (banc) | filtre de volume | ▇▆▆▆▇██▃▃▃▄▂▁▁ | 🔴 -23.85 $ | il a d'abord donné +0.27 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
 | 01/01 17:42 | STRK Long (banc) | signal un peu trop faible | ▇▄▇▇██▄▁▂ | 🔴 -23.06 $ | il a d'abord donné +0.22 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 01/01 17:42 | STRK Long (B27) | signal un peu trop faible | ▆▅▆▆▆▆▆███▆▁▄▅▁▁ | 🔴 -25.47 $ | il a d'abord donné +0.47 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 01/01 17:36 | STRK Long (banc) | signal un peu trop faible | ▆▄▅▆▆▄▆▆▆█▇▇██▆▁ | 🔴 -21.91 $ | il a d'abord donné +0.47 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 15:34 | ICP Long (banc) | signal un peu trop faible | ██▇▆▇▇▄▁▃ | 🔴 -23.18 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume normal |
 | 01/01 15:34 | JUP Short (banc) | stratégie non validée sur cette crypto | ▂▁▁▃▄▄▄▇██ | 🟢 +36.05 $ | il est monté à +1.73 %, puis en a rendu une partie ; avec la tendance, marché calme, volume fort |
 | 01/01 15:34 | JUP Short (banc) | stratégie non validée sur cette crypto | ▂▁▁▃▄▄▄▇██ | 🟢 +40.22 $ | il a d'abord reculé de 0.36 % avant de repartir du bon côté ; avec la tendance, marché calme, volume fort |
-| 01/01 15:34 | JUP Short (banc) | stratégie non validée sur cette crypto | ▂▁▁▃▄▄▄▇██ | 🟢 +39.47 $ | il a d'abord reculé de 0.36 % avant de repartir du bon côté ; avec la tendance, marché calme, volume fort |
