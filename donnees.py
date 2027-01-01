@@ -5,7 +5,7 @@ import numpy as np
 
 COINS = ["BTC", "ETH", "SOL", "XRP", "BNB", "DOGE", "ADA", "LINK", "AVAX", "LTC"]
 API = "https://data-api.binance.vision/api/v3/"
-HEURES = 4 * 365 * 24
+HEURES = 8 * 365 * 24
 
 
 def lire(chemin, essais=4):
@@ -49,9 +49,9 @@ def grille(Z, debut, fin):
     return X, t
 
 
-def histoire():
+def histoire(heures=None):
     fin = int(time.time()) // 3600 * 3600
-    debut = fin - HEURES * 3600
+    debut = fin - (heures or HEURES) * 3600
     with ThreadPoolExecutor(5) as p:
         return grille(list(p.map(lambda c: bougies(c, debut, fin), COINS)), debut, fin)
 

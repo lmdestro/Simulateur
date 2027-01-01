@@ -9,6 +9,7 @@ from examen import FRAIS, GLISSE, FINANCEMENT
 ICI = Path(__file__).parent
 DOSSIER, CAPITAL, RETARD = ICI / "arene", 1000.0, 600
 IDEES = idees.IDEES
+DIRECT = 2000
 BXL = ZoneInfo("Europe/Brussels")
 
 
@@ -47,7 +48,8 @@ class Bot:
 
     # --- Épreuves
     def charger(s):
-        X, t = donnees.histoire()
+        """Huit ans s'il reste une idée à juger, sinon les derniers mois suffisent pour les signaux."""
+        X, t = donnees.histoire(None if set(IDEES) - set(s.epreuves) else DIRECT)
         s.D = idees.Prix(X, t, donnees.COINS)
 
     def examiner(s):
@@ -60,7 +62,7 @@ class Bot:
             if not z["refus"]:
                 e["cache"] = examen.cache(s.D, i)
                 e["raison"] = e["cache"]["refus"]
-                e["statut"] = "enterrée" if e["raison"] else "admise"
+                e["statut"] = "en attente" if e["cache"].get("attente") else "enterrée" if e["raison"] else "admise"
             s.epreuves[nom] = e
             s.noter(f"{nom} : {e['statut']}" + (f", {e['raison']}." if e["raison"] else ", elle a réussi toutes les épreuves."))
 
@@ -139,7 +141,7 @@ class Bot:
                 if s.horloge() - h < 120:
                     return
                 X = np.where(np.isnan(X), np.r_["1", D.X[:, 3, -1:].repeat(4, 1), np.zeros((len(D.coins), 1))][:, :, None], X)
-            X, t = np.concatenate([D.X, X], axis=2)[:, :, -donnees.HEURES:], np.r_[D.t, t][-donnees.HEURES:]
+            X, t = np.concatenate([D.X, X], axis=2)[:, :, -DIRECT:], np.r_[D.t, t][-DIRECT:]
             s.D = D = idees.Prix(X, t, D.coins)
         s.heure = h
         Q = {c: (float(q["bidPrice"]), float(q["askPrice"])) for c in D.coins for q in [donnees.lire(f"ticker/bookTicker?symbol={c}USDT")]}
@@ -199,16 +201,16 @@ class Bot:
             O += [f"| {quand(x['t'])} | **{x['coin']}** {'Long' if x['sens'] > 0 else 'Short'} | {dollars(x['gain'])} | {x['raison']} |" for x in T[-10:][::-1]]
         O += ["", "## Idées qui jouent", ""]
         for n in A:
-            z = s.epreuves[n]["cache"]
+            z = s.epreuves[n]["cache"] or s.epreuves[n]["recherche"]
             O += [f"- {'⏸️' if n in s.pauses else '🏆'} **{IDEES[n]['quoi']}** {IDEES[n]['pourquoi']} Sur des prix cachés : {z['n']} trades, {z['gagnants'] * 100:.0f} % gagnants."]
-        O += ([] if A else ["Aucune pour l'instant."]) + ["", f"🪦 [Les {len(s.epreuves) - len(A)} idées enterrées, et pourquoi](idees.md)"]
+        O += ([] if A else ["Aucune pour l'instant."]) + ["", f"🪦 [Les {len(s.epreuves) - len(A)} idées refusées, et pourquoi](idees.md)"]
         return "\n".join(O) + "\n"
 
     def page_idees(s):
-        O = ["# Les idées testées", "", "Chaque idée est jugée sur 4 ans de vrais prix, avec les frais d'OKX. Le dernier quart est caché et ne s'ouvre qu'une fois. Une idée enterrée ne revient pas.", "", "« Suivi sans argent » : ce que donnent depuis le lancement les signaux qu'il n'a pas joués.", "", "| Idée | Verdict | Trades testés | Gagnants | Suivi sans argent |", "|---|---|---|---|---|"]
+        O = ["# Les idées testées", "", "Chaque idée est jugée sur 8 ans de vrais prix, avec les frais d'OKX. La dernière année est cachée et ne s'ouvre qu'une fois. Une idée enterrée ne revient pas.", "", "« Suivi sans argent » : ce que donnent depuis le lancement les signaux qu'il n'a pas joués.", "", "| Idée | Verdict | Trades testés | Gagnants | Suivi sans argent |", "|---|---|---|---|---|"]
         for n, e in s.epreuves.items():
             i, z, f = IDEES.get(n), e["recherche"], s.faux.get(n)
-            O.append(f"| {i['quoi'] if i else n} | {'🏆 admise' if e['statut'] == 'admise' else '🪦 ' + str(e['raison'])} | {z['n']} | {z['gagnants'] * 100:.0f} % | " + (f"{f['n']} trades, {f['gain']:+.2f} $" if f else "rien encore") + " |")
+            O.append(f"| {i['quoi'] if i else n} | {'🏆 admise' if e['statut'] == 'admise' else ('⏳ ' if e['statut'] == 'en attente' else '🪦 ') + str(e['raison'])} | {z['n']} | {z['gagnants'] * 100:.0f} % | " + (f"{f['n']} trades, {f['gain']:+.2f} $" if f else "rien encore") + " |")
         O += ["", "## Règles de sécurité", "", "- 0,5 % du solde risqué par trade, sans levier, 4 trades ouverts au maximum.", "- Deux idées de la même famille partagent la même limite.", "- Plus de nouveau trade après 1 % perdu dans la journée ou 2,5 % dans la semaine.", "- Arrêt complet à 5 % sous le sommet.", "- Une idée est mise en pause si ses 20 derniers trades déçoivent."]
         if s.refus:
             O += ["", "## Signaux refusés", "", "| Quand | Trade | Pourquoi |", "|---|---|---|"] + [f"| {quand(x['t'])} | {x['coin']} {'Long' if x['sens'] > 0 else 'Short'} ({x['idee']}) | {x['raison']} |" for x in s.refus[-20:][::-1]]

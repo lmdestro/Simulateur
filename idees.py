@@ -16,6 +16,8 @@ def moyenne(x, k):
     s = np.cumsum(np.nan_to_num(np.insert(x, 0, 0, axis=-1)), axis=-1)
     r = np.full(x.shape, np.nan)
     r[..., k - 1:] = (s[..., k:] - s[..., :-k]) / k
+    v = np.cumsum(np.insert(np.isnan(x), 0, 0, axis=-1), axis=-1)
+    r[..., k - 1:][v[..., k:] > v[..., :-k]] = np.nan                     # crypto pas encore cotée : pas de moyenne
     return r
 
 

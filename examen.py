@@ -1,9 +1,15 @@
-"""Les épreuves : 75 % de l'histoire pour juger, 25 % cachés qu'on n'ouvre qu'une seule fois par idée."""
+"""Les épreuves : sept ans pour juger, la dernière année cachée, qu'on n'ouvre qu'une seule fois par idée."""
 import zlib
 import numpy as np
 
 FRAIS, GLISSE, FINANCEMENT = 0.0005, 0.0001, 0.0001      # OKX : 0,05 % par ordre ; glissement 0,01 % ; financement 0,01 % toutes les 8 h, toujours contre nous
-CACHE, DEBUT = 0.25, 750
+CACHE, DEBUT = 8760, 750
+
+
+def limite(D):
+    """Début de la partie cachée."""
+    n = D.C.shape[1]
+    return n - min(CACHE, (n - DEBUT) // 4)
 
 
 def cout(heures_paiement, glisse):
@@ -79,12 +85,12 @@ def jumeau(E, k, duree):
 def recherche(D, idee):
     """Première épreuve, sur les 75 % connus."""
     n = D.C.shape[1]
-    lim = int(DEBUT + (n - DEBUT) * (1 - CACHE))
+    lim = limite(D)
     E = signaux(D, idee, lim)
     R = parcours(D, idee, E, DEBUT, lim)
     z = chiffres(R)
     z["tiers"] = [chiffres([r for r in R if DEBUT + (lim - DEBUT) * k / 3 <= r[0] < DEBUT + (lim - DEBUT) * (k + 1) / 3])["moyenne"] for k in range(3)]
-    z["jumeaux"] = [(lambda q: (q["moyenne"], q["n"]))(chiffres(parcours(D, idee, jumeau(E, k, idee["duree"]), DEBUT, lim))) for k in (idee["jumeau"], 2 * idee["jumeau"])]      # jamais plus tôt : le signal connaît déjà ce mouvement-là
+    z["jumeaux"] = [(lambda q: (q["moyenne"], q["n"]))(chiffres(parcours(D, idee, jumeau(E, k, idee["duree"]), DEBUT, lim))) for k in (-idee["jumeau"], idee["jumeau"])]
     g = np.random.default_rng(zlib.crc32(idee["nom"].encode()))
     sup = 0
     for _ in range(200):                                  # mêmes cryptos, mêmes sens, heures tirées au sort
@@ -101,9 +107,11 @@ def recherche(D, idee):
 def cache(D, idee):
     """L'examen caché. L'appelant garantit qu'il n'est passé qu'une fois."""
     n = D.C.shape[1]
-    lim = int(DEBUT + (n - DEBUT) * (1 - CACHE))
+    lim = limite(D)
     E = signaux(D, idee)
     R = parcours(D, idee, E, lim, n)
+    if len(R) < 30:                                        # trop peu de cas : on ne regarde pas le résultat, l'examen reste fermé
+        return {"n": len(R), "attente": True, "refus": f"seulement {len(R)} cas cachés sur 30"}
     z = chiffres(R)
     z["retard"] = chiffres(parcours(D, idee, E, lim, n, retard=1))["moyenne"]
     x = sorted((r[3] for r in R), reverse=True)[3:]
