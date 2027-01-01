@@ -2,7 +2,7 @@
 
 ## Comment c'est compté
 
-- Vrais échanges de Pump.fun, lus sur la blockchain avec environ 3.5 s de retard.
+- Vrais échanges de Pump.fun, lus sur la blockchain avec environ 6.4 s de retard.
 - Chaque ordre part 1.5 s après la décision, plus ce retard. Si le prix a pris plus de 15 % entre-temps, l'achat échoue.
 - Frais de Pump.fun : environ 1,25 % à l'achat et à la vente, plus 0.001 SOL de réseau par ordre.
 - Mise : 10 % du solde, 50 $ au maximum pour ne pas bouger le prix, 5 trades ouverts au maximum (10 pour ta règle).
@@ -16,65 +16,65 @@ Jetons avec au moins 10 acheteurs après 30 secondes, et la porte qui les arrêt
 
 | Porte | Éliminés |
 |---|---|
-| 1. Créateur qui garde trop ou qui a vendu | 728 |
-| 2. Achats groupés au lancement | 269 |
-| 3. Pas assez de gros ou de bons portefeuilles | 247 |
-| 4. Volume qui n'accélère pas | 48 |
-| **Achats demandés** | 69 |
+| 1. Créateur qui garde trop ou qui a vendu | 755 |
+| 2. Achats groupés au lancement | 275 |
+| 3. Pas assez de gros ou de bons portefeuilles | 257 |
+| 4. Volume qui n'accélère pas | 49 |
+| **Achats demandés** | 70 |
 
-508 bons portefeuilles repérés sur 15439 suivis.
+497 bons portefeuilles repérés sur 16002 suivis.
 
 ## Pourquoi les trades se ferment
 
 | Joueur | Raison | Nombre | Résultat |
 |---|---|---|---|
-| Ta règle 50 → 100 | jeton mort | 46 | -148.03 $ |
+| Ta règle 50 → 100 | jeton mort | 47 | -151.65 $ |
 | Ta règle 50 → 100 | durée | 2 | -3.65 $ |
-| Ta règle 50 → 100 | 100 détenteurs | 43 | +56.39 $ |
-| Ta règle 50 → 100 | achat raté, prix parti trop vite | 24 | -1.46 $ |
+| Ta règle 50 → 100 | 100 détenteurs | 45 | +58.72 $ |
+| Ta règle 50 → 100 | achat raté, prix parti trop vite | 25 | -1.52 $ |
 | Ta règle + stop 30 % | stop | 65 | -180.86 $ |
 | Ta règle + stop 30 % | jeton mort | 8 | -5.75 $ |
-| Ta règle + stop 30 % | 100 détenteurs | 46 | +49.47 $ |
-| Ta règle + stop 30 % | achat raté, prix parti trop vite | 26 | -1.58 $ |
-| Copie du post | stop | 47 | -56.26 $ |
+| Ta règle + stop 30 % | 100 détenteurs | 51 | +56.21 $ |
+| Ta règle + stop 30 % | achat raté, prix parti trop vite | 27 | -1.64 $ |
+| Copie du post | stop | 49 | -66.25 $ |
 | Copie du post | changement de session | 5 | -2.55 $ |
 | Copie du post | recul du sommet | 6 | +33.63 $ |
 | Copie du post | durée | 3 | +42.69 $ |
-| Copie du post | achat raté, prix parti trop vite | 7 | -0.43 $ |
+| Copie du post | achat raté, prix parti trop vite | 7 | -0.42 $ |
 | Notre bot | achat raté, prix parti trop vite | 0 | -0.00 $ |
-| Hasard | stop | 38 | -85.40 $ |
+| Hasard | stop | 39 | -84.61 $ |
 | Hasard | durée | 6 | -3.51 $ |
 | Hasard | changement de session | 4 | -2.97 $ |
-| Hasard | recul du sommet | 6 | +10.60 $ |
+| Hasard | recul du sommet | 7 | +11.13 $ |
 | Hasard | achat raté, prix parti trop vite | 5 | -0.30 $ |
 
 ## Ce que notre bot a appris
 
-Appris sur 1335 essais, vérifié sur 774 plus récents. Sortie choisie : large.
+Appris sur 1431 essais, vérifié sur 805 plus récents. Sortie choisie : large.
 
 | Mesure | Effet |
 |---|---|
-| prix | 📈 +31.1 |
-| recul du sommet | 📈 +10.1 |
-| argent entré | 📉 -7.9 |
-| hausse 30 s | 📈 +7.0 |
-| remplissage | 📉 -4.6 |
-| achats 30 s | 📈 +4.5 |
-| part des 10 plus gros | 📉 -3.6 |
-| acheteurs | 📉 -2.4 |
-| âge | 📈 +2.1 |
-| taille des achats | 📈 +2.0 |
+| prix | 📈 +30.8 |
+| argent entré | 📉 -8.7 |
+| recul du sommet | 📈 +7.7 |
+| hausse 30 s | 📈 +6.6 |
+| achats 30 s | 📈 +5.9 |
+| remplissage | 📉 -4.3 |
+| part des 10 plus gros | 📉 -3.8 |
+| part de ventes | 📈 +2.8 |
+| acheteurs | 📉 -2.7 |
+| âge | 📈 +2.5 |
 
 ## Et si on achetait tout ?
 
 | Sortie | Essais | Gagnants | Moyenne |
 |---|---|---|---|
-| post | 2834 | 11 % | -18.0 % |
-| court | 3052 | 14 % | -17.0 % |
-| large | 2593 | 12 % | -20.1 % |
+| post | 2955 | 11 % | -17.8 % |
+| court | 3152 | 13 % | -17.0 % |
+| large | 2718 | 12 % | -20.0 % |
 
 ## Journal
 
 - 01/01 17:10 : Ta règle + stop 30 % est ruiné. Il repart avec 109 $ (fois n° 1).
 
-Technique : 0 coupures du flux. api.mainnet-beta.solana.com 19061277, solana-rpc.publicnode.com 5965318, solana.drpc.org 0
+Technique : 0 coupures du flux. api.mainnet-beta.solana.com 20134011, solana-rpc.publicnode.com 6187882, solana.drpc.org 0
