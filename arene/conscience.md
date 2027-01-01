@@ -20,7 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 05:49 | BTC Short | -3.65 $ | le prix a à peine bougé en sa faveur ; le marché était trop calme |  |
+| 05:49 | BTC Short | -3.65 $ | le prix a à peine bougé en sa faveur ; le marché était trop calme | sortie correcte |
 | 05:40 | ETH Long | -7.59 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | stop trop serré, le prix est reparti du bon côté |
 | 05:24 | ETH Short | -0.02 $ | il était en gain (+0.03 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais ; le marché était trop calme ; peu de volume derrière le mouvement | sortie correcte |
 | 05:19 | BTC Short | -2.66 $ | le prix est parti du mauvais côté dès l'entrée ; peu de volume derrière le mouvement | sortie correcte |
