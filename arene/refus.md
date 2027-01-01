@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1380 refus suivis jusqu'au bout : 539.0 auraient gagné, 841.0 auraient perdu. 150 encore suivis.
+1382 refus suivis jusqu'au bout : 539.0 auraient gagné, 843.0 auraient perdu. 148 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 488 | 184.0 | -0.14 % | ➖ ça ne change presque rien |
-| filtre de volume | 382 | 175.0 | +0.04 % | ➖ ça ne change presque rien |
+| filtre de volume | 384 | 175.0 | +0.04 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 310 | 120.0 | -0.12 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 87 | 25.0 | -0.37 % | ⏳ trop tôt (11/12 moments) |
 | confirmation absente | 67 | 31.0 | +0.03 % | ➖ ça ne change presque rien |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 23:07 | HYPE Long (banc) | filtre de volume | ██▆▇▆▅▅▅▇▅▇████▁ | 🔴 -24.56 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
+| 01/01 23:07 | HYPE Long (B27) | filtre de volume | ██▆▇▆▅▅▅▇▅▇████▁ | 🔴 -25.44 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 01/01 22:49 | DOGE Long (B28) | gain prévu trop faible | ▇██▁ | 🔴 -2.37 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 22:49 | BTC Long (B28) | gain prévu trop faible | █▁▃▃ | 🔴 -3.24 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 22:48 | LINK Long (B28) | gain prévu trop faible | ▁█▄▇ | 🔴 -0.92 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 22:18 | DOGE Long (B27) | gain prévu trop faible | █▅▁▁ | 🔴 -25.53 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 22:18 | XRP Long (banc) | filtre de volume | █▇▇▆▆▆▆█▇▆▆▃▁▁ | 🔴 -23.05 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 01/01 22:18 | CAKE Long (banc) | signal un peu trop faible | ██▆▆▅▆▆▇▆▆▅▂▁▂ | 🔴 -22.56 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 22:18 | ASTER Long (banc) | stratégie non validée sur cette crypto | ███▇▇█▇█▇▆▆▂▁▁ | 🔴 -22.02 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
-| 01/01 22:18 | XRP Long (banc) | stratégie pas encore admise | █▇▇▆▆▆▆█▇▆▆▃▁▁ | 🔴 -21.87 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
