@@ -1,12 +1,12 @@
 # Conscience du bot
 
-167 trades vécus, 89 échecs expliqués, 0 règles en vigueur.
+168 trades vécus, 89 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Sur ses 23 dernières prévisions, il promettait **+0.018 %** par trade et a obtenu **-0.002 %**.
-Confiance qu'il s'accorde : **11 %**. Il réduit toutes ses prévisions d'autant.
+Sur ses 24 dernières prévisions, il promettait **+0.018 %** par trade et a obtenu **+0.004 %**.
+Confiance qu'il s'accorde : **34 %**. Il réduit toutes ses prévisions d'autant.
 
 Mode actuel : **entraînement sans argent, le temps de redevenir fiable**.
 
@@ -124,8 +124,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | création Ichimoku + sortie de calme + support et résistance à contre-pied avec volume fort | 4 | +0.067 % |
 | OBV à contre-pied entre 0 h et 4 h | 5 | +0.064 % |
 | OBV à contre-pied en marché normal | 5 | +0.064 % |
+| création Keltner + sortie de calme + support et résistance + élan de tout le marché à contre-pied entre 0 h et 4 h | 5 | +0.062 % |
 | création VWAP + élan entre 16 h et 20 h | 14 | +0.056 % |
-| création VWAP + élan avec volume normal | 14 | +0.056 % |
 
 ## Ce qu'il surveille
 
