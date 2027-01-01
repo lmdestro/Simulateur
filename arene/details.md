@@ -2,10 +2,11 @@
 
 ## Comment c'est compté
 
-- Vrais échanges de Pump.fun, lus sur la blockchain avec environ 3.1 s de retard.
+- Vrais échanges de Pump.fun, lus sur la blockchain avec environ 2.5 s de retard.
 - Chaque ordre part 1.5 s après la décision, plus ce retard. Si le prix a pris plus de 15 % entre-temps, l'achat échoue.
 - Frais de Pump.fun : environ 1,25 % à l'achat et à la vente, plus 0.001 SOL de réseau par ordre.
-- Mise : 10 % du solde, 50 $ au maximum pour ne pas bouger le prix, 5 trades ouverts au maximum.
+- Mise : 10 % du solde, 50 $ au maximum pour ne pas bouger le prix, 5 trades ouverts au maximum (10 pour ta règle).
+- Ta règle : achat quand un jeton lancé depuis 3 minutes au plus atteint 50 détenteurs, vente à 100. S'il n'y arrive jamais, vente après 7 minutes sans aucun échange, après 45 minutes, ou juste avant qu'il quitte Pump.fun.
 - Un jeton est revendu avant de quitter Pump.fun pour PumpSwap : les très gros gains d'après ne sont pas comptés.
 - Tout est revendu à chaque changement de session, environ toutes les 5 heures.
 
@@ -15,23 +16,25 @@ Jetons avec au moins 10 acheteurs après 30 secondes, et la porte qui les arrêt
 
 | Porte | Éliminés |
 |---|---|
-| 1. Créateur qui garde trop ou qui a vendu | 179 |
-| 2. Achats groupés au lancement | 62 |
-| 3. Pas assez de gros ou de bons portefeuilles | 66 |
-| 4. Volume qui n'accélère pas | 31 |
-| **Achats demandés** | 36 |
+| 1. Créateur qui garde trop ou qui a vendu | 190 |
+| 2. Achats groupés au lancement | 64 |
+| 3. Pas assez de gros ou de bons portefeuilles | 68 |
+| 4. Volume qui n'accélère pas | 32 |
+| **Achats demandés** | 38 |
 
-82 bons portefeuilles repérés sur 4365 suivis.
+112 bons portefeuilles repérés sur 1707 suivis.
 
 ## Pourquoi les trades se ferment
 
 | Joueur | Raison | Nombre | Résultat |
 |---|---|---|---|
-| Copie du post | stop | 24 | -38.14 $ |
+| Ta règle 50 → 100 | achat raté, prix parti trop vite | 1 | -0.06 $ |
+| Ta règle + stop 30 % | achat raté, prix parti trop vite | 1 | -0.06 $ |
+| Copie du post | stop | 25 | -40.10 $ |
 | Copie du post | changement de session | 5 | -2.55 $ |
 | Copie du post | durée | 2 | -0.82 $ |
 | Copie du post | recul du sommet | 3 | +13.02 $ |
-| Copie du post | achat raté, prix parti trop vite | 2 | -0.12 $ |
+| Copie du post | achat raté, prix parti trop vite | 3 | -0.18 $ |
 | Notre bot | achat raté, prix parti trop vite | 0 | -0.00 $ |
 | Hasard | stop | 14 | -44.37 $ |
 | Hasard | changement de session | 4 | -2.97 $ |
@@ -60,11 +63,11 @@ Appris sur 483 essais, vérifié sur 207 plus récents. Sortie choisie : post.
 
 | Sortie | Essais | Gagnants | Moyenne |
 |---|---|---|---|
-| post | 690 | 9 % | -26.5 % |
-| court | 802 | 13 % | -22.8 % |
-| large | 547 | 13 % | -29.5 % |
+| post | 696 | 9 % | -26.6 % |
+| court | 807 | 13 % | -22.9 % |
+| large | 551 | 13 % | -29.5 % |
 
 ## Journal
 
 
-Technique : 2 coupures du flux. api.mainnet-beta.solana.com 7080523, solana-rpc.publicnode.com 3768372, solana.drpc.org 0
+Technique : 0 coupures du flux. api.mainnet-beta.solana.com 219178, solana-rpc.publicnode.com 86520, solana.drpc.org 0
