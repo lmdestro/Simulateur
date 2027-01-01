@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1064 refus suivis jusqu'au bout : 480.0 auraient gagné, 584.0 auraient perdu. 81 encore suivis.
+1076 refus suivis jusqu'au bout : 482.0 auraient gagné, 594.0 auraient perdu. 69 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,9 +8,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 364 | 162.0 | +0.01 % | ➖ ça ne change presque rien |
-| filtre de volume | 318 | 158.0 | +0.13 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 244 | 105.0 | -0.01 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 369 | 162.0 | -0.01 % | ➖ ça ne change presque rien |
+| filtre de volume | 322 | 158.0 | +0.12 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 247 | 107.0 | -0.01 % | ➖ ça ne change presque rien |
 | confirmation absente | 55 | 28.0 | +0.11 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 55 | 23.0 | -0.14 % | ⏳ trop tôt (9/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -26,6 +26,18 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 16:27 | HYPE Short (banc) | signal un peu trop faible | ▁▃▃▅▆▇█▇▄▅▅▄▃▃▂▁ | 🟢 +1.02 $ | il est monté à +1.09 %, puis en a rendu une partie ; avec la tendance, marché calme, volume fort |
+| 01/01 16:27 | HYPE Short (banc) | signal un peu trop faible | ▁▃▃▅▆▇█▇▄▅▅▄▃▃▂▁ | 🟢 +0.67 $ | il est monté à +1.09 %, puis en a rendu une partie ; avec la tendance, marché calme, volume fort |
+| 01/01 16:25 | NEAR Short (banc) | signal un peu trop faible | ▆▆▅▅█████▇▅▅▂▃▂▁ | 🔴 -22.78 $ | il a d'abord donné +0.29 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
+| 01/01 16:25 | NEAR Short (banc) | stratégie non validée sur cette crypto | ▇▇▆▆█████▇▆▆▃▄▃▁ | 🔴 -29.21 $ | il a d'abord donné +0.28 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
+| 01/01 16:25 | NEAR Short (banc) | stratégie non validée sur cette crypto | ▆▆▅▅█████▇▅▅▂▃▂▁ | 🔴 -22.18 $ | il a d'abord donné +0.29 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
+| 01/01 16:25 | NEAR Short (banc) | stratégie non validée sur cette crypto | ▆▆▅▅█████▇▅▅▁▃▂▁ | 🔴 -21.63 $ | il a d'abord donné +0.29 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
+| 01/01 16:25 | NEAR Short (B27) | stratégie non validée sur cette crypto | ▇▆▆▆█████▇▆▆▂▄▃▁ | 🔴 -25.73 $ | il a d'abord donné +0.29 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
+| 01/01 16:24 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▅▇████▇▆▅▄▄▃▄▃▂▁ | 🔴 -29.09 $ | il a d'abord donné +0.78 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 01/01 16:24 | PUMP Short (banc) | filtre de volume | ▆▆▇████▇▇▇█▇▇▆▃▁ | 🔴 -29.06 $ | il a d'abord donné +0.48 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
+| 01/01 16:24 | PUMP Short (banc) | filtre de volume | ▅▆▇████▇▇▆█▇▆▅▂▁ | 🔴 -22.04 $ | il a d'abord donné +0.49 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
+| 01/01 16:24 | PUMP Short (banc) | filtre de volume | ▅▆▇████▆▇▆█▇▆▅▁▁ | 🔴 -21.49 $ | il a d'abord donné +0.49 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
+| 01/01 16:24 | PUMP Short (B27) | filtre de volume | ▆▆▇████▇▇▇█▇▇▅▂▁ | 🔴 -25.59 $ | il a d'abord donné +0.49 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
 | 01/01 16:21 | NEAR Short (banc) | stratégie non validée sur cette crypto | ▆▆▅▇▆█████▇▄▅▅▁▁ | 🔴 -20.05 $ | il a d'abord donné +0.29 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
 | 01/01 16:16 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▅▆███▇█▇▇▆▆▄▃▃▂▁ | 🔴 -22.66 $ | il a d'abord donné +0.79 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 16:16 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▄▆███▇█▇▇▆▅▄▂▃▂▁ | 🔴 -19.94 $ | il a d'abord donné +0.79 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
@@ -94,15 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 14:57 | PENGU Long (banc) | signal un peu trop faible | █▆▅▆▆▅▅▅▄▅▅▁▁ | 🔴 -22.47 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché calme, volume fort |
 | 01/01 14:57 | TIA Short (banc) | signal un peu trop faible | ▁▁▄▄▃▃▃▂▄▅▆▆▆▇▇█ | 🟢 +40.20 $ | il est monté à +1.89 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 01/01 14:57 | TIA Short (banc) | confirmation absente | ▂▁▁▂▂▂▃▂▁▃▂▂▄▅▅█ | 🟢 +36.25 $ | il a d'abord reculé de 0.58 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
-| 01/01 14:57 | TIA Short (B28) | confirmation absente | ▂▁▁▂▁▂▃▂▁▃▂▂▃▄▅█ | 🟢 +40.48 $ | il a d'abord reculé de 0.58 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
-| 01/01 14:57 | NEAR Short (banc) | filtre de volume | ▅▅▄▃▇▇█▇▄▁▂▄▅▆▅▇ | 🟢 +4.67 $ | il est monté à +0.50 %, puis en a rendu une partie ; sans tendance, marché normal, volume fort |
-| 01/01 14:52 | ENA Short (B27) | filtre de volume | ▇▅▆▃▂▂▂▁▄▇██▃▆▇▅ | 🔴 -7.48 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché calme, volume fort |
-| 01/01 14:51 | TIA Short (banc) | confirmation absente | ▁▂▂▁▃▃▆▃▁▄▃▂▄▅▆█ | 🟢 +33.19 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 01/01 14:49 | SEI Short (banc) | signal un peu trop faible | ▄▇▇█▅▁▄▃▅▇▃▄▆▄▇▁ | 🔴 -6.19 $ | il a d'abord donné +0.34 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
-| 01/01 14:48 | LDO Long (banc) | stratégie non validée sur cette crypto | ▁▁▆▆▂▁▃▆▂▂▁▁▁▁██ | 🟢 +6.46 $ | il est monté à +0.67 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
-| 01/01 14:48 | LDO Long (banc) | stratégie non validée sur cette crypto | ▂▁▆▆▂▁▃▆▂▂▁▁▁▁██ | 🟢 +4.47 $ | il est monté à +0.59 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
-| 01/01 14:47 | PUMP Long (banc) | stratégie non validée sur cette crypto | ▅▂▁▁▆▆▇▆▅▃▃▄▆█▇█ | 🟢 +10.39 $ | il a d'abord reculé de 0.54 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
-| 01/01 14:46 | PUMP Short (banc) | stratégie non validée sur cette crypto | █▇▁ | 🔴 -22.62 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 01/01 14:46 | PUMP Short (banc) | stratégie non validée sur cette crypto | █▇▁ | 🔴 -22.02 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 01/01 14:46 | PUMP Short (banc) | stratégie non validée sur cette crypto | █▇▁ | 🔴 -19.90 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
-| 01/01 14:46 | PUMP Short (banc) | stratégie non validée sur cette crypto | █▇▁ | 🔴 -21.47 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
