@@ -95,7 +95,7 @@ class Bot:
     def __init__(s, e=None, now=None):
         e, s.now = e or {}, now or time.time()
         s.ancien = e.get("ancien") or ({"fin": s.now, "lignes": [[k, c["nb"], c["gagnants"], c["cumul"]] for k, c in e["comptes"].items()]} if "comptes" in e else None)
-        e = {} if "comptes" in e else e
+        e = e if e.get("version") == 2 else {}                  # la première version comptait de faux signaux de volume : on repart de zéro
         s.solde, s.trades, s.debut, s.solusd = e.get("solde", DEPART), e.get("trades", []), e.get("debut", s.now), e.get("solusd", 60.0)
         s.R = {k: {r: e.get("R", {}).get(k, {}).get(r, []) for r in SORTIES} for k in IDEES}      # résultats de chaque idée avec chaque sortie, sans argent
         s.porte = {bytes.fromhex(k): v for k, v in e.get("porte", {}).items()}                     # portefeuilles : [ventes, gagnantes, gain]
@@ -190,7 +190,8 @@ class Bot:
         A = [x for x in R5 if x[2]]
         v5, v60 = v(300, 2), v(3600, 2)
         return {"r1": r(60), "r5": r(300), "r15": r(900), "r60": r(3600), "secousses": float(d.std()) if d is not None else math.nan, "sous_haut": b[1] / max(H) - 1, "sur_bas": b[1] / min(H) - 1,
-                "achats1": v(60, 3) / max(1e-9, v(60, 2)), "achats5": v(300, 3) / max(1e-9, v5), "vol5": math.log1p(sum(x[1] for x in R5)), "acceleration": v5 / max(1e-9, (v60 - v5) / 11), "acheteurs": len({x[3] for x in A}),
+                "achats1": v(60, 3) / max(1e-9, v(60, 2)), "achats5": v(300, 3) / max(1e-9, v5), "vol5": math.log1p(sum(x[1] for x in R5)), "acceleration": v5 / max(1e-9, (v60 - v5) / 11) if v60 == v60 else math.nan      # sans une heure de recul, on ne sait pas
+                , "acheteurs": len({x[3] for x in A}),
                 "reserve": math.log(j.q), "valeur": math.log(max(1e-9, j.prix * 1e15)), "frais": j.frais, "gros": len({x[3] for x in A if x[1] >= 5}), "malins": len({x[3] for x in A if s.malin(x[3])}), "echanges": len(R5), "age": math.log(max(60, now - j.ne))}
 
     @staticmethod
@@ -290,7 +291,7 @@ class Bot:
                 s.echos.setdefault(j.pool, []).append(Place(j, idee, r, ESSAI / s.solusd, now, x, "echo"))
         e = s.etats.get(idee, {"statut": "observée" if idee == "trader" else "essai", "sortie": "moyenne"})
         r, t = regle or e["sortie"], s.total()
-        if e["statut"] not in MISE or j.pool in s.places or len(s.places) >= OUVERTS or t < PLANCHER or s.fin - now < 1800 or (e["statut"] == "essai" and t < .8 * DEPART):
+        if e["statut"] not in MISE or j.pool in s.places or any(p.j.mint == j.mint for p in s.places.values()) or len(s.places) >= OUVERTS or t < PLANCHER or s.fin - now < 1800 or (e["statut"] == "essai" and t < .8 * DEPART):
             return
         if any(q["m"] == j.mint and now - q["t"] < 1800 for q in s.trades[-60:]):
             return
@@ -335,7 +336,7 @@ class Bot:
 
     # --- Pages
     def etat(s):
-        return {"solde": s.total() if s.places else s.solde, "trades": s.trades, "debut": s.debut, "solusd": s.solusd, "R": s.R, "etats": s.etats, "journal": s.journal, "rates": s.rates, "ancien": s.ancien,
+        return {"version": 2, "solde": s.total() if s.places else s.solde, "trades": s.trades, "debut": s.debut, "solusd": s.solusd, "R": s.R, "etats": s.etats, "journal": s.journal, "rates": s.rates, "ancien": s.ancien,
                 "porte": {k.hex(): v for k, v in sorted(s.porte.items(), key=lambda x: -x[1][0])[:15000] if v[0] >= 3}}
 
     def memoire(s):
@@ -471,7 +472,7 @@ async def main():
     b = Bot(lire("etat.json"))
     if (DOSSIER / "essais.npz").exists():
         z = np.load(DOSSIER / "essais.npz")
-        b.X = z["X"].astype(float).tolist() if "X" in z else []
+        b.X = z["X"].astype(float).tolist() if "X" in z and b.trades else []
     if M := lire("memoire.json"):
         b.reprendre(M)
     b.fin = fin = time.time() + min(float(os.environ.get("HEURES") or 4.8), 5) * 3600
