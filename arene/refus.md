@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-956 refus suivis jusqu'au bout : 436.0 auraient gagné, 520.0 auraient perdu. 107 encore suivis.
+961 refus suivis jusqu'au bout : 436.0 auraient gagné, 525.0 auraient perdu. 102 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,8 +8,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 309 | 140.0 | +0.03 % | ➖ ça ne change presque rien |
-| filtre de volume | 293 | 150.0 | +0.17 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 313 | 140.0 | +0.02 % | ➖ ça ne change presque rien |
+| filtre de volume | 294 | 150.0 | +0.17 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 228 | 99.0 | -0.00 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 55 | 23.0 | -0.14 % | ⏳ trop tôt (9/12 moments) |
 | confirmation absente | 43 | 20.0 | -0.01 % | ➖ ça ne change presque rien |
@@ -26,6 +26,11 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 14:24 | UNI Short (banc) | stratégie non validée sur cette crypto | █▇███▆▅▇▇▆▆▄▃▄▂▁ | 🔴 -22.57 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
+| 01/01 14:24 | UNI Short (banc) | stratégie non validée sur cette crypto | █▇███▆▅▇▇▆▆▄▃▄▂▁ | 🔴 -21.97 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
+| 01/01 14:23 | UNI Short (banc) | stratégie non validée sur cette crypto | █▇███▆▅▅▇▆▆▃▃▃▂▁ | 🔴 -19.84 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
+| 01/01 14:23 | UNI Short (banc) | stratégie non validée sur cette crypto | █▇███▆▅▅▇▆▆▄▃▃▃▁ | 🔴 -21.42 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
+| 01/01 14:23 | UNI Short (banc) | filtre de volume | ▇█▇▇▆▆▇▅▄▅▅▅▃▂▃▁ | 🔴 -22.39 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché calme, volume fort |
 | 01/01 14:18 | NEAR Short (banc) | filtre de volume | ▅▄▅▃▃▃▆▇▆▇█▇▇▆▄▁ | 🔴 -22.79 $ | il a d'abord donné +0.52 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
 | 01/01 14:18 | NEAR Short (banc) | filtre de volume | ▅▄▅▃▃▃▆▇▆▇█▇▇▆▄▁ | 🔴 -22.19 $ | il a d'abord donné +0.51 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
 | 01/01 14:18 | NEAR Short (banc) | filtre de volume | ▅▄▅▃▃▃▆▇▆▇█▇▇▆▃▁ | 🔴 -21.64 $ | il a d'abord donné +0.51 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
@@ -101,8 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 14:40 | ASTER Short (banc) | filtre de volume | ▇▁▁▁▂▃█▇▅▅▆▇▆▅▅█ | 🟢 +2.05 $ | il a d'abord reculé de 0.95 % avant de repartir du bon côté ; sans tendance, marché normal, volume faible |
 | 31/12 15:53 | ASTER Short (A15) | filtre de volume | ▅▁▁▁▃▅▅▄▅▄▄▅▆▅▃█ | 🟢 +14.46 $ | il a d'abord reculé de 0.95 % avant de repartir du bon côté ; sans tendance, marché normal, volume faible |
 | 31/12 15:03 | ASTER Short (B26) | filtre de volume | █▁▂▂▂▅██▆▇█▇▆██▆ | 🔴 -7.92 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume faible |
-| 31/12 14:08 | LUNC Long (A15) | confirmation absente | ▂▅█▁▁▄█▅▄▇▇▃▅▆▂▇ | 🟢 +7.21 $ | il est monté à +0.95 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 31/12 13:18 | LUNC Long (B26) | stratégie non validée sur cette crypto | ▂▁▃▅▇▁▄▇█▅▆██▃▂▄ | 🟢 +0.61 $ | il est monté à +0.95 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 31/12 13:00 | MORPHO Long (A18) | filtre de tendance | ▄▄▅▅▅▆█▇▅▇███▇▃▁ | 🔴 -17.31 $ | il a d'abord donné +0.74 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
-| 31/12 12:56 | UNI Long (A18) | signal un peu trop faible | ▁▁▁▅▅▄▅▃▇█▅▃▅▆▆▆ | 🟢 +16.42 $ | il est monté à +1.15 %, puis en a rendu une partie ; sans tendance, marché normal, volume faible |
-| 31/12 12:55 | LUNC Long (banc) | stratégie non validée sur cette crypto | ▁▃▆▃▁▃▆██▅▅▇▇▆▄▆ | 🟢 +7.25 $ | il est monté à +0.95 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
