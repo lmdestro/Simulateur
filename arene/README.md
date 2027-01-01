@@ -1,6 +1,6 @@
 # Solde : 862.21 $
 
-Argent libre : **862.21 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 06:23.
+Argent libre : **862.21 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 06:28.
 
 ✅ Trades gagnants : **83** &nbsp; ❌ Trades perdants : **91**
 
