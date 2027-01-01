@@ -1,57 +1,57 @@
 # Pump.fun, argent fictif
 
-Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 16:56.
+Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 17:06.
 
 | Joueur | Solde | Gain total | ✅ Gagnants | ❌ Perdants | Ruiné |
 |---|---|---|---|---|---|
-| **Ta règle 50 → 100** | **30.78 $** | 🔴 **-77.78 $** | 26 | 43 | 0 fois |
-| **Ta règle + stop 30 %** | **19.82 $** | 🔴 **-89.12 $** | 23 | 58 | 0 fois |
+| **Ta règle 50 → 100** | **16.55 $** | 🔴 **-92.07 $** | 30 | 49 | 0 fois |
+| **Ta règle + stop 30 %** | **8.29 $** | 🔴 **-100.68 $** | 27 | 66 | 0 fois |
 | **Copie du post** | **118.63 $** | 🟢 **+9.53 $** | 11 | 47 | 0 fois |
 | **Notre bot** | **109.00 $** | ⚪ **+0.00 $** | 0 | 0 | 0 fois |
-| **Hasard** | **31.62 $** | 🔴 **-77.48 $** | 7 | 44 | 0 fois |
+| **Hasard** | **31.63 $** | 🔴 **-77.48 $** | 7 | 44 | 0 fois |
 
 ## Où en est notre bot
 
-**Il n'achète pas encore.** Sur les jetons récents qu'il n'avait pas étudiés, son meilleur choix donne -7.4 % par trade en 115 essais : pas assez solide. Acheter tout donnerait -19.4 %. 2408 essais notés.
+**Il n'achète pas encore.** Sur les jetons récents qu'il n'avait pas étudiés, son meilleur choix donne -9.0 % par trade en 97 essais : pas assez solide. Acheter tout donnerait -19.1 %. 2497 essais notés.
 
 ## Trades ouverts
 
 | Joueur | Jeton | Misé | PNL |
 |---|---|---|---|
-| Ta règle 50 → 100 | GUEST (22 détenteurs) | 5 $ | 🔴 **-2.66 $** |
-| Ta règle 50 → 100 | ZANT (7 détenteurs) | 5 $ | 🔴 **-3.54 $** |
-| Ta règle 50 → 100 | Luna (51 détenteurs) | 5 $ | 🔴 **-2.35 $** |
-| Ta règle 50 → 100 | DIABLO (30 détenteurs) | 5 $ | 🔴 **-0.29 $** |
-| Ta règle 50 → 100 | ZANT (6 détenteurs) | 5 $ | 🔴 **-0.27 $** |
-| Ta règle + stop 30 % | DIABLO (30 détenteurs) | 5 $ | 🔴 **-0.29 $** |
-| Ta règle + stop 30 % | ZANT (6 détenteurs) | 4 $ | 🔴 **-0.21 $** |
+| Ta règle 50 → 100 | Luna (52 détenteurs) | 5 $ | 🔴 **-2.03 $** |
+| Ta règle 50 → 100 | ALOOP (72 détenteurs) | 5 $ | 🔴 **-3.72 $** |
+| Ta règle 50 → 100 | CheapParts (7 détenteurs) | 5 $ | 🔴 **-4.24 $** |
+| Ta règle 50 → 100 | MOTIVE (78 détenteurs) | 5 $ | 🔴 **-0.45 $** |
+| Ta règle 50 → 100 | Zelda (64 détenteurs) | 5 $ | 🔴 **-3.92 $** |
+| Ta règle 50 → 100 | SPECIMEN (52 détenteurs) | 5 $ | 🔴 **-2.44 $** |
+| Ta règle + stop 30 % | MOTIVE (78 détenteurs) | 5 $ | 🔴 **-0.45 $** |
 | Hasard | HNY | 5 $ | 🔴 **-0.29 $** |
 
 ## Derniers trades fermés
 
 | Heure | Joueur | Jeton | PNL | Tenu | Pourquoi |
 |---|---|---|---|---|---|
-| 16:54 | Ta règle + stop 30 % | Luna | 🔴 **-2.32 $** (-46 %) | 5.7 min | stop |
-| 16:54 | Ta règle 50 → 100 | Quake | 🟢 **+4.75 $** (+95 %) | 0.9 min | 100 détenteurs |
-| 16:54 | Ta règle + stop 30 % | Quake | 🟢 **+4.33 $** (+95 %) | 0.9 min | 100 détenteurs |
-| 16:53 | Ta règle 50 → 100 | SEALS | 🔴 **-3.59 $** (-72 %) | 13.6 min | jeton mort |
-| 16:52 | Ta règle 50 → 100 | LEECH | 🟢 **+0.68 $** (+14 %) | 0.1 min | 100 détenteurs |
-| 16:52 | Ta règle + stop 30 % | LEECH | 🟢 **+0.53 $** (+13 %) | 0.1 min | 100 détenteurs |
-| 16:50 | Ta règle 50 → 100 | SRN | 🟢 **+1.81 $** (+36 %) | 1.8 min | 100 détenteurs |
-| 16:50 | Ta règle + stop 30 % | SRN | 🔴 **-0.95 $** (-19 %) | 1.6 min | stop |
-| 16:47 | Copie du post | Luna | 🟢 **+2.16 $** (+19 %) | 0.6 min | recul du sommet |
-| 16:47 | Ta règle + stop 30 % | ZANT | 🔴 **-1.74 $** (-35 %) | 0.1 min | stop |
-| 16:47 | Hasard | SAMURAI | 🔴 **-2.34 $** (-47 %) | 0.1 min | stop |
-| 16:46 | Ta règle 50 → 100 | didi | 🟢 **+0.99 $** (+20 %) | 0.4 min | 100 détenteurs |
-| 16:46 | Ta règle + stop 30 % | didi | 🟢 **+0.99 $** (+20 %) | 0.4 min | 100 détenteurs |
-| 16:44 | Ta règle + stop 30 % | GUEST | 🔴 **-1.23 $** (-25 %) | 0.2 min | stop |
-| 16:42 | Ta règle 50 → 100 | Mr Beast | 🔴 **-0.44 $** (-9 %) | 0.4 min | 100 détenteurs |
-| 16:42 | Ta règle + stop 30 % | Mr Beast | 🔴 **-0.44 $** (-9 %) | 0.4 min | 100 détenteurs |
-| 16:41 | Ta règle + stop 30 % | SEALS | 🔴 **-1.79 $** (-36 %) | 2.1 min | stop |
-| 16:41 | Ta règle 50 → 100 | Zoe | 🟢 **+0.80 $** (+16 %) | 1.2 min | 100 détenteurs |
-| 16:41 | Ta règle + stop 30 % | Zoe | 🟢 **+0.80 $** (+16 %) | 1.2 min | 100 détenteurs |
-| 16:40 | Ta règle 50 → 100 | RIS | 🔴 **-2.44 $** (-52 %) | 20.6 min | jeton mort |
+| 17:06 | Ta règle + stop 30 % | SPECIMEN | 🔴 **-1.78 $** (-48 %) | 1.8 min | stop |
+| 17:06 | Ta règle 50 → 100 | MERT | 🔴 **-4.24 $** (-85 %) | 0.3 min | 100 détenteurs |
+| 17:06 | Ta règle + stop 30 % | MERT | 🔴 **-4.24 $** (-85 %) | 0.3 min | 100 détenteurs |
+| 17:06 | Ta règle 50 → 100 | CLUB | 🔴 **-3.42 $** (-68 %) | 7.7 min | jeton mort |
+| 17:04 | Ta règle 50 → 100 | MERT | 🟢 **+1.08 $** (+22 %) | 0.3 min | 100 détenteurs |
+| 17:04 | Ta règle + stop 30 % | MERT | 🟢 **+1.08 $** (+22 %) | 0.3 min | 100 détenteurs |
+| 17:04 | Ta règle + stop 30 % | Zelda | 🔴 **-3.66 $** (-73 %) | 0.6 min | stop |
+| 17:02 | Ta règle + stop 30 % | CheapParts | 🔴 **-4.30 $** (-86 %) | 0.2 min | stop |
+| 17:01 | Ta règle + stop 30 % | ALOOP | 🔴 **-1.67 $** (-33 %) | 3.5 min | stop |
+| 17:01 | Ta règle 50 → 100 | GUEST | 🔴 **-2.72 $** (-54 %) | 16.9 min | jeton mort |
+| 17:00 | Ta règle 50 → 100 | CheapParts | 🟢 **+2.09 $** (+42 %) | 0.4 min | 100 détenteurs |
+| 17:00 | Ta règle + stop 30 % | CheapParts | 🟢 **+2.09 $** (+42 %) | 0.4 min | 100 détenteurs |
+| 17:00 | Ta règle 50 → 100 | ZECDesk | 🟢 **+3.73 $** (+75 %) | 1.1 min | 100 détenteurs |
+| 17:00 | Ta règle + stop 30 % | ZECDesk | 🟢 **+3.73 $** (+75 %) | 1.1 min | 100 détenteurs |
+| 16:59 | Ta règle 50 → 100 | DIABLO | 🔴 **-0.35 $** (-7 %) | 10.8 min | jeton mort |
+| 16:59 | Ta règle + stop 30 % | DIABLO | 🔴 **-0.35 $** (-7 %) | 10.8 min | jeton mort |
+| 16:59 | Ta règle 50 → 100 | ZANT | 🔴 **-3.60 $** (-72 %) | 12.4 min | jeton mort |
+| 16:59 | Ta règle + stop 30 % | CLUB | 🔴 **-3.41 $** (-68 %) | 0.5 min | stop |
+| 16:57 | Ta règle 50 → 100 | Burn | 🟢 **+1.18 $** (+24 %) | 0.4 min | 100 détenteurs |
+| 16:57 | Ta règle + stop 30 % | Burn | 🟢 **+1.18 $** (+24 %) | 0.4 min | 100 détenteurs |
 
-4964 lancements vus. 54 jetons sur 4333 terminés ont rempli leur courbe (1.2 %).
+5143 lancements vus. 55 jetons sur 4571 terminés ont rempli leur courbe (1.2 %).
 
 [Détails](details.md)
