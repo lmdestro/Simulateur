@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1057 refus suivis jusqu'au bout : 478.0 auraient gagné, 579.0 auraient perdu. 75 encore suivis.
+1059 refus suivis jusqu'au bout : 480.0 auraient gagné, 579.0 auraient perdu. 73 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 360 | 162.0 | +0.02 % | ➖ ça ne change presque rien |
 | filtre de volume | 317 | 158.0 | +0.14 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 242 | 103.0 | -0.01 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 244 | 105.0 | -0.01 % | ➖ ça ne change presque rien |
 | confirmation absente | 55 | 28.0 | +0.11 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 55 | 23.0 | -0.14 % | ⏳ trop tôt (9/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -26,6 +26,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 16:11 | JST Short (banc) | signal un peu trop faible | ▁▂▄▆▅▅▅▄▄▃▆▇▆▇█▇ | 🟢 +14.87 $ | il est monté à +0.81 %, puis en a rendu une partie ; contre la tendance, marché calme, volume normal |
+| 01/01 16:10 | WIF Short (banc) | signal un peu trop faible | ▁▄▇▄▄▅█▅▃▄█▅▇█▄█ | 🟢 +12.18 $ | il est monté à +1.35 %, puis en a rendu une partie ; contre la tendance, marché calme, volume fort |
 | 01/01 16:00 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▇▅▅▄█▅▅▃▂▁▁ | 🔴 -22.11 $ | il a d'abord donné +0.20 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
 | 01/01 16:00 | QNT Short (B28) | stratégie non validée sur cette crypto | █▇▆▇█▅▂▁ | 🔴 -23.57 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume fort |
 | 01/01 16:00 | PENGU Short (B27) | stratégie non validée sur cette crypto | ▇▅▆▄█▆▅▄▃▁▁ | 🔴 -25.66 $ | il a d'abord donné +0.20 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
@@ -104,5 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 14:45 | SEI Short (banc) | signal un peu trop faible | ▄▇▇█▅▁▄▄▅▇▆▅▄▅▅▁ | 🔴 -8.88 $ | il a d'abord donné +0.33 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 01/01 14:45 | SEI Short (banc) | signal un peu trop faible | ▄▇▇█▅▁▄▄▅▇▆▅▄▅▅▁ | 🔴 -8.63 $ | il a d'abord donné +0.34 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 01/01 14:42 | ENA Short (banc) | filtre de volume | ▁▂▄▄▄▂████▇▄▆██▆ | 🟢 +13.89 $ | il est monté à +1.13 %, puis en a rendu une partie ; contre la tendance, marché calme, volume fort |
-| 01/01 14:41 | JUP Short (B27) | filtre de volume | ██▇▅▆▇▃▇███▆▅▅▄▁ | 🔴 -25.95 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché calme, volume fort |
-| 01/01 14:41 | APT Short (B28) | confirmation absente | ██▇▇▆▇▇█▄▅▆█▇▇▆▁ | 🔴 -24.02 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché calme, volume fort |
