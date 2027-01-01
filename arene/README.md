@@ -1,6 +1,6 @@
 # Pump.fun, argent fictif
 
-Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 19:22.
+Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 19:25.
 
 | Joueur | Solde | Gain total | ✅ Gagnants | ❌ Perdants | Ruiné |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 19:22.
 
 ## Où en est notre bot
 
-**Il n'achète pas encore.** Sur les jetons récents qu'il n'avait pas étudiés, son meilleur choix donne +15.2 % par trade en 73 essais : pas assez solide. Acheter tout donnerait -17.6 %. 3848 essais notés.
+**Il n'achète pas encore.** Sur les jetons récents qu'il n'avait pas étudiés, son meilleur choix donne +15.2 % par trade en 73 essais : pas assez solide. Acheter tout donnerait -17.6 %. 3849 essais notés.
 
 ## Trades ouverts
 
@@ -43,6 +43,6 @@ Aucun.
 | 19:05 | Ta règle + stop 30 % | James | 🟢 **+0.57 $** (+11 %) | 0.4 min | 100 détenteurs |
 | 19:04 | Ta règle + stop 30 % | uptimus | 🔴 **-2.48 $** (-50 %) | 0.4 min | stop |
 
-8689 lancements vus. 85 jetons sur 8021 terminés ont rempli leur courbe (1.1 %).
+8731 lancements vus. 85 jetons sur 8021 terminés ont rempli leur courbe (1.1 %).
 
 [Détails](details.md)
