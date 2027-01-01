@@ -2,7 +2,7 @@
 
 ## Comment c'est compté
 
-- Vrais échanges de Pump.fun, lus sur la blockchain avec environ 1.3 s de retard.
+- Vrais échanges de Pump.fun, lus sur la blockchain avec environ 8.2 s de retard.
 - Chaque ordre part 1.5 s après la décision, plus ce retard. Si le prix a pris plus de 15 % entre-temps, l'achat échoue.
 - Frais de Pump.fun : environ 1,25 % à l'achat et à la vente, plus 0.001 SOL de réseau par ordre.
 - Mise : 10 % du solde, 50 $ au maximum pour ne pas bouger le prix, 5 trades ouverts au maximum (10 pour ta règle).
@@ -16,31 +16,32 @@ Jetons avec au moins 10 acheteurs après 30 secondes, et la porte qui les arrêt
 
 | Porte | Éliminés |
 |---|---|
-| 1. Créateur qui garde trop ou qui a vendu | 295 |
-| 2. Achats groupés au lancement | 94 |
-| 3. Pas assez de gros ou de bons portefeuilles | 103 |
-| 4. Volume qui n'accélère pas | 33 |
-| **Achats demandés** | 41 |
+| 1. Créateur qui garde trop ou qui a vendu | 322 |
+| 2. Achats groupés au lancement | 99 |
+| 3. Pas assez de gros ou de bons portefeuilles | 113 |
+| 4. Volume qui n'accélère pas | 34 |
+| **Achats demandés** | 42 |
 
-118 bons portefeuilles repérés sur 2011 suivis.
+134 bons portefeuilles repérés sur 2648 suivis.
 
 ## Pourquoi les trades se ferment
 
 | Joueur | Raison | Nombre | Résultat |
 |---|---|---|---|
-| Ta règle 50 → 100 | jeton mort | 3 | -19.17 $ |
-| Ta règle 50 → 100 | 100 détenteurs | 4 | +0.40 $ |
-| Ta règle 50 → 100 | achat raté, prix parti trop vite | 4 | -0.24 $ |
-| Ta règle + stop 30 % | stop | 11 | -37.61 $ |
-| Ta règle + stop 30 % | 100 détenteurs | 3 | +0.99 $ |
-| Ta règle + stop 30 % | achat raté, prix parti trop vite | 5 | -0.30 $ |
-| Copie du post | stop | 28 | -43.63 $ |
+| Ta règle 50 → 100 | jeton mort | 10 | -41.05 $ |
+| Ta règle 50 → 100 | 100 détenteurs | 5 | +1.45 $ |
+| Ta règle 50 → 100 | achat raté, prix parti trop vite | 5 | -0.30 $ |
+| Ta règle + stop 30 % | stop | 18 | -54.17 $ |
+| Ta règle + stop 30 % | jeton mort | 3 | -1.91 $ |
+| Ta règle + stop 30 % | 100 détenteurs | 4 | +1.96 $ |
+| Ta règle + stop 30 % | achat raté, prix parti trop vite | 6 | -0.37 $ |
+| Copie du post | stop | 29 | -44.44 $ |
 | Copie du post | changement de session | 5 | -2.55 $ |
 | Copie du post | durée | 2 | -0.82 $ |
 | Copie du post | recul du sommet | 3 | +13.02 $ |
 | Copie du post | achat raté, prix parti trop vite | 3 | -0.18 $ |
 | Notre bot | achat raté, prix parti trop vite | 0 | -0.00 $ |
-| Hasard | stop | 19 | -53.29 $ |
+| Hasard | stop | 20 | -54.37 $ |
 | Hasard | changement de session | 4 | -2.97 $ |
 | Hasard | durée | 4 | -2.79 $ |
 | Hasard | recul du sommet | 4 | +10.69 $ |
@@ -48,30 +49,30 @@ Jetons avec au moins 10 acheteurs après 30 secondes, et la porte qui les arrêt
 
 ## Ce que notre bot a appris
 
-Appris sur 819 essais, vérifié sur 352 plus récents. Sortie choisie : court.
+Appris sur 749 essais, vérifié sur 322 plus récents. Sortie choisie : post.
 
 | Mesure | Effet |
 |---|---|
-| prix | 📈 +26.3 |
-| recul du sommet | 📈 +5.2 |
-| part des 10 plus gros | 📉 -4.4 |
-| argent entré | 📉 -4.1 |
-| hausse 30 s | 📈 +2.9 |
-| remplissage | 📉 -1.7 |
-| taille des achats | 📈 +1.4 |
-| achats groupés | 📉 -1.4 |
-| lancements du créateur | 📉 -1.1 |
-| achats 30 s | 📉 -0.7 |
+| prix | 📈 +25.5 |
+| argent entré | 📉 -7.0 |
+| part des 10 plus gros | 📉 -2.5 |
+| part du créateur | 📉 -2.5 |
+| recul du sommet | 📈 +2.4 |
+| lancements du créateur | 📉 -2.3 |
+| taille des achats | 📈 +2.1 |
+| bons portefeuilles | 📉 -1.1 |
+| acheteurs | 📈 +0.8 |
+| hausse 30 s | 📈 +0.8 |
 
 ## Et si on achetait tout ?
 
 | Sortie | Essais | Gagnants | Moyenne |
 |---|---|---|---|
-| post | 972 | 10 % | -25.2 % |
-| court | 1204 | 13 % | -20.8 % |
-| large | 725 | 13 % | -30.7 % |
+| post | 1093 | 10 % | -24.3 % |
+| court | 1334 | 13 % | -20.7 % |
+| large | 841 | 12 % | -29.5 % |
 
 ## Journal
 
 
-Technique : 0 coupures du flux. api.mainnet-beta.solana.com 3361756, solana-rpc.publicnode.com 1236222, solana.drpc.org 0
+Technique : 0 coupures du flux. api.mainnet-beta.solana.com 4415404, solana-rpc.publicnode.com 1693568, solana.drpc.org 0
