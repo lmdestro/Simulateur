@@ -42,6 +42,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Utiliser l'ADL et le volume historique pour confirmer les accélérations de prix. | suivre (stochastique 30 min plus moyennes mobiles 5 min) | 5 % | 0 % |
+| ❌ réfutée | Identifier la survolatilité et éviter les entrées dans des marchés agités. | suivre (accélération 60 min plus flux d'ordres 60 min) | 0 % | 0 % |
+| ❌ réfutée | Utiliser un déséquilibre de volume d'ordres agressif suivi par une période de calme récente, confirmée par une moyenne mobile 10 minutes et le volume historique. | suivre (stochastique 20 min plus moyennes mobiles 10 min) | 0 % | 0 % |
 | ❌ réfutée | Identifier la survolatilité et éviter les entrées dans des marchés agités. | jouer contre (accélération 5 min et flux d'ordres 60 min) | 0 % | 0 % |
 | ❔ incertaine | Attendre une stabilisation de la liquidité et une reprise confirmée par une croissance continue des volumes. | jouer contre (divergence prix et volume 5 min et moyennes mobiles 10 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser l'ADL et le volume historique pour confirmer les accélérations de prix. | suivre (stochastique 30 min et moyennes mobiles 5 min) | 3 % | 0 % |
@@ -99,6 +102,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Utiliser le volume bas et l'indicateur RSI pour générer des signaux de trade. | suivre (VWAP 300 min et RSI 5 min) | 0 % | 0 % |
 | ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par l'absorption de la foule et l'accélération du prix. | jouer contre (absorption 30 min et accélération 5 min) | 0 % | 0 % |
 | ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par une croissance continue des prix ou des volumes. | jouer contre (moyennes mobiles 10 min et Ichimoku 60 min) | 0 % | 0 % |
-| ❌ réfutée | Attendre une stabilisation de la liquidité avec un volume supérieur à la normale pour confirmer la reprise. | jouer contre (cassure (Donchian) 60 min et VWAP 60 min) | 0 % | 0 % |
-| ❌ réfutée | Attendre une stabilisation de la liquidité et une confirmation de reprise avant de prendre position. | jouer contre (Ichimoku 60 min et suite de bougies 30 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser une combinaison d'indicateurs pour identifier les moments propices à entrer dans la tendance haussière. | suivre (divergence prix et volume 30 min et suite de bougies 30 min) | 0 % | 0 % |
