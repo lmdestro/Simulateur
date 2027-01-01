@@ -29,7 +29,7 @@ Chaque idée est jugée sur 8 ans de vrais prix, avec les frais d'OKX. La derni�
 | Une crypto a perdu 12 % de plus que le bitcoin en 7 jours : l'acheter 3 jours. | 🪦 perdante une fois les frais payés | 238 | 48 % | rien encore |
 | Une crypto prend 15 % en 24 h : la vendre 24 h. | 🪦 perdante une fois les frais payés | 386 | 52 % | rien encore |
 | Fort mouvement à l'heure des chiffres économiques américains (8 h 30 à New York) : le suivre 6 h. | 🪦 perdante une fois les frais payés | 317 | 43 % | rien encore |
-| Le vendredi après l'expiration des options (8 h UTC), suivre le premier mouvement de 4 h pendant 24 h. | 🪦 perdante une fois les frais payés | 360 | 39 % | rien encore |
+| Le vendredi après l'expiration des options (8 h UTC), suivre le premier mouvement de 4 h pendant 24 h. | 🪦 perdante une fois les frais payés | 360 | 39 % | 1 trades, -5.00 $ |
 | Journée américaine à plus de 3 % : suivre le même sens pendant la séance asiatique, 8 h. | 🪦 gains trop faibles face aux pertes (1.10 pour 1, il faut 1,20) | 1594 | 44 % | rien encore |
 
 ## Règles de sécurité
