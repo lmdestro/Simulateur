@@ -1,11 +1,11 @@
-"""Lecture directe de la blockchain Solana : chaque création, achat et vente sur Pump.fun. Gratuit, sans compte ni clé."""
+"""Lecture directe de la blockchain Solana : chaque échange sur PumpSwap, où vont les jetons sortis de Pump.fun. Gratuit, sans compte ni clé."""
 import asyncio, base64, json, struct, time
 from collections import deque
 
-PROGRAMME = "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P"
+PROGRAMME = "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA"
 NOEUDS = ["wss://api.mainnet-beta.solana.com", "wss://solana-rpc.publicnode.com", "wss://solana.drpc.org"]
-TRADE, CREATION = bytes([189, 219, 127, 211, 78, 230, 97, 238]), bytes([27, 114, 169, 77, 222, 235, 99, 118])
-P_TRADE, P_CREATION = ("Program data: " + base64.b64encode(x).decode()[:10] for x in (TRADE, CREATION))
+ACHAT, VENTE = bytes([103, 244, 82, 31, 44, 245, 119, 119]), bytes([62, 47, 55, 10, 165, 3, 220, 42])
+P_ACHAT, P_VENTE = ("Program data: " + base64.b64encode(x).decode()[:10] for x in (ACHAT, VENTE))
 ABC = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
 
 
@@ -17,34 +17,27 @@ def b58(b):
     return "1" * (len(b) - len(b.lstrip(b"\0"))) + s
 
 
-def trade(d):
-    sol, jet, achat = struct.unpack_from("<QQ?", d, 40)
-    t, vs, vj, _, rj = struct.unpack_from("<qQQQQ", d, 89)
-    f1, _ = struct.unpack_from("<QQ", d, 161)
-    f2 = struct.unpack_from("<Q", d, 209)[0]
-    return {"g": "trade", "m": d[8:40], "sol": sol / 1e9, "jet": jet, "achat": achat, "qui": d[57:89], "t": t, "vs": vs / 1e9, "vj": vj, "rj": rj, "frais": (f1 + f2) / 1e4}
-
-
-def creation(d):
-    o, T = 8, []
-    for _ in range(3):
-        n = struct.unpack_from("<I", d, o)[0]
-        T.append(d[o + 4:o + 4 + n].decode("utf8", "replace"))
-        o += 4 + n
-    m, createur = d[o:o + 32], d[o + 96:o + 128]
-    t, vj, vs, rj = struct.unpack_from("<qQQQ", d, o + 128)
-    return {"g": "creation", "nom": T[0], "sym": T[1], "m": m, "createur": createur, "t": t, "vs": vs / 1e9, "vj": vj, "rj": rj}
+def echange(d):
+    """Un achat ou une vente. Les réserves annoncées sont celles d'avant l'échange."""
+    a = d[:8] == ACHAT
+    t, base, _, _, _, pb, pq, qa, lp, lf, pr = struct.unpack_from("<q10Q", d, 8)
+    cc = struct.unpack_from("<Q", d, 344)[0]
+    if not base or not pb or (a and base >= pb):
+        return None
+    # Le prix réel tient compte d'une réserve virtuelle absente du message : on la retrouve à partir de l'échange lui-même.
+    q = qa * ((pb - base) if a else (pb + base)) / base
+    return {"pool": d[120:152], "achat": a, "base": base, "sol": qa / 1e9, "qui": d[152:184], "t": t, "b": pb - base if a else pb + base, "q": (q + qa if a else q - qa) / 1e9, "frais": (lp + pr + cc) / 1e4}
 
 
 def decoder(L):
     for x in L:
-        if x.startswith(P_TRADE) or x.startswith(P_CREATION):
+        if x.startswith(P_ACHAT) or x.startswith(P_VENTE):
             try:
                 d = base64.b64decode(x[14:])
-                if d[:8] == TRADE:
-                    yield trade(d)
-                elif d[:8] == CREATION:
-                    yield creation(d)
+                if d[:8] in (ACHAT, VENTE):
+                    e = echange(d)
+                    if e:
+                        yield e
             except Exception:
                 continue
 

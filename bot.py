@@ -1,27 +1,24 @@
-"""Trois joueurs sur les vrais lancements de Pump.fun, avec 109 $ fictifs chacun.
-Copie : les quatre portes du post Facebook. Notre bot : il apprend de ce qu'il observe. Hasard : il achète n'importe quoi au même moment que la copie.
-Règle de Jerome : acheter à 50 détenteurs, revendre à 100 ; jouée telle quelle, puis avec un stop."""
-import asyncio, datetime as dt, json, math, os, random, signal, statistics, subprocess, time, urllib.request
+"""Les survivants de Pump.fun : il ne joue que des jetons sortis du lancement et encore bien échangés. Argent fictif, vrais échanges.
+Plusieurs idées sont en concurrence. Chacune est testée sans argent en permanence ; l'argent va à celles qui gagnent et quitte celles qui perdent."""
+import asyncio, base64, datetime as dt, json, math, os, random, signal, statistics, subprocess, time, urllib.request
 from collections import deque
 from pathlib import Path
 from zoneinfo import ZoneInfo
 import numpy as np
-from flux import Flux, b58
+from flux import ABC, NOEUDS, Flux, b58
 
 DOSSIER = Path(__file__).parent / "arene"
-DEPART, PART, PLAFOND, OUVERTS = 109.0, 0.10, 50.0, 5
-TX = 0.001                   # SOL par ordre : frais de réseau et pourboire pour passer vite
-DELAI, GLISSE = 1.5, 0.15    # secondes pour envoyer un ordre (le retard des données s'ajoute) ; au-delà de 15 % de hausse, l'achat échoue
-AGES = (30, 60, 120, 300)
-SUPPLY, VENDABLE = 1e15, 793.1e12
-# sorties : stop, palier où il vend la moitié, recul depuis le sommet, durée maximale
-SORTIES = {"post": (.09, .50, .20, 1800), "court": (.25, .40, .20, 300), "large": (.45, 1.0, .35, 1800)}
-AGE_MAX = 180                                 # et le jeton doit avoir été lancé il y a 3 minutes au maximum
-ENTREE, SORTIE, STOP = 50, 100, .30          # règle de Jerome : nombre de détenteurs à l'achat, à la vente, et stop de la seconde version
-PLACES = {"regle": 10, "regle_stop": 10}
-JOUEURS = {"regle": "Ta règle 50 → 100", "regle_stop": "Ta règle + stop 30 %", "copie": "Copie du post", "nous": "Notre bot", "hasard": "Hasard"}
-NOMS = ["acheteurs", "achats 30 s", "part de ventes", "argent entré", "remplissage", "hausse 30 s", "recul du sommet", "part du créateur", "créateur a vendu", "achats groupés", "part des 10 plus gros", "bons portefeuilles",
-        "lancements du créateur", "accélération", "taille des achats", "âge", "prix"]
+DEPART, OUVERTS, PLANCHER = 109.0, 8, 20.0
+MISE = {"essai": .06, "prometteuse": .08, "confirmée": .15}       # part du solde selon ce que l'idée a prouvé
+TX, DELAI, GLISSE, ESSAI = .0003, 1.5, .05, 20.0                  # SOL de réseau par ordre ; secondes d'envoi ; hausse maximale acceptée ; taille des essais sans argent ($)
+RESERVE, AGE, PAS = 100.0, 1800, 10                               # SOL dans la réserve ; âge minimal en secondes ; une mesure toutes les 10 s
+# sorties : stop, objectif, part vendue à l'objectif, recul toléré ensuite, durée maximale
+SORTIES = {"rapide": (.08, .12, 1, 0, 600), "moyenne": (.15, .25, .5, .12, 1800), "longue": (.25, .50, .5, .20, 7200), "coureur": (.20, .20, 0, .25, 7200)}
+IDEES = {"elan": "Suivre une hausse régulière avec beaucoup d'acheteurs", "rebond": "Acheter le rebond après une chute brutale", "baleines": "Suivre plusieurs gros achats rapprochés", "malins": "Copier les portefeuilles qui gagnent souvent",
+         "volume": "Entrer quand le volume explose avant le prix", "cassure": "Suivre un nouveau plus haut d'une heure", "trader": "Copier le trader repéré dans l'application, achat et vente", "modele": "Ce que son modèle a appris de tous les essais", "hasard": "Acheter au hasard (repère, jamais joué)"}
+MESURES = ["r1", "r5", "r15", "r60", "secousses", "sous_haut", "sur_bas", "achats1", "achats5", "vol5", "acceleration", "acheteurs", "reserve", "valeur", "frais", "gros", "malins", "echanges", "age"]
+TRADER = (lambda a: __import__("functools").reduce(lambda n, c: n * 58 + ABC.index(c), a, 0).to_bytes(32, "big"))("6WxiAPEuDrKncBDfm87zA1DiSbtCksSrM5oGgdN3HBug")      # adresse publique
+WSOL = "So11111111111111111111111111111111111111112"
 BXL = ZoneInfo("Europe/Brussels")
 
 
@@ -30,72 +27,63 @@ def quand(t, f="%d/%m %H:%M"):
 
 
 class Jeton:
-    __slots__ = "m sym createur t0 t vs vj rj slot frais qui L sommet pas bundle nb det".split()
-
-    def __init__(s, e, now):
-        s.m, s.sym, s.createur, s.t0, s.t = e["m"], e["sym"][:14], e["createur"], now, now
-        s.vs, s.vj, s.rj, s.slot, s.frais = e["vs"], e["vj"], e["rj"], 0, .0125
-        s.qui, s.L, s.sommet, s.pas, s.bundle, s.nb, s.det = {}, deque(maxlen=3000), s.prix, 0, 0.0, 0, 0
+    """Un jeton survivant et sa réserve d'échange : b jetons contre q SOL."""
+    def __init__(s, p, now):
+        s.pool, s.b, s.q, s.slot, s.frais = p, 0, 0.0, 0, .0125
+        s.L, s.B, s.qui = deque(maxlen=3000), deque(maxlen=725), {}
+        s.t, s.vol, s.achats, s.nb, s.mint, s.sym, s.ne, s.ok = now, 0.0, 0.0, 0, None, "", None, None
+        s.sortie_trader = 0.0
+        s.dernier, s.prochain = {}, now + random.uniform(0, 600)
 
     @property
     def prix(s):
-        return s.vs / s.vj
+        return s.q / s.b if s.b else 0.0
 
-    def trade(s, e, slot, now):
-        w = s.qui.setdefault(e["qui"], [0.0, 0.0, 0])            # SOL dépensés, SOL reçus, jetons détenus
-        avant = w[2] > 1e6                                       # détenteur : au moins un jeton entier
-        if e["achat"]:
-            w[0] += e["sol"] * (1 + e["frais"]); w[2] += e["jet"]
-            if now - s.t0 < 1.5 and e["qui"] != s.createur:
-                s.bundle += e["jet"] / SUPPLY
-        else:
-            w[1] += e["sol"] * (1 - e["frais"]); w[2] -= e["jet"]
-        s.det += (w[2] > 1e6) - avant
-        s.L.append((now, e["sol"], e["achat"], e["qui"]))
-        s.nb += 1
+    def echange(s, e, slot, now):
+        if slot >= s.slot:
+            s.b, s.q, s.slot, s.frais = e["b"], e["q"], slot, e["frais"] or s.frais
         s.t = now
-        if slot >= s.slot and e["vs"] > 0 and e["vj"] > 0:
-            s.vs, s.vj, s.rj, s.slot = e["vs"], e["vj"], e["rj"], slot
-            s.frais = e["frais"] or s.frais
-            s.sommet = max(s.sommet, s.prix)
-
-    def rempli(s):
-        return 1 - s.rj / VENDABLE
+        s.vol += e["sol"]
+        s.achats += e["sol"] * e["achat"]
+        s.nb += 1
+        s.L.append((now, e["sol"], e["achat"], e["qui"]))
 
     def acheter(s, sol):
-        """Jetons reçus pour ce montant, frais compris, avec l'effet de notre achat sur le prix."""
-        net = (sol - TX) / (1 + s.frais)
-        return s.vj * net / (s.vs + net) if net > 0 else 0
+        net = (sol - TX) * (1 - s.frais)
+        return s.b * net / (s.q + net) if net > 0 else 0
 
-    def vendre(s, jet):
-        return s.vs * jet / (s.vj + jet) * (1 - s.frais)
+    def vendre(s, n):
+        return s.q * n / (s.b + n) * (1 - s.frais)
+
+    def avant(s, sec):
+        """Mesure d'il y a sec secondes, ou None si on ne le connaissait pas encore."""
+        k = sec // PAS
+        return s.B[-1 - k] if len(s.B) > k else None
 
 
 class Place:
-    """Une position, avec sa règle de sortie. La même pour l'argent fictif et pour les essais qui servent à apprendre."""
-    __slots__ = "j qui regle sol jet recu t prix haut moitie ordre x raison".split()
+    __slots__ = "j idee regle sol n recu t prix haut moitie ordre x mode".split()
 
-    def __init__(s, j, qui, regle, sol, now, x=None):
-        s.j, s.qui, s.regle, s.sol, s.jet, s.recu, s.t = j, qui, regle, sol, j.acheter(sol), 0.0, now
-        s.prix = s.haut = (sol - TX) / max(1, s.jet)
-        s.moitie, s.ordre, s.x, s.raison = False, None, x, ""
+    def __init__(s, j, idee, regle, sol, now, x=None, mode=""):
+        s.j, s.idee, s.regle, s.sol, s.t, s.x, s.mode = j, idee, regle, sol, now, x, mode
+        s.n, s.recu, s.moitie, s.ordre = j.acheter(sol), 0.0, False, None
+        s.prix = s.haut = sol / s.n
+
+    def valeur(s):
+        return s.recu + (max(0, s.j.vendre(s.n) - TX) if s.n else 0)
 
     def decider(s, now):
-        """(part à vendre, raison) ou None."""
-        p, j = s.j.prix, s.j
-        if s.qui in PLACES:
-            return ((1, "100 détenteurs") if j.det >= SORTIE else (1, "courbe remplie") if j.rempli() >= .97 else (1, "stop") if s.qui == "regle_stop" and p <= s.prix * (1 - STOP)
-                    else (1, "jeton mort") if now - j.t > 420 else (1, "durée") if now - s.t > 2700 else None)
-        stop, palier, recul, duree = SORTIES[s.regle]
+        stop, but, part, recul, duree = SORTIES[s.regle]
+        p = s.j.prix
         s.haut = max(s.haut, p)
-        if j.rempli() >= .97:
-            return 1, "courbe remplie"
+        if s.idee == "trader" and s.j.sortie_trader > s.t:
+            return 1, "le trader a vendu"
         if p <= s.prix * (1 - stop):
             return 1, "stop"
-        if s.regle != "post" and j.qui.get(j.createur, (0, 0, 1))[1] > 0 and j.qui[j.createur][2] < .001 * SUPPLY and s.x is not None and not s.x[8]:
-            return 1, "le créateur a tout vendu"
-        if not s.moitie and p >= s.prix * (1 + palier):
-            return .5, "palier"
+        if not s.moitie and p >= s.prix * (1 + but):
+            if part:
+                return part, "objectif"
+            s.moitie = True
         if s.moitie and p <= s.haut * (1 - recul):
             return 1, "recul du sommet"
         if now - s.t > duree:
@@ -106,309 +94,347 @@ class Place:
 class Bot:
     def __init__(s, e=None, now=None):
         e, s.now = e or {}, now or time.time()
-        s.comptes = {k: {"solde": DEPART, "nb": 0, "gagnants": 0, "ruines": 0, "cumul": 0.0, "rates": 0, "trades": [], **e.get("comptes", {}).get(k, {})} for k in JOUEURS}
-        s.places = {k: {} for k in JOUEURS}
-        s.echos, s.ordres, s.jetons = {}, [], {}                  # essais d'apprentissage ; ordres en route ; jetons suivis
-        s.porte = {bytes.fromhex(k): v for k, v in e.get("porte", {}).items()}      # portefeuilles : [jetons joués, gagnants, gain]
-        s.crea = {bytes.fromhex(k): v for k, v in e.get("crea", {}).items()}
-        s.ex, s.modele, s.journal = [], e.get("modele"), e.get("journal", [])
-        s.vus, s.morts, s.monte, s.portes = (e.get(k, v) for k, v in (("vus", 0), ("morts", 0), ("monte", 0), ("portes", [0, 0, 0, 0, 0])))
-        s.debut, s.solusd, s.retards, s.trous, s.fini, s.recent = e.get("debut", s.now), e.get("solusd", 60.0), deque(maxlen=500), 0, False, deque(maxlen=400)
-        s.trou = 0.0                                              # dernier moment où le flux a été coupé
+        s.ancien = e.get("ancien") or ({"fin": s.now, "lignes": [[k, c["nb"], c["gagnants"], c["cumul"]] for k, c in e["comptes"].items()]} if "comptes" in e else None)
+        e = {} if "comptes" in e else e
+        s.solde, s.trades, s.debut, s.solusd = e.get("solde", DEPART), e.get("trades", []), e.get("debut", s.now), e.get("solusd", 60.0)
+        s.R = {k: {r: e.get("R", {}).get(k, {}).get(r, []) for r in SORTIES} for k in IDEES}      # résultats de chaque idée avec chaque sortie, sans argent
+        s.porte = {bytes.fromhex(k): v for k, v in e.get("porte", {}).items()}                     # portefeuilles : [ventes, gagnantes, gain]
+        s.etats, s.journal, s.rates = e.get("etats", {}), e.get("journal", []), e.get("rates", 0)
+        s.X, s.modele, s.jetons, s.echos, s.places, s.ordres = [], {}, {}, {}, {}, []
+        s.fin, s.trou, s.trous, s.retards, s.pas = 1e18, 0.0, 0, deque(maxlen=500), 0
 
     def noter(s, x):
-        s.journal = (s.journal + [f"{quand(s.now)} : {x}"])[-60:]
+        s.journal = (s.journal + [f"{quand(s.now)} : {x}"])[-80:]
         print(s.journal[-1], flush=True)
 
     # --- Ce qui arrive de la blockchain
     def recevoir(s, e, slot, now):
         s.now = now
-        if e["g"] == "creation":
-            if abs(e["vs"] - 30) > .01 or e["m"] in s.jetons or now - e["t"] > 60:        # seulement les jetons classiques, payés en SOL
-                return
-            s.jetons[e["m"]] = Jeton(e, now)
-            s.vus += 1
-            s.crea[e["createur"]] = s.crea.get(e["createur"], 0) + 1
-            return
         s.retards.append(now - e["t"])
-        j = s.jetons.get(e["m"])
-        if j is None or not e["vs"]:
+        j = s.jetons.get(e["pool"])
+        if j is None:
+            j = s.jetons[e["pool"]] = Jeton(e["pool"], now)
+        if j.ok is False:
+            j.t = now
             return
-        avant = j.det
-        j.trade(e, slot, now)
-        if avant < ENTREE <= j.det and now - j.t0 <= AGE_MAX and j.rempli() < .9:
-            for k in PLACES:
-                s.demander(k, j, "detenteurs", None, now)
-        for P in (*s.places.values(), s.echos.get(j.m, {})):
-            for k, p in list(P.items()):
-                if p.j is j:
-                    s.regarder(p, now)
+        j.echange(e, slot, now)
+        s.portefeuille(j, e)
+        if e["qui"] == TRADER:
+            if not e["achat"]:
+                j.sortie_trader = now
+            elif j.ok and j.ne and j.q >= RESERVE * .5 and len(j.B):
+                s.signaler(j, "trader", s.mesures(j, now), now)
+        if e["pool"] in s.places:
+            s.regarder(s.places[e["pool"]], now)
+        for p in list(s.echos.get(e["pool"], ())):
+            s.regarder(p, now)
+
+    def portefeuille(s, j, e):
+        """Chaque achat puis revente complète vus en direct donnent une note au portefeuille."""
+        if e["achat"]:
+            w = j.qui.setdefault(e["qui"], [0.0, 0.0, 0])
+            w[0] += e["sol"]; w[2] += e["base"]
+        elif w := j.qui.get(e["qui"]):
+            w[1] += e["sol"]; w[2] -= e["base"]
+            if w[2] <= 0 or e["base"] > 30 * w[2]:
+                del j.qui[e["qui"]]
+                if w[2] >= -e["base"] * .05 and w[0] >= .1:          # il n'a pas vendu plus que ce qu'on l'a vu acheter
+                    g = w[1] * (1 - j.frais) - w[0] * (1 + j.frais)
+                    v = s.porte.setdefault(e["qui"], [0, 0, 0.0])
+                    v[0] += 1; v[1] += g > 0; v[2] = round(v[2] + g, 3)
+
+    def malin(s, w):
+        v = s.porte.get(w)
+        return bool(v) and v[0] >= 5 and v[1] >= .6 * v[0] and v[2] > 0
 
     def retard(s):
-        return statistics.median(s.retards) if s.retards else 3.0
+        return max(0.0, statistics.median(s.retards)) if s.retards else 3.0
 
     def regarder(s, p, now):
         if p.ordre is None:
             r = p.decider(now)
             if r:
-                p.ordre = (now + DELAI + max(0.0, s.retard()), *r)
+                p.ordre = (now + DELAI + s.retard(), *r)
         elif p.ordre[0] <= now:
             s.executer(p, now)
 
     def executer(s, p, now):
         _, part, raison = p.ordre
         p.ordre = None
-        n = p.jet * part
+        n = p.n * part
         p.recu += max(0.0, p.j.vendre(n) - TX)
-        p.jet -= n
+        p.n -= n
         if part < 1:
             p.moitie = True
             return
-        p.raison = raison
-        if p.qui == "echo":
-            del s.echos[p.j.m][p.x[-1], p.regle]
-            s.apprendre(p, now)
+        g = p.recu / p.sol - 1
+        if p.mode == "echo":
+            s.echos[p.j.pool].remove(p)
+            if s.trou <= p.t:                                      # si le flux a été coupé longtemps, le résultat n'est pas fiable
+                s.R[p.idee][p.regle] = (s.R[p.idee][p.regle] + [[round(p.t), round(g, 4), p.j.pool.hex()[:8]]])[-1500:]
+                if p.idee == "hasard":
+                    s.X.append([*p.x, list(SORTIES).index(p.regle), p.t, g])
             return
-        c, g = s.comptes[p.qui], (p.recu - p.sol) * s.solusd
-        del s.places[p.qui][p.j.m]
-        c["solde"] += p.recu * s.solusd
-        c["cumul"] += g; c["nb"] += 1; c["gagnants"] += g > 0
-        c["trades"] = (c["trades"] + [{"sym": p.j.sym, "m": b58(p.j.m), "t": now, "tenu": now - p.t, "gain": g, "mise": p.sol * s.solusd, "raison": raison}])[-300:]
-        if s.total(p.qui) < 5 and not s.places[p.qui]:
-            c["ruines"] += 1; c["solde"] = DEPART
-            s.noter(f"{JOUEURS[p.qui]} est ruiné. Il repart avec {DEPART:.0f} $ (fois n° {c['ruines']}).")
+        del s.places[p.j.pool]
+        s.solde += p.recu * s.solusd
+        s.trades = (s.trades + [{"sym": p.j.sym, "m": p.j.mint, "idee": p.idee, "sortie": p.regle, "mode": p.mode, "t": now, "tenu": now - p.t, "mise": p.sol * s.solusd, "gain": (p.recu - p.sol) * s.solusd, "raison": raison}])[-1000:]
 
-    # --- Mesures
-    def malins(s, j):
-        return sum(1 for w in {x[3] for x in j.L if x[2]} if (v := s.porte.get(w)) and v[0] >= 4 and v[1] >= .6 * v[0] and v[2] > 0)
-
+    # --- Mesures et signaux, toutes les 10 secondes
     def mesures(s, j, now):
-        R = [x for x in j.L if now - x[0] <= 30]
-        av = [x for x in j.L if 30 < now - x[0] <= 60]
-        A = [x for x in R if x[2]]
-        va, vv = sum(x[1] for x in A), sum(x[1] for x in R if not x[2])
-        d = j.qui.get(j.createur, [0, 0, 0])
-        gros = sorted((w[2] for w in j.qui.values()), reverse=True)[:10]
-        p = j.prix
-        hausse = p / s.prix_avant(j, now - 30) - 1
-        return [math.log1p(len(j.qui)), math.log1p(len(A)), vv / max(1e-9, va + vv), math.log1p(max(0, j.vs - 30)), j.rempli(), max(-1, min(3, hausse)), 1 - p / j.sommet, d[2] / SUPPLY, float(d[1] > 0), j.bundle,
-                sum(gros) / SUPPLY, math.log1p(s.malins(j)), math.log1p(s.crea.get(j.createur, 1) - 1), math.log1p(va) - math.log1p(sum(x[1] for x in av if x[2])), math.log1p(va / max(1, len(A))), math.log(max(1, now - j.t0)), math.log(p * 1e6)]
+        b = j.B[-1]
+        r = lambda sec: (b[1] / a[1] - 1) if (a := j.avant(sec)) else math.nan
+        v = lambda sec, c: (b[c] - a[c]) if (a := j.avant(sec)) else math.nan
+        H = [x[1] for x in list(j.B)[-361:]]
+        d = np.diff(np.log(H[-91:])) if len(H) > 30 else None
+        R5 = [x for x in j.L if now - x[0] <= 300]
+        A = [x for x in R5 if x[2]]
+        v5, v60 = v(300, 2), v(3600, 2)
+        return {"r1": r(60), "r5": r(300), "r15": r(900), "r60": r(3600), "secousses": float(d.std()) if d is not None else math.nan, "sous_haut": b[1] / max(H) - 1, "sur_bas": b[1] / min(H) - 1,
+                "achats1": v(60, 3) / max(1e-9, v(60, 2)), "achats5": v(300, 3) / max(1e-9, v5), "vol5": math.log1p(sum(x[1] for x in R5)), "acceleration": v5 / max(1e-9, (v60 - v5) / 11), "acheteurs": len({x[3] for x in A}),
+                "reserve": math.log(j.q), "valeur": math.log(max(1e-9, j.prix * 1e15)), "frais": j.frais, "gros": len({x[3] for x in A if x[1] >= 5}), "malins": len({x[3] for x in A if s.malin(x[3])}), "echanges": len(R5), "age": math.log(max(60, now - j.ne))}
 
     @staticmethod
-    def prix_avant(j, t):
-        """Prix d'il y a 30 secondes, reconstruit en annulant les échanges récents."""
-        vs, k = j.vs, j.vs * j.vj
-        for x in reversed(j.L):
-            if x[0] <= t:
-                break
-            vs += -x[1] if x[2] else x[1]
-        vs = max(28.0, vs)
-        return vs * vs / k
+    def signaux(m):
+        if m["acheteurs"] < 8:
+            return []
+        t = []
+        if m["r15"] > .08 and m["r5"] > 0 and m["achats5"] > .55 and m["sous_haut"] > -.05 and m["acheteurs"] >= 20:
+            t.append("elan")
+        if m["r5"] < -.20 and m["r1"] > .02 and m["achats1"] > .6:
+            t.append("rebond")
+        if m["gros"] >= 3 and m["achats5"] > .55:
+            t.append("baleines")
+        if m["malins"] >= 3 and m["achats5"] > .5:
+            t.append("malins")
+        if m["acceleration"] > 4 and -.03 < m["r5"] < .15 and m["achats5"] > .55:
+            t.append("volume")
+        if m["sous_haut"] > -.001 and .02 < m["r60"] < 1.5 and m["acceleration"] > 1.5:
+            t.append("cassure")
+        return t
 
-    def quatre_portes(s, j, x):
-        """Les quatre portes du post. Renvoie combien sont passées."""
-        if x[7] > .05 or x[8]:
-            return 0                                              # 1 : le créateur garde trop ou a déjà vendu
-        if x[9] > .20:
-            return 1                                              # 2 : achats groupés au lancement
-        mur = sum(1 for w in s.porte.values() if w[0] >= 4 and w[1] >= .6 * w[0] and w[2] > 0) if not s.recent else s.recent[-1]
-        gros = len({y[3] for y in j.L if y[2] and y[1] >= .5}) if mur < 100 else s.malins(j)
-        if gros < 3:
-            return 2                                              # 3 : au moins trois gros ou bons portefeuilles
-        R = [y for y in j.L if s.now - y[0] <= 30]
-        av = [y for y in j.L if 30 < s.now - y[0] <= 120]
-        v, a = sum(y[1] for y in R), sum(y[1] for y in av) / 3
-        return 4 if v >= 5 and v >= 3 * a else 3                  # 4 : volume multiplié par trois
+    def vivant(s, j, now):
+        return j.ok and j.q >= RESERVE and j.ne and now - j.ne >= AGE and now - j.t < 60 and len(j.B) > 30
 
-    # --- Argent
-    def total(s, k):
-        return s.comptes[k]["solde"] + sum((p.recu + p.j.vendre(p.jet)) * s.solusd for p in s.places[k].values())
-
-    def demander(s, k, j, regle, x, now):
-        if s.fini or j.m in s.places[k] or any(o[1] == k and o[2] is j for o in s.ordres) or len(s.places[k]) + sum(o[1] == k for o in s.ordres) >= PLACES.get(k, OUVERTS) or any(t["m"] == b58(j.m) for t in s.comptes[k]["trades"][-50:]):
-            return False
-        s.ordres.append((now + DELAI + max(0.0, s.retard()), k, j, regle, x, j.prix))
-        return True
-
-    def acheter(s, k, j, regle, x, vu, now):
-        c = s.comptes[k]
-        if j.prix > vu * (1 + GLISSE) or j.rempli() >= .95:
-            c["rates"] += 1; c["solde"] -= TX * s.solusd; c["cumul"] -= TX * s.solusd
-            return
-        mise = min(c["solde"], PLAFOND, max(5.0, s.total(k) * PART))
-        if mise < 3:
-            return
-        s.places[k][j.m] = Place(j, k, regle, mise / s.solusd, now, x)
-        c["solde"] -= mise
-
-    # --- Chaque seconde
     def tic(s, now):
         s.now = now
         for o in [o for o in s.ordres if o[0] <= now]:
             s.ordres.remove(o)
-            if o[1] == "echo":
-                for r in SORTIES:
-                    if o[2].prix <= o[5] * (1 + GLISSE) and o[2].rempli() < .95:
-                        s.echos.setdefault(o[2].m, {})[o[4][-1], r] = Place(o[2], "echo", r, 10 / s.solusd, now, o[4])
-            else:
-                s.acheter(*o[1:], now)
-        for P in (*s.places.values(), *list(s.echos.values())):
-            for p in list(P.values()):
+            s.ouvrir(*o[1:], now)
+        for p in list(s.places.values()):
+            s.regarder(p, now)
+        for P in list(s.echos.values()):
+            for p in list(P):
                 s.regarder(p, now)
-        for m, j in list(s.jetons.items()):
-            age = now - j.t0
-            if j.pas < len(AGES) and age >= AGES[j.pas]:
-                j.pas += 1
-                if len(j.qui) >= 10 and now - j.t < 20 and j.rempli() < .9:
-                    x = s.mesures(j, now)
-                    s.observer(j, x, now)
-            if (now - j.t > 420 or age > 3000) and not any(m in P for P in s.places.values()) and not s.echos.get(m) and not any(o[2] is j for o in s.ordres):
-                s.enterrer(j)
-            elif 20 <= age <= 600 and now - j.t < 5 and len(j.qui) >= 10 and int(now) % 3 == 0:
-                s.copier(j, now)
-
-    def copier(s, j, now):
-        if j.m in s.places["copie"] or j.rempli() >= .9:
+        if now - s.pas < PAS:
             return
-        x = s.mesures(j, now)
-        n = s.quatre_portes(j, x)
-        if n == 4 and s.demander("copie", j, "post", x, now):
-            s.portes[4] += 1
-            H = [h for h in s.jetons.values() if h is not j and 20 <= now - h.t0 <= 600 and len(h.qui) >= 10 and now - h.t < 20 and h.rempli() < .9]
-            if H:
-                s.demander("hasard", h := random.choice(H), "post", s.mesures(h, now), now)
-
-    def observer(s, j, x, now):
-        """À 30 s, 1, 2 et 5 minutes : il note ce qu'il voit, essaie sans argent, et achète si son modèle a fait ses preuves."""
-        if j.pas == 1:
-            s.portes[min(3, s.quatre_portes(j, x))] += 1
-        s.ordres.append((now + DELAI + max(0.0, s.retard()), "echo", j, "", x + [now], j.prix))
-        M = s.modele
-        if M and M["ok"]:
-            y = float(np.dot((np.clip((np.array(x) - M["mu"]) / M["sd"], -4, 4)), M["w"]) + M["b"])
-            if y >= M["seuil"]:
-                s.demander("nous", j, M["regle"], x, now)
-
-    def enterrer(s, j):
-        """Le jeton est fini : chaque portefeuille reçoit sa note, et c'est ainsi qu'il repère les bons."""
-        del s.jetons[j.m]
-        s.echos.pop(j.m, None)
-        s.morts += 1
-        s.monte += j.rempli() >= .97
-        for w, (a, r, n) in j.qui.items():
-            if a < .02 or w == j.createur:
+        s.pas = now if now - s.pas > 3 * PAS else s.pas + PAS
+        for k, j in list(s.jetons.items()):
+            if now - j.t > 1800 and k not in s.places and not s.echos.get(k):
+                del s.jetons[k]
+                s.echos.pop(k, None)
                 continue
-            g = r + (j.vendre(n) if n > 0 else 0) - a
-            v = s.porte.setdefault(w, [0, 0, 0.0])
-            v[0] += 1; v[1] += g > 0; v[2] = round(v[2] + g, 4)
-
-    # --- Apprentissage
-    def apprendre(s, p, now):
-        if s.trou > p.t:                                          # le flux a été coupé pendant l'essai : résultat douteux
-            return
-        s.ex.append([*p.x, list(SORTIES).index(p.regle), max(-1.0, min(5.0, p.recu / p.sol - 1))])
-
-    def entrainer(s):
-        """Il apprend sur les 70 % les plus anciens et se vérifie sur les 30 % les plus récents, qu'il n'a pas utilisés."""
-        n = len(NOMS)
-        E = np.array(s.ex[-24000:], float)
-        if len(E) < 900:
-            return
-        best = None
-        for k, r in enumerate(SORTIES):
-            Z = E[E[:, -2] == k]
-            Z = Z[np.argsort(Z[:, n])]
-            if len(Z) < 300:
+            if j.ok is False or not j.b:
                 continue
-            c = np.quantile(Z[:, n], .7)
-            A, V = Z[Z[:, n] < c - 1800 * (c - Z[0, n] > 9000)], Z[Z[:, n] >= c]
-            mu, sd = A[:, :n].mean(0), A[:, :n].std(0) + 1e-6
-            f = lambda Q: np.clip((Q[:, :n] - mu) / sd, -4, 4)
-            X, y = f(A), np.minimum(A[:, -1], 2)
-            w = np.linalg.solve(X.T @ X + 30 * np.eye(n), X.T @ (y - y.mean()))
-            s1 = X @ w + y.mean()
-            seuil = max((np.quantile(s1, q) for q in (.5, .7, .8, .9, .95)), key=lambda q: (lambda z: z.mean() / (z.std() + .1) * math.sqrt(len(z)))(y[s1 >= q]))
-            g = V[f(V) @ w + y.mean() >= seuil][:, -1]
-            tout = V[:, -1]
-            sol = float(g.mean() / (g.std() + .05) * math.sqrt(len(g))) if len(g) > 1 else -9
-            m = {"regle": r, "mu": mu.tolist(), "sd": sd.tolist(), "w": w.tolist(), "b": float(y.mean()), "seuil": float(seuil), "n": len(g), "gain": float(g.mean()) if len(g) else 0.0, "gagnants": float((g > 0).mean()) if len(g) else 0.0,
-                 "tous": float(tout.mean()), "appris": len(A), "verif": len(V), "sur": sol, "ok": len(g) >= 30 and sol >= 2, "t": s.now}
-            if best is None or m["sur"] > best["sur"]:
-                best = m
-        if best:
-            av = bool(s.modele and s.modele["ok"])
-            s.modele = best
-            if best["ok"] != av:
-                s.noter(f"Notre bot {'commence à acheter' if best['ok'] else 'arrête d’acheter'} : sur les jetons qu'il n'avait pas étudiés, son choix donne {best['gain'] * 100:+.1f} % par trade en {best['n']} essais.")
+            j.B.append((now, j.prix, j.vol, j.achats, j.nb))
+            if not s.vivant(j, now):
+                continue
+            m = None
+            if now >= j.prochain:                                  # tous les 10 minutes environ : un essai au hasard, qui sert de repère et d'école
+                j.prochain = now + random.uniform(480, 720)
+                m = s.mesures(j, now)
+                if m["acheteurs"] >= 5:
+                    s.signaler(j, "hasard", m, now)
+                    if (g := s.predire(m)) and g[1] > .02:
+                        s.signaler(j, "modele", m, now, g[0])
+            if (a := j.avant(60)) and j.nb - a[4] >= 3:
+                m = m or s.mesures(j, now)
+                for idee in s.signaux(m):
+                    s.signaler(j, idee, m, now)
 
-    def entretien(s):
-        if len(s.porte) > 60000:
-            s.porte = dict(sorted(s.porte.items(), key=lambda x: -(x[1][0] + 5 * (x[1][1] >= .6 * x[1][0]) * (x[1][0] >= 3)))[:30000])
-        s.crea = dict(sorted(s.crea.items(), key=lambda x: -x[1])[:20000])
-        s.recent.append(sum(1 for w in s.porte.values() if w[0] >= 4 and w[1] >= .6 * w[0] and w[2] > 0))
+    def signaler(s, j, idee, m, now, regle=None):
+        if now - j.dernier.get(idee, 0) < 900:
+            return
+        j.dernier[idee] = now
+        s.ordres.append((now + DELAI + s.retard(), j, idee, regle, [m[k] for k in MESURES], j.prix))
+
+    # --- Argent
+    def total(s):
+        return s.solde + sum(p.valeur() for p in s.places.values()) * s.solusd
+
+    def bilan(s, idee, r):
+        x = np.array([y[1] for y in s.R[idee][r]])
+        n = len(x)
+        if not n:
+            return {"n": 0, "moy": 0.0, "gagnants": 0.0, "sur": 0.0, "note": 0.0, "sans": 0.0, "jetons": 0}
+        return {"n": n, "moy": float(x.mean()), "gagnants": float((x > 0).mean()), "sur": float(x.mean() / (x.std() + .03) * math.sqrt(n)), "note": float(x.sum() / (n + 20)), "sans": float(np.sort(x)[:-2].mean()) if n > 2 else -1.0, "jetons": len({y[2] for y in s.R[idee][r]})}
+
+    def juger(s):
+        """Chaque idée reçoit un statut et sa meilleure sortie."""
+        for k in IDEES:
+            B = {r: s.bilan(k, r) for r in SORTIES}
+            n = max(b["n"] for b in B.values())
+            r = max((r for r in B if B[r]["n"] >= n / 2), key=lambda r: B[r]["note"]) if n >= 10 else "moyenne"
+            b = B[r]
+            st = "repère" if k == "hasard" else "observée" if k == "trader" and b["n"] < 30 else "essai" if b["n"] < 30 else "confirmée" if b["n"] >= 60 and b["sur"] >= 2.5 and b["sans"] > 0 and b["jetons"] >= 15 else "prometteuse" if b["moy"] > 0 and b["sans"] > 0 else "écartée"
+            a = s.etats.get(k, {}).get("statut", st if b["n"] < 30 else "essai")
+            if st != a and k != "hasard":
+                s.noter(f"« {IDEES[k]} » est maintenant {st} : {b['moy'] * 100:+.1f} % par trade sur {b['n']} essais.")
+            s.etats[k] = {"statut": st, "sortie": r, **b}
+
+    def ouvrir(s, j, idee, regle, x, vu, now):
+        if not j.b or j.prix > vu * (1 + GLISSE):
+            s.rates += 1
+            return
+        for r, v in SORTIES.items():
+            if now + v[4] < s.fin - 60 and (regle is None or r == regle):
+                s.echos.setdefault(j.pool, []).append(Place(j, idee, r, ESSAI / s.solusd, now, x, "echo"))
+        e = s.etats.get(idee, {"statut": "observée" if idee == "trader" else "essai", "sortie": "moyenne"})
+        r, t = regle or e["sortie"], s.total()
+        if e["statut"] not in MISE or j.pool in s.places or len(s.places) >= OUVERTS or t < PLANCHER or s.fin - now < 1800 or (e["statut"] == "essai" and t < .8 * DEPART):
+            return
+        if any(q["m"] == j.mint and now - q["t"] < 1800 for q in s.trades[-60:]):
+            return
+        mise = min(s.solde, t * MISE[e["statut"]], j.q * s.solusd * .01)
+        if mise >= 4:
+            s.solde -= mise
+            s.places[j.pool] = Place(j, idee, r, mise / s.solusd, now, x, e["statut"])
 
     def tout_vendre(s, raison):
-        s.fini = True
-        for P in s.places.values():
-            for p in list(P.values()):
-                p.ordre = (0, 1, raison)
-                s.executer(p, s.now)
+        for p in list(s.places.values()):
+            p.ordre = (0, 1, raison)
+            s.executer(p, s.now)
+
+    # --- Le modèle
+    def entrainer(s):
+        """Il apprend des essais au hasard. Ses choix sont ensuite jugés en direct, comme les autres idées."""
+        if len(s.X) < 1200:
+            return
+        try:
+            from sklearn.ensemble import HistGradientBoostingRegressor as H
+        except ImportError:
+            return
+        E, n, M = np.array(s.X[-30000:], float), len(MESURES), {}
+        for k, r in enumerate(SORTIES):
+            Z = E[E[:, n] == k]
+            if len(Z) >= 300:
+                M[r] = H(max_iter=100, learning_rate=.04, max_leaf_nodes=6, min_samples_leaf=40, l2_regularization=10).fit(Z[:, :n], np.clip(Z[:, -1], -.5, .6))
+        s.modele = M
+
+    def predire(s, m):
+        if not s.modele:
+            return None
+        x = np.array([[m[k] for k in MESURES]], float)
+        return max(((r, float(M.predict(x)[0])) for r, M in s.modele.items()), key=lambda y: y[1])
+
+    def entretien(s):
+        if len(s.porte) > 80000:
+            s.porte = dict(sorted(s.porte.items(), key=lambda x: -x[1][0])[:40000])
+        for j in s.jetons.values():
+            if len(j.qui) > 4000:
+                j.qui = dict(list(j.qui.items())[-2000:])
 
     # --- Pages
     def etat(s):
-        bons = {k.hex(): v for k, v in sorted(s.porte.items(), key=lambda x: -(x[1][0]))[:15000] if v[0] >= 2}
-        return {"comptes": s.comptes, "porte": bons, "crea": {k.hex(): v for k, v in s.crea.items() if v > 1}, "modele": s.modele, "journal": s.journal, "vus": s.vus, "morts": s.morts, "monte": s.monte, "portes": s.portes, "debut": s.debut, "solusd": s.solusd}
+        return {"solde": s.total() if s.places else s.solde, "trades": s.trades, "debut": s.debut, "solusd": s.solusd, "R": s.R, "etats": s.etats, "journal": s.journal, "rates": s.rates, "ancien": s.ancien,
+                "porte": {k.hex(): v for k, v in sorted(s.porte.items(), key=lambda x: -x[1][0])[:15000] if v[0] >= 3}}
 
-    def page(s):
-        d = lambda x: f"{'🟢' if x > 0 else '🔴' if x < 0 else '⚪'} **{x:+.2f} $**"
-        O = ["# Pump.fun, argent fictif", "", f"Départ : {DEPART:.0f} $ chacun, le {quand(s.debut)}. Mis à jour à {quand(s.now, '%H:%M')}.", "", "| Joueur | Solde | Gain total | ✅ Gagnants | ❌ Perdants | Ruiné |", "|---|---|---|---|---|---|"]
-        for k, n in JOUEURS.items():
-            c = s.comptes[k]
-            g = c["cumul"] + sum((p.recu + p.j.vendre(p.jet) - p.sol) * s.solusd for p in s.places[k].values())
-            O.append(f"| **{n}** | **{s.total(k):.2f} $** | {d(g)} | {c['gagnants']} | {c['nb'] - c['gagnants']} | {c['ruines']} fois |")
-        M, e = s.modele, len(s.ex) // len(SORTIES)
-        O += ["", "## Où en est notre bot", ""]
-        if not M:
-            O.append(f"Il observe sans acheter : {e} essais notés, il en faut 300 pour commencer à juger.")
-        elif M["ok"]:
-            O.append(f"**Il achète.** Sur les jetons récents qu'il n'avait pas étudiés, son choix donne **{M['gain'] * 100:+.1f} % par trade** en {M['n']} essais, {M['gagnants'] * 100:.0f} % gagnants. Acheter tout donnerait {M['tous'] * 100:+.1f} %.")
-        else:
-            O.append(f"**Il n'achète pas encore.** Sur les jetons récents qu'il n'avait pas étudiés, son meilleur choix donne {M['gain'] * 100:+.1f} % par trade en {M['n']} essais : pas assez solide. Acheter tout donnerait {M['tous'] * 100:+.1f} %. {e} essais notés.")
-        V = [(k, p) for k in JOUEURS for p in s.places[k].values()]
-        O += ["", "## Trades ouverts", ""]
-        O += ["| Joueur | Jeton | Misé | PNL |", "|---|---|---|---|"] + [f"| {JOUEURS[k]} | {s.propre(p.j.sym)}{f" ({p.j.det} détenteurs)" if k in PLACES else ""} | {p.sol * s.solusd:.0f} $ | {d((p.recu + p.j.vendre(p.jet) - p.sol) * s.solusd)} |" for k, p in V] if V else ["Aucun."]
-        T = sorted((({**t, "k": k}) for k in JOUEURS for t in s.comptes[k]["trades"]), key=lambda t: -t["t"])[:20]
-        if T:
-            O += ["", "## Derniers trades fermés", "", "| Heure | Joueur | Jeton | PNL | Tenu | Pourquoi |", "|---|---|---|---|---|---|"]
-            O += [f"| {quand(t['t'], '%H:%M')} | {JOUEURS[t['k']]} | {s.propre(t['sym'])} | {d(t['gain'])} ({t['gain'] / t['mise'] * 100:+.0f} %) | {t['tenu'] / 60:.1f} min | {t['raison']} |" for t in T]
-        O += ["", f"{s.vus} lancements vus. {s.monte} jetons sur {s.morts} terminés ont rempli leur courbe ({s.monte / max(1, s.morts) * 100:.1f} %).", "", "[Détails](details.md)"]
-        return "\n".join(O) + "\n"
+    def memoire(s):
+        """Les prix récents, pour que la session suivante reparte sans attendre une heure."""
+        return {"t": s.now, "jetons": {k.hex(): {"mint": j.mint, "sym": j.sym, "ne": j.ne, "b": j.b, "q": j.q, "frais": j.frais, "vol": j.vol, "achats": j.achats, "nb": j.nb, "B": [[round(x[0]), float(f"{x[1]:.6g}"), round(x[2], 2), round(x[3], 2), x[4]] for x in j.B]}
+                                         for k, j in s.jetons.items() if s.vivant(j, s.now)}}
+
+    def reprendre(s, M):
+        if not s.now - 900 < M["t"] <= s.now:
+            return
+        for k, v in M["jetons"].items():
+            j = s.jetons[bytes.fromhex(k)] = Jeton(bytes.fromhex(k), s.now)
+            j.ok, j.mint, j.sym, j.ne, j.b, j.q, j.frais, j.vol, j.achats, j.nb = True, v["mint"], v["sym"], v["ne"], v["b"], v["q"], v["frais"], v["vol"], v["achats"], v["nb"]
+            j.B.extend(tuple(x) for x in v["B"])
+            for _ in range(min(90, int((s.now - M["t"]) / PAS))):
+                j.B.append(j.B[-1])
 
     @staticmethod
     def propre(x):
-        """Les noms viennent d'inconnus : on n'affiche que des lettres et des chiffres."""
         return "".join(c for c in x if c.isalnum() or c in " -")[:12] or "?"
 
-    def details(s, flux=None):
-        O = ["# Détails", "", "## Comment c'est compté", "", f"- Vrais échanges de Pump.fun, lus sur la blockchain avec environ {s.retard():.1f} s de retard.", f"- Chaque ordre part {DELAI} s après la décision, plus ce retard. Si le prix a pris plus de {GLISSE * 100:.0f} % entre-temps, l'achat échoue.",
-             f"- Frais de Pump.fun : environ 1,25 % à l'achat et à la vente, plus {TX} SOL de réseau par ordre.", "- Mise : 10 % du solde, 50 $ au maximum pour ne pas bouger le prix, 5 trades ouverts au maximum (10 pour ta règle).", f"- Ta règle : achat quand un jeton lancé depuis {AGE_MAX // 60} minutes au plus atteint {ENTREE} détenteurs, vente à {SORTIE}. S'il n'y arrive jamais, vente après 7 minutes sans aucun échange, après 45 minutes, ou juste avant qu'il quitte Pump.fun.", "- Un jeton est revendu avant de quitter Pump.fun pour PumpSwap : les très gros gains d'après ne sont pas comptés.", "- Tout est revendu à chaque changement de session, environ toutes les 5 heures.", ""]
-        a, b, c, e, f = s.portes
-        O += ["## Les quatre portes du post", "", "Jetons avec au moins 10 acheteurs après 30 secondes, et la porte qui les arrête.", "", "| Porte | Éliminés |", "|---|---|", f"| 1. Créateur qui garde trop ou qui a vendu | {a} |", f"| 2. Achats groupés au lancement | {b} |", f"| 3. Pas assez de gros ou de bons portefeuilles | {c} |", f"| 4. Volume qui n'accélère pas | {e} |", f"| **Achats demandés** | {f} |", "",
-              f"{s.recent[-1] if s.recent else 0} bons portefeuilles repérés sur {len(s.porte)} suivis.", "", "## Pourquoi les trades se ferment", "", "| Joueur | Raison | Nombre | Résultat |", "|---|---|---|---|"]
-        for k in JOUEURS:
-            R = {}
-            for t in s.comptes[k]["trades"]:
-                r = R.setdefault(t["raison"], [0, 0.0]); r[0] += 1; r[1] += t["gain"]
-            O += [f"| {JOUEURS[k]} | {r} | {n} | {g:+.2f} $ |" for r, (n, g) in sorted(R.items(), key=lambda x: x[1][1])]
-            O.append(f"| {JOUEURS[k]} | achat raté, prix parti trop vite | {s.comptes[k]['rates']} | -{s.comptes[k]['rates'] * TX * s.solusd:.2f} $ |")
-        if s.modele:
-            M = s.modele
-            O += ["", "## Ce que notre bot a appris", "", f"Appris sur {M['appris']} essais, vérifié sur {M['verif']} plus récents. Sortie choisie : {M['regle']}.", "", "| Mesure | Effet |", "|---|---|"] + [f"| {n} | {'📈' if w > 0 else '📉'} {w * 100:+.1f} |" for n, w in sorted(zip(NOMS, M["w"]), key=lambda x: -abs(x[1]))[:10]]
-        if s.ex:
-            E = np.array(s.ex[-24000:])
-            O += ["", "## Et si on achetait tout ?", "", "| Sortie | Essais | Gagnants | Moyenne |", "|---|---|---|---|"] + [f"| {r} | {len(q)} | {(q > 0).mean() * 100:.0f} % | {q.mean() * 100:+.1f} % |" for i, r in enumerate(SORTIES) if len(q := E[E[:, -2] == i][:, -1])]
-        O += ["", "## Journal", ""] + ["- " + x for x in s.journal[::-1]] + ["", f"Technique : {s.trous} coupures du flux. " + (", ".join(f"{k.split('/')[2]} {v}" for k, v in flux.etat.items()) if flux else "")]
+    def page(s):
+        d = lambda x: f"{'🟢' if x > 0 else '🔴' if x < 0 else '⚪'} **{x:+.2f} $**"
+        g = sum(t["gain"] > 0 for t in s.trades)
+        O = [f"# Solde : {s.total():.2f} $", "", f"Départ : {DEPART:.0f} $ fictifs, le {quand(s.debut)}. Mis à jour à {quand(s.now, '%H:%M')}.", "", f"✅ Trades gagnants : **{g}** &nbsp; ❌ Trades perdants : **{len(s.trades) - g}**", ""]
+        if s.total() < PLANCHER:
+            O += ["🛑 Il reste trop peu d'argent, il n'achète plus.", ""]
+        O += ["## Trades ouverts", ""]
+        O += ["| Jeton | Misé | PNL | Depuis | Idée |", "|---|---|---|---|---|"] + [f"| **{s.propre(p.j.sym)}** | {p.sol * s.solusd:.0f} $ | {d((p.valeur() - p.sol) * s.solusd)} | {(s.now - p.t) / 60:.0f} min | {IDEES[p.idee]} |" for p in s.places.values()] if s.places else ["Aucun."]
+        if s.trades:
+            O += ["", "## Derniers trades fermés", "", "| Heure | Jeton | PNL | Tenu | Pourquoi |", "|---|---|---|---|---|"]
+            O += [f"| {quand(t['t'], '%H:%M')} | {s.propre(t['sym'])} | {d(t['gain'])} ({t['gain'] / t['mise'] * 100:+.0f} %) | {t['tenu'] / 60:.0f} min | {t['raison']} |" for t in s.trades[-12:][::-1]]
+        ic = {"essai": "🧪 à l'essai", "prometteuse": "🌱 prometteuse", "confirmée": "🏆 confirmée", "écartée": "⛔ écartée", "repère": "🎲 repère", "observée": "👀 observée"}
+        O += ["", "## Ses idées", "", "Chaque idée est testée sans argent en continu. Il mise un peu sur celles à l'essai, plus sur celles qui gagnent, et rien sur celles qui perdent.", "", "| Idée | Statut | Essais | Gagnants | Par trade |", "|---|---|---|---|---|"]
+        for k in sorted(IDEES, key=lambda k: -s.etats.get(k, {}).get("note", 0)):
+            e = s.etats.get(k, {"statut": "observée" if k == "trader" else "essai", "n": 0, "gagnants": 0, "moy": 0})
+            O.append(f"| {IDEES[k]} | {ic[e['statut'] if k != 'hasard' else 'repère']} | {e['n']} | {e['gagnants'] * 100:.0f} % | {e['moy'] * 100:+.1f} % |")
+        O += ["", f"{sum(1 for j in s.jetons.values() if s.vivant(j, s.now))} jetons suivis en ce moment. [Détails](details.md)"]
         return "\n".join(O) + "\n"
+
+    def details(s, flux=None):
+        O = ["# Détails", "", "## Comment c'est compté", "", f"- Seulement des jetons sortis de Pump.fun depuis plus de {AGE // 60} minutes, avec au moins {RESERVE:.0f} SOL en réserve et des acheteurs actifs.", f"- Vrais échanges lus sur la blockchain, avec environ {s.retard():.1f} s de retard. Chaque ordre part {DELAI} s après la décision, plus ce retard.",
+             f"- Frais réels de chaque jeton (0,3 à 1,25 % par ordre), plus {TX} SOL de réseau. L'effet de notre achat sur le prix est compté.", f"- Si le prix prend plus de {GLISSE * 100:.0f} % avant l'achat, il renonce : {s.rates} fois.", "- Mises : 6 % du solde à l'essai, 8 % si l'idée est prometteuse, 15 % si elle est confirmée.",
+             "- Confirmée : au moins 60 essais sur 15 jetons différents, un gain trop régulier pour être de la chance, et toujours positif sans ses 2 meilleurs trades.", "- Tout est revendu à chaque changement de session, environ toutes les 5 heures.", "", "## Chaque idée avec chaque façon de vendre", "", "| Idée | Vente | Essais | Gagnants | Par trade |", "|---|---|---|---|---|"]
+        for k in IDEES:
+            for r in SORTIES:
+                b = s.bilan(k, r)
+                if b["n"]:
+                    O.append(f"| {IDEES[k]} | {r} | {b['n']} | {b['gagnants'] * 100:.0f} % | {b['moy'] * 100:+.1f} % |")
+        T = {}
+        for t in s.trades:
+            a = T.setdefault(t["idee"], [0, 0, 0.0]); a[0] += 1; a[1] += t["gain"] > 0; a[2] += t["gain"]
+        if T:
+            O += ["", "## Résultat avec argent, par idée", "", "| Idée | Trades | Gagnants | Résultat |", "|---|---|---|---|"] + [f"| {IDEES[k]} | {a} | {b} | {c:+.2f} $ |" for k, (a, b, c) in T.items()]
+        if s.ancien:
+            N = {"regle": "Règle 50 → 100 détenteurs", "regle_stop": "Règle 50 → 100 + stop", "copie": "Copie du post", "nous": "Ancien bot", "hasard": "Hasard"}
+            O += ["", "## Ancienne version, sur les jetons neufs", "", f"Arrêtée le {quand(s.ancien['fin'])}.", "", "| Joueur | Trades | Gagnants | Résultat |", "|---|---|---|---|"] + [f"| {N.get(k, k)} | {n} | {g} | {c:+.2f} $ |" for k, n, g, c in s.ancien["lignes"]]
+        O += ["", "## Journal", ""] + ["- " + x for x in s.journal[::-1]] + ["", f"Technique : {s.trous} longues coupures, {len(s.porte)} portefeuilles notés dont {sum(map(s.malin, s.porte))} bons, {len(s.X)} essais pour le modèle{' (actif)' if s.modele else ''}. " + (", ".join(f"{k.split('/')[2]} {v}" for k, v in flux.etat.items()) if flux else "")]
+        return "\n".join(O) + "\n"
+
+
+# --- Renseignements sur les jetons
+def rpc(cles):
+    q = json.dumps({"jsonrpc": "2.0", "id": 1, "method": "getMultipleAccounts", "params": [cles, {"encoding": "base64"}]}).encode()
+    for url in ("https://api.mainnet-beta.solana.com", "https://solana-rpc.publicnode.com"):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, q, {"Content-Type": "application/json"}), timeout=15) as r:
+                return json.load(r)["result"]["value"]
+        except Exception as e:
+            err = e
+    raise err
+
+
+def fiches(mints):
+    with urllib.request.urlopen(urllib.request.Request("https://api.dexscreener.com/tokens/v1/solana/" + ",".join(mints), headers={"User-Agent": "Mozilla/5.0"}), timeout=15) as r:
+        return json.load(r)
+
+
+async def identifier(b):
+    """Garde les réserves payées en SOL, et cherche le nom et l'âge des jetons actifs."""
+    while True:
+        try:
+            J = [j for j in b.jetons.values() if j.ok is None and j.nb >= 8 and j.q >= RESERVE * .5][:100]
+            if J:
+                for j, a in zip(J, await asyncio.to_thread(rpc, [b58(j.pool) for j in J])):
+                    d = base64.b64decode(a["data"][0]) if a else b""
+                    j.ok = len(d) >= 107 and b58(d[75:107]) == WSOL
+                    j.mint = b58(d[43:75]) if j.ok else None
+            J = [j for j in b.jetons.values() if j.ok and not j.ne and j.q >= RESERVE * .5 and time.time() - j.dernier.get("fiche", 0) > 300][:30]
+            if J:
+                for j in J:
+                    j.dernier["fiche"] = time.time()
+                P = {y["pairAddress"]: y for y in await asyncio.to_thread(fiches, list({j.mint for j in J}))}
+                for j in J:
+                    if (y := P.get(b58(j.pool))) and y.get("pairCreatedAt"):
+                        j.ne, j.sym = y["pairCreatedAt"] / 1000, str(y.get("baseToken", {}).get("symbol", ""))[:20]
+        except Exception as e:
+            print("identifier", type(e).__name__, str(e)[:120], flush=True)
+        await asyncio.sleep(5)
 
 
 def lire_sol():
@@ -416,13 +442,15 @@ def lire_sol():
         return float(json.load(r)["price"])
 
 
-def sauver(b, flux, tout):
+def sauver(b, flux, tout, fin=False):
     DOSSIER.mkdir(exist_ok=True)
     (DOSSIER / "README.md").write_text(b.page(), encoding="utf-8")
     (DOSSIER / "details.md").write_text(b.details(flux), encoding="utf-8")
     if tout:
         (DOSSIER / "etat.json").write_text(json.dumps(b.etat(), default=float), encoding="utf-8")
-        np.savez_compressed(DOSSIER / "essais.npz", ex=np.array(b.ex[-24000:], dtype=np.float64))
+        np.savez_compressed(DOSSIER / "essais.npz", X=np.array(b.X[-30000:], dtype=np.float32))
+    if fin:
+        (DOSSIER / "memoire.json").write_text(json.dumps(b.memoire(), default=float), encoding="utf-8")
 
 
 def publier():
@@ -439,38 +467,38 @@ def publier():
 
 
 async def main():
-    f = DOSSIER / "etat.json"
-    b = Bot(json.loads(f.read_text(encoding="utf-8")) if f.exists() else None)
+    lire = lambda n: json.loads((DOSSIER / n).read_text(encoding="utf-8")) if (DOSSIER / n).exists() else None
+    b = Bot(lire("etat.json"))
     if (DOSSIER / "essais.npz").exists():
-        b.ex = np.load(DOSSIER / "essais.npz")["ex"].tolist()
-    fin = time.time() + min(float(os.environ.get("HEURES") or 4.8), 5) * 3600
+        z = np.load(DOSSIER / "essais.npz")
+        b.X = z["X"].astype(float).tolist() if "X" in z else []
+    if M := lire("memoire.json"):
+        b.reprendre(M)
+    b.fin = fin = time.time() + min(float(os.environ.get("HEURES") or 4.8), 5) * 3600
     stop = asyncio.Event()
     for x in (signal.SIGINT, signal.SIGTERM):
         asyncio.get_running_loop().add_signal_handler(x, stop.set)
     flux = Flux(b.recevoir)
-    taches = [asyncio.create_task(flux.noeud(n)) for n in __import__("flux").NOEUDS]
-    page = time.time() - 480                       # première page après 2 minutes
-    gros, prix, appr, envoi = time.time(), 0, time.time(), None
+    taches = [asyncio.create_task(flux.noeud(n)) for n in NOEUDS] + [asyncio.create_task(identifier(b))]
+    page, gros, prix, appr, envoi = time.time() - 420, time.time(), 0, 0, None
     while time.time() < fin and not stop.is_set():
         now = time.time()
         try:
-            if flux.dernier and now - flux.dernier > 8:
-                if b.trou < flux.dernier:
-                    b.trous += 1
+            if flux.dernier and now - flux.dernier > 60:
+                b.trous += b.trou < flux.dernier
                 b.trou = now
             b.tic(now)
-            if fin - now < 900:
-                b.fini = True                      # plus d'achat avant le relais
             if now - prix > 300:
                 prix = now
                 b.solusd = await asyncio.to_thread(lire_sol)
                 b.entretien()
-            if now - appr > 600:
+                b.juger()
+            if now - appr > 1200:
                 appr = now
-                b.entrainer()
+                await asyncio.to_thread(b.entrainer)
             if now - page > 600 and (envoi is None or envoi.done()):
                 page = now
-                tout = now - gros > 2400
+                tout = now - gros > 1800
                 gros = now if tout else gros
                 sauver(b, flux, tout)
                 envoi = asyncio.create_task(asyncio.to_thread(publier))
@@ -479,13 +507,13 @@ async def main():
             b.noter(f"erreur technique {type(e).__name__} {str(e)[:80]}")
             traceback.print_exc()
         await asyncio.sleep(max(.05, 1 - (time.time() - now)))
-    b.tout_vendre("changement de session")
     for t in taches:
         t.cancel()
+    b.tout_vendre("changement de session")
     if envoi:
         await envoi
-    b.entrainer()
-    sauver(b, flux, True)
+    b.juger()
+    sauver(b, flux, True, True)
     publier()
 
 
