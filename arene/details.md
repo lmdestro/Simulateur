@@ -2,7 +2,7 @@
 
 ## Comment c'est compté
 
-- Vrais échanges de Pump.fun, lus sur la blockchain avec environ 2.0 s de retard.
+- Vrais échanges de Pump.fun, lus sur la blockchain avec environ 3.2 s de retard.
 - Chaque ordre part 1.5 s après la décision, plus ce retard. Si le prix a pris plus de 15 % entre-temps, l'achat échoue.
 - Frais de Pump.fun : environ 1,25 % à l'achat et à la vente, plus 0.001 SOL de réseau par ordre.
 - Mise : 10 % du solde, 50 $ au maximum pour ne pas bouger le prix, 5 trades ouverts au maximum (10 pour ta règle).
@@ -16,32 +16,32 @@ Jetons avec au moins 10 acheteurs après 30 secondes, et la porte qui les arrêt
 
 | Porte | Éliminés |
 |---|---|
-| 1. Créateur qui garde trop ou qui a vendu | 361 |
-| 2. Achats groupés au lancement | 117 |
-| 3. Pas assez de gros ou de bons portefeuilles | 143 |
-| 4. Volume qui n'accélère pas | 35 |
-| **Achats demandés** | 48 |
+| 1. Créateur qui garde trop ou qui a vendu | 387 |
+| 2. Achats groupés au lancement | 131 |
+| 3. Pas assez de gros ou de bons portefeuilles | 150 |
+| 4. Volume qui n'accélère pas | 37 |
+| **Achats demandés** | 50 |
 
-194 bons portefeuilles repérés sur 4570 suivis.
+196 bons portefeuilles repérés sur 5112 suivis.
 
 ## Pourquoi les trades se ferment
 
 | Joueur | Raison | Nombre | Résultat |
 |---|---|---|---|
-| Ta règle 50 → 100 | jeton mort | 13 | -50.99 $ |
-| Ta règle 50 → 100 | 100 détenteurs | 9 | +2.34 $ |
-| Ta règle 50 → 100 | achat raté, prix parti trop vite | 6 | -0.36 $ |
-| Ta règle + stop 30 % | stop | 22 | -64.77 $ |
+| Ta règle 50 → 100 | jeton mort | 15 | -58.50 $ |
+| Ta règle 50 → 100 | 100 détenteurs | 14 | +3.02 $ |
+| Ta règle 50 → 100 | achat raté, prix parti trop vite | 8 | -0.48 $ |
+| Ta règle + stop 30 % | stop | 24 | -67.09 $ |
 | Ta règle + stop 30 % | jeton mort | 3 | -1.91 $ |
-| Ta règle + stop 30 % | 100 détenteurs | 7 | +3.12 $ |
-| Ta règle + stop 30 % | achat raté, prix parti trop vite | 7 | -0.42 $ |
-| Copie du post | stop | 32 | -39.75 $ |
+| Ta règle + stop 30 % | 100 détenteurs | 12 | +3.79 $ |
+| Ta règle + stop 30 % | achat raté, prix parti trop vite | 9 | -0.54 $ |
+| Copie du post | stop | 34 | -44.34 $ |
 | Copie du post | changement de session | 5 | -2.55 $ |
 | Copie du post | durée | 2 | -0.82 $ |
 | Copie du post | recul du sommet | 3 | +13.02 $ |
 | Copie du post | achat raté, prix parti trop vite | 4 | -0.24 $ |
 | Notre bot | achat raté, prix parti trop vite | 0 | -0.00 $ |
-| Hasard | stop | 25 | -59.19 $ |
+| Hasard | stop | 27 | -64.42 $ |
 | Hasard | changement de session | 4 | -2.97 $ |
 | Hasard | durée | 4 | -2.79 $ |
 | Hasard | recul du sommet | 4 | +10.69 $ |
@@ -49,30 +49,30 @@ Jetons avec au moins 10 acheteurs après 30 secondes, et la porte qui les arrêt
 
 ## Ce que notre bot a appris
 
-Appris sur 776 essais, vérifié sur 333 plus récents. Sortie choisie : large.
+Appris sur 870 essais, vérifié sur 375 plus récents. Sortie choisie : large.
 
 | Mesure | Effet |
 |---|---|
-| prix | 📈 +29.7 |
-| recul du sommet | 📈 +9.4 |
-| hausse 30 s | 📈 +5.4 |
-| remplissage | 📉 -4.7 |
-| argent entré | 📉 -4.0 |
-| achats 30 s | 📈 +3.5 |
-| bons portefeuilles | 📉 -3.3 |
-| achats groupés | 📉 -2.5 |
-| part des 10 plus gros | 📉 -2.2 |
-| âge | 📈 +2.0 |
+| prix | 📈 +30.1 |
+| recul du sommet | 📈 +9.5 |
+| hausse 30 s | 📈 +5.1 |
+| remplissage | 📉 -5.0 |
+| argent entré | 📉 -4.1 |
+| achats 30 s | 📈 +3.7 |
+| part des 10 plus gros | 📉 -2.3 |
+| bons portefeuilles | 📉 -2.3 |
+| âge | 📈 +2.1 |
+| acheteurs | 📉 -1.9 |
 
 ## Et si on achetait tout ?
 
 | Sortie | Essais | Gagnants | Moyenne |
 |---|---|---|---|
-| post | 1391 | 9 % | -23.3 % |
-| court | 1552 | 13 % | -20.8 % |
-| large | 1138 | 11 % | -26.6 % |
+| post | 1524 | 10 % | -21.7 % |
+| court | 1695 | 14 % | -18.9 % |
+| large | 1280 | 12 % | -23.7 % |
 
 ## Journal
 
 
-Technique : 0 coupures du flux. api.mainnet-beta.solana.com 6425519, solana-rpc.publicnode.com 2440769, solana.drpc.org 0
+Technique : 0 coupures du flux. api.mainnet-beta.solana.com 7520192, solana-rpc.publicnode.com 2850930, solana.drpc.org 0
