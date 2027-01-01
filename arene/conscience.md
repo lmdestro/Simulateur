@@ -1,6 +1,6 @@
 # Conscience du bot
 
-165 trades vécus, 89 échecs expliqués, 0 règles en vigueur.
+166 trades vécus, 89 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -119,13 +119,13 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | Situation | Trades | Moyenne |
 |---|---|---|
 | création sortie de calme + support et résistance + élan de tout le marché à contre-pied sur BTC | 3 | +0.094 % |
+| OBV à contre-pied sur BTC | 3 | +0.072 % |
+| OBV à contre-pied sans tendance | 3 | +0.072 % |
 | création Ichimoku + sortie de calme + support et résistance à contre-pied avec volume fort | 4 | +0.067 % |
 | création VWAP + élan entre 16 h et 20 h | 14 | +0.056 % |
 | création VWAP + élan avec volume normal | 14 | +0.056 % |
 | création Bollinger + pente de régression avec volume fort | 4 | +0.045 % |
 | création Bollinger + pente de régression sur ETH | 4 | +0.045 % |
-| création Keltner + sortie de calme + support et résistance + élan de tout le marché à contre-pied entre 0 h et 4 h | 4 | +0.041 % |
-| création VWAP + élan en marché agité | 23 | +0.034 % |
 
 ## Ce qu'il surveille
 
