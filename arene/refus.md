@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1202 refus suivis jusqu'au bout : 524.0 auraient gagné, 678.0 auraient perdu. 49 encore suivis.
+1212 refus suivis jusqu'au bout : 534.0 auraient gagné, 678.0 auraient perdu. 39 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,8 +8,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 430 | 177.0 | -0.07 % | ➖ ça ne change presque rien |
-| filtre de volume | 350 | 172.0 | +0.11 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 437 | 184.0 | -0.05 % | ➖ ça ne change presque rien |
+| filtre de volume | 353 | 175.0 | +0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 274 | 116.0 | -0.04 % | ➖ ça ne change presque rien |
 | confirmation absente | 62 | 30.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 57 | 25.0 | -0.11 % | ⏳ trop tôt (10/12 moments) |
@@ -27,6 +27,16 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 21:40 | QNT Short (banc) | stratégie non validée sur cette crypto | ▁▃▂▂▃▅▄▅█▇ | 🟢 +36.62 $ | il est monté à +1.85 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
+| 01/01 21:40 | QNT Short (banc) | stratégie non validée sur cette crypto | ▁▃▂▃▃▅▄▅█▆ | 🟢 +33.22 $ | il est monté à +1.85 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
+| 01/01 21:40 | QNT Short (banc) | stratégie non validée sur cette crypto | ▁▃▂▂▃▅▄▅█▇ | 🟢 +36.05 $ | il est monté à +1.84 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
+| 01/01 21:40 | QNT Short (banc) | stratégie non validée sur cette crypto | ▁▃▂▂▃▅▄▅██ | 🟢 +40.22 $ | il est monté à +1.85 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
+| 01/01 21:40 | QNT Short (banc) | stratégie non validée sur cette crypto | ▁▃▂▂▃▅▄▅█▇ | 🟢 +39.47 $ | il est monté à +1.85 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
+| 01/01 21:40 | QNT Short (banc) | stratégie non validée sur cette crypto | ▁▃▂▂▃▅▄▅█▆ | 🟢 +32.25 $ | il est monté à +1.85 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
+| 01/01 21:40 | QNT Short (B27) | stratégie non validée sur cette crypto | ▁▃▂▂▃▅▄▅█▆ | 🟢 +33.22 $ | il est monté à +1.85 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
+| 01/01 21:39 | ENA Short (banc) | filtre de volume | ▂▄▄▃▄▄▁▁▁▂▂▄▅▇▇█ | 🟢 +36.00 $ | il a d'abord reculé de 0.56 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
+| 01/01 21:39 | ENA Short (B27) | filtre de volume | ▂▄▄▃▄▄▁▁▂▂▃▄▆▇▇█ | 🟢 +33.18 $ | il a d'abord reculé de 0.55 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
+| 01/01 21:36 | ENA Short (banc) | filtre de volume | ▄▆▆▅▆▅▂▂▂▂▁▅████ | 🟢 +19.51 $ | il a d'abord reculé de 0.55 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
 | 01/01 21:28 | KMNO Long (banc) | stratégie non validée sur cette crypto | ▇█▄▇▄▂▅▃▄▅▇▅██▁▂ | 🔴 -12.75 $ | il a d'abord donné +0.29 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 01/01 21:24 | KMNO Long (banc) | stratégie non validée sur cette crypto | ▆▇▂▅▂▂▄▃▁▆▅▄██▁▁ | 🔴 -15.45 $ | il a d'abord donné +0.28 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 01/01 21:23 | QNT Short (banc) | stratégie non validée sur cette crypto | ▆▅▅▅█▄▄▅▅▄▅▇▇▅▃▁ | 🔴 -29.30 $ | il a d'abord donné +0.82 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
@@ -97,13 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 19:14 | NEAR Short (B27) | filtre de volume | ▁▃▂▁▁▂▃▁▁▃▄▅▃▄▆█ | 🟢 +33.20 $ | il a d'abord reculé de 0.40 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
 | 01/01 19:12 | QNT Short (banc) | stratégie non validée sur cette crypto | ▁▂▂▂▁▅▅▆▅▆▆█▆▆▇█ | 🟢 +36.28 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 01/01 19:00 | QNT Long (banc) | stratégie non validée sur cette crypto | ▆▇█▇█▇█▅▅▅▃▅▂▃▂▁ | 🔴 -23.48 $ | il a d'abord donné +0.40 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
-| 01/01 18:58 | QNT Long (banc) | stratégie non validée sur cette crypto | ▆▆▇█▆█▇█▄▅▅▂▄▁▂▁ | 🔴 -18.86 $ | il a d'abord donné +0.37 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
-| 01/01 18:47 | UNI Short (banc) | stratégie non validée sur cette crypto | ▃▅▅▇▄▃▁▂▃▃▃▃▄▆▆█ | 🟢 +14.73 $ | il a d'abord reculé de 0.49 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
-| 01/01 18:36 | QNT Short (B28) | stratégie non validée sur cette crypto | ▁▆█▆█ | 🟢 +1.91 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 01/01 18:29 | QNT Short (banc) | stratégie non validée sur cette crypto | ▇▅█▆▇▅▅▇▅▆▆▇▇▇▃▁ | 🔴 -22.75 $ | il a d'abord donné +0.19 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 01/01 18:29 | QNT Short (banc) | stratégie non validée sur cette crypto | ▇▆█▇▇▆▆▇▆▆▆▇▇▇▄▁ | 🔴 -29.17 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
-| 01/01 18:29 | NEAR Short (banc) | filtre de volume | ▅▅▇█▆█▇▇▇▅▅▆▅▂▁ | 🔴 -18.72 $ | il a d'abord donné +0.41 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 01/01 18:29 | TRX Short (banc) | stratégie non validée sur cette crypto | ▁▅▇▇▇▇▇▇▇███▇▆▇▇ | 🟢 +11.29 $ | il est monté à +0.72 %, puis en a rendu une partie ; sans tendance, marché agité, volume fort |
-| 01/01 18:21 | TRX Short (banc) | stratégie non validée sur cette crypto | ▁▅▆▇▇▇▆▇▇████▇▆▆ | 🟢 +9.26 $ | il est monté à +0.71 %, puis en a rendu une partie ; sans tendance, marché agité, volume fort |
-| 01/01 18:18 | ENA Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▁▁▁▁▂▅▃▆▆▆▆▆█ | 🟢 +45.26 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
-| 01/01 18:15 | LTC Short (B28) | signal un peu trop faible | ██▇██▅▆▄▃▄▃▂▁▁ | 🔴 -19.97 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |

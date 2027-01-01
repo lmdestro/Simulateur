@@ -43,6 +43,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Identifier les sorties de calme sur 30 minutes et les confirmer sur une plus grande période de 120 minutes. Jouer contre ces signaux pour maximiser la performance tout en minimiszą | jouer contre (RSI 60 min et VWAP 120 min) | 0 % | 0 % |
+| ❌ réfutée | Identifier les sorties de calme sur 30 minutes et les confirmer sur une plus grande période de 120 minutes. Jouer contre ces signaux pour maximiser la performance tout en minimiszą | jouer contre (moyennes mobiles 5 min et VWAP 120 min) | 0 % | 0 % |
+| ❌ réfutée | Identifier les sorties de calme sur 30 minutes et les confirmer sur une plus grande période de 120 minutes. Jouer contre ces signaux pour maximiser la performance tout en minimiszą | jouer contre (bougie englobante 30 min et VWAP 120 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser l'ADL et le volume historique pour confirmer les accélérations de prix. | suivre (stochastique 30 min plus moyennes mobiles 5 min) | 5 % | 0 % |
 | ❌ réfutée | Identifier la survolatilité et éviter les entrées dans des marchés agités. | suivre (accélération 60 min plus flux d'ordres 60 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser un déséquilibre de volume d'ordres agressif suivi par une période de calme récente, confirmée par une moyenne mobile 10 minutes et le volume historique. | suivre (stochastique 20 min plus moyennes mobiles 10 min) | 0 % | 0 % |
@@ -100,6 +103,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Intégrer des indicateurs de volume et de tendance pour filtrer les signaux en période de forte volatilité. | jouer contre (repli dans la tendance 60 min ou moyennes mobiles 120 min) | 0 % | 0 % |
 | ❌ réfutée | Simplifier la stratégie en utilisant le volume bas et l'indicateur RSI. | suivre (flux d'ordres 600 min et RSI 5 min) | 0 % | 0 % |
 | ❌ réfutée | Intégrer l'indicateur RSI pour détecter les conditions de surachat/vente. | suivre (VWAP 60 min et RSI 60 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser le volume bas et l'indicateur RSI pour générer des signaux de trade. | suivre (VWAP 300 min et RSI 5 min) | 0 % | 0 % |
-| ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par l'absorption de la foule et l'accélération du prix. | jouer contre (absorption 30 min et accélération 5 min) | 0 % | 0 % |
-| ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par une croissance continue des prix ou des volumes. | jouer contre (moyennes mobiles 10 min et Ichimoku 60 min) | 0 % | 0 % |
