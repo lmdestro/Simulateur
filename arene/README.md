@@ -1,30 +1,47 @@
 # Pump.fun, argent fictif
 
-Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 16:46.
+Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 16:56.
 
 | Joueur | Solde | Gain total | ✅ Gagnants | ❌ Perdants | Ruiné |
 |---|---|---|---|---|---|
-| **Ta règle 50 → 100** | **32.23 $** | 🔴 **-76.37 $** | 23 | 42 | 0 fois |
-| **Ta règle + stop 30 %** | **20.54 $** | 🔴 **-88.42 $** | 21 | 55 | 0 fois |
-| **Copie du post** | **116.53 $** | 🟢 **+7.43 $** | 10 | 47 | 0 fois |
+| **Ta règle 50 → 100** | **30.78 $** | 🔴 **-77.78 $** | 26 | 43 | 0 fois |
+| **Ta règle + stop 30 %** | **19.82 $** | 🔴 **-89.12 $** | 23 | 58 | 0 fois |
+| **Copie du post** | **118.63 $** | 🟢 **+9.53 $** | 11 | 47 | 0 fois |
 | **Notre bot** | **109.00 $** | ⚪ **+0.00 $** | 0 | 0 | 0 fois |
-| **Hasard** | **34.26 $** | 🔴 **-74.85 $** | 7 | 43 | 0 fois |
+| **Hasard** | **31.62 $** | 🔴 **-77.48 $** | 7 | 44 | 0 fois |
 
 ## Où en est notre bot
 
-**Il n'achète pas encore.** Sur les jetons récents qu'il n'avait pas étudiés, son meilleur choix donne -6.9 % par trade en 104 essais : pas assez solide. Acheter tout donnerait -20.2 %. 2269 essais notés.
+**Il n'achète pas encore.** Sur les jetons récents qu'il n'avait pas étudiés, son meilleur choix donne -7.4 % par trade en 115 essais : pas assez solide. Acheter tout donnerait -19.4 %. 2408 essais notés.
 
 ## Trades ouverts
 
 | Joueur | Jeton | Misé | PNL |
 |---|---|---|---|
-| Ta règle 50 → 100 | SEALS (52 détenteurs) | 5 $ | 🔴 **-3.54 $** |
-| Ta règle 50 → 100 | GUEST (43 détenteurs) | 5 $ | 🔴 **-0.57 $** |
+| Ta règle 50 → 100 | GUEST (22 détenteurs) | 5 $ | 🔴 **-2.66 $** |
+| Ta règle 50 → 100 | ZANT (7 détenteurs) | 5 $ | 🔴 **-3.54 $** |
+| Ta règle 50 → 100 | Luna (51 détenteurs) | 5 $ | 🔴 **-2.35 $** |
+| Ta règle 50 → 100 | DIABLO (30 détenteurs) | 5 $ | 🔴 **-0.29 $** |
+| Ta règle 50 → 100 | ZANT (6 détenteurs) | 5 $ | 🔴 **-0.27 $** |
+| Ta règle + stop 30 % | DIABLO (30 détenteurs) | 5 $ | 🔴 **-0.29 $** |
+| Ta règle + stop 30 % | ZANT (6 détenteurs) | 4 $ | 🔴 **-0.21 $** |
+| Hasard | HNY | 5 $ | 🔴 **-0.29 $** |
 
 ## Derniers trades fermés
 
 | Heure | Joueur | Jeton | PNL | Tenu | Pourquoi |
 |---|---|---|---|---|---|
+| 16:54 | Ta règle + stop 30 % | Luna | 🔴 **-2.32 $** (-46 %) | 5.7 min | stop |
+| 16:54 | Ta règle 50 → 100 | Quake | 🟢 **+4.75 $** (+95 %) | 0.9 min | 100 détenteurs |
+| 16:54 | Ta règle + stop 30 % | Quake | 🟢 **+4.33 $** (+95 %) | 0.9 min | 100 détenteurs |
+| 16:53 | Ta règle 50 → 100 | SEALS | 🔴 **-3.59 $** (-72 %) | 13.6 min | jeton mort |
+| 16:52 | Ta règle 50 → 100 | LEECH | 🟢 **+0.68 $** (+14 %) | 0.1 min | 100 détenteurs |
+| 16:52 | Ta règle + stop 30 % | LEECH | 🟢 **+0.53 $** (+13 %) | 0.1 min | 100 détenteurs |
+| 16:50 | Ta règle 50 → 100 | SRN | 🟢 **+1.81 $** (+36 %) | 1.8 min | 100 détenteurs |
+| 16:50 | Ta règle + stop 30 % | SRN | 🔴 **-0.95 $** (-19 %) | 1.6 min | stop |
+| 16:47 | Copie du post | Luna | 🟢 **+2.16 $** (+19 %) | 0.6 min | recul du sommet |
+| 16:47 | Ta règle + stop 30 % | ZANT | 🔴 **-1.74 $** (-35 %) | 0.1 min | stop |
+| 16:47 | Hasard | SAMURAI | 🔴 **-2.34 $** (-47 %) | 0.1 min | stop |
 | 16:46 | Ta règle 50 → 100 | didi | 🟢 **+0.99 $** (+20 %) | 0.4 min | 100 détenteurs |
 | 16:46 | Ta règle + stop 30 % | didi | 🟢 **+0.99 $** (+20 %) | 0.4 min | 100 détenteurs |
 | 16:44 | Ta règle + stop 30 % | GUEST | 🔴 **-1.23 $** (-25 %) | 0.2 min | stop |
@@ -34,18 +51,7 @@ Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 16:46.
 | 16:41 | Ta règle 50 → 100 | Zoe | 🟢 **+0.80 $** (+16 %) | 1.2 min | 100 détenteurs |
 | 16:41 | Ta règle + stop 30 % | Zoe | 🟢 **+0.80 $** (+16 %) | 1.2 min | 100 détenteurs |
 | 16:40 | Ta règle 50 → 100 | RIS | 🔴 **-2.44 $** (-52 %) | 20.6 min | jeton mort |
-| 16:38 | Ta règle 50 → 100 | POMOS | 🟢 **+9.61 $** (+192 %) | 2.7 min | 100 détenteurs |
-| 16:38 | Ta règle + stop 30 % | POMOS | 🟢 **+9.61 $** (+192 %) | 2.7 min | 100 détenteurs |
-| 16:38 | Ta règle 50 → 100 | SEALS | 🟢 **+6.17 $** (+123 %) | 1.1 min | 100 détenteurs |
-| 16:38 | Ta règle + stop 30 % | SEALS | 🟢 **+4.21 $** (+122 %) | 1.1 min | 100 détenteurs |
-| 16:36 | Ta règle 50 → 100 | Mr Beast | 🔴 **-1.57 $** (-31 %) | 25.2 min | jeton mort |
-| 16:36 | Ta règle + stop 30 % | Mr Beast | 🔴 **-1.57 $** (-31 %) | 25.2 min | jeton mort |
-| 16:35 | Ta règle 50 → 100 | DAZE | 🔴 **-1.21 $** (-24 %) | 11.9 min | jeton mort |
-| 16:35 | Ta règle + stop 30 % | DAZE | 🔴 **-1.21 $** (-24 %) | 11.9 min | jeton mort |
-| 16:32 | Ta règle 50 → 100 | Waffles | 🟢 **+5.24 $** (+111 %) | 0.6 min | 100 détenteurs |
-| 16:31 | Ta règle 50 → 100 | sussy | 🔴 **-1.48 $** (-30 %) | 45.1 min | durée |
-| 16:31 | Ta règle 50 → 100 | Brainmaxxing | 🔴 **-2.75 $** (-71 %) | 17.2 min | jeton mort |
 
-4739 lancements vus. 51 jetons sur 4102 terminés ont rempli leur courbe (1.2 %).
+4964 lancements vus. 54 jetons sur 4333 terminés ont rempli leur courbe (1.2 %).
 
 [Détails](details.md)
