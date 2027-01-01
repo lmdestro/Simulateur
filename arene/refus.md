@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-972 refus suivis jusqu'au bout : 436.0 auraient gagné, 536.0 auraient perdu. 105 encore suivis.
+975 refus suivis jusqu'au bout : 438.0 auraient gagné, 537.0 auraient perdu. 102 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,11 +8,11 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 313 | 140.0 | +0.02 % | ➖ ça ne change presque rien |
-| filtre de volume | 304 | 150.0 | +0.13 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 314 | 140.0 | +0.01 % | ➖ ça ne change presque rien |
+| filtre de volume | 305 | 151.0 | +0.14 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 228 | 99.0 | -0.00 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 55 | 23.0 | -0.14 % | ⏳ trop tôt (9/12 moments) |
-| confirmation absente | 44 | 20.0 | -0.03 % | ➖ ça ne change presque rien |
+| confirmation absente | 45 | 21.0 | +0.00 % | ➖ ça ne change presque rien |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -26,6 +26,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 14:37 | PUMP Short (banc) | confirmation absente | ▁▂▃▄▇██▄█ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 01/01 14:37 | PUMP Long (banc) | stratégie non validée sur cette crypto | ▆▄▃▂█▁ | 🔴 -18.60 $ | il a d'abord donné +0.23 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
+| 01/01 14:37 | ENA Short (banc) | filtre de volume | ▁▃▄▂▄▅▅████▅▄▇▇█ | 🟢 +21.61 $ | il est monté à +1.13 %, puis en a rendu une partie ; contre la tendance, marché calme, volume fort |
 | 01/01 14:34 | QNT Short (B27) | filtre de volume | ▆▇█▇████▇█▆▅▇▆▅▁ | 🔴 -25.83 $ | il a d'abord donné +0.58 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 01/01 14:34 | JUP Short (banc) | filtre de volume | ▇▅▅▅▅▆▂▁█▆▆▄▃▂▂▂ | 🔴 -13.20 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché calme, volume fort |
 | 01/01 14:32 | QNT Short (banc) | filtre de volume | ▆▆▇▇███▇▇▇▆▅▆▆▆▁ | 🔴 -22.28 $ | il a d'abord donné +0.58 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
@@ -103,6 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 11:41 | TIA Short (banc) | signal un peu trop faible | ▆▆▅█▆▇▇▆█▆▅▃▃▂▄▁ | 🔴 -22.32 $ | il a d'abord donné +0.32 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 11:41 | TIA Short (banc) | signal un peu trop faible | ▆▅▅█▅▇▇▅█▅▄▃▂▁▄▁ | 🔴 -20.20 $ | il a d'abord donné +0.32 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 11:41 | TIA Short (banc) | signal un peu trop faible | ▆▆▅█▆▇▇▆█▆▅▃▃▁▄▁ | 🔴 -21.77 $ | il a d'abord donné +0.32 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 01/01 11:41 | TIA Short (B27) | signal un peu trop faible | ▆▆▆█▆▇▇▆█▆▅▄▃▂▅▁ | 🔴 -25.87 $ | il a d'abord donné +0.32 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 31/12 14:09 | MORPHO Long (banc) | filtre de volume | ▃▂▅▂▂▃▄▄▇███▇▇▃▁ | 🔴 -8.65 $ | il a d'abord donné +0.61 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
-| 31/12 13:45 | AERO Short (banc) | filtre de volume | ▁▂▁▂▁▂▂▄▃▅▇▇▅▆▇█ | 🟢 +36.27 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume fort |
