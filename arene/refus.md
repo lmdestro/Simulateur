@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1080 refus suivis jusqu'au bout : 486.0 auraient gagné, 594.0 auraient perdu. 77 encore suivis.
+1082 refus suivis jusqu'au bout : 488.0 auraient gagné, 594.0 auraient perdu. 75 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 371 | 164.0 | -0.01 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 373 | 166.0 | +0.00 % | ➖ ça ne change presque rien |
 | filtre de volume | 324 | 160.0 | +0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 247 | 107.0 | -0.01 % | ➖ ça ne change presque rien |
 | confirmation absente | 55 | 28.0 | +0.11 % | ➖ ça ne change presque rien |
@@ -26,6 +26,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 16:39 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▁▁▂▄▅▅▁▃▅▆██ | 🟢 +36.62 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 01/01 16:39 | PENGU Short (B27) | stratégie non validée sur cette crypto | ▁▁▂▄▅▅▁▃▅▆█▇ | 🟢 +33.22 $ | il est monté à +1.58 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 01/01 16:35 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▁▁▃▇█▇▂▃ | 🟢 +4.31 $ | il est monté à +0.96 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 01/01 16:35 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▁▁▃▇█▇▂▃ | 🟢 +4.25 $ | il est monté à +0.97 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 01/01 16:34 | NIGHT Long (banc) | filtre de volume | ▁▁▄▄▃▅▄▅▅▅▅██▆▅▆ | 🟢 +16.73 $ | il est monté à +1.18 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
@@ -104,5 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 15:09 | ETHFI Long (banc) | signal un peu trop faible | ▇▆▇▇████▇▆▆▇▆▁▂ | 🔴 -18.64 $ | il a d'abord donné +0.23 %, puis s'est retourné ; avec la tendance, marché calme, volume normal |
 | 01/01 15:09 | NEAR Short (banc) | filtre de volume | ▂▂▄█▆▆▇▂▂▁▄▄▅▇▇▇ | 🟢 +15.97 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
 | 01/01 15:06 | PYTH Long (banc) | stratégie non validée sur cette crypto | █▆▆█▇▇▇▇██▆███▂▁ | 🔴 -20.07 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché calme, volume fort |
-| 01/01 15:01 | WLD Long (banc) | filtre de volume | █▅▂▄▂▁▃▃▄▄▅▆▃▁▁▁ | 🔴 -18.80 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché calme, volume faible |
-| 01/01 15:01 | WLD Long (banc) | filtre de volume | █▅▃▄▂▂▃▃▄▄▅▆▃▂▂▁ | 🔴 -22.67 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché calme, volume faible |
