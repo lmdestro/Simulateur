@@ -14,7 +14,7 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 - **B83 ⚡** : jouer le retour dans les bandes de Bollinger sur 20 min (force 2.53), tendance 20 min ≥ -3, volume ≥ 0.7 fois la normale, sort si moyennes 50 min se retourne de 1.5 ; stop 0.18 %, objectif 0.45 %, suiveur 0.2 %, 2 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : -0.003 % du prix par trade. Note -0.12.  Sur prix inédits : 469 trades, -0.009 % en moyenne.
 - **B84 ⚡** : ✨ jouer contre (MACD 50 min plus DMI 50 min) (force 1.41), tendance 100 min ≥ 0, volume ≥ 0.7 fois la normale ; stop 0.13 %, objectif 0.3 %, suiveur 0.04 %, 2 min maximum. Depuis son dernier réglage : 1 trades, -4.63 $. Corrections : 0. Attendu : -0.010 % du prix par trade. Note -2.00.  Sur prix inédits : 293 trades, -0.006 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.99. 11304784 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 167, réussis : 59 (35 %). Sur un faux marché, où tout est dû à la chance : 7 sur 198 (4 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.99. 11361250 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 167, réussis : 59 (35 %). Sur un faux marché, où tout est dû à la chance : 7 sur 198 (4 %).
 
 ## Banc d'essai
 
@@ -265,5 +265,5 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 6110 relevés, 0 erreurs. Labo : 1165823 essais réels, 1165263 sur faux marché. 
+Technique : 6410 relevés, 0 erreurs. Labo : 1222289 essais réels, 1221729 sur faux marché. 
 
