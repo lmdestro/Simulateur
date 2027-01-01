@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-931 refus suivis jusqu'au bout : 431.0 auraient gagné, 500.0 auraient perdu. 95 encore suivis.
+933 refus suivis jusqu'au bout : 432.0 auraient gagné, 501.0 auraient perdu. 93 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,9 +8,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 300 | 136.0 | +0.04 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 301 | 137.0 | +0.04 % | ➖ ça ne change presque rien |
 | filtre de volume | 280 | 150.0 | +0.21 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 227 | 99.0 | -0.00 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 228 | 99.0 | -0.00 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
 | confirmation absente | 43 | 20.0 | -0.01 % | ➖ ça ne change presque rien |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -26,6 +26,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 13:17 | TIA Short (B28) | signal un peu trop faible | ▇▇█▇▆▆▇▇▅▅▅▅██▄▁ | 🔴 -24.06 $ | il a d'abord donné +0.47 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 01/01 13:15 | TIA Short (banc) | stratégie non validée sur cette crypto | ▄▁▃▅▇██▇▇▆▇▅▆▆█▄ | 🟢 +0.17 $ | il a d'abord reculé de 0.50 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 01/01 13:13 | TAO Long (banc) | signal un peu trop faible | ▄▄▁▄▅▄▆▆▆▆▆▆▆▅▆█ | 🟢 +9.74 $ | il a d'abord reculé de 0.61 % avant de repartir du bon côté ; contre la tendance, marché calme, volume normal |
 | 01/01 13:09 | LINK Short (banc) | filtre de volume | ▇▆▆▄▃▃▁▁▃▅▄▅▅▇█▆ | 🔴 -3.01 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché calme, volume normal |
 | 01/01 13:06 | ICP Short (banc) | signal un peu trop faible | ▇█▆▆▆▂▂▂▁▄▃▃▄▅▆▇ | 🔴 -2.51 $ | il a d'abord donné +0.22 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
@@ -104,5 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 11:41 | NIGHT Short (banc) | filtre de volume | ▆▇███▄▇▆▅▄▂▁▂▃▄▁ | 🔴 -22.50 $ | il a d'abord donné +0.51 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 31/12 11:32 | KMNO Short (A17) | stratégie non validée sur cette crypto | ▅▇█▇▆██▇▆▄▄▃▄▃▂▁ | 🔴 -23.18 $ | il a d'abord donné +0.68 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 31/12 11:25 | ASTER Long (banc) | filtre de volume | ▂▁▁▁▁▇████▇▇▇█▇▇ | 🟢 +13.72 $ | il est monté à +0.84 %, puis en a rendu une partie ; avec la tendance, marché normal, volume faible |
-| 31/12 11:24 | HYPE Short (A15) | filtre de volume | ▄▄▃▄▁▃▄▃▄▅▇▇██▇▃ | 🔴 -6.15 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume normal |
-| 31/12 11:21 | NIGHT Short (banc) | filtre de volume | ▆▆▅▇███▇▄▇▇▆▄▄▃▁ | 🔴 -23.51 $ | il a d'abord donné +0.40 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
