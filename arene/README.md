@@ -1,55 +1,60 @@
 # Pump.fun, argent fictif
 
-Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 18:17.
+Départ : 109 $ chacun, le 01/01 13:22. Mis à jour à 18:27.
 
 | Joueur | Solde | Gain total | ✅ Gagnants | ❌ Perdants | Ruiné |
 |---|---|---|---|---|---|
-| **Ta règle 50 → 100** | **93.42 $** | 🔴 **-121.75 $** | 44 | 63 | 1 fois |
-| **Ta règle + stop 30 %** | **52.03 $** | 🔴 **-161.57 $** | 50 | 95 | 1 fois |
+| **Ta règle 50 → 100** | **86.10 $** | 🔴 **-128.95 $** | 50 | 67 | 1 fois |
+| **Ta règle + stop 30 %** | **49.64 $** | 🔴 **-163.93 $** | 56 | 101 | 1 fois |
 | **Copie du post** | **125.61 $** | 🟢 **+16.48 $** | 14 | 50 | 0 fois |
 | **Notre bot** | **109.00 $** | ⚪ **+0.00 $** | 0 | 0 | 0 fois |
-| **Hasard** | **28.71 $** | 🔴 **-80.48 $** | 9 | 47 | 0 fois |
+| **Hasard** | **28.49 $** | 🔴 **-80.70 $** | 9 | 48 | 0 fois |
 
 ## Où en est notre bot
 
-**Il n'achète pas encore.** Sur les jetons récents qu'il n'avait pas étudiés, son meilleur choix donne +14.9 % par trade en 77 essais : pas assez solide. Acheter tout donnerait -13.7 %. 3261 essais notés.
+**Il n'achète pas encore.** Sur les jetons récents qu'il n'avait pas étudiés, son meilleur choix donne +18.2 % par trade en 66 essais : pas assez solide. Acheter tout donnerait -14.9 %. 3363 essais notés.
 
 ## Trades ouverts
 
 | Joueur | Jeton | Misé | PNL |
 |---|---|---|---|
-| Ta règle 50 → 100 | WARCOIN  (46 détenteurs) | 11 $ | 🔴 **-6.82 $** |
-| Ta règle 50 → 100 | TATER (61 détenteurs) | 10 $ | 🔴 **-2.35 $** |
-| Ta règle 50 → 100 | c (44 détenteurs) | 10 $ | 🔴 **-4.07 $** |
-| Ta règle 50 → 100 | POP2027 (1 détenteurs) | 10 $ | 🔴 **-0.48 $** |
-| Ta règle + stop 30 % | POP2027 (1 détenteurs) | 6 $ | 🔴 **-0.27 $** |
-| Hasard | UNPLUG | 5 $ | 🔴 **-0.21 $** |
+| Ta règle 50 → 100 | TATER (75 détenteurs) | 10 $ | 🟢 **+0.77 $** |
+| Ta règle 50 → 100 | FWC (48 détenteurs) | 9 $ | 🔴 **-1.69 $** |
+| Ta règle 50 → 100 | ELON (69 détenteurs) | 10 $ | 🔴 **-7.19 $** |
+| Ta règle 50 → 100 | offchart (40 détenteurs) | 9 $ | 🔴 **-5.64 $** |
+| Ta règle 50 → 100 | FWC (89 détenteurs) | 9 $ | 🟢 **+0.85 $** |
+| Ta règle 50 → 100 | ELON (2 détenteurs) | 9 $ | 🔴 **-6.51 $** |
+| Ta règle 50 → 100 | ENZYME (52 détenteurs) | 10 $ | 🔴 **-2.68 $** |
+| Ta règle 50 → 100 | Newt (54 détenteurs) | 10 $ | 🔴 **-5.01 $** |
+| Ta règle + stop 30 % | FWC (48 détenteurs) | 5 $ | 🔴 **-0.93 $** |
+| Ta règle + stop 30 % | FWC (89 détenteurs) | 5 $ | 🟢 **+0.46 $** |
+| Ta règle + stop 30 % | ENZYME (52 détenteurs) | 5 $ | 🔴 **-1.51 $** |
 
 ## Derniers trades fermés
 
 | Heure | Joueur | Jeton | PNL | Tenu | Pourquoi |
 |---|---|---|---|---|---|
-| 18:17 | Ta règle 50 → 100 | ElonCoin | 🔴 **-7.79 $** (-71 %) | 12.3 min | jeton mort |
-| 18:14 | Ta règle + stop 30 % | TATER | 🔴 **-2.30 $** (-40 %) | 6.6 min | stop |
-| 18:11 | Ta règle 50 → 100 | POP2027 | 🟢 **+1.34 $** (+15 %) | 0.2 min | 100 détenteurs |
-| 18:11 | Ta règle + stop 30 % | POP2027 | 🟢 **+0.72 $** (+14 %) | 0.2 min | 100 détenteurs |
-| 18:11 | Ta règle 50 → 100 | TEDDY | 🔴 **-2.10 $** (-21 %) | 1.1 min | 100 détenteurs |
-| 18:11 | Ta règle + stop 30 % | TEDDY | 🔴 **-1.21 $** (-22 %) | 1.1 min | 100 détenteurs |
-| 18:09 | Ta règle 50 → 100 | POP2027 | 🟢 **+3.35 $** (+34 %) | 0.9 min | 100 détenteurs |
-| 18:09 | Ta règle + stop 30 % | POP2027 | 🟢 **+1.83 $** (+33 %) | 0.9 min | 100 détenteurs |
-| 18:09 | Ta règle 50 → 100 | FOMOHAMSTER | 🟢 **+0.84 $** (+9 %) | 0.4 min | 100 détenteurs |
-| 18:09 | Ta règle + stop 30 % | FOMOHAMSTER | 🟢 **+0.43 $** (+8 %) | 0.4 min | 100 détenteurs |
-| 18:09 | Ta règle + stop 30 % | c | 🔴 **-2.09 $** (-38 %) | 0.6 min | stop |
-| 18:08 | Ta règle 50 → 100 | Dolly | 🟢 **+4.03 $** (+37 %) | 4.3 min | 100 détenteurs |
-| 18:08 | Ta règle + stop 30 % | Dolly | 🟢 **+2.24 $** (+37 %) | 4.3 min | 100 détenteurs |
-| 18:08 | Ta règle 50 → 100 | FOMOHAMSTER | 🔴 **-8.54 $** (-82 %) | 0.3 min | 100 détenteurs |
-| 18:08 | Ta règle + stop 30 % | FOMOHAMSTER | 🔴 **-4.81 $** (-82 %) | 0.3 min | 100 détenteurs |
-| 18:06 | Ta règle 50 → 100 | FOMOHAMSTER | 🟢 **+1.24 $** (+12 %) | 0.4 min | 100 détenteurs |
-| 18:06 | Ta règle + stop 30 % | FOMOHAMSTER | 🟢 **+0.66 $** (+11 %) | 0.4 min | 100 détenteurs |
-| 18:05 | Ta règle 50 → 100 | Percolator | 🟢 **+1.06 $** (+10 %) | 0.9 min | 100 détenteurs |
-| 18:05 | Ta règle + stop 30 % | Percolator | 🟢 **+0.56 $** (+9 %) | 0.9 min | 100 détenteurs |
-| 18:04 | Ta règle + stop 30 % | ElonCoin | 🔴 **-4.37 $** (-71 %) | 0.3 min | stop |
+| 18:26 | Ta règle 50 → 100 | 10M | 🔴 **-0.79 $** (-8 %) | 0.1 min | 100 détenteurs |
+| 18:26 | Ta règle + stop 30 % | 10M | 🔴 **-0.48 $** (-9 %) | 0.1 min | 100 détenteurs |
+| 18:26 | Ta règle + stop 30 % | Newt | 🔴 **-2.68 $** (-48 %) | 0.5 min | stop |
+| 18:26 | Ta règle 50 → 100 | c | 🔴 **-4.97 $** (-51 %) | 17.5 min | jeton mort |
+| 18:24 | Ta règle 50 → 100 | Samoyed | 🟢 **+2.03 $** (+21 %) | 1.0 min | 100 détenteurs |
+| 18:24 | Ta règle + stop 30 % | Samoyed | 🟢 **+1.09 $** (+20 %) | 1.0 min | 100 détenteurs |
+| 18:24 | Ta règle 50 → 100 | Paradigm | 🟢 **+7.70 $** (+87 %) | 1.0 min | 100 détenteurs |
+| 18:24 | Ta règle + stop 30 % | Paradigm | 🟢 **+4.32 $** (+86 %) | 1.0 min | 100 détenteurs |
+| 18:23 | Ta règle 50 → 100 | ELON | 🟢 **+0.99 $** (+11 %) | 0.3 min | 100 détenteurs |
+| 18:23 | Ta règle + stop 30 % | ELON | 🟢 **+0.50 $** (+10 %) | 0.3 min | 100 détenteurs |
+| 18:22 | Ta règle 50 → 100 | LOUIS | 🟢 **+2.17 $** (+26 %) | 0.4 min | 100 détenteurs |
+| 18:22 | Ta règle + stop 30 % | LOUIS | 🟢 **+1.25 $** (+25 %) | 0.4 min | 100 détenteurs |
+| 18:21 | Ta règle 50 → 100 | BRAINMAX | 🟢 **+2.19 $** (+24 %) | 0.7 min | 100 détenteurs |
+| 18:21 | Ta règle + stop 30 % | BRAINMAX | 🟢 **+1.16 $** (+23 %) | 0.7 min | 100 détenteurs |
+| 18:21 | Ta règle + stop 30 % | ELON | 🔴 **-3.63 $** (-73 %) | 0.2 min | stop |
+| 18:21 | Ta règle + stop 30 % | offchart | 🔴 **-0.29 $** (-6 %) | 0.4 min | stop |
+| 18:20 | Ta règle + stop 30 % | ELON | 🔴 **-3.90 $** (-73 %) | 0.4 min | stop |
+| 18:20 | Ta règle 50 → 100 | XQCIO | 🟢 **+4.28 $** (+46 %) | 1.1 min | 100 détenteurs |
+| 18:20 | Ta règle + stop 30 % | XQCIO | 🟢 **+2.35 $** (+46 %) | 1.1 min | 100 détenteurs |
+| 18:19 | Hasard | UNPLUG | 🔴 **-0.43 $** (-9 %) | 30.1 min | durée |
 
-6868 lancements vus. 72 jetons sur 6233 terminés ont rempli leur courbe (1.2 %).
+7150 lancements vus. 73 jetons sur 6517 terminés ont rempli leur courbe (1.1 %).
 
 [Détails](details.md)
