@@ -1,26 +1,26 @@
-# Solde : 89.37 $
+# Solde : 89.40 $
 
-Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 00:26.
+Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 00:36.
 
-✅ Trades gagnants : **12** &nbsp; ❌ Trades perdants : **44**
+✅ Trades gagnants : **12** &nbsp; ❌ Trades perdants : **45**
 
 ## Trades ouverts
 
 | Jeton | Misé | PNL | Depuis | Idée |
 |---|---|---|---|---|
-| **AINN** | 5 $ | 🟢 **+0.21 $** | 21 min | Suivre un nouveau plus haut d'une heure |
-| **Opium** | 5 $ | 🟢 **+0.32 $** | 14 min | Acheter le rebond après une chute brutale |
-| **dINU** | 5 $ | 🔴 **-0.34 $** | 14 min | Entrer quand le volume explose avant le prix |
-| **ANSEM** | 5 $ | 🟢 **+0.00 $** | 11 min | Entrer quand le volume explose avant le prix |
-| ** 豆豆** | 5 $ | 🔴 **-0.29 $** | 10 min | Entrer quand le volume explose avant le prix |
-| **TinyWorld** | 5 $ | 🟢 **+0.22 $** | 8 min | Ce que son modèle a appris de tous les essais |
-| **BLOOD** | 5 $ | 🟢 **+0.29 $** | 6 min | Ce que son modèle a appris de tous les essais |
-| **RAT** | 5 $ | 🔴 **-0.10 $** | 3 min | Ce que son modèle a appris de tous les essais |
+| **Opium** | 5 $ | 🟢 **+0.82 $** | 25 min | Acheter le rebond après une chute brutale |
+| **dINU** | 5 $ | 🔴 **-0.60 $** | 24 min | Entrer quand le volume explose avant le prix |
+| **ANSEM** | 5 $ | 🟢 **+0.01 $** | 21 min | Entrer quand le volume explose avant le prix |
+| ** 豆豆** | 5 $ | 🔴 **-0.33 $** | 20 min | Entrer quand le volume explose avant le prix |
+| **TinyWorld** | 5 $ | 🟢 **+0.32 $** | 18 min | Ce que son modèle a appris de tous les essais |
+| **BLOOD** | 5 $ | 🟢 **+0.68 $** | 16 min | Ce que son modèle a appris de tous les essais |
+| **RAT** | 5 $ | 🔴 **-0.12 $** | 13 min | Ce que son modèle a appris de tous les essais |
 
 ## Derniers trades fermés
 
 | Heure | Jeton | PNL | Tenu | Pourquoi |
 |---|---|---|---|---|
+| 00:35 | AINN | 🔴 **-0.13 $** (-2 %) | 30 min | durée |
 | 00:22 | free | 🔴 **-0.19 $** (-4 %) | 30 min | durée |
 | 00:20 | CHURRO | 🔴 **-0.12 $** (-2 %) | 30 min | durée |
 | 00:12 | swordcat | 🔴 **-0.21 $** (-4 %) | 30 min | durée |
@@ -32,7 +32,6 @@ Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 00:26.
 | 23:58 | NIO | 🔴 **-0.48 $** (-9 %) | 8 min | stop |
 | 23:58 | AINN | 🟢 **+0.11 $** (+2 %) | 10 min | durée |
 | 23:55 | BABYSIR | 🔴 **-0.91 $** (-16 %) | 3 min | stop |
-| 23:51 | SOCK | 🔴 **-0.28 $** (-5 %) | 10 min | durée |
 
 ## Ses idées
 
@@ -40,14 +39,14 @@ Chaque idée est testée sans argent en continu. Il mise un peu sur celles à l'
 
 | Idée | Statut | Essais | Gagnants | Par trade |
 |---|---|---|---|---|
-| Acheter le rebond après une chute brutale | 🧪 à l'essai | 9 | 44 % | +0.8 % |
 | Copier le trader repéré dans l'application, achat et vente | 👀 observée | 0 | 0 % | +0.0 % |
 | Ce que son modèle a appris de tous les essais | 🧪 à l'essai | 0 | 0 % | +0.0 % |
-| Entrer quand le volume explose avant le prix | 🧪 à l'essai | 20 | 25 % | -2.1 % |
-| Suivre plusieurs gros achats rapprochés | ⛔ écartée | 34 | 29 % | -2.1 % |
-| Copier les portefeuilles qui gagnent souvent | ⛔ écartée | 40 | 35 % | -2.3 % |
-| Acheter au hasard (repère, jamais joué) | 🎲 repère | 581 | 17 % | -2.5 % |
-| Suivre un nouveau plus haut d'une heure | ⛔ écartée | 42 | 24 % | -3.7 % |
-| Suivre une hausse régulière avec beaucoup d'acheteurs | ⛔ écartée | 47 | 34 % | -4.6 % |
+| Acheter le rebond après une chute brutale | 🧪 à l'essai | 14 | 36 % | -0.1 % |
+| Suivre plusieurs gros achats rapprochés | ⛔ écartée | 35 | 29 % | -2.0 % |
+| Entrer quand le volume explose avant le prix | 🧪 à l'essai | 22 | 23 % | -3.1 % |
+| Copier les portefeuilles qui gagnent souvent | ⛔ écartée | 46 | 33 % | -2.6 % |
+| Acheter au hasard (repère, jamais joué) | 🎲 repère | 635 | 16 % | -2.5 % |
+| Suivre un nouveau plus haut d'une heure | ⛔ écartée | 43 | 23 % | -4.0 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | ⛔ écartée | 49 | 35 % | -4.4 % |
 
 129 jetons suivis en ce moment. [Détails](details.md)
