@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1212 refus suivis jusqu'au bout : 534.0 auraient gagné, 678.0 auraient perdu. 39 encore suivis.
+1213 refus suivis jusqu'au bout : 535.0 auraient gagné, 678.0 auraient perdu. 40 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 437 | 184.0 | -0.05 % | ➖ ça ne change presque rien |
 | filtre de volume | 353 | 175.0 | +0.12 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 274 | 116.0 | -0.04 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 275 | 117.0 | -0.04 % | ➖ ça ne change presque rien |
 | confirmation absente | 62 | 30.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 57 | 25.0 | -0.11 % | ⏳ trop tôt (10/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -27,6 +27,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 21:41 | QNT Short (B28) | signal un peu trop faible | ▁▁▂▂▂▁▁▂▄▃▄█▇█ | 🟢 +40.52 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 01/01 21:40 | QNT Short (banc) | stratégie non validée sur cette crypto | ▁▃▂▂▃▅▄▅█▇ | 🟢 +36.62 $ | il est monté à +1.85 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 01/01 21:40 | QNT Short (banc) | stratégie non validée sur cette crypto | ▁▃▂▃▃▅▄▅█▆ | 🟢 +33.22 $ | il est monté à +1.85 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 01/01 21:40 | QNT Short (banc) | stratégie non validée sur cette crypto | ▁▃▂▂▃▅▄▅█▇ | 🟢 +36.05 $ | il est monté à +1.84 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
@@ -106,4 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 19:18 | ZEC Short (banc) | confirmation absente | ▁▁▂▃▃▄▅▄▃▁▂▂▃▄▅█ | 🟢 +33.21 $ | il est parti du bon côté et a tenu ; contre la tendance, marché calme, volume fort |
 | 01/01 19:14 | NEAR Short (B27) | filtre de volume | ▁▃▂▁▁▂▃▁▁▃▄▅▃▄▆█ | 🟢 +33.20 $ | il a d'abord reculé de 0.40 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
 | 01/01 19:12 | QNT Short (banc) | stratégie non validée sur cette crypto | ▁▂▂▂▁▅▅▆▅▆▆█▆▆▇█ | 🟢 +36.28 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 01/01 19:00 | QNT Long (banc) | stratégie non validée sur cette crypto | ▆▇█▇█▇█▅▅▅▃▅▂▃▂▁ | 🔴 -23.48 $ | il a d'abord donné +0.40 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
