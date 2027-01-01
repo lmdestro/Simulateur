@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1130 refus suivis jusqu'au bout : 511.0 auraient gagné, 619.0 auraient perdu. 60 encore suivis.
+1131 refus suivis jusqu'au bout : 512.0 auraient gagné, 619.0 auraient perdu. 69 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 390 | 175.0 | +0.00 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 391 | 176.0 | +0.00 % | ➖ ça ne change presque rien |
 | filtre de volume | 335 | 166.0 | +0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 260 | 112.0 | -0.02 % | ➖ ça ne change presque rien |
 | confirmation absente | 60 | 29.0 | +0.05 % | ➖ ça ne change presque rien |
@@ -26,6 +26,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 18:47 | UNI Short (banc) | stratégie non validée sur cette crypto | ▃▅▅▇▄▃▁▂▃▃▃▃▄▆▆█ | 🟢 +14.73 $ | il a d'abord reculé de 0.49 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
 | 01/01 18:36 | QNT Short (B28) | stratégie non validée sur cette crypto | ▁▆█▆█ | 🟢 +1.91 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 01/01 18:29 | QNT Short (banc) | stratégie non validée sur cette crypto | ▇▅█▆▇▅▅▇▅▆▆▇▇▇▃▁ | 🔴 -22.75 $ | il a d'abord donné +0.19 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 18:29 | QNT Short (banc) | stratégie non validée sur cette crypto | ▇▆█▇▇▆▆▇▆▆▆▇▇▇▄▁ | 🔴 -29.17 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume fort |
@@ -105,4 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 16:00 | STRK Long (banc) | stratégie non validée sur cette crypto | ▂▂▄▁▂▂▂▁▂▅▆▄▅▅▅█ | 🟢 +40.20 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; contre la tendance, marché calme, volume fort |
 | 01/01 16:00 | STRK Long (B27) | stratégie non validée sur cette crypto | ▂▂▄▁▃▂▃▂▃▆▇▄▆▅▆█ | 🟢 +33.20 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; contre la tendance, marché calme, volume fort |
 | 01/01 15:59 | PENGU Short (banc) | stratégie non validée sur cette crypto | ▇▄▅▃█▅▄▂▁▁ | 🔴 -18.66 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume fort |
-| 01/01 15:48 | STRK Long (banc) | stratégie non validée sur cette crypto | ▁▁▃▂▂▃▄▄▆█▇█▇▅▅▄ | 🟢 +10.39 $ | il est monté à +1.28 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
