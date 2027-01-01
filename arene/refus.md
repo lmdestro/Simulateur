@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1375 refus suivis jusqu'au bout : 539.0 auraient gagné, 836.0 auraient perdu. 150 encore suivis.
+1380 refus suivis jusqu'au bout : 539.0 auraient gagné, 841.0 auraient perdu. 145 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -12,8 +12,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | filtre de volume | 382 | 175.0 | +0.04 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 310 | 120.0 | -0.12 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 87 | 25.0 | -0.37 % | ⏳ trop tôt (11/12 moments) |
-| confirmation absente | 66 | 31.0 | +0.03 % | ➖ ça ne change presque rien |
-| gain prévu trop faible | 14 | 0 | -0.77 % | ⏳ trop tôt (2/12 moments) |
+| confirmation absente | 67 | 31.0 | +0.03 % | ➖ ça ne change presque rien |
+| gain prévu trop faible | 18 | 0 | -0.61 % | ⏳ trop tôt (2/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -27,6 +27,11 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 22:49 | DOGE Long (B28) | gain prévu trop faible | ▇██▁ | 🔴 -2.37 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 22:49 | BTC Long (B28) | gain prévu trop faible | █▁▃▃ | 🔴 -3.24 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 22:48 | LINK Long (B28) | gain prévu trop faible | ▁█▄▇ | 🔴 -0.92 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 22:47 | PENGU Long (B28) | confirmation absente | ▇█▄▁ | 🔴 -6.12 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
+| 01/01 22:47 | ETH Long (B28) | gain prévu trop faible | ▂█▁▂ | 🔴 -1.86 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 22:41 | AAVE Long (B28) | stratégie non validée sur cette crypto | █▅▁▁ | 🔴 -13.33 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 22:41 | LINK Long (B28) | gain prévu trop faible | ██▂▁ | 🔴 -9.11 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 22:40 | ICP Short (banc) | confirmation absente | ▁▁▂▃▅▆█ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
@@ -102,8 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 22:18 | CAKE Long (banc) | signal un peu trop faible | ██▆▆▅▆▆▇▆▆▅▂▁▂ | 🔴 -22.56 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 01/01 22:18 | ASTER Long (banc) | stratégie non validée sur cette crypto | ███▇▇█▇█▇▆▆▂▁▁ | 🔴 -22.02 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
 | 01/01 22:18 | XRP Long (banc) | stratégie pas encore admise | █▇▇▆▆▆▆█▇▆▆▃▁▁ | 🔴 -21.87 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 22:18 | CAKE Long (banc) | stratégie non validée sur cette crypto | ██▆▆▅▆▆▇▆▆▅▂▁▂ | 🔴 -22.01 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 22:18 | XRP Long (banc) | stratégie pas encore admise | █▇▇▆▆▆▆█▇▆▆▃▁▂ | 🔴 -21.32 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 22:18 | ASTER Long (B27) | stratégie non validée sur cette crypto | ███▇▇█▇█▇▆▇▃▁▁ | 🔴 -25.57 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
-| 01/01 22:18 | XRP Long (B27) | gain prévu trop faible | █▇▇▆▆▇▇█▇▆▆▃▁▁ | 🔴 -25.42 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 22:17 | TIA Long (banc) | signal un peu trop faible | █▂▁ | 🔴 -23.43 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
