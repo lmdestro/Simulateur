@@ -1,12 +1,12 @@
 # Conscience du bot
 
-196 trades vécus, 105 échecs expliqués, 0 règles en vigueur.
+199 trades vécus, 107 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Sur ses 26 dernières prévisions, il promettait **+0.017 %** par trade et a obtenu **+0.010 %**.
-Confiance qu'il s'accorde : **58 %**. Il réduit toutes ses prévisions d'autant.
+Sur ses 27 dernières prévisions, il promettait **+0.017 %** par trade et a obtenu **+0.013 %**.
+Confiance qu'il s'accorde : **69 %**. Il réduit toutes ses prévisions d'autant.
 
 Mode actuel : **il joue avec de l'argent**.
 
@@ -20,6 +20,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 06:16 | BTC Long | -3.51 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était trop calme ; peu de volume derrière le mouvement |  |
+| 06:14 | BTC Short | -0.15 $ | il était en gain (+0.03 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme ; peu de volume derrière le mouvement |  |
 | 06:07 | BTC Short | -3.92 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était trop calme ; peu de volume derrière le mouvement | bonne sortie, ça a encore baissé contre lui |
 | 05:59 | ETH Long | -0.30 $ | il était en gain (+0.03 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais ; le marché était trop calme | sorti trop tôt |
 | 05:49 | BTC Short | -3.65 $ | le prix a à peine bougé en sa faveur ; le marché était trop calme | sortie correcte |
@@ -118,8 +120,6 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | 15:08 | ETH Long | -0.70 $ | le prix a à peine bougé en sa faveur | sorti trop tôt |
 | 15:04 | BTC Long | -10.04 $ | le prix est parti du mauvais côté dès l'entrée | sorti trop tôt |
 | 14:59 | ETH Long | -0.82 $ | il était en gain (+0.05 % du prix) et l'a rendu | bonne sortie, ça a encore baissé contre lui |
-| 14:58 | ETH Short | -1.86 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
-| 14:57 | BTC Short | -0.39 $ | le prix a à peine bougé en sa faveur ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
 
 ## Ce qui a changé dans sa tête
 
