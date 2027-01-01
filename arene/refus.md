@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-921 refus suivis jusqu'au bout : 426.0 auraient gagné, 495.0 auraient perdu. 80 encore suivis.
+923 refus suivis jusqu'au bout : 426.0 auraient gagné, 497.0 auraient perdu. 78 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,9 +8,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 298 | 136.0 | +0.04 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 299 | 136.0 | +0.04 % | ➖ ça ne change presque rien |
 | filtre de volume | 278 | 149.0 | +0.21 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 221 | 95.0 | -0.01 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 222 | 95.0 | -0.02 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
 | confirmation absente | 43 | 20.0 | -0.01 % | ➖ ça ne change presque rien |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -26,6 +26,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 12:33 | TIA Short (banc) | signal un peu trop faible | ██▇▂▃▁ | 🔴 -22.90 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 12:32 | TIA Short (B28) | stratégie non validée sur cette crypto | █▆▅▁▁ | 🔴 -24.00 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 12:24 | TIA Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▅▆▅▄▃▃▃▅▄▆█▄█ | 🟢 +45.26 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 01/01 12:22 | NEAR Long (banc) | stratégie non validée sur cette crypto | █▆▁▁ | 🔴 -22.59 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume fort |
 | 01/01 12:20 | ICP Short (B27) | signal un peu trop faible | ▇▆█▇▆▇▆▆▅▃▃▄▄▃▂▁ | 🔴 -26.91 $ | il a d'abord donné +0.23 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
@@ -104,5 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 10:35 | ZAMA Long (banc) | signal un peu trop faible | ▂▁▂▂▅▄▅▅██ | 🟢 +32.25 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 31/12 10:34 | STRK Short (banc) | stratégie non validée sur cette crypto | █▅▇▇▁▂ | 🔴 -18.67 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
 | 31/12 10:34 | STRK Short (banc) | filtre de volume | █▄▆▆▁▁ | 🔴 -22.54 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
-| 31/12 10:31 | JST Long (B26) | stratégie non validée sur cette crypto | ▂▁▁▂▁▂▁█▇▆▆▄▆▄▆█ | 🟢 +44.47 $ | il a d'abord reculé de 0.75 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
-| 31/12 10:29 | ZAMA Long (banc) | signal un peu trop faible | █▄█▁ | 🔴 -19.21 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
