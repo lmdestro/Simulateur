@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1043 refus suivis jusqu'au bout : 469.0 auraient gagné, 574.0 auraient perdu. 88 encore suivis.
+1046 refus suivis jusqu'au bout : 471.0 auraient gagné, 575.0 auraient perdu. 85 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,10 +9,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 350 | 156.0 | +0.02 % | ➖ ça ne change presque rien |
-| filtre de volume | 316 | 157.0 | +0.14 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 241 | 102.0 | -0.01 % | ➖ ça ne change presque rien |
+| filtre de volume | 317 | 158.0 | +0.14 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 242 | 103.0 | -0.01 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 55 | 23.0 | -0.14 % | ⏳ trop tôt (9/12 moments) |
-| confirmation absente | 53 | 27.0 | +0.13 % | ➖ ça ne change presque rien |
+| confirmation absente | 54 | 27.0 | +0.11 % | ➖ ça ne change presque rien |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -26,6 +26,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 15:37 | WIF Short (banc) | signal un peu trop faible | ▂▁▄▇▅▄▃▆▆██▅▅▃▃█ | 🟢 +9.33 $ | il est monté à +1.24 %, puis en a rendu une partie ; contre la tendance, marché calme, volume fort |
+| 01/01 15:37 | AVAX Short (banc) | filtre de volume | ▆▃▃▃▂▂▂▁▂▃▂▂▂▂▃█ | 🟢 +9.05 $ | il a d'abord reculé de 0.84 % avant de repartir du bon côté ; contre la tendance, marché calme, volume normal |
+| 01/01 15:35 | LINK Long (banc) | confirmation absente | ██▄▂▁ | 🔴 -22.47 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume normal |
 | 01/01 15:34 | INJ Long (banc) | stratégie non validée sur cette crypto | ██▂▁ | 🔴 -22.64 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
 | 01/01 15:34 | PUMP Short (banc) | stratégie non validée sur cette crypto | ▁▂▂▁▅██ | 🟢 +36.30 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 01/01 15:34 | ENA Long (banc) | stratégie non validée sur cette crypto | █▆▁▂ | 🔴 -19.23 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
@@ -103,6 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 14:32 | QNT Short (banc) | filtre de volume | ▅▆▇▇███▇▇▇▆▅▆▆▅▁ | 🔴 -20.15 $ | il a d'abord donné +0.58 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 01/01 14:32 | QNT Short (banc) | filtre de volume | ▅▆▇▇███▇▇▇▆▅▆▆▆▁ | 🔴 -21.73 $ | il a d'abord donné +0.58 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 01/01 14:30 | AVAX Short (banc) | filtre de volume | ██▅▅▄▃▃▄▄▄▅▅▃▃▂▁ | 🔴 -22.54 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume normal |
-| 01/01 14:30 | AVAX Short (banc) | filtre de volume | ██▅▅▄▃▃▄▄▄▅▄▃▂▂▁ | 🔴 -21.94 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume normal |
-| 01/01 14:30 | AVAX Short (banc) | filtre de volume | ██▄▄▃▃▂▃▃▃▄▄▃▂▁▁ | 🔴 -19.81 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume normal |
-| 01/01 14:30 | AVAX Short (banc) | filtre de volume | ██▄▄▄▃▃▄▄▄▄▄▃▂▂▁ | 🔴 -21.39 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume normal |
