@@ -5,10 +5,10 @@
 
 ## Se connaît-il bien ?
 
-Sur ses 39 dernières prévisions, il promettait **+0.017 %** par trade et a obtenu **+0.004 %**.
-Confiance qu'il s'accorde : **33 %**. Il réduit toutes ses prévisions d'autant.
+Sur ses 40 dernières prévisions, il promettait **+0.016 %** par trade et a obtenu **+0.014 %**.
+Confiance qu'il s'accorde : **83 %**. Il réduit toutes ses prévisions d'autant.
 
-Mode actuel : **entraînement sans argent, le temps de redevenir fiable**.
+Mode actuel : **il joue avec de l'argent**.
 
 C'est sa mémoire : il note pourquoi il perd, en tire des règles, puis vérifie qu'elles étaient justes.
 
@@ -123,6 +123,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 ## Ce qui a changé dans sa tête
 
+- 09:21 : Mes prévisions sont redevenues fiables (40 %). Je rejoue avec de l'argent.
 - 07:35 : Je me trompe trop : mes promesses ne tiennent plus (0 %). Je continue sans argent jusqu'à redevenir fiable.
 - 05:45 : Mes prévisions sont redevenues fiables (47 %). Je rejoue avec de l'argent.
 - 15:50 : Je me trompe trop : mes promesses ne tiennent plus (0 %). Je continue sans argent jusqu'à redevenir fiable.
