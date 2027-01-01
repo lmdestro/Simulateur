@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1184 refus suivis jusqu'au bout : 522.0 auraient gagné, 662.0 auraient perdu. 46 encore suivis.
+1185 refus suivis jusqu'au bout : 523.0 auraient gagné, 662.0 auraient perdu. 56 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 419 | 177.0 | -0.05 % | ➖ ça ne change presque rien |
-| filtre de volume | 345 | 171.0 | +0.12 % | ➖ ça ne change presque rien |
+| filtre de volume | 346 | 172.0 | +0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 272 | 115.0 | -0.04 % | ➖ ça ne change presque rien |
 | confirmation absente | 62 | 30.0 | +0.05 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 57 | 25.0 | -0.11 % | ⏳ trop tôt (10/12 moments) |
@@ -27,6 +27,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 21:00 | ADA Short (banc) | filtre de volume | ▁▂▃▃▃▅█████▇▇▅▇▇ | 🟢 +15.87 $ | il est monté à +1.06 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
 | 01/01 20:48 | LTC Short (B27) | gain prévu trop faible | ▅▃▂▁▁▂▃▆▆█▇▇██▇▆ | 🔴 -1.13 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché calme, volume fort |
 | 01/01 20:44 | ENA Short (banc) | filtre de volume | ▅▇▆██▅▇▆▇▇▅▄▇▅▃▁ | 🔴 -20.55 $ | il a d'abord donné +0.67 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
 | 01/01 20:43 | QNT Short (banc) | stratégie non validée sur cette crypto | ▄▄▅███▇▅▆▄▆▄▁▁ | 🔴 -23.38 $ | il a d'abord donné +0.91 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
@@ -106,4 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 17:18 | STRK Short (banc) | confirmation absente | █▆▅▁▄ | 🔴 -22.51 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 01/01 17:18 | WIF Short (banc) | filtre de volume | ▇█▇▆▆▆▇▇▇▇██▇█▇▁ | 🔴 -33.21 $ | il a d'abord donné +0.35 %, puis s'est retourné ; avec la tendance, marché calme, volume fort |
 | 01/01 17:18 | ENA Short (banc) | signal un peu trop faible | ▅▆▆▅▃▄▇▅▇▇▇█▇▇▅▁ | 🔴 -33.16 $ | il a d'abord donné +0.74 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
-| 01/01 17:17 | ENA Short (B28) | signal un peu trop faible | ▅▅▅▄▂▃▆▄▆▆▇█▇▇▄▁ | 🔴 -24.26 $ | il a d'abord donné +0.73 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
