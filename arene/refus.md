@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1531 refus suivis jusqu'au bout : 567.0 auraient gagné, 964.0 auraient perdu. 124 encore suivis.
+1534 refus suivis jusqu'au bout : 570.0 auraient gagné, 964.0 auraient perdu. 121 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,9 +8,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 531 | 195.0 | -0.17 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 533 | 197.0 | -0.16 % | ➖ ça ne change presque rien |
 | filtre de volume | 425 | 180.0 | -0.04 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 336 | 128.0 | -0.16 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 337 | 129.0 | -0.15 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 108 | 28.0 | -0.45 % | ✅ il a raison de refuser |
 | confirmation absente | 74 | 32.0 | -0.04 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 29 | 0 | -0.76 % | ⏳ trop tôt (3/12 moments) |
@@ -27,6 +27,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 00:26 | MORPHO Short (banc) | signal un peu trop faible | ▂▁▁▂▁▁▂▂▃▄▃▄▆▅▄█ | 🟢 +36.28 $ | il est parti du bon côté et a tenu ; avec la tendance, marché agité, volume fort |
+| 02/01 00:26 | MORPHO Short (banc) | stratégie non validée sur cette crypto | ▁▁▂▂▂▁▃▄▃▃▅▆▅▃▅█ | 🟢 +45.26 $ | il est parti du bon côté et a tenu ; avec la tendance, marché agité, volume fort |
+| 02/01 00:25 | MORPHO Short (banc) | stratégie non validée sur cette crypto | ▁▁▂▃▂▂▃▄▄▃▅▇▅▆▅█ | 🟢 +36.61 $ | il est parti du bon côté et a tenu ; avec la tendance, marché agité, volume fort |
 | 02/01 00:21 | XPL Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▁▂▃▅▄▃▃▃▂▇▇▇█ | 🟢 +33.24 $ | il est monté à +1.55 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 02/01 00:21 | XPL Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▁▂▃▅▄▃▃▃▂▇▇▇█ | 🟢 +33.22 $ | il est monté à +1.55 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 02/01 00:21 | XPL Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▁▂▃▄▄▂▃▂▂▇▆▇█ | 🟢 +36.04 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
@@ -104,6 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 23:42 | AAVE Long (B28) | confirmation absente | ▅▅██████▇▆▆▆█▆▅▁ | 🔴 -23.42 $ | il a d'abord donné +0.84 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 23:42 | TAO Long (B28) | confirmation absente | ▄▄████▇▆▆▆▅▃▆▅▅▁ | 🔴 -24.10 $ | il a d'abord donné +1.12 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 01/01 23:42 | PYTH Long (banc) | stratégie non validée sur cette crypto | ▄▄▃▇▇█▆▇▅▅▄▅▆▅▅▁ | 🔴 -23.31 $ | il a d'abord donné +0.89 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 01/01 23:42 | VIRTUAL Long (banc) | stratégie non validée sur cette crypto | ▇▇▆▆▅▅█████▆▅▆▅▁ | 🔴 -33.11 $ | il a d'abord donné +0.32 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 01/01 23:42 | PYTH Long (banc) | stratégie non validée sur cette crypto | ▅▅▄▇▇█▇█▆▅▅▅▆▅▆▁ | 🔴 -29.74 $ | il a d'abord donné +0.88 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 01/01 23:42 | VIRTUAL Long (banc) | stratégie non validée sur cette crypto | ▅▅▅▅▅▇████▆▅▄▆▅▁ | 🔴 -22.68 $ | il a d'abord donné +0.66 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
