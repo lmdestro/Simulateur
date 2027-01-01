@@ -1,5 +1,6 @@
 """Trois joueurs sur les vrais lancements de Pump.fun, avec 109 $ fictifs chacun.
-Copie : les quatre portes du post Facebook. Notre bot : il apprend de ce qu'il observe. Hasard : il achète n'importe quoi au même moment que la copie."""
+Copie : les quatre portes du post Facebook. Notre bot : il apprend de ce qu'il observe. Hasard : il achète n'importe quoi au même moment que la copie.
+Règle de Jerome : acheter à 50 détenteurs, revendre à 100 ; jouée telle quelle, puis avec un stop."""
 import asyncio, datetime as dt, json, math, os, random, signal, statistics, subprocess, time, urllib.request
 from collections import deque
 from pathlib import Path
@@ -15,7 +16,10 @@ AGES = (30, 60, 120, 300)
 SUPPLY, VENDABLE = 1e15, 793.1e12
 # sorties : stop, palier où il vend la moitié, recul depuis le sommet, durée maximale
 SORTIES = {"post": (.09, .50, .20, 1800), "court": (.25, .40, .20, 300), "large": (.45, 1.0, .35, 1800)}
-JOUEURS = {"copie": "Copie du post", "nous": "Notre bot", "hasard": "Hasard"}
+AGE_MAX = 180                                 # et le jeton doit avoir été lancé il y a 3 minutes au maximum
+ENTREE, SORTIE, STOP = 50, 100, .30          # règle de Jerome : nombre de détenteurs à l'achat, à la vente, et stop de la seconde version
+PLACES = {"regle": 10, "regle_stop": 10}
+JOUEURS = {"regle": "Ta règle 50 → 100", "regle_stop": "Ta règle + stop 30 %", "copie": "Copie du post", "nous": "Notre bot", "hasard": "Hasard"}
 NOMS = ["acheteurs", "achats 30 s", "part de ventes", "argent entré", "remplissage", "hausse 30 s", "recul du sommet", "part du créateur", "créateur a vendu", "achats groupés", "part des 10 plus gros", "bons portefeuilles",
         "lancements du créateur", "accélération", "taille des achats", "âge", "prix"]
 BXL = ZoneInfo("Europe/Brussels")
@@ -26,12 +30,12 @@ def quand(t, f="%d/%m %H:%M"):
 
 
 class Jeton:
-    __slots__ = "m sym createur t0 t vs vj rj slot frais qui L sommet pas bundle nb".split()
+    __slots__ = "m sym createur t0 t vs vj rj slot frais qui L sommet pas bundle nb det".split()
 
     def __init__(s, e, now):
         s.m, s.sym, s.createur, s.t0, s.t = e["m"], e["sym"][:14], e["createur"], now, now
         s.vs, s.vj, s.rj, s.slot, s.frais = e["vs"], e["vj"], e["rj"], 0, .0125
-        s.qui, s.L, s.sommet, s.pas, s.bundle, s.nb = {}, deque(maxlen=3000), s.prix, 0, 0.0, 0
+        s.qui, s.L, s.sommet, s.pas, s.bundle, s.nb, s.det = {}, deque(maxlen=3000), s.prix, 0, 0.0, 0, 0
 
     @property
     def prix(s):
@@ -39,12 +43,14 @@ class Jeton:
 
     def trade(s, e, slot, now):
         w = s.qui.setdefault(e["qui"], [0.0, 0.0, 0])            # SOL dépensés, SOL reçus, jetons détenus
+        avant = w[2] > 1e6                                       # détenteur : au moins un jeton entier
         if e["achat"]:
             w[0] += e["sol"] * (1 + e["frais"]); w[2] += e["jet"]
             if now - s.t0 < 1.5 and e["qui"] != s.createur:
                 s.bundle += e["jet"] / SUPPLY
         else:
             w[1] += e["sol"] * (1 - e["frais"]); w[2] -= e["jet"]
+        s.det += (w[2] > 1e6) - avant
         s.L.append((now, e["sol"], e["achat"], e["qui"]))
         s.nb += 1
         s.t = now
@@ -76,8 +82,11 @@ class Place:
 
     def decider(s, now):
         """(part à vendre, raison) ou None."""
-        stop, palier, recul, duree = SORTIES[s.regle]
         p, j = s.j.prix, s.j
+        if s.qui in PLACES:
+            return ((1, "100 détenteurs") if j.det >= SORTIE else (1, "courbe remplie") if j.rempli() >= .97 else (1, "stop") if s.qui == "regle_stop" and p <= s.prix * (1 - STOP)
+                    else (1, "jeton mort") if now - j.t > 420 else (1, "durée") if now - s.t > 2700 else None)
+        stop, palier, recul, duree = SORTIES[s.regle]
         s.haut = max(s.haut, p)
         if j.rempli() >= .97:
             return 1, "courbe remplie"
@@ -125,7 +134,11 @@ class Bot:
         j = s.jetons.get(e["m"])
         if j is None or not e["vs"]:
             return
+        avant = j.det
         j.trade(e, slot, now)
+        if avant < ENTREE <= j.det and now - j.t0 <= AGE_MAX and j.rempli() < .9:
+            for k in PLACES:
+                s.demander(k, j, "detenteurs", None, now)
         for P in (*s.places.values(), s.echos.get(j.m, {})):
             for k, p in list(P.items()):
                 if p.j is j:
@@ -212,7 +225,7 @@ class Bot:
         return s.comptes[k]["solde"] + sum((p.recu + p.j.vendre(p.jet)) * s.solusd for p in s.places[k].values())
 
     def demander(s, k, j, regle, x, now):
-        if s.fini or j.m in s.places[k] or any(o[1] == k and o[2] is j for o in s.ordres) or len(s.places[k]) + sum(o[1] == k for o in s.ordres) >= OUVERTS or any(t["m"] == b58(j.m) for t in s.comptes[k]["trades"][-50:]):
+        if s.fini or j.m in s.places[k] or any(o[1] == k and o[2] is j for o in s.ordres) or len(s.places[k]) + sum(o[1] == k for o in s.ordres) >= PLACES.get(k, OUVERTS) or any(t["m"] == b58(j.m) for t in s.comptes[k]["trades"][-50:]):
             return False
         s.ordres.append((now + DELAI + max(0.0, s.retard()), k, j, regle, x, j.prix))
         return True
@@ -363,8 +376,8 @@ class Bot:
             O.append(f"**Il n'achète pas encore.** Sur les jetons récents qu'il n'avait pas étudiés, son meilleur choix donne {M['gain'] * 100:+.1f} % par trade en {M['n']} essais : pas assez solide. Acheter tout donnerait {M['tous'] * 100:+.1f} %. {e} essais notés.")
         V = [(k, p) for k in JOUEURS for p in s.places[k].values()]
         O += ["", "## Trades ouverts", ""]
-        O += ["| Joueur | Jeton | Misé | PNL |", "|---|---|---|---|"] + [f"| {JOUEURS[k]} | {s.propre(p.j.sym)} | {p.sol * s.solusd:.0f} $ | {d((p.recu + p.j.vendre(p.jet) - p.sol) * s.solusd)} |" for k, p in V] if V else ["Aucun."]
-        T = sorted((({**t, "k": k}) for k in JOUEURS for t in s.comptes[k]["trades"]), key=lambda t: -t["t"])[:12]
+        O += ["| Joueur | Jeton | Misé | PNL |", "|---|---|---|---|"] + [f"| {JOUEURS[k]} | {s.propre(p.j.sym)}{f" ({p.j.det} détenteurs)" if k in PLACES else ""} | {p.sol * s.solusd:.0f} $ | {d((p.recu + p.j.vendre(p.jet) - p.sol) * s.solusd)} |" for k, p in V] if V else ["Aucun."]
+        T = sorted((({**t, "k": k}) for k in JOUEURS for t in s.comptes[k]["trades"]), key=lambda t: -t["t"])[:20]
         if T:
             O += ["", "## Derniers trades fermés", "", "| Heure | Joueur | Jeton | PNL | Tenu | Pourquoi |", "|---|---|---|---|---|---|"]
             O += [f"| {quand(t['t'], '%H:%M')} | {JOUEURS[t['k']]} | {s.propre(t['sym'])} | {d(t['gain'])} ({t['gain'] / t['mise'] * 100:+.0f} %) | {t['tenu'] / 60:.1f} min | {t['raison']} |" for t in T]
@@ -378,7 +391,7 @@ class Bot:
 
     def details(s, flux=None):
         O = ["# Détails", "", "## Comment c'est compté", "", f"- Vrais échanges de Pump.fun, lus sur la blockchain avec environ {s.retard():.1f} s de retard.", f"- Chaque ordre part {DELAI} s après la décision, plus ce retard. Si le prix a pris plus de {GLISSE * 100:.0f} % entre-temps, l'achat échoue.",
-             f"- Frais de Pump.fun : environ 1,25 % à l'achat et à la vente, plus {TX} SOL de réseau par ordre.", "- Mise : 10 % du solde, 50 $ au maximum pour ne pas bouger le prix, 5 trades ouverts au maximum.", "- Un jeton est revendu avant de quitter Pump.fun pour PumpSwap : les très gros gains d'après ne sont pas comptés.", "- Tout est revendu à chaque changement de session, environ toutes les 5 heures.", ""]
+             f"- Frais de Pump.fun : environ 1,25 % à l'achat et à la vente, plus {TX} SOL de réseau par ordre.", "- Mise : 10 % du solde, 50 $ au maximum pour ne pas bouger le prix, 5 trades ouverts au maximum (10 pour ta règle).", f"- Ta règle : achat quand un jeton lancé depuis {AGE_MAX // 60} minutes au plus atteint {ENTREE} détenteurs, vente à {SORTIE}. S'il n'y arrive jamais, vente après 7 minutes sans aucun échange, après 45 minutes, ou juste avant qu'il quitte Pump.fun.", "- Un jeton est revendu avant de quitter Pump.fun pour PumpSwap : les très gros gains d'après ne sont pas comptés.", "- Tout est revendu à chaque changement de session, environ toutes les 5 heures.", ""]
         a, b, c, e, f = s.portes
         O += ["## Les quatre portes du post", "", "Jetons avec au moins 10 acheteurs après 30 secondes, et la porte qui les arrête.", "", "| Porte | Éliminés |", "|---|---|", f"| 1. Créateur qui garde trop ou qui a vendu | {a} |", f"| 2. Achats groupés au lancement | {b} |", f"| 3. Pas assez de gros ou de bons portefeuilles | {c} |", f"| 4. Volume qui n'accélère pas | {e} |", f"| **Achats demandés** | {f} |", "",
               f"{s.recent[-1] if s.recent else 0} bons portefeuilles repérés sur {len(s.porte)} suivis.", "", "## Pourquoi les trades se ferment", "", "| Joueur | Raison | Nombre | Résultat |", "|---|---|---|---|"]
