@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [01/01 à 22:33 : le Bitcoin et les autres cryptos](2027-01-01_22h33.md)
 - [01/01 à 21:23 : la volatilité](2027-01-01_21h23.md)
 - [01/01 à 20:21 : le volume et le flux d'ordres](2027-01-01_20h21.md)
 - [01/01 à 19:21 : le retour après un excès](2027-01-01_19h21.md)
@@ -43,6 +44,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 10-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier. | jouer contre (écart au Bitcoin 60 min et VWAP 120 min) | 0 % | 0 % |
 | ❌ réfutée | Identifier les sorties de calme sur 30 minutes et les confirmer sur une plus grande période de 120 minutes. Jouer contre ces signaux pour maximiser la performance tout en minimiszą | jouer contre (RSI 60 min et VWAP 120 min) | 0 % | 0 % |
 | ❌ réfutée | Identifier les sorties de calme sur 30 minutes et les confirmer sur une plus grande période de 120 minutes. Jouer contre ces signaux pour maximiser la performance tout en minimiszą | jouer contre (moyennes mobiles 5 min et VWAP 120 min) | 0 % | 0 % |
 | ❌ réfutée | Identifier les sorties de calme sur 30 minutes et les confirmer sur une plus grande période de 120 minutes. Jouer contre ces signaux pour maximiser la performance tout en minimiszą | jouer contre (bougie englobante 30 min et VWAP 120 min) | 0 % | 0 % |
@@ -102,4 +104,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Attendre une accélération de la volatilité pour générer des signaux de trade, en utilisant des indicateurs comme la VIX. | jouer contre (accélération 5 min ou VWAP 30 min) | 0 % | 0 % |
 | ❌ réfutée | Intégrer des indicateurs de volume et de tendance pour filtrer les signaux en période de forte volatilité. | jouer contre (repli dans la tendance 60 min ou moyennes mobiles 120 min) | 0 % | 0 % |
 | ❌ réfutée | Simplifier la stratégie en utilisant le volume bas et l'indicateur RSI. | suivre (flux d'ordres 600 min et RSI 5 min) | 0 % | 0 % |
-| ❌ réfutée | Intégrer l'indicateur RSI pour détecter les conditions de surachat/vente. | suivre (VWAP 60 min et RSI 60 min) | 0 % | 0 % |

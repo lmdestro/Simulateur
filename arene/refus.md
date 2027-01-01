@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1360 refus suivis jusqu'au bout : 537.0 auraient gagné, 823.0 auraient perdu. 127 encore suivis.
+1362 refus suivis jusqu'au bout : 537.0 auraient gagné, 825.0 auraient perdu. 125 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -13,8 +13,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | signal un peu trop faible | 306 | 119.0 | -0.12 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 87 | 25.0 | -0.37 % | ⏳ trop tôt (11/12 moments) |
 | confirmation absente | 64 | 30.0 | +0.03 % | ➖ ça ne change presque rien |
+| gain prévu trop faible | 12 | 0 | -0.78 % | ⏳ trop tôt (2/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
-| gain prévu trop faible | 10 | 0 | -0.92 % | ⏳ trop tôt (2/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
 | déjà un trade sur cette crypto | 2 | 0 | -0.65 % | ⏳ trop tôt (1/12 moments) |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 22:34 | DOGE Long (B28) | gain prévu trop faible | ▃▁▇█ | 🔴 -1.24 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 22:32 | ETH Long (B28) | gain prévu trop faible | ▂█▁▄ | 🔴 -1.41 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 22:25 | SOL Long (banc) | stratégie pas encore admise | █▆▃▃▄▆▆▄▁▃▁ | 🔴 -23.09 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 22:25 | SOL Long (banc) | stratégie pas encore admise | █▆▃▃▄▆▆▄▁▃▁ | 🔴 -22.51 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 22:25 | SOL Long (banc) | stratégie pas encore admise | █▆▃▃▄▆▆▃▁▃▁ | 🔴 -21.91 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 22:17 | BNB Long (banc) | filtre de volume | █▇▆▅▅▆▆▇▆▆▆▁▂ | 🔴 -21.98 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 01/01 22:17 | BTC Long (banc) | stratégie pas encore admise | █▆▆▅▅▅▅▆▅▅▅▁▃ | 🔴 -21.71 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 01/01 22:17 | ASTER Long (banc) | stratégie non validée sur cette crypto | ███▇▇█▇█▇▅▆▁▁ | 🔴 -19.89 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
-| 01/01 22:17 | BNB Long (banc) | filtre de volume | █▇▆▅▅▆▆▇▆▆▆▁▃ | 🔴 -19.85 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 22:17 | XRP Long (banc) | stratégie pas encore admise | █▇▇▆▆▆▆▇▇▅▅▁▁ | 🔴 -19.75 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
