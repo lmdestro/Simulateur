@@ -216,5 +216,43 @@ def _(D):
     return signe((D.var(720) > .10) & (x < -.05) & (D.h % 4 == 0), NON(D), x)
 
 
+@idee("rotation", "rotation", "Une crypto a perdu 12 % de plus que le bitcoin en 7 jours : l'acheter 3 jours.",
+      "L'argent tourne : les gérants vendent ce qui a monté pour racheter ce qui est resté en arrière.", "Elle continue de traîner derrière.", 72, 8, 96)
+def _(D):
+    x = D.var(168) - D.var(168)[D.coins.index("BTC")]
+    return signe((x < -.12) & (D.h == 0), NON(D), x)
+
+
+@idee("emballement", "emballement", "Une crypto prend 15 % en 24 h : la vendre 24 h.",
+      "L'effet de mode attire les derniers acheteurs. Ensuite les premiers encaissent leurs gains.", "La hausse continue le lendemain.", 24, 6, 48)
+def _(D):
+    x = D.var(24)
+    return signe(NON(D), (x > .15) & (D.h % 4 == 0), x)
+
+
+@idee("annonces-us", "annonces", "Fort mouvement à l'heure des chiffres économiques américains (8 h 30 à New York) : le suivre 6 h.",
+      "Les gros fonds mettent plusieurs heures à ajuster leurs positions après un chiffre.", "Même résultat si l'on entre 4 h plus tard.", 6, 3, 4)
+def _(D):
+    f = D.r1 / decale(D.atr, 1)
+    o = (D.ny == 109) & (D.vol > 1.5)
+    return signe(o & (f > 1.5), o & (f < -1.5), f)
+
+
+@idee("options-vendredi", "options", "Le vendredi après l'expiration des options (8 h UTC), suivre le premier mouvement de 4 h pendant 24 h.",
+      "Avant l'expiration, les vendeurs d'options retiennent le prix. Après, il est libéré.", "Même résultat un autre jour.", 24, 5, 48)
+def _(D):
+    x = D.var(4)
+    o = (D.jour == 5) & (D.h == 12) & np.isin(D.coins, ("BTC", "ETH"))[:, None]
+    return signe(o & (x > 0), o & (x < 0), x / D.atr)
+
+
+@idee("asie-suite", "ouvertures", "Journée américaine à plus de 3 % : suivre le même sens pendant la séance asiatique, 8 h.",
+      "Les traders asiatiques découvrent le mouvement au réveil et le prolongent.", "Même résultat si l'on entre 8 h plus tard.", 8, 4, 8)
+def _(D):
+    x = D.var(10)
+    o = D.h == 0
+    return signe(o & (x > .03), o & (x < -.03), x)
+
+
 def fiche(i):
     return {k: v for k, v in i.items() if k != "signal"}
