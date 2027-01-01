@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1149 refus suivis jusqu'au bout : 519.0 auraient gagné, 630.0 auraient perdu. 53 encore suivis.
+1153 refus suivis jusqu'au bout : 519.0 auraient gagné, 634.0 auraient perdu. 49 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,9 +8,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 398 | 177.0 | -0.01 % | ➖ ça ne change presque rien |
-| filtre de volume | 341 | 170.0 | +0.13 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 264 | 113.0 | -0.02 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 399 | 177.0 | -0.01 % | ➖ ça ne change presque rien |
+| filtre de volume | 343 | 170.0 | +0.12 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 265 | 113.0 | -0.03 % | ➖ ça ne change presque rien |
 | confirmation absente | 61 | 30.0 | +0.07 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 57 | 25.0 | -0.11 % | ⏳ trop tôt (10/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -26,6 +26,10 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 19:55 | QNT Short (B28) | stratégie non validée sur cette crypto | ▄▄▅▆▅▅▇████▆▆▆▇▁ | 🔴 -23.67 $ | il a d'abord donné +1.26 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 01/01 19:55 | JUP Long (banc) | signal un peu trop faible | ▄▅▅▅▃▃▇▆▅▇██▄▄▃▁ | 🔴 -21.75 $ | il a d'abord donné +1.42 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 01/01 19:54 | ENA Short (banc) | filtre de volume | █▇██▇▇▇▇▅▅▃▂▃▃▄▁ | 🔴 -33.11 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume fort |
+| 01/01 19:54 | ENA Short (B27) | filtre de volume | ▇▇█▇▇▇▇▇▅▄▃▁▃▃▄▁ | 🔴 -26.23 $ | il a d'abord donné +0.29 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
 | 01/01 19:53 | QNT Short (banc) | stratégie non validée sur cette crypto | ████▆▆▇▇▇▇▇▇▇█▄▁ | 🔴 -32.47 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume fort |
 | 01/01 19:49 | JUP Long (B28) | signal un peu trop faible | ▄▄▅▅▂▃▆▆▄▆██▆▅▂▁ | 🔴 -20.65 $ | il a d'abord donné +1.41 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 19:45 | NEAR Short (banc) | filtre de volume | ▁▃▁▂▃▁▃▆▃▆▆███▇█ | 🟢 +30.63 $ | il a d'abord reculé de 0.40 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
@@ -102,7 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 16:27 | HYPE Short (banc) | signal un peu trop faible | ▁▃▃▅▆▇█▇▄▅▅▄▃▃▂▁ | 🟢 +1.02 $ | il est monté à +1.09 %, puis en a rendu une partie ; avec la tendance, marché calme, volume fort |
 | 01/01 16:27 | HYPE Short (banc) | signal un peu trop faible | ▁▃▃▅▆▇█▇▄▅▅▄▃▃▂▁ | 🟢 +0.67 $ | il est monté à +1.09 %, puis en a rendu une partie ; avec la tendance, marché calme, volume fort |
 | 01/01 16:25 | NEAR Short (banc) | signal un peu trop faible | ▆▆▅▅█████▇▅▅▂▃▂▁ | 🔴 -22.78 $ | il a d'abord donné +0.29 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
-| 01/01 16:25 | NEAR Short (banc) | stratégie non validée sur cette crypto | ▇▇▆▆█████▇▆▆▃▄▃▁ | 🔴 -29.21 $ | il a d'abord donné +0.28 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
-| 01/01 16:25 | NEAR Short (banc) | stratégie non validée sur cette crypto | ▆▆▅▅█████▇▅▅▂▃▂▁ | 🔴 -22.18 $ | il a d'abord donné +0.29 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
-| 01/01 16:25 | NEAR Short (banc) | stratégie non validée sur cette crypto | ▆▆▅▅█████▇▅▅▁▃▂▁ | 🔴 -21.63 $ | il a d'abord donné +0.29 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
-| 01/01 16:25 | NEAR Short (B27) | stratégie non validée sur cette crypto | ▇▆▆▆█████▇▆▆▂▄▃▁ | 🔴 -25.73 $ | il a d'abord donné +0.29 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
