@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [01/01 à 21:23 : la volatilité](2027-01-01_21h23.md)
 - [01/01 à 20:21 : le volume et le flux d'ordres](2027-01-01_20h21.md)
 - [01/01 à 19:21 : le retour après un excès](2027-01-01_19h21.md)
 - [01/01 à 18:20 : suivre la tendance](2027-01-01_18h20.md)
