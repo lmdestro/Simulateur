@@ -67,7 +67,7 @@ class Bot:
             s.noter(f"{nom} : {e['statut']}" + (f", {e['raison']}." if e["raison"] else ", elle a réussi toutes les épreuves."))
 
     def admises(s):
-        return [n for n, e in s.epreuves.items() if e["statut"] == "admise" and n in IDEES]
+        return [n for n, e in s.epreuves.items() if e["statut"] in ("admise", "en attente") and n in IDEES]
 
     # --- Argent
     def pnl(s, p, px):
@@ -156,7 +156,7 @@ class Bot:
             L = sorted((c for c in range(len(D.coins)) if S[c, -1]), key=lambda c: -F[c, -1])
             if not L:
                 continue
-            c, admise = L[0], s.epreuves.get(nom, {}).get("statut") == "admise"
+            c, admise = L[0], nom in s.admises()
             s.proposer(nom, i, D.coins[c], int(S[c, -1]), float(D.atr[c, -1]), Q[D.coins[c]], admise, tard)
 
     def proposer(s, nom, i, coin, sens, atr, q, admise, tard):
@@ -165,7 +165,8 @@ class Bot:
         t = s.horloge()
         e, d = q[1] if sens > 0 else q[0], min(i["stop"] * atr, .25)
         cout = examen.cout(0, 1)
-        m = mur.taille(s.total(), d, cout)
+        essai = s.epreuves[nom]["statut"] == "en attente"
+        m = mur.taille(s.total(), d, cout) * (.5 if essai else 1)      # à l'essai : moitié moins de risque
         p = {"coin": coin, "sens": sens, "entree": e, "stop": e * (1 - sens * d), "t": t, "fin": s.heure + i["duree"] * 3600, "montant": m, "risque": m * (d + cout), "famille": i["famille"]}
         if tard:
             return
@@ -202,7 +203,7 @@ class Bot:
         O += ["", "## Idées qui jouent", ""]
         for n in A:
             z = s.epreuves[n]["cache"] or s.epreuves[n]["recherche"]
-            O += [f"- {'⏸️' if n in s.pauses else '🏆'} **{IDEES[n]['quoi']}** {IDEES[n]['pourquoi']} Sur des prix cachés : {z['n']} trades, {z['gagnants'] * 100:.0f} % gagnants."]
+            O += [f"- {'⏸️' if n in s.pauses else '⏳' if s.epreuves[n]['statut'] == 'en attente' else '🏆'} **{IDEES[n]['quoi']}** {IDEES[n]['pourquoi']} " + (f"À l'essai, avec moitié moins de risque : bonne sur 7 ans ({s.epreuves[n]['recherche']['n']} trades), mais trop peu de cas récents pour l'examen caché." if s.epreuves[n]['statut'] == 'en attente' else f"Sur l'année cachée : {z['n']} trades, {z['gagnants'] * 100:.0f} % gagnants.")]
         O += ([] if A else ["Aucune pour l'instant."]) + ["", f"🪦 [Les {len(s.epreuves) - len(A)} idées refusées, et pourquoi](idees.md)"]
         return "\n".join(O) + "\n"
 

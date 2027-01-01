@@ -90,7 +90,7 @@ def recherche(D, idee):
     R = parcours(D, idee, E, DEBUT, lim)
     z = chiffres(R)
     z["tiers"] = [chiffres([r for r in R if DEBUT + (lim - DEBUT) * k / 3 <= r[0] < DEBUT + (lim - DEBUT) * (k + 1) / 3])["moyenne"] for k in range(3)]
-    z["jumeaux"] = [(lambda q: (q["moyenne"], q["n"]))(chiffres(parcours(D, idee, jumeau(E, k, idee["duree"]), DEBUT, lim))) for k in (-idee["jumeau"], idee["jumeau"])]
+    z["jumeaux"] = [(lambda q: (q["moyenne"], q["n"]))(chiffres(parcours(D, idee, jumeau(E, k, idee["duree"]), DEBUT, lim))) for k in (idee["jumeau"],)]      # seulement plus tard : un jumeau avancé profite du mouvement qui a déclenché le signal
     g = np.random.default_rng(zlib.crc32(idee["nom"].encode()))
     sup = 0
     for _ in range(200):                                  # mêmes cryptos, mêmes sens, heures tirées au sort
