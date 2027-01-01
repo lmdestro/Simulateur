@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1091 refus suivis jusqu'au bout : 495.0 auraient gagné, 596.0 auraient perdu. 56 encore suivis.
+1093 refus suivis jusqu'au bout : 496.0 auraient gagné, 597.0 auraient perdu. 68 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 375 | 167.0 | +0.00 % | ➖ ça ne change presque rien |
 | filtre de volume | 330 | 166.0 | +0.14 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 247 | 107.0 | -0.01 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 249 | 108.0 | -0.01 % | ➖ ça ne change presque rien |
 | confirmation absente | 56 | 28.0 | +0.09 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 55 | 23.0 | -0.14 % | ⏳ trop tôt (9/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -26,6 +26,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 17:02 | AAVE Long (banc) | signal un peu trop faible | ▁▁▃▂▂▃▃▄▅▆▅▆▇▆▇█ | 🟢 +33.18 $ | il a d'abord reculé de 0.48 % avant de repartir du bon côté ; contre la tendance, marché calme, volume fort |
+| 01/01 17:02 | AAVE Short (B28) | signal un peu trop faible | ▄█▆▅▆▆▅▅▄▂▃▃▃▃▂▁ | 🔴 -23.43 $ | il a d'abord donné +1.01 %, puis s'est retourné ; avec la tendance, marché calme, volume fort |
 | 01/01 16:46 | PUMP Short (banc) | filtre de volume | ▁▂▂▂▂▁▃▃▃▃▄▄▄▆▇█ | 🟢 +36.62 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 01/01 16:46 | TRX Short (banc) | stratégie non validée sur cette crypto | █▇▇▇▆▃▃▂▂▁ | 🔴 -23.32 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
 | 01/01 16:46 | PENGU Long (banc) | confirmation absente | ▅▄▅█▇▅▃▁▁▂▃▃▃▁▂▁ | 🔴 -22.66 $ | il a d'abord donné +0.71 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
@@ -104,5 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 15:33 | JUP Short (B27) | stratégie non validée sur cette crypto | ▂▁▁▃▅▄▄██ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; avec la tendance, marché calme, volume fort |
 | 01/01 15:33 | SEI Long (banc) | stratégie non validée sur cette crypto | ▇▆▇██▇▆▇▇▇███▆▄▁ | 🔴 -32.76 $ | il a d'abord donné +0.43 %, puis s'est retourné ; avec la tendance, marché calme, volume fort |
 | 01/01 15:33 | SEI Short (B27) | signal un peu trop faible | ▁▃▃▁▁▁▃▁▁▂▁▁▂▃▄█ | 🟢 +33.15 $ | il est monté à +1.55 %, puis en a rendu une partie ; contre la tendance, marché calme, volume fort |
-| 01/01 15:33 | APT Short (banc) | confirmation absente | ▃▃▃▂▂▃▁▂▃▂▂▂▁▁▃█ | 🟢 +36.21 $ | il a d'abord reculé de 0.83 % avant de repartir du bon côté ; contre la tendance, marché calme, volume fort |
-| 01/01 15:30 | ADA Short (banc) | confirmation absente | ▁▁▄▄▃▄▅▅▅▆▅▅▅▅▆█ | 🟢 +33.21 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
