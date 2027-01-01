@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1191 refus suivis jusqu'au bout : 524.0 auraient gagné, 667.0 auraient perdu. 49 encore suivis.
+1193 refus suivis jusqu'au bout : 524.0 auraient gagné, 669.0 auraient perdu. 47 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 420 | 177.0 | -0.05 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 422 | 177.0 | -0.06 % | ➖ ça ne change presque rien |
 | filtre de volume | 349 | 172.0 | +0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 274 | 116.0 | -0.04 % | ➖ ça ne change presque rien |
 | confirmation absente | 62 | 30.0 | +0.05 % | ➖ ça ne change presque rien |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 21:20 | KMNO Long (banc) | stratégie non validée sur cette crypto | ▇█▃▇▂▃▃▄▄▄▆▆▆██▁ | 🔴 -18.36 $ | il a d'abord donné +0.27 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
+| 01/01 21:20 | KMNO Long (banc) | stratégie non validée sur cette crypto | ▇█▃▇▂▃▃▄▄▄▆▆▆██▁ | 🔴 -18.11 $ | il a d'abord donné +0.28 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 01/01 21:15 | KMNO Long (banc) | stratégie non validée sur cette crypto | ▇█▄▆▅▂▄▅▃▂▇▆▅▅█▁ | 🔴 -19.43 $ | il a d'abord donné +0.28 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 01/01 21:11 | CRV Long (banc) | signal un peu trop faible | ▃▆▆▄▆██▆▄▃▃▃▁▃▃▁ | 🔴 -18.07 $ | il a d'abord donné +1.27 %, puis s'est retourné ; sans tendance, marché calme, volume normal |
 | 01/01 21:09 | AVAX Long (banc) | filtre de volume | ▂▃▅▂▃██▆▃▁▂▅▃▃▂▁ | 🔴 -3.26 $ | il a d'abord donné +0.97 %, puis s'est retourné ; avec la tendance, marché calme, volume fort |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 18:02 | FF Short (banc) | filtre de volume | ▇▆▆▆▇██▃▃▃▄▂▁▁ | 🔴 -23.85 $ | il a d'abord donné +0.27 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
 | 01/01 17:42 | STRK Long (banc) | signal un peu trop faible | ▇▄▇▇██▄▁▂ | 🔴 -23.06 $ | il a d'abord donné +0.22 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 01/01 17:42 | STRK Long (B27) | signal un peu trop faible | ▆▅▆▆▆▆▆███▆▁▄▅▁▁ | 🔴 -25.47 $ | il a d'abord donné +0.47 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
-| 01/01 17:36 | STRK Long (banc) | signal un peu trop faible | ▆▄▅▆▆▄▆▆▆█▇▇██▆▁ | 🔴 -21.91 $ | il a d'abord donné +0.47 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
-| 01/01 17:36 | STRK Long (banc) | stratégie non validée sur cette crypto | ▅▄▅▅▅▃▅▅▆█▇▇██▆▁ | 🔴 -18.46 $ | il a d'abord donné +0.44 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
