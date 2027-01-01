@@ -37,6 +37,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Jouer contre les cryptomonnaies montrant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec un filtre de volatilité et une corrélation. | jouer contre (cassure (Donchian) 120 min et VWAP 300 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | jouer contre (cassure (Donchian) 10 min et Bollinger 60 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | jouer contre (cassure (Donchian) 10 min et VWAP 120 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec des seuils ajustés dynamiquement par rapport (j | jouer contre (chiffre rond 30 min et moyennes mobiles 10 min) | 0 % | 3 % |
@@ -96,4 +97,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Utiliser RSI 14, Ichimoku Cloud et CMF pour confirmer la direction du marché. | jouer contre (RSI 120 min plus Ichimoku 120 min) | 3 % | 0 % |
 | ❌ réfutée | Combiner des indicateurs de tendance et de volume pour confirmer la direction de la tendance et ajuster les objectifs de profit. | suivre (moyennes mobiles 120 min ou Chaikin 300 min) | 0 % | 0 % |
 | ❌ réfutée | Intégrer le volume importants (Chaikin Money Flow) pour confirmer la direction de la tendance et ajuster les objectifs de profit. | suivre (Chaikin 300 min ou moyennes mobiles 120 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser l'Ichimoku et les moyennes mobiles pour confirmer la direction de la tendance et ajuster les objectifs de profit en fonction de la volatilité. | suivre (DMI 300 min ou Ichimoku 20 min) | 0 % | 0 % |
