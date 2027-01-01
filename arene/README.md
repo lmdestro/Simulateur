@@ -1,21 +1,20 @@
-# Solde : 823.30 $
+# Solde : 817.73 $
 
-Argent libre : **779.27 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 07:33.
+Argent libre : **817.73 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 07:38.
 
-✅ Trades gagnants : **84** &nbsp; ❌ Trades perdants : **100**
+✅ Trades gagnants : **84** &nbsp; ❌ Trades perdants : **101**
 
-Gain ou perte depuis le début, remises comprises : **-170.73 $**
+Gain ou perte depuis le début, remises comprises : **-182.27 $**
 
 ## Trades ouverts
 
-| Trade | Entrée → actuel | Misé | PNL |
-|---|---|---|---|
-| **BTC** Short x100 | 49 346.85 $ → 49 400.76 $ | 50 $ | 🔴 **-5.97 $** (-12 %) |
+Aucun trade ouvert. 8 stratégies guettent sur BTC et ETH, environ 17 trades par heure attendus.
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 07:35 | **BTC** Short x100 | 🔴 **-11.54 $** (-23 %) |
 | 07:32 | **ETH** Short x100 | 🔴 **-10.53 $** (-21 %) |
 | 07:29 | **BTC** Short x100 | 🔴 **-2.35 $** (-5 %) |
 | 07:28 | **ETH** Short x100 | 🔴 **-0.05 $** (-0 %) |
@@ -25,23 +24,22 @@ Gain ou perte depuis le début, remises comprises : **-170.73 $**
 | 07:05 | **BTC** Short x100 | 🟢 **+2.79 $** (+6 %) |
 | 07:04 | **ETH** Short x100 | 🔴 **-0.49 $** (-1 %) |
 | 07:03 | **BTC** Short x100 | 🔴 **-2.38 $** (-5 %) |
-| 06:31 | **ETH** Short x100 | 🔴 **-4.63 $** (-9 %) |
 
 ## Entraînement sans argent
 
-0 apprenties, 0 trades d'essai ouverts. Terminés : 9 gagnants, 16 perdants, résultat s'ils avaient été joués : +32.59 $.
+0 apprenties, 8 trades d'essai ouverts. Terminés : 10 gagnants, 16 perdants, résultat s'ils avaient été joués : +32.84 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
+| 07:37 | BTC Short (B70) | 🟢 +0.25 $ |
 | 18:30 | ETH Short (A2) | 🟢 +14.17 $ |
 | 18:26 | ETH Short (A2) | 🔴 -4.03 $ |
 | 18:05 | BTC Short (A2) | 🟢 +5.07 $ |
 | 18:00 | BTC Short (A2) | 🔴 -4.03 $ |
 | 18:00 | BTC Short (A2) | 🔴 -4.00 $ |
-| 17:51 | ETH Short (A2) | 🟢 +14.17 $ |
 
-🧠 [Sa conscience](conscience.md) : 116 échecs expliqués, 0 règles apprises, confiance en lui 27 %.
+🧠 [Sa conscience](conscience.md) : 117 échecs expliqués, 0 règles apprises, confiance en lui 0 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 1202 suivis jusqu'au bout, 624 auraient gagné, 578 auraient perdu. 24 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 1228 suivis jusqu'au bout, 642 auraient gagné, 586 auraient perdu. 15 en cours.
 
 [Détails : historique, stratégies, corrections](details.md)

@@ -1,14 +1,14 @@
 # Conscience du bot
 
-209 trades vécus, 116 échecs expliqués, 0 règles en vigueur.
+210 trades vécus, 117 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Sur ses 30 dernières prévisions, il promettait **+0.017 %** par trade et a obtenu **+0.003 %**.
-Confiance qu'il s'accorde : **27 %**. Il réduit toutes ses prévisions d'autant.
+Sur ses 31 dernières prévisions, il promettait **+0.017 %** par trade et a obtenu **-0.005 %**.
+Confiance qu'il s'accorde : **0 %**. Il réduit toutes ses prévisions d'autant.
 
-Mode actuel : **il joue avec de l'argent**.
+Mode actuel : **entraînement sans argent, le temps de redevenir fiable**.
 
 C'est sa mémoire : il note pourquoi il perd, en tire des règles, puis vérifie qu'elles étaient justes.
 
@@ -20,9 +20,10 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 07:32 | ETH Short | -10.53 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes |  |
-| 07:29 | BTC Short | -2.35 $ | il était en gain (+0.05 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme |  |
-| 07:28 | ETH Short | -0.05 $ | il était en gain (+0.03 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme |  |
+| 07:35 | BTC Short | -11.54 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes |  |
+| 07:32 | ETH Short | -10.53 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance des 10 dernières minutes | stop trop serré, le prix est reparti du bon côté |
+| 07:29 | BTC Short | -2.35 $ | il était en gain (+0.05 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme | bonne sortie, ça a encore baissé contre lui |
+| 07:28 | ETH Short | -0.05 $ | il était en gain (+0.03 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme | bonne sortie, ça a encore baissé contre lui |
 | 07:25 | BTC Short | -4.30 $ | il était en gain (+0.03 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme | bonne sortie, ça a encore baissé contre lui |
 | 07:22 | ETH Short | -10.03 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
 | 07:15 | BTC Long | -0.96 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme | sorti trop tôt |
@@ -119,10 +120,10 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | 15:31 | BTC Short (sans argent) | -1.00 $ | il était en gain (+0.07 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; il est sorti parce que le marché se retournait |  |
 | 15:31 | ETH Short | -7.53 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | stop trop serré, le prix est reparti du bon côté |
 | 15:31 | BTC Short | -10.00 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | stop trop serré, le prix est reparti du bon côté |
-| 15:31 | BTC Short (sans argent) | -4.00 $ | il était en gain (+0.04 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes |  |
 
 ## Ce qui a changé dans sa tête
 
+- 07:35 : Je me trompe trop : mes promesses ne tiennent plus (0 %). Je continue sans argent jusqu'à redevenir fiable.
 - 05:45 : Mes prévisions sont redevenues fiables (47 %). Je rejoue avec de l'argent.
 - 15:50 : Je me trompe trop : mes promesses ne tiennent plus (0 %). Je continue sans argent jusqu'à redevenir fiable.
 
