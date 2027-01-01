@@ -1,6 +1,6 @@
 # Conscience du bot
 
-205 trades vécus, 112 échecs expliqués, 0 règles en vigueur.
+206 trades vécus, 113 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,7 +20,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 07:22 | ETH Short | -10.03 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes |  |
+| 07:25 | BTC Short | -4.30 $ | il était en gain (+0.03 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme |  |
+| 07:22 | ETH Short | -10.03 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
 | 07:15 | BTC Long | -0.96 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme | sorti trop tôt |
 | 07:04 | ETH Short | -0.49 $ | le prix est parti du mauvais côté dès l'entrée ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme | sorti trop tôt |
 | 07:03 | BTC Short | -2.38 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme | sorti trop tôt |
@@ -119,7 +120,6 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | 15:30 | BTC Short | -15.31 $ | il était en gain (+0.04 % du prix) et l'a rendu | bonne sortie, ça a encore baissé contre lui |
 | 15:30 | ETH Short | -13.53 $ | il était en gain (+0.03 % du prix) et l'a rendu | stop trop serré, le prix est reparti du bon côté |
 | 15:23 | ETH Short | -0.06 $ | il était en gain (+0.04 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais | bonne sortie, ça a encore baissé contre lui |
-| 15:14 | ETH Long | -0.94 $ | le prix a à peine bougé en sa faveur | bonne sortie, ça a encore baissé contre lui |
 
 ## Ce qui a changé dans sa tête
 
