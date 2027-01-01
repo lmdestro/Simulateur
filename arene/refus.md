@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-981 refus suivis jusqu'au bout : 531 auraient gagné, 450 auraient perdu. 4 encore suivis.
+985 refus suivis jusqu'au bout : 533 auraient gagné, 452 auraient perdu. 4 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,10 +9,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | signal un peu trop faible | 435 | 224 | -0.01 % | ➖ ça ne change presque rien |
-| déjà un trade sur cette crypto | 157 | 69 | -0.02 % | ✅ il a raison de refuser |
+| déjà un trade sur cette crypto | 160 | 70 | -0.02 % | ✅ il a raison de refuser |
 | stratégie pas encore admise | 153 | 98 | +0.00 % | ⏳ trop tôt (16/20 moments) |
 | filtre de volume | 127 | 77 | +0.01 % | ➖ ça ne change presque rien |
-| filtre de tendance | 71 | 32 | -0.01 % | ⏳ trop tôt (16/20 moments) |
+| filtre de tendance | 72 | 33 | -0.01 % | ⏳ trop tôt (17/20 moments) |
 | pause après des pertes | 21 | 17 | +0.07 % | ⏳ trop tôt (7/20 moments) |
 | confirmation absente | 17 | 14 | +0.04 % | ⏳ trop tôt (7/20 moments) |
 
@@ -22,6 +22,10 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 04:32 | ETH Long (B69) | déjà un trade sur cette crypto | ███▅▄▄▂▁ | 🔴 -4.03 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume faible |
+| 01/01 04:30 | ETH Long (B69) | déjà un trade sur cette crypto | ██▇▄▂▂▂▂▂▁▁▁ | 🔴 -2.87 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume faible |
+| 01/01 04:28 | ETH Short (B69) | filtre de tendance | ▁▅▅▅▅███▇█▇▇ | 🟢 +0.75 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume faible |
+| 01/01 04:27 | BTC Short (B61) | déjà un trade sur cette crypto | ▁▁▃▅▅▃▅▇██▆█▅▅▆▇ | 🟢 +2.76 $ | il est monté à +0.08 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 01/01 04:27 | ETH Short (B69) | filtre de tendance | ▂▇█▂▁▂▂▃▃▁▂▂ | 🔴 -0.61 $ | il a d'abord donné +0.02 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 01/01 04:26 | BTC Long (B69) | signal un peu trop faible | ▃▃▁▁▁▁█▂▂███ | 🟢 +0.48 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
 | 01/01 04:24 | ETH Short (B69) | filtre de tendance | ▁▃▃▃▃▁▁▃▄▆██ | 🟢 +1.58 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
@@ -98,7 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 02:19 | ETH Long (banc) | signal un peu trop faible | ▁▄▆▆▆▆▅▆▇███████ | 🟢 +12.51 $ | il est monté à +0.30 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 01/01 02:19 | ETH Long (banc) | stratégie pas encore admise | ▁▄▆▆▆▆▅▆▇██████▇ | 🟢 +11.19 $ | il est monté à +0.30 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 01/01 02:19 | BTC Long (banc) | stratégie pas encore admise | ▁▄▄▅▅▅▅▆▇████▇▇▆ | 🟢 +8.82 $ | il est monté à +0.27 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
-| 01/01 02:19 | ETH Long (B60) | signal un peu trop faible | ▁▄▆▆▆▆▅▆▇██████▇ | 🟢 +11.97 $ | il est monté à +0.30 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 01/01 02:18 | ETH Long (B21) | signal un peu trop faible | ▁▄▆▆▆▆▆▆▇███ | 🟢 +12.17 $ | il est monté à +0.29 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 01/01 02:18 | BTC Long (banc) | stratégie pas encore admise | ▁▄▅▅▆▆▆▆▇▇██ | 🟢 +10.92 $ | il est monté à +0.25 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
-| 01/01 02:18 | ETH Long (banc) | stratégie pas encore admise | ▁▅▆▇▇▆▆▇███ | 🟢 +10.89 $ | il est monté à +0.26 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
