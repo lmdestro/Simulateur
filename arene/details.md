@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **-150.43 $** en 133 trades, dont 63 gagnants. 12.0 h simulées.
+Résultat cumulé, toutes remises comprises : **-143.94 $** en 134 trades, dont 64 gagnants. 12.0 h simulées.
 
 ## Stratégies en jeu
 
@@ -10,10 +10,10 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 
 - **B21** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.229 %, objectif 0.259 %, suiveur 0.067 %, 5 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 1. Attendu : +0.025 % du prix par trade. Note 3.40.  Sur prix inédits : 229 trades, -0.004 % en moyenne.
 - **B60** : ✨ jouer contre (flux d'ordres 50 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.156 %, objectif 0.389 %, suiveur 0.051 %, 4 min 40 maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.032 % du prix par trade. Note 4.19.  Sur prix inédits : 272 trades, +0.001 % en moyenne.
-- **B61 ⚡** : jouer contre OBV 1 min 40 (force 2.74) ; stop 0.13 %, objectif 0.8 %, suiveur 0.12 %, 5 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : -0.004 % du prix par trade. Note -0.02.  Sur prix inédits : 292 trades, -0.002 % en moyenne.
+- **B61 ⚡** : jouer contre OBV 1 min 40 (force 2.74) ; stop 0.13 %, objectif 0.8 %, suiveur 0.12 %, 5 min maximum. Depuis son dernier réglage : 1 trades, +6.49 $. Corrections : 0. Attendu : -0.004 % du prix par trade. Note -0.02.  Sur prix inédits : 292 trades, -0.002 % en moyenne.
 - **B62 ⚡** : ✨ jouer contre ((bougie englobante 20 min moins Keltner 5 min) moins cassure (Donchian) 20 min) si volume 3 min 20 ≤ 1.8 (force 1.72), tendance 20 min ≥ 1, sort si moyennes 20 min se retourne de 1 ; stop 0.18 %, objectif 0.8 %, suiveur 0.2 %, 5 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : -0.007 % du prix par trade. Note -1.55.  Sur prix inédits : 238 trades, -0.000 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.96. 7620447 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 141, réussis : 52 (37 %). Sur un faux marché, où tout est dû à la chance : 7 sur 172 (4 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.96. 7675446 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 141, réussis : 52 (37 %). Sur un faux marché, où tout est dû à la chance : 7 sur 172 (4 %).
 
 ## Banc d'essai
 
@@ -68,7 +68,7 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Sortie | Nombre | Résultat |
 |---|---|---|
-| durée | 51 | +0.47 $ |
+| durée | 52 | +6.95 $ |
 | stop | 36 | -289.25 $ |
 | objectif | 15 | +82.59 $ |
 | stop suiveur | 23 | +59.16 $ |
@@ -161,6 +161,7 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
+| 01:32:51 | BTC Long x100 (B61) | 5.0 min | durée | -0.04 $ | 🟢 +6.49 $ |  |
 | 00:35:42 | ETH Long x100 (B52) | 2.0 min | durée | -0.02 $ | 🟢 +3.79 $ | bonne sortie, ça a encore baissé contre lui |
 | 00:33:31 | BTC Long x100 (B52) | 2.0 min | durée | -0.01 $ | 🔴 -0.95 $ | sortie correcte ; était en gain, gain rendu, à contre-tendance |
 | 00:31:51 | ETH Long x100 (B52) | 2.0 min | durée | -0.01 $ | 🟢 +1.03 $ | sortie correcte |
@@ -260,9 +261,8 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 | 15:45:32 | BTC Long x100 (B12) | 1.5 min | durée | +0.17 $ | 🔴 -3.16 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 15:44:22 | ETH Long x100 (B12) | 1.5 min | durée | -0.06 $ | 🔴 -12.08 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu |
 | 15:42:42 | BTC Long x100 (B12) | 1.5 min | durée | -0.06 $ | 🔴 -3.98 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu |
-| 15:42:31 | ETH Long x100 (B12) | 1.5 min | durée | -0.06 $ | 🔴 -3.82 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu |
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 5226 relevés, 0 erreurs. Labo : 1131104 essais réels, 1130560 sur faux marché. 
+Technique : 5526 relevés, 0 erreurs. Labo : 1186104 essais réels, 1185559 sur faux marché. 
 

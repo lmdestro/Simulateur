@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-850 refus suivis jusqu'au bout : 462 auraient gagné, 388 auraient perdu. 1 encore suivis.
+851 refus suivis jusqu'au bout : 463 auraient gagné, 388 auraient perdu. 0 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | signal un peu trop faible | 387 | 198 | -0.01 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 144 | 91 | -0.00 % | ⏳ trop tôt (14/20 moments) |
-| déjà un trade sur cette crypto | 140 | 61 | -0.03 % | ✅ il a raison de refuser |
+| déjà un trade sur cette crypto | 141 | 62 | -0.03 % | ✅ il a raison de refuser |
 | filtre de volume | 111 | 66 | +0.01 % | ➖ ça ne change presque rien |
 | filtre de tendance | 30 | 15 | -0.02 % | ⏳ trop tôt (9/20 moments) |
 | pause après des pertes | 21 | 17 | +0.07 % | ⏳ trop tôt (7/20 moments) |
@@ -22,6 +22,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 01:32 | BTC Long (B61) | déjà un trade sur cette crypto | ▁▁▃▃▄▇█▆██▇▇▇▅▆▅ | 🟢 +4.37 $ | il est monté à +0.16 %, puis en a rendu une partie ; sans tendance, marché normal, volume normal |
 | 01/01 01:27 | BTC Short (B62) | filtre de tendance | ▅▇█▇▃▂▃▃▂▁▂▁▁▁▃▆ | 🟢 +0.46 $ | il est monté à +0.06 %, puis en a rendu une partie ; sans tendance, marché normal, volume normal |
 | 01/01 01:27 | ETH Short (B62) | filtre de tendance | ▅▅▇██▄▂▂▄▃▃▂▃▁▁▄ | 🔴 -1.08 $ | il a d'abord donné +0.07 %, puis s'est retourné ; avec la tendance, marché normal, volume faible |
 | 01/01 01:27 | ETH Long (B56) | filtre de volume | ▅▅▄▂▁▁▅▇▇▅▆▆▇▆██ | 🟢 +2.03 $ | il a d'abord reculé de 0.09 % avant de repartir du bon côté ; contre la tendance, marché normal, volume faible |
@@ -101,4 +102,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 00:09 | ETH Long (B48) | signal un peu trop faible | ▇█▁▁ | 🔴 -2.94 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 00:09 | BTC Long (B48) | signal un peu trop faible | ▁██▇ | 🟢 +1.49 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 01/01 00:09 | ETH Long (B48) | signal un peu trop faible | ▆▁██ | 🔴 +0.00 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
-| 01/01 00:09 | BTC Long (banc) | filtre de volume | █▄▁▁ | 🔴 -9.70 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
