@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **-157.55 $** en 137 trades, dont 65 gagnants. 12.2 h simulées.
+Résultat cumulé, toutes remises comprises : **-150.08 $** en 138 trades, dont 66 gagnants. 12.3 h simulées.
 
 ## Stratégies en jeu
 
@@ -11,10 +11,10 @@ Il cherche une ouverture toutes les 10 secondes sur BTC et ETH. Les trades ouver
 - **B21** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.229 %, objectif 0.259 %, suiveur 0.067 %, 5 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 1. Attendu : +0.026 % du prix par trade. Note 3.45.  Sur prix inédits : 229 trades, -0.004 % en moyenne.
 - **B60** : ✨ jouer contre (flux d'ordres 50 min ou ((sortie de calme 20 min renforcé par support et résistance 50 min) ou accélération 10 min)) (force 3.62), volume ≥ 1.2 fois la normale, confirmé par modele 3 min 20 ≥ 0 ; stop 0.156 %, objectif 0.389 %, suiveur 0.051 %, 4 min 40 maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.031 % du prix par trade. Note 4.32.  Sur prix inédits : 271 trades, +0.001 % en moyenne.
 - **B61 ⚡** : jouer contre OBV 1 min 40 (force 2.74) ; stop 0.13 %, objectif 0.8 %, suiveur 0.12 %, 5 min maximum. Depuis son dernier réglage : 3 trades, -8.57 $. Corrections : 0. Attendu : -0.005 % du prix par trade. Note -0.02.  Sur prix inédits : 293 trades, -0.002 % en moyenne.
-- **B62 ⚡** : ✨ jouer contre ((bougie englobante 20 min moins Keltner 5 min) moins cassure (Donchian) 20 min) si volume 3 min 20 ≤ 1.8 (force 1.72), tendance 20 min ≥ 1, sort si moyennes 20 min se retourne de 1 ; stop 0.18 %, objectif 0.8 %, suiveur 0.2 %, 5 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : -0.006 % du prix par trade. Note -1.53.  Sur prix inédits : 238 trades, -0.000 % en moyenne.
+- **B62 ⚡** : ✨ jouer contre ((bougie englobante 20 min moins Keltner 5 min) moins cassure (Donchian) 20 min) si volume 3 min 20 ≤ 1.8 (force 1.72), tendance 20 min ≥ 1, sort si moyennes 20 min se retourne de 1 ; stop 0.18 %, objectif 0.8 %, suiveur 0.2 %, 5 min maximum. Depuis son dernier réglage : 1 trades, +7.47 $. Corrections : 0. Attendu : -0.006 % du prix par trade. Note -1.53.  Sur prix inédits : 238 trades, -0.000 % en moyenne.
 - **B63** : ✨ jouer contre ((sortie de calme 20 min renforcé par support et résistance 10 min) ou (élan de tout le marché 20 min et Keltner 3 min 20)) (force 3.59), volume ≥ 1.2 fois la normale ; stop 0.232 %, objectif 0.259 %, suiveur 0.067 %, 9 min 30 maximum. Depuis son dernier réglage : 1 trades, +1.46 $. Corrections : 0. Attendu : +0.025 % du prix par trade. Note 3.36.  Sur prix inédits : 253 trades, +0.003 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.96. 7805450 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 142, réussis : 52 (37 %). Sur un faux marché, où tout est dû à la chance : 7 sur 172 (4 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.96. 7870525 stratégies testées sur 15 jours de vrais prix, par tranches de 10 secondes. Examens passés : 142, réussis : 52 (37 %). Sur un faux marché, où tout est dû à la chance : 7 sur 172 (4 %).
 
 ## Banc d'essai
 
@@ -69,7 +69,7 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Sortie | Nombre | Résultat |
 |---|---|---|
-| durée | 52 | +6.95 $ |
+| durée | 53 | +14.42 $ |
 | stop | 38 | -304.31 $ |
 | objectif | 15 | +82.59 $ |
 | stop suiveur | 24 | +60.62 $ |
@@ -162,9 +162,10 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 
 | Heure | Trade | Tenu | Sortie | Prévu | Résultat | Ce qu'il en retient |
 |---|---|---|---|---|---|---|
-| 01:45:37 | BTC Long x100 (B63) | 1.3 min | stop suiveur | +0.04 $ | 🟢 +1.46 $ |  |
-| 01:44:04 | BTC Long x100 (B61) | 1.2 min | stop | -0.03 $ | 🔴 -7.52 $ |  |
-| 01:42:50 | ETH Long x100 (B61) | 4.0 min | stop | -0.03 $ | 🔴 -7.54 $ |  |
+| 01:51:52 | ETH Short x100 (B62) | 5.0 min | durée | +0.02 $ | 🟢 +7.47 $ |  |
+| 01:45:37 | BTC Long x100 (B63) | 1.3 min | stop suiveur | +0.04 $ | 🟢 +1.46 $ | bonne sortie, ça a encore baissé contre lui |
+| 01:44:04 | BTC Long x100 (B61) | 1.2 min | stop | -0.03 $ | 🔴 -7.52 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
+| 01:42:50 | ETH Long x100 (B61) | 4.0 min | stop | -0.03 $ | 🔴 -7.54 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu, à contre-tendance |
 | 01:32:51 | BTC Long x100 (B61) | 5.0 min | durée | -0.04 $ | 🟢 +6.49 $ | bonne sortie, ça a encore baissé contre lui |
 | 00:35:42 | ETH Long x100 (B52) | 2.0 min | durée | -0.02 $ | 🟢 +3.79 $ | bonne sortie, ça a encore baissé contre lui |
 | 00:33:31 | BTC Long x100 (B52) | 2.0 min | durée | -0.01 $ | 🔴 -0.95 $ | sortie correcte ; était en gain, gain rendu, à contre-tendance |
@@ -261,9 +262,8 @@ Ce qui pèse le plus à 3 minutes : flux d'ordres 50 s selon volume (à contre-p
 | 15:48:09 | ETH Long x100 (B12) | 1.1 min | stop | +0.31 $ | 🔴 -18.53 $ | bonne sortie, ça a encore baissé contre lui ; était en gain, gain rendu |
 | 15:46:55 | BTC Long x100 (B12) | 0.4 min | stop suiveur | +0.31 $ | 🟢 +3.23 $ | bonne sortie, ça a encore baissé contre lui |
 | 15:46:41 | ETH Long x100 (B10) | 1.0 min | objectif | -0.34 $ | 🟢 +3.40 $ | bonne sortie, ça a encore baissé contre lui |
-| 15:46:13 | BTC Long x100 (B12) | 0.4 min | stop suiveur | +0.31 $ | 🟢 +2.78 $ | bonne sortie, ça a encore baissé contre lui |
 
 Coût compté par trade, aller-retour : BTC 0.0100 %, ETH 0.0106 % de la position : vrai spread, plus 0,01 % pour l'écart de prix de la plateforme. Aucun frais d'ouverture. La plateforme garde 2 % de chaque gain, déjà déduits. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 6126 relevés, 0 erreurs. Labo : 1316107 essais réels, 1315492 sur faux marché. 
+Technique : 6426 relevés, 0 erreurs. Labo : 1381182 essais réels, 1380566 sur faux marché. 
 

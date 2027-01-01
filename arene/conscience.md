@@ -1,6 +1,6 @@
 # Conscience du bot
 
-162 trades vécus, 88 échecs expliqués, 0 règles en vigueur.
+163 trades vécus, 88 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,8 +20,8 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
-| 01:44 | BTC Long | -7.52 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes |  |
-| 01:42 | ETH Long | -7.54 $ | il était en gain (+0.02 % du prix) et l'a rendu |  |
+| 01:44 | BTC Long | -7.52 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes | bonne sortie, ça a encore baissé contre lui |
+| 01:42 | ETH Long | -7.54 $ | il était en gain (+0.02 % du prix) et l'a rendu | bonne sortie, ça a encore baissé contre lui |
 | 00:33 | BTC Long | -0.95 $ | il était en gain (+0.05 % du prix) et l'a rendu ; il jouait contre la tendance des 10 dernières minutes | sortie correcte |
 | 23:49 | ETH Short | -1.31 $ | le prix a à peine bougé en sa faveur ; il est sorti parce que le marché se retournait | bonne sortie, ça a encore baissé contre lui |
 | 23:48 | ETH Long | -4.03 $ | il était en gain (+0.06 % du prix) et l'a rendu | stop trop serré, le prix est reparti du bon côté |
