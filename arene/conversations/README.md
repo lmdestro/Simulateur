@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [01/01 à 12:48 : les heures de la journée](2027-01-01_12h48.md)
 - [01/01 à 11:34 : le Bitcoin et les autres cryptos](2027-01-01_11h34.md)
 - [31/12 à 12:25 : la volatilité](2026-12-31_12h25.md)
 - [31/12 à 11:15 : le volume et le flux d'ordres](2026-12-31_11h15.md)
@@ -34,6 +35,10 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | suivre (Bollinger 60 min ou écart au Bitcoin 600 min) | 0 % | 0 % |
+| ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | suivre (RSI 60 min ou écart au Bitcoin 600 min) | 0 % | 0 % |
+| ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | suivre (Chaikin 300 min ou écart au Bitcoin 600 min) | 0 % | 0 % |
+| ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | suivre (stochastique 20 min ou VWAP 120 min) | 0 % | 0 % |
 | ❔ incertaine | Utiliser l'Ichimoku pour confirmer les tendances saisonnières. | suivre (Ichimoku 20 min et accélération 5 min) | 12 % | 3 % |
 | ❌ réfutée | Utiliser l'ADL pour détecter les cryptomonnaies qui divergent du Bitcoin. | jouer contre (RSI 60 min et cassure (Donchian) 5 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre l'ADL pour détecter les cryptomonnaies qui divergent significativement du Bitcoin. | jouer contre (VWAP 120 min et cassure (Donchian) 5 min) | 0 % | 0 % |
@@ -90,7 +95,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Utiliser la pente de régression des bougies pour déterminer les supports et résistances. | jouer contre (pente de régression 30 min et Bollinger 20 min) | 3 % | 0 % |
 | ❌ réfutée | Utiliser l'ADL (Accumulation Distribution Line) pour confirmer les supports et résistances. | jouer contre (moyennes mobiles 120 min et VWAP 5 min) | 0 % | 0 % |
 | ❌ réfutée | Identifier dynamiquement les supports et résistances à l'aide de l'Ichimoku et du RSI. | jouer contre (bougie englobante 120 min et pente de régression 5 min) | 0 % | 0 % |
-| ❌ réfutée | Jouer contre les mouvements en présence de volumes importants confirmés par la moyenne mobile 120 min ≥ 0 | suivre (stochastique 20 min ou moyennes mobiles 120 min) | 0 % | 5 % |
-| ❌ réfutée | Jouer contre les mouvements en présence de volumes importants confirmés par l'Ichimoku 20 min avec l'accélération 5 min ≥ -1 | suivre (stochastique 20 min ou moyennes mobiles 120 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser l'Ichimoku pour confirmer les tendances saisonnières. | suivre (Ichimoku 20 min et accélération du flux 5 min) | 0 % | 0 % |
-| ❌ réfutée | Sélectionner les cryptomonnaies en fonction de leur élan du marché. | suivre (flux d'ordres 300 min moins écart au Bitcoin 5 min) | 0 % | 0 % |

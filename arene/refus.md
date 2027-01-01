@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-924 refus suivis jusqu'au bout : 427.0 auraient gagné, 497.0 auraient perdu. 65 encore suivis.
+928 refus suivis jusqu'au bout : 430.0 auraient gagné, 498.0 auraient perdu. 61 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,9 +8,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 299 | 136.0 | +0.04 % | ➖ ça ne change presque rien |
-| filtre de volume | 278 | 149.0 | +0.21 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 223 | 96.0 | -0.02 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 300 | 136.0 | +0.04 % | ➖ ça ne change presque rien |
+| filtre de volume | 279 | 150.0 | +0.21 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 225 | 98.0 | -0.00 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
 | confirmation absente | 43 | 20.0 | -0.01 % | ➖ ça ne change presque rien |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -26,6 +26,10 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 12:48 | AERO Long (banc) | signal un peu trop faible | ▁▁▁▃▄▃▃▄▅▆▅▆██▇█ | 🟢 +31.15 $ | il est monté à +1.65 %, puis en a rendu une partie ; avec la tendance, marché calme, volume normal |
+| 01/01 12:48 | AERO Long (banc) | filtre de volume | ▁▁▁▂▄▂▃▃▅▆▅▆██▇█ | 🟢 +29.14 $ | il est monté à +1.57 %, puis en a rendu une partie ; avec la tendance, marché calme, volume normal |
+| 01/01 12:45 | STRK Long (banc) | signal un peu trop faible | ▂▂▁▂▅▆▆▆▆▆▆▆▇▆▆█ | 🟢 +44.08 $ | il a d'abord reculé de 0.58 % avant de repartir du bon côté ; avec la tendance, marché calme, volume normal |
+| 01/01 12:45 | ENA Short (banc) | stratégie non validée sur cette crypto | ▄▆██▇▆▆▆▃▁▄▂▃▄▃▁ | 🔴 -17.89 $ | il a d'abord donné +0.64 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 01/01 12:38 | TIA Long (banc) | signal un peu trop faible | ▃▃▁▁▁▃▃▄▄▅▆▅▆█▆▅ | 🟢 +8.92 $ | il a d'abord reculé de 0.67 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
 | 01/01 12:33 | TIA Short (banc) | signal un peu trop faible | ██▇▂▃▁ | 🔴 -22.90 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 01/01 12:32 | TIA Short (B28) | stratégie non validée sur cette crypto | █▆▅▁▁ | 🔴 -24.00 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
@@ -102,7 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 11:19 | ASTER Long (banc) | filtre de volume | ▃▃▂▁▁▂██████▇█▇▇ | 🟢 +11.73 $ | il est monté à +0.76 %, puis en a rendu une partie ; avec la tendance, marché normal, volume faible |
 | 31/12 11:08 | MET Long (A17) | confirmation absente | ▄▅▄▄▃▁▁▂▅▅▇█▇▇▇█ | 🟢 +19.65 $ | il a d'abord reculé de 0.65 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
 | 31/12 10:50 | AAVE Short (A18) | signal un peu trop faible | ███▅▄▃▃▃▃▃▃▃▃▃▂▁ | 🔴 -16.52 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
-| 31/12 10:47 | LDO Long (B27) | signal un peu trop faible | ▆█▇▆██▆▅▆▅▅▅▅▇▃▁ | 🔴 -26.03 $ | il a d'abord donné +0.58 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 31/12 10:39 | CAKE Short (A15) | filtre de volume | ▁▃▁▂▁▁▁▂▅▆▃▄█▇▅█ | 🟢 +22.32 $ | il est monté à +1.27 %, puis en a rendu une partie ; sans tendance, marché normal, volume normal |
-| 31/12 10:35 | ZAMA Long (banc) | signal un peu trop faible | ▂▁▂▂▅▄▅▅██ | 🟢 +32.25 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
-| 31/12 10:34 | STRK Short (banc) | stratégie non validée sur cette crypto | █▅▇▇▁▂ | 🔴 -18.67 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
