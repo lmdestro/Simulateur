@@ -1,19 +1,22 @@
-# Solde : 857.58 $
+# Solde : 854.13 $
 
-Argent libre : **857.58 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 06:58.
+Argent libre : **805.19 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 07:03.
 
-✅ Trades gagnants : **83** &nbsp; ❌ Trades perdants : **92**
+✅ Trades gagnants : **83** &nbsp; ❌ Trades perdants : **93**
 
-Gain ou perte depuis le début, remises comprises : **-142.42 $**
+Gain ou perte depuis le début, remises comprises : **-144.81 $**
 
 ## Trades ouverts
 
-Aucun trade ouvert. 7 stratégies guettent sur BTC et ETH, environ 17 trades par heure attendus.
+| Trade | Entrée → actuel | Misé | PNL |
+|---|---|---|---|
+| **ETH** Short x100 | 1 595.66 $ → 1 595.82 $ | 50 $ | 🔴 **-1.07 $** (-2 %) |
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 07:03 | **BTC** Short x100 | 🔴 **-2.38 $** (-5 %) |
 | 06:31 | **ETH** Short x100 | 🔴 **-4.63 $** (-9 %) |
 | 06:17 | **ETH** Short x100 | 🟢 **+4.16 $** (+8 %) |
 | 06:16 | **BTC** Long x100 | 🔴 **-3.51 $** (-7 %) |
@@ -23,7 +26,6 @@ Aucun trade ouvert. 7 stratégies guettent sur BTC et ETH, environ 17 trades par
 | 05:49 | **BTC** Short x100 | 🔴 **-3.65 $** (-7 %) |
 | 05:46 | **BTC** Long x100 | 🟢 **+3.73 $** (+7 %) |
 | 05:45 | **ETH** Long x100 | 🟢 **+4.30 $** (+9 %) |
-| 05:40 | **ETH** Long x100 | 🔴 **-7.59 $** (-15 %) |
 
 ## Entraînement sans argent
 
@@ -38,8 +40,8 @@ Aucun trade ouvert. 7 stratégies guettent sur BTC et ETH, environ 17 trades par
 | 18:00 | BTC Short (A2) | 🔴 -4.00 $ |
 | 17:51 | ETH Short (A2) | 🟢 +14.17 $ |
 
-🧠 [Sa conscience](conscience.md) : 108 échecs expliqués, 0 règles apprises, confiance en lui 69 %.
+🧠 [Sa conscience](conscience.md) : 109 échecs expliqués, 0 règles apprises, confiance en lui 69 %.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 1111 suivis jusqu'au bout, 602 auraient gagné, 509 auraient perdu. 2 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 1115 suivis jusqu'au bout, 603 auraient gagné, 512 auraient perdu. 5 en cours.
 
 [Détails : historique, stratégies, corrections](details.md)

@@ -1,6 +1,6 @@
 # Conscience du bot
 
-200 trades vécus, 108 échecs expliqués, 0 règles en vigueur.
+201 trades vécus, 109 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
@@ -20,6 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 07:03 | BTC Short | -2.38 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme |  |
 | 06:31 | ETH Short | -4.63 $ | le prix a à peine bougé en sa faveur ; le marché était trop calme | sorti trop tôt |
 | 06:16 | BTC Long | -3.51 $ | le prix est parti du mauvais côté dès l'entrée ; le marché était trop calme ; peu de volume derrière le mouvement | bonne sortie, ça a encore baissé contre lui |
 | 06:14 | BTC Short | -0.15 $ | il était en gain (+0.03 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais ; il jouait contre la tendance des 10 dernières minutes ; le marché était trop calme ; peu de volume derrière le mouvement | sorti trop tôt |
@@ -119,7 +120,6 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | 15:12 | BTC Long | -0.13 $ | il était en gain (+0.02 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais | bonne sortie, ça a encore baissé contre lui |
 | 15:12 | ETH Long | -0.46 $ | il était en gain (+0.06 % du prix) et l'a rendu ; le mouvement était bon mais trop petit pour payer les frais | bonne sortie, ça a encore baissé contre lui |
 | 15:08 | ETH Long | -0.70 $ | le prix a à peine bougé en sa faveur | sorti trop tôt |
-| 15:04 | BTC Long | -10.04 $ | le prix est parti du mauvais côté dès l'entrée | sorti trop tôt |
 
 ## Ce qui a changé dans sa tête
 
