@@ -1,6 +1,6 @@
-# Solde : 849.57 $
+# Solde : 854.67 $
 
-Argent libre : **849.57 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 01:27.
+Argent libre : **799.57 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 01:32.
 
 ✅ Trades gagnants : **63** &nbsp; ❌ Trades perdants : **70**
 
@@ -8,7 +8,9 @@ Gain ou perte depuis le début, remises comprises : **-150.43 $**
 
 ## Trades ouverts
 
-Aucun trade ouvert. 4 stratégies guettent sur BTC et ETH, environ 14 trades par heure attendus.
+| Trade | Entrée → actuel | Misé | PNL |
+|---|---|---|---|
+| **BTC** Long x100 | 49 392.32 $ → 49 448.69 $ | 50 $ | 🟢 **+5.10 $** (+10 %) |
 
 ## Derniers trades fermés
 
@@ -40,6 +42,6 @@ Aucun trade ouvert. 4 stratégies guettent sur BTC et ETH, environ 14 trades par
 
 🧠 [Sa conscience](conscience.md) : 86 échecs expliqués, 0 règles apprises, confiance en lui 6 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 848 suivis jusqu'au bout, 461 auraient gagné, 387 auraient perdu. 2 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 850 suivis jusqu'au bout, 462 auraient gagné, 388 auraient perdu. 1 en cours.
 
 [Détails : historique, stratégies, corrections](details.md)
