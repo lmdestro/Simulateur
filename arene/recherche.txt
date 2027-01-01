@@ -1,0 +1,21 @@
+heures (10, 35040) trous 20 absents 0
+liq-rebond         n  164 moy -0.087 pf 0.68 gagn 0.46 tiers [0.024, -0.201, -0.172] jum [(-0.121, 160), (-0.08, 162)] hasard 0.755 chute 0.091 | perdante une fois les frais payés
+liq-short          n  284 moy -0.153 pf 0.53 gagn 0.40 tiers [-0.14, -0.157, -0.169] jum [(-0.077, 275), (-0.088, 274)] hasard 1.000 chute 0.226 | perdante une fois les frais payés
+liq-calme          n  114 moy +0.070 pf 1.49 gagn 0.60 tiers [0.1, 0.128, 0.016] jum [(-0.648, 98), (0.026, 97)] hasard 0.035 chute 0.017 | None
+panique-3j         n   44 moy +0.080 pf 1.43 gagn 0.66 tiers [0.074, 0.04, 0.128] jum [(-0.596, 40), (-0.01, 35)] hasard 0.240 chute 0.015 | pas assez de cas : 44 sur 90
+financement-avant  n 1314 moy -0.061 pf 0.70 gagn 0.45 tiers [-0.055, -0.075, -0.049] jum [(-0.237, 1314), (-0.082, 1314)] hasard 0.115 chute 0.420 | perdante une fois les frais payés
+financement-apres  n 1349 moy +0.018 pf 1.11 gagn 0.47 tiers [0.052, 0.008, -0.003] jum [(0.235, 1349), (-0.05, 1349)] hasard 0.000 chute 0.063 | gains trop faibles face aux pertes (1.11 pour 1, il faut 1,20)
+newyork-suite      n  427 moy -0.022 pf 0.90 gagn 0.46 tiers [-0.029, -0.054, 0.022] jum [(0.212, 427), (-0.087, 427)] hasard 0.030 chute 0.094 | perdante une fois les frais payés
+londres-piege      n  709 moy -0.032 pf 0.85 gagn 0.47 tiers [-0.019, -0.08, 0.003] jum [(-0.336, 709), (-0.059, 709)] hasard 0.065 chute 0.152 | perdante une fois les frais payés
+weekend-retour     n  130 moy -0.055 pf 0.83 gagn 0.48 tiers [-0.164, -0.045, 0.04] jum [(-0.124, 130), (-0.021, 130)] hasard 0.620 chute 0.060 | perdante une fois les frais payés
+cme-trou           n  103 moy -0.181 pf 0.58 gagn 0.43 tiers [-0.227, -0.311, -0.007] jum [(-0.051, 103), (-0.05, 103)] hasard 0.980 chute 0.104 | perdante une fois les frais payés
+rond-piege         n  992 moy -0.074 pf 0.74 gagn 0.47 tiers [-0.056, -0.102, -0.061] jum [(0.011, 850), (-0.067, 854)] hasard 0.740 chute 0.402 | perdante une fois les frais payés
+rond-cassure       n  896 moy -0.078 pf 0.78 gagn 0.41 tiers [-0.102, -0.027, -0.109] jum [(0.06, 708), (-0.065, 696)] hasard 0.785 chute 0.353 | perdante une fois les frais payés
+tendance-20j       n   62 moy +0.133 pf 1.56 gagn 0.45 tiers [-0.133, 0.459, 0.009] jum [(1.138, 58), (-0.152, 60)] hasard 0.190 chute 0.014 | pas assez de cas : 62 sur 90
+tendance-baisse    n   35 moy +0.083 pf 1.29 gagn 0.51 tiers [0.193, -0.04, 0.097] jum [(0.986, 35), (-0.164, 36)] hasard 0.180 chute 0.020 | pas assez de cas : 35 sur 90
+force-relative     n   77 moy +0.031 pf 1.08 gagn 0.43 tiers [0.006, 0.055, 0.029] jum [(0.728, 55), (-0.037, 51)] hasard 0.505 chute 0.032 | pas assez de cas : 77 sur 90
+tendance-btc       n  108 moy +0.107 pf 1.31 gagn 0.44 tiers [0.087, 0.208, -0.016] jum [(0.05, 66), (-0.297, 68)] hasard 0.160 chute 0.022 | le hasard fait aussi bien 16 fois sur 100
+retard-btc         n  230 moy -0.034 pf 0.82 gagn 0.38 tiers [-0.185, -0.021, 0.139] jum [(-0.056, 226), (-0.025, 226)] hasard 0.240 chute 0.095 | perdante une fois les frais payés
+calme-cassure      n  451 moy -0.004 pf 0.99 gagn 0.43 tiers [-0.053, 0.04, 0.004] jum [(-0.051, 414), (-0.025, 420)] hasard 0.030 chute 0.086 | perdante une fois les frais payés
+soir-btc           n 1072 moy -0.057 pf 0.60 gagn 0.40 tiers [-0.076, -0.043, -0.052] jum [(-0.104, 1071), (-0.082, 1071)] hasard 0.005 chute 0.316 | perdante une fois les frais payés
+rebond-tendance    n  158 moy +0.017 pf 1.07 gagn 0.49 tiers [-0.034, 0.108, -0.049] jum [(1.308, 103), (0.07, 98)] hasard 0.375 chute 0.036 | ne gagne que sur une période
