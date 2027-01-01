@@ -5,7 +5,7 @@
 
 ## Se connaît-il bien ?
 
-Sur ses 15 dernières prévisions, il promettait **+0.167 %** par trade et a obtenu **-0.347 %**.
+Sur ses 22 dernières prévisions, il promettait **+0.158 %** par trade et a obtenu **-0.562 %**.
 Confiance qu'il s'accorde : **0 %**. Il réduit toutes ses prévisions d'autant.
 
 Mode actuel : **entraînement sans argent, le temps de redevenir fiable**.
