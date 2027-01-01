@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-980 refus suivis jusqu'au bout : 439.0 auraient gagné, 541.0 auraient perdu. 99 encore suivis.
+992 refus suivis jusqu'au bout : 443.0 auraient gagné, 549.0 auraient perdu. 87 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,9 +8,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 314 | 140.0 | +0.01 % | ➖ ça ne change presque rien |
-| filtre de volume | 308 | 152.0 | +0.13 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 229 | 99.0 | -0.01 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 322 | 143.0 | +0.00 % | ➖ ça ne change presque rien |
+| filtre de volume | 309 | 153.0 | +0.13 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 232 | 99.0 | -0.01 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 55 | 23.0 | -0.14 % | ⏳ trop tôt (9/12 moments) |
 | confirmation absente | 46 | 21.0 | -0.02 % | ➖ ça ne change presque rien |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -26,6 +26,18 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 14:49 | SEI Short (banc) | signal un peu trop faible | ▄▇▇█▅▁▄▃▅▇▃▄▆▄▇▁ | 🔴 -6.19 $ | il a d'abord donné +0.34 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
+| 01/01 14:48 | LDO Long (banc) | stratégie non validée sur cette crypto | ▁▁▆▆▂▁▃▆▂▂▁▁▁▁██ | 🟢 +6.46 $ | il est monté à +0.67 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
+| 01/01 14:48 | LDO Long (banc) | stratégie non validée sur cette crypto | ▂▁▆▆▂▁▃▆▂▂▁▁▁▁██ | 🟢 +4.47 $ | il est monté à +0.59 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
+| 01/01 14:47 | PUMP Long (banc) | stratégie non validée sur cette crypto | ▅▂▁▁▆▆▇▆▅▃▃▄▆█▇█ | 🟢 +10.39 $ | il a d'abord reculé de 0.54 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
+| 01/01 14:46 | PUMP Short (banc) | stratégie non validée sur cette crypto | █▇▁ | 🔴 -22.62 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 14:46 | PUMP Short (banc) | stratégie non validée sur cette crypto | █▇▁ | 🔴 -22.02 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 14:46 | PUMP Short (banc) | stratégie non validée sur cette crypto | █▇▁ | 🔴 -19.90 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 14:46 | PUMP Short (banc) | stratégie non validée sur cette crypto | █▇▁ | 🔴 -21.47 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 14:46 | PUMP Short (B27) | stratégie non validée sur cette crypto | █▇▁ | 🔴 -25.57 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 01/01 14:46 | ENA Short (banc) | filtre de volume | ▁▂▃▄▄▃▆▆▇▇▅▄▆▆█▆ | 🟢 +15.82 $ | il est monté à +1.13 %, puis en a rendu une partie ; contre la tendance, marché calme, volume fort |
+| 01/01 14:45 | SEI Short (banc) | signal un peu trop faible | ▄▇▇█▅▁▄▄▅▇▆▅▄▅▅▁ | 🔴 -8.88 $ | il a d'abord donné +0.33 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
+| 01/01 14:45 | SEI Short (banc) | signal un peu trop faible | ▄▇▇█▅▁▄▄▅▇▆▅▄▅▅▁ | 🔴 -8.63 $ | il a d'abord donné +0.34 %, puis s'est retourné ; contre la tendance, marché calme, volume fort |
 | 01/01 14:42 | ENA Short (banc) | filtre de volume | ▁▂▄▄▄▂████▇▄▆██▆ | 🟢 +13.89 $ | il est monté à +1.13 %, puis en a rendu une partie ; contre la tendance, marché calme, volume fort |
 | 01/01 14:41 | JUP Short (B27) | filtre de volume | ██▇▅▆▇▃▇███▆▅▅▄▁ | 🔴 -25.95 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché calme, volume fort |
 | 01/01 14:41 | APT Short (B28) | confirmation absente | ██▇▇▆▇▇█▄▅▆█▇▇▆▁ | 🔴 -24.02 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché calme, volume fort |
@@ -94,15 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 12:16 | NEAR Short (banc) | confirmation absente | ▆▆▆▆▅▇█████▅▆▄▄▁ | 🔴 -22.78 $ | il a d'abord donné +0.40 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 12:16 | ICP Short (banc) | signal un peu trop faible | █▇▇█▇▇▇▇█▅▃▂▄▃▂▁ | 🔴 -22.60 $ | il a d'abord donné +0.23 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
 | 01/01 12:16 | ICP Short (banc) | signal un peu trop faible | █▇▇█▇▇▇▇█▅▃▂▄▃▂▁ | 🔴 -22.05 $ | il a d'abord donné +0.23 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
-| 01/01 12:15 | ICP Short (banc) | signal un peu trop faible | █▆▆█▆▆▇▆█▅▂▂▂▂▂▁ | 🔴 -20.47 $ | il a d'abord donné +0.23 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
-| 01/01 12:14 | LDO Short (B27) | signal un peu trop faible | █▇▃▆▆█▆▆▅▆▄▃▅▃▃▁ | 🔴 -27.25 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché calme, volume fort |
-| 01/01 12:11 | LDO Short (banc) | signal un peu trop faible | █▇▆▅▅▆▇▆▆▅▅▃▂▅▂▁ | 🔴 -22.84 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché calme, volume fort |
-| 01/01 12:11 | LDO Short (banc) | signal un peu trop faible | █▇▆▅▅▆▇▆▆▅▅▃▂▅▂▁ | 🔴 -22.84 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché calme, volume fort |
-| 01/01 12:07 | TIA Long (banc) | stratégie non validée sur cette crypto | ███▆▄▄▂▃▁ | 🔴 -22.56 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume fort |
-| 01/01 12:07 | TIA Long (banc) | signal un peu trop faible | ███▆▄▄▂▃▁ | 🔴 -22.01 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume fort |
-| 01/01 12:06 | TIA Long (banc) | signal un peu trop faible | ███▆▃▃▁▁ | 🔴 -20.44 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume fort |
-| 01/01 12:03 | TIA Long (banc) | stratégie non validée sur cette crypto | ▂▂▂▂▂▂▁▁▇████▆▆▅ | 🟢 +12.51 $ | il est monté à +1.29 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
-| 01/01 12:00 | NEAR Short (banc) | filtre de volume | ██▇▇▇▆▅█▇█▇▅▅▅▃▁ | 🔴 -29.20 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 01/01 12:00 | NEAR Short (B27) | filtre de volume | ██▇▇▆▆▅█▇█▇▅▅▄▂▁ | 🔴 -25.73 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume normal |
-| 01/01 11:59 | NEAR Short (banc) | filtre de volume | ██▇▇▆▅▄▇▆█▆▄▄▃▁▁ | 🔴 -21.63 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume normal |
-| 01/01 11:42 | TIA Short (banc) | signal un peu trop faible | ▇▆▆█▆▇▇▆█▆▅▄▄▄▅▁ | 🔴 -29.35 $ | il a d'abord donné +0.31 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
