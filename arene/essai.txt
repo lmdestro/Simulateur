@@ -1,82 +1,12 @@
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-wss://solana-rpc.publicnode.com TimeoutError 
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-wss://api.mainnet-beta.solana.com ConnectionClosedError sent 1002 (protocol error) invalid status code; no close frame received
-{'wss://solana-rpc.publicnode.com': 77803, 'wss://api.mainnet-beta.solana.com': 103643, 'err': 56656, 'tronq': 105, 'ev': 16932} Mo 239.423615 cpu 8.025794883000001 retard 4.021878004074097 16.302022647857665 pools 673
-actifs 140 [1447, 881, 874, 784, 651, 531, 456, 446, 361, 353, 343, 332, 325, 313, 301, 249, 198, 194, 186, 185, 184, 180, 176, 170, 166, 164, 153, 151, 150, 150]
-5Q9CCdi6vFGcH8mLobUCYDhA1QpVmLe3FykXKD3jCoHC
-True 508 exec/prix 1.0743975271042292 suite si avant 1.0 0.999999580107518 si après 0.9984333107281553 1.0016828264801458 frais 0 5 0
-False 449 exec/prix 1.055560610585128 suite si avant 1.0 1.0001970777302067 si après 1.0156276137748035 0.9836979332188306 frais 20 5 95
-True 500 exec/prix 1.0737357336735152 suite si avant 1.0 1.0000076160467102 si après 0.9993959474106595 1.0006562138366166 frais 20 5 95
-True 508 exec/prix 1.0782472611823617 suite si avant 1.0 0.9999988365646129 si après 0.9956616173340908 1.0046766803497151 frais 0 5 0
-True 508 exec/prix 1.0745218037775721 suite si avant 1.0 0.9999996771581784 si après 0.9987960371080148 1.0012933611189 frais 0 5 0
-True 508 exec/prix 1.0740848778420815 suite si avant 1.0 0.9999997625915883 si après 0.9991145836359716 1.0009507746930069 frais 0 5 0
-True 515 exec/prix 1.086196940878589 suite si avant 1.0 0.999999802965939 si après 0.9992651287343138 1.0007980177293914 frais 20 5 95
-True 515 exec/prix 1.085983344448962 suite si avant 1.0 0.9999998392999021 si après 0.9994006017231581 1.0006507757406382 frais 20 5 95
-HX4pVUWMEegkq4G8HRxmaH6JzPFQEifEd3xhAJoNYJsz
-True 515 exec/prix 1.1251044302132058 suite si avant 1.0 0.9999969226927795 si après 0.9887941355670494 1.0126046516126863 frais 20 5 90
-False 449 exec/prix 1.0892232644038684 suite si avant 1.0 1.0001052448673822 si après 1.0085091752077031 0.9908358778196189 frais 20 5 90
-True 500 exec/prix 1.0996127021204056 suite si avant 1.0 1.0000033359416804 si après 0.9997302545950392 1.0002999524048057 frais 20 5 90
-True 500 exec/prix 1.0995190467427287 suite si avant 1.0 1.0000026487346654 si après 0.9997858172768433 1.000238147342031 frais 20 5 90
-True 500 exec/prix 1.0996070873273742 suite si avant 1.0 1.0000039288653628 si après 0.9996822924012786 1.0003532837651776 frais 20 5 90
-False 449 exec/prix 1.086994825243557 suite si avant 1.0 1.0001392289894062 si après 1.0112462522947299 0.9879129089204346 frais 20 5 90
-True 515 exec/prix 1.116578792520159 suite si avant 1.0 0.9999991119044528 si après 0.9967703213092628 1.0036052994345421 frais 20 5 90
-False 449 exec/prix 1.0994500913584284 suite si avant 1.0 1.0000053529622255 si après 1.0004325724223857 0.9995297586270894 frais 20 5 90
-xKYPYCz4u5Jv1s8D15h5B4kovtwCjr3VsyTRJis5qnF
-False 449 exec/prix 1.1814715493195918 suite si avant 1.0 1.0000002681603168 si après 1.000906888236751 0.9989288052228594 frais 0 5 0
-False 449 exec/prix 1.1825871858252235 suite si avant 1.0 1.0000017774622725 si après 1.0001278960307185 0.9998505289863888 frais 20 5 95
-False 449 exec/prix 1.1821814753905746 suite si avant 1.0 1.000000145808038 si après 1.000493033276348 0.9994172909170036 frais 0 5 0
-False 449 exec/prix 1.18185074521216 suite si avant 1.0 1.000002042107087 si après 1.0008630589713914 0.998982033135623 frais 20 5 95
-False 449 exec/prix 1.1829327537286949 suite si avant 1.0 1.000000031075854 si après 1.0001050434344474 0.9998757717528203 frais 0 5 0
-True 508 exec/prix 1.1837555283724053 suite si avant 1.0 0.9999999790433806 si après 0.9999291446211788 1.0000838544880175 frais 0 5 0
-False 449 exec/prix 1.1824089273741047 suite si avant 1.0 1.0000001639863747 si après 1.0005543834951984 0.9993446558849688 frais 0 5 0
-False 449 exec/prix 1.182619764025025 suite si avant 1.0 1.0000011297538904 si après 1.0004773780069705 0.9994365724501263 frais 20 5 95
-301 6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump So11111111111111111111111111111111111111112 156.53226953
-301 6v5tQ1GXJ7gB9zBzMRpsHnTcYDw6b3sFTnSWZGm6pump So11111111111111111111111111111111111111112 173.250680638
-301 3FKKtAfaMnzbdkXF2JKUzD8tmtwX9UAbMCisb8Hopump So11111111111111111111111111111111111111112 82.743105648
-[('So11111111111111111111111111111111111111112', 54), ('SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb', 2), ('AGzGQX29eG6NGQn1Rapk62YRnf3GJhKTVE8G3BU5UUwF', 1), ('2TLCcAZoKbjUaAyS5kdBUzQQEEX3GL8CS8YzeebToLRE', 1), ('8Zi7GAMkRdZZKHWrVFi8eH4dFVX3jqHACr9kfLnfGaTy', 1), ('5VXNhhE4jWPsfT3pEQfKGfC7T31V5FHdk5uA4hz7Zo1N', 1)]
-réserve SOL [0, 0, 0, 0, 0, 3, 8, 9, 21, 22, 36, 44, 44, 48, 66, 68, 80, 83, 83, 85, 88, 90, 90, 100, 108, 121, 124, 149, 156, 157, 161, 162, 173, 183, 192, 193, 205, 311, 365, 391, 397, 505, 623, 667, 674, 817, 859, 1185, 1297, 1414, 1509, 2074, 2440, 4107, 4324, 4853, 5612, 6204, 6309, 8491, 9007, 9766, 10024, 10384, 11223, 11747, 13829, 88976, 102155, 116642, 122506, 131117, 282921, 315208, 328886, 378445, 413129, 458346, 488739, 498142, 534212, 545967, 559084, 581097, 600021, 605949, 630471, 663105, 718666, 778716, 795789, 809748, 812970, 826288, 866240, 883698, 883941, 915058, 59393055, 849764331]
-Hemmy 5Q9CCd 19089.09 85322 0.1 h {'m5': 46.79, 'h1': 238, 'h6': 238, 'h24': 238}
-NEMOTRON HX4pVU 21961.93 117147 1.4 h {'m5': 37.45, 'h1': 46.76, 'h6': 365, 'h24': 365}
-BUTTCOIN xKYPYC 10974.48 32602 0.4 h {'m5': -36.79, 'h1': 33.34, 'h6': 33.34, 'h24': 33.34}
-LM C6bwL3 48598.54 455189 2.4 h {'m5': 30.55, 'h1': -3.67, 'h6': 1619, 'h24': 1619}
-NEMOTRON HzKDoS 11466.68 36556 0.0 h {'m5': 43.29, 'h1': 43.29, 'h6': 43.29, 'h24': 43.29}
-KINS F42tZn 180548.16 1881069 5378.5 h {'m5': -12.48, 'h1': -35.55, 'h6': 48.43, 'h24': 433}
-GOD Eh2QwV 14397.44 53187 0.6 h {'m5': 26.76, 'h1': 93.74, 'h6': 93.74, 'h24': 93.74}
-NITE EZDwbs 14057.49 49886 21.4 h {'m5': 32.85, 'h1': 279, 'h6': 451, 'h24': 77.89}
-SIR DWWGLX 104677.95 1875922 67.8 h {'m5': -7.39, 'h1': 0.14, 'h6': 26.06, 'h24': 376}
-BUTTCOIN 3JEis6 3486.61 4676 0.2 h {'m5': -74.31, 'h1': -82.06, 'h6': -82.06, 'h24': -82.06}
-faucet DLQ3S9 23380.58 89772 38.0 h {'m5': -15.64, 'h1': -33.16, 'h6': -59.84, 'h24': -74.23}
-P27 4YVVfu 682763.96 108474688 39.6 h {'m5': 0.07, 'h1': 10.2, 'h6': -92.17, 'h24': -95.5}
-P27 5oKPr4 100334.94 2317924 61.0 h {'m5': 0.4, 'h1': 8.66, 'h6': -80.55, 'h24': -73.61}
-UGR Dr4SV2 526258.5 64507406 97.4 h {'m5': -0.03, 'h1': 1.06, 'h6': 8.87, 'h24': -22.19}
-NBC G7rWLb 589021.53 81341041 50.2 h {'m5': -0.43, 'h1': 2.56, 'h6': 13.89, 'h24': 55.73}
-P27 CqjXit 1680792.88 660477501 51.6 h {'m5': -0.11, 'h1': 0.84, 'h6': 3.25, 'h24': 18.69}
-XPAY EAjgBr 10736.55 32565 1.4 h {'m5': -0.31, 'h1': 11.47, 'h6': 29.01, 'h24': 29.01}
-FCR CA92aw 1187652.42 329161231 24.1 h {'m5': 0.55, 'h1': 1.82, 'h6': 9.68, 'h24': 23.66}
-PRIME F5unn2 11309.83 33870 83.5 h {'m5': -2.06, 'h1': 12.65, 'h6': 3.77, 'h24': 38.22}
-TENEO AyZSQS 20730.04 110660 20.8 h {'m5': 1.03, 'h1': 6.74, 'h6': 26.82, 'h24': 346}
-FOLIO 826ANV 15648.25 65167 9.8 h {'m5': 0.82, 'h1': 6.79, 'h6': 60.03, 'h24': 158}
-VAR GzdxgK 16020.7 68181 7.9 h {'m5': 0.03, 'h1': 2.4, 'h6': 14.43, 'h24': 170}
-MARGARET J81fjA 24011.83 113762 14.0 h {'m5': -21.83, 'h1': 17.96, 'h6': -48.54, 'h24': 386}
-Terminus DX9J53 12023.83 32448 54.8 h {'m5': -8.21, 'h1': -24.42, 'h6': -47.75, 'h24': -60.68}
-SOMM HNFgC3 8986.09 23181 0.7 h {'m5': 33.15, 'h1': -11.64, 'h6': -11.64, 'h24': -11.64}
-FART 7qLbSH 20436.15 91125 10.5 h {'m5': 9.03, 'h1': -21.5, 'h6': 14.4, 'h24': 263}
-Max 3MuAdn 143954.19 2329814 120.0 h {'m5': -0.25, 'h1': 6.42, 'h6': -10.76, 'h24': -21.33}
-BEAT 12y22N 39039.93 102690 495.0 h {'m5': -1.84, 'h1': -9.67, 'h6': -2.07, 'h24': 12.68}
-Hemmy EwJQXZ 5573.67 6279 9404.2 h {'m5': -5.29, 'h1': 349, 'h6': 349, 'h24': 349}
-RSI 6o92UP 6401.62 12888 0.2 h {'m5': -35.67, 'h1': -50.39, 'h6': -50.39, 'h24': -50.39}
-sklearn 1.10.0
+transactions 4000 de 01/01/27 à 01/01 21:39
+lues 528 jusqu'au 01/01/27 20:11 dépôts/retraits nets 0.0 prix SOL 60.5
+jetons achetés et vendus 7 gagnants 1 misé 1305 gain -164 | jamais revendus 0 coût 0 | vendus sans achat vu 2
+durée médiane min 0.8 mise médiane 182.2 sans les 3 meilleurs -158
+{'27-01': [7, 1, -164]}
+3DJskkU2 212 149 -63 1 1
+AWHviz5r 182 130 -52 1 1
+8DRJPeFB 182 156 -26 1 1
+HKdvKKpC 212 234 21 1 1
+8sXX2spQ 212 196 -16 1 1
+85H6bVQ8 182 167 -15 1 1
+HoEaE7AP 122 110 -12 1 1
