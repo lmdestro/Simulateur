@@ -1,19 +1,23 @@
-# Solde : 869.14 $
+# Solde : 871.75 $
 
-Argent libre : **869.14 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 05:38.
+Argent libre : **761.55 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 05:43.
 
-✅ Trades gagnants : **80** &nbsp; ❌ Trades perdants : **85**
+✅ Trades gagnants : **80** &nbsp; ❌ Trades perdants : **86**
 
-Gain ou perte depuis le début, remises comprises : **-130.86 $**
+Gain ou perte depuis le début, remises comprises : **-138.45 $**
 
 ## Trades ouverts
 
-Aucun trade ouvert. 7 stratégies guettent sur BTC et ETH, environ 24 trades par heure attendus.
+| Trade | Entrée → actuel | Misé | PNL |
+|---|---|---|---|
+| **ETH** Long x100 | 1 587.95 $ → 1 589.95 $ | 50 $ | 🟢 **+5.68 $** (+11 %) |
+| **BTC** Long x100 | 49 106.76 $ → 49 156.98 $ | 50 $ | 🟢 **+4.52 $** (+9 %) |
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 05:40 | **ETH** Long x100 | 🔴 **-7.59 $** (-15 %) |
 | 05:38 | **ETH** Short x100 | 🟢 **+4.42 $** (+9 %) |
 | 05:30 | **ETH** Short x100 | 🟢 **+1.15 $** (+2 %) |
 | 05:24 | **ETH** Short x100 | 🔴 **-0.02 $** (-0 %) |
@@ -23,7 +27,6 @@ Aucun trade ouvert. 7 stratégies guettent sur BTC et ETH, environ 24 trades par
 | 04:42 | **ETH** Long x100 | 🔴 **-4.03 $** (-8 %) |
 | 04:40 | **ETH** Long x100 | 🟢 **+0.48 $** (+1 %) |
 | 04:37 | **ETH** Long x100 | 🔴 **-0.23 $** (-0 %) |
-| 04:33 | **BTC** Short x100 | 🟢 **+4.27 $** (+9 %) |
 
 ## Entraînement sans argent
 
@@ -38,8 +41,8 @@ Aucun trade ouvert. 7 stratégies guettent sur BTC et ETH, environ 24 trades par
 | 18:00 | BTC Short (A2) | 🔴 -4.00 $ |
 | 17:51 | ETH Short (A2) | 🟢 +14.17 $ |
 
-🧠 [Sa conscience](conscience.md) : 101 échecs expliqués, 0 règles apprises, confiance en lui 34 %. Il s'entraîne sans argent.
+🧠 [Sa conscience](conscience.md) : 102 échecs expliqués, 0 règles apprises, confiance en lui 34 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 1028 suivis jusqu'au bout, 562 auraient gagné, 466 auraient perdu. 4 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 1041 suivis jusqu'au bout, 570 auraient gagné, 471 auraient perdu. 18 en cours.
 
 [Détails : historique, stratégies, corrections](details.md)
