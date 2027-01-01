@@ -1,6 +1,6 @@
 # Solde : 817.73 $
 
-Argent libre : **817.73 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 10:09.
+Argent libre : **817.73 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 10:14.
 
 ✅ Trades gagnants : **84** &nbsp; ❌ Trades perdants : **101**
 
@@ -27,19 +27,19 @@ Aucun trade ouvert. 4 stratégies guettent sur BTC et ETH, environ 16 trades par
 
 ## Entraînement sans argent
 
-0 apprenties, 4 trades d'essai ouverts. Terminés : 24 gagnants, 19 perdants, résultat s'ils avaient été joués : +54.88 $.
+0 apprenties, 0 trades d'essai ouverts. Terminés : 32 gagnants, 23 perdants, résultat s'ils avaient été joués : +55.50 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
-| 09:21 | ETH Short (B96) | 🟢 +3.01 $ |
-| 09:21 | ETH Short (B94) | 🟢 +3.01 $ |
-| 09:21 | ETH Short (B91) | 🟢 +3.01 $ |
-| 09:21 | ETH Short (B97) | 🟢 +3.01 $ |
-| 09:09 | ETH Short (B95) | 🟢 +2.61 $ |
-| 09:01 | ETH Short (B95) | 🔴 -4.03 $ |
+| 10:12 | ETH Short (B98) | 🟢 +3.97 $ |
+| 10:12 | ETH Short (B97) | 🟢 +3.97 $ |
+| 10:12 | ETH Short (B96) | 🟢 +3.97 $ |
+| 10:12 | ETH Short (B94) | 🟢 +3.97 $ |
+| 10:11 | BTC Short (B98) | 🟢 +0.25 $ |
+| 10:11 | BTC Short (B97) | 🟢 +0.25 $ |
 
-🧠 [Sa conscience](conscience.md) : 117 échecs expliqués, 0 règles apprises, confiance en lui 83 %.
+🧠 [Sa conscience](conscience.md) : 117 échecs expliqués, 0 règles apprises, confiance en lui 100 %.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 1298 suivis jusqu'au bout, 683 auraient gagné, 615 auraient perdu. 5 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 1307 suivis jusqu'au bout, 688 auraient gagné, 619 auraient perdu. 15 en cours.
 
 [Détails : historique, stratégies, corrections](details.md)
