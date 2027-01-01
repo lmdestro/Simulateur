@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-961 refus suivis jusqu'au bout : 436.0 auraient gagné, 525.0 auraient perdu. 102 encore suivis.
+963 refus suivis jusqu'au bout : 436.0 auraient gagné, 527.0 auraient perdu. 114 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,10 +9,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 313 | 140.0 | +0.02 % | ➖ ça ne change presque rien |
-| filtre de volume | 294 | 150.0 | +0.17 % | ➖ ça ne change presque rien |
+| filtre de volume | 295 | 150.0 | +0.16 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 228 | 99.0 | -0.00 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 55 | 23.0 | -0.14 % | ⏳ trop tôt (9/12 moments) |
-| confirmation absente | 43 | 20.0 | -0.01 % | ➖ ça ne change presque rien |
+| confirmation absente | 44 | 20.0 | -0.03 % | ➖ ça ne change presque rien |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -26,6 +26,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 14:29 | JUP Short (banc) | filtre de volume | ██▇▆▆▇▅▃▆█▇█▇▁▄▄ | 🔴 -14.21 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché calme, volume fort |
+| 01/01 14:28 | PUMP Short (banc) | confirmation absente | █▁▂ | 🔴 -22.64 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
 | 01/01 14:24 | UNI Short (banc) | stratégie non validée sur cette crypto | █▇███▆▅▇▇▆▆▄▃▄▂▁ | 🔴 -22.57 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
 | 01/01 14:24 | UNI Short (banc) | stratégie non validée sur cette crypto | █▇███▆▅▇▇▆▆▄▃▄▂▁ | 🔴 -21.97 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
 | 01/01 14:23 | UNI Short (banc) | stratégie non validée sur cette crypto | █▇███▆▅▅▇▆▆▃▃▃▂▁ | 🔴 -19.84 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché calme, volume fort |
@@ -104,5 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 13:28 | SKY Long (banc) | signal un peu trop faible | ▁▁▁▁██▇██▃▄▇█▆▆▆ | 🟢 +7.31 $ | il est monté à +0.66 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 31/12 13:31 | ASTER Short (A18) | filtre de tendance | ▇█▅▅▄▄▂▂▁▁▁▃▃▄▆▂ | 🔴 -10.03 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume normal |
 | 31/12 14:40 | ASTER Short (banc) | filtre de volume | ▇▁▁▁▂▃█▇▅▅▆▇▆▅▅█ | 🟢 +2.05 $ | il a d'abord reculé de 0.95 % avant de repartir du bon côté ; sans tendance, marché normal, volume faible |
-| 31/12 15:53 | ASTER Short (A15) | filtre de volume | ▅▁▁▁▃▅▅▄▅▄▄▅▆▅▃█ | 🟢 +14.46 $ | il a d'abord reculé de 0.95 % avant de repartir du bon côté ; sans tendance, marché normal, volume faible |
-| 31/12 15:03 | ASTER Short (B26) | filtre de volume | █▁▂▂▂▅██▆▇█▇▆██▆ | 🔴 -7.92 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché normal, volume faible |
