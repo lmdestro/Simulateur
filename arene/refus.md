@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-902 refus suivis jusqu'au bout : 424.0 auraient gagné, 478.0 auraient perdu. 79 encore suivis.
+905 refus suivis jusqu'au bout : 425.0 auraient gagné, 480.0 auraient perdu. 76 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,8 +8,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 294 | 134.0 | +0.04 % | ➖ ça ne change presque rien |
-| filtre de volume | 273 | 149.0 | +0.23 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 295 | 135.0 | +0.04 % | ➖ ça ne change presque rien |
+| filtre de volume | 275 | 149.0 | +0.22 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 212 | 95.0 | +0.03 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 53 | 22.0 | -0.15 % | ⏳ trop tôt (8/12 moments) |
 | confirmation absente | 42 | 20.0 | +0.02 % | ➖ ça ne change presque rien |
@@ -26,6 +26,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 01/01 12:03 | TIA Long (banc) | stratégie non validée sur cette crypto | ▂▂▂▂▂▂▁▁▇████▆▆▅ | 🟢 +12.51 $ | il est monté à +1.29 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
+| 01/01 12:00 | NEAR Short (banc) | filtre de volume | ██▇▇▇▆▅█▇█▇▅▅▅▃▁ | 🔴 -29.20 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
+| 01/01 12:00 | NEAR Short (B27) | filtre de volume | ██▇▇▆▆▅█▇█▇▅▅▄▂▁ | 🔴 -25.73 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume normal |
 | 01/01 11:59 | NEAR Short (banc) | filtre de volume | ██▇▇▆▅▄▇▆█▆▄▄▃▁▁ | 🔴 -21.63 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché normal, volume normal |
 | 01/01 11:42 | TIA Short (banc) | signal un peu trop faible | ▇▆▆█▆▇▇▆█▆▅▄▄▄▅▁ | 🔴 -29.35 $ | il a d'abord donné +0.31 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 11:41 | LDO Short (banc) | signal un peu trop faible | ██▆▅▆▁▁ | 🔴 -20.42 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché calme, volume fort |
@@ -103,6 +106,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 31/12 09:22 | AVAX Short (B26) | signal un peu trop faible | ▅▄▆▁▁▃▆▄▂▂▂▄▆▃▂█ | 🟢 +5.05 $ | il a d'abord reculé de 0.61 % avant de repartir du bon côté ; sans tendance, marché agité, volume fort |
 | 31/12 09:20 | BNB Short (B26) | filtre de volume | ▄▃▁▆▁▁▃▂▁▅▄▇█▅▃▆ | 🟢 +2.84 $ | il a d'abord reculé de 0.47 % avant de repartir du bon côté ; contre la tendance, marché agité, volume normal |
 | 31/12 09:13 | BCH Long (A18) | signal un peu trop faible | █▇███▇██▅▅▄▃▃▂▁▁ | 🔴 -17.15 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché normal, volume normal |
-| 31/12 09:13 | MET Long (A15) | signal un peu trop faible | ▆▆▆▅▅▅▆▆▇▆▇█▇▄▂▁ | 🔴 -33.14 $ | il a d'abord donné +0.60 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 31/12 09:09 | QNT Long (A18) | stratégie non validée sur cette crypto | ▆▆▆▇▇▇▇▇▇▇▇█▆▆▂▁ | 🔴 -16.91 $ | il a d'abord donné +0.34 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
-| 31/12 09:06 | PYTH Long (A18) | filtre de tendance | █▇▅▇██▅█▅▅▃▁▁▁ | 🔴 -18.01 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
