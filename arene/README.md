@@ -1,21 +1,22 @@
-# Solde : 864.52 $
+# Solde : 865.02 $
 
-Argent libre : **813.59 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 05:23.
+Argent libre : **813.58 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 05:28.
 
-✅ Trades gagnants : **78** &nbsp; ❌ Trades perdants : **84**
+✅ Trades gagnants : **78** &nbsp; ❌ Trades perdants : **85**
 
-Gain ou perte depuis le début, remises comprises : **-136.41 $**
+Gain ou perte depuis le début, remises comprises : **-136.42 $**
 
 ## Trades ouverts
 
 | Trade | Entrée → actuel | Misé | PNL |
 |---|---|---|---|
-| **ETH** Short x100 | 1 592.51 $ → 1 592.03 $ | 50 $ | 🟢 **+0.92 $** (+2 %) |
+| **ETH** Short x100 | 1 592.95 $ → 1 592.32 $ | 50 $ | 🟢 **+1.44 $** (+3 %) |
 
 ## Derniers trades fermés
 
 | Heure | Trade | PNL |
 |---|---|---|
+| 05:24 | **ETH** Short x100 | 🔴 **-0.02 $** (-0 %) |
 | 05:19 | **BTC** Short x100 | 🔴 **-2.66 $** (-5 %) |
 | 04:54 | **ETH** Short x100 | 🟢 **+1.95 $** (+4 %) |
 | 04:47 | **ETH** Long x100 | 🟢 **+5.43 $** (+11 %) |
@@ -25,7 +26,6 @@ Gain ou perte depuis le début, remises comprises : **-136.41 $**
 | 04:33 | **BTC** Short x100 | 🟢 **+4.27 $** (+9 %) |
 | 04:32 | **ETH** Long x100 | 🔴 **-4.22 $** (-8 %) |
 | 04:30 | **ETH** Long x100 | 🔴 **-2.87 $** (-6 %) |
-| 04:27 | **BTC** Short x100 | 🟢 **+2.16 $** (+4 %) |
 
 ## Entraînement sans argent
 
@@ -40,8 +40,8 @@ Gain ou perte depuis le début, remises comprises : **-136.41 $**
 | 18:00 | BTC Short (A2) | 🔴 -4.00 $ |
 | 17:51 | ETH Short (A2) | 🟢 +14.17 $ |
 
-🧠 [Sa conscience](conscience.md) : 100 échecs expliqués, 0 règles apprises, confiance en lui 34 %. Il s'entraîne sans argent.
+🧠 [Sa conscience](conscience.md) : 101 échecs expliqués, 0 règles apprises, confiance en lui 34 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 1021 suivis jusqu'au bout, 556 auraient gagné, 465 auraient perdu. 3 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 1022 suivis jusqu'au bout, 557 auraient gagné, 465 auraient perdu. 2 en cours.
 
 [Détails : historique, stratégies, corrections](details.md)
