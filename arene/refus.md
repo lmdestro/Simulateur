@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1889 refus suivis jusqu'au bout : 704.0 auraient gagné, 1185.0 auraient perdu. 58 encore suivis.
+1890 refus suivis jusqu'au bout : 704.0 auraient gagné, 1186.0 auraient perdu. 57 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 638 | 238.0 | -0.16 % | ➖ ça ne change presque rien |
-| filtre de volume | 518 | 201.0 | -0.12 % | ➖ ça ne change presque rien |
+| filtre de volume | 519 | 201.0 | -0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 422 | 179.0 | -0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 130 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 111 | 42.0 | -0.16 % | ➖ ça ne change presque rien |
@@ -27,6 +27,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 09:42 | LUNC Long (banc) | filtre de volume | ██▇█▆▇▇█▆▆██▆▃▄▁ | 🔴 -33.00 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché agité, volume normal |
 | 02/01 09:36 | CRV Long (B28) | signal un peu trop faible | ▂▂▂▄▂▄██▇▂▁▃▁▁▅▄ | 🟢 +3.41 $ | il est monté à +1.24 %, puis en a rendu une partie ; sans tendance, marché agité, volume normal |
 | 02/01 09:32 | STRK Long (banc) | signal un peu trop faible | █▇▃▁ | 🔴 -25.52 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 02/01 09:25 | MORPHO Long (banc) | stratégie non validée sur cette crypto | ██▇▆▆▅▇██▆▄▄▃▃▃▁ | 🔴 -33.11 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché agité, volume normal |
@@ -106,4 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 05:52 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ▄▅▆▆▅▆▇▆████▆▅▆▁ | 🔴 -21.51 $ | il a d'abord donné +1.13 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 02/01 05:52 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ▄▅▆▆▅▆▇▆████▆▅▆▁ | 🔴 -23.64 $ | il a d'abord donné +1.01 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 02/01 05:52 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ▄▅▆▆▅▆▇▆████▆▅▆▁ | 🔴 -23.06 $ | il a d'abord donné +1.01 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 02/01 05:52 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ▄▅▆▆▅▆▆▆████▆▅▆▁ | 🔴 -21.91 $ | il a d'abord donné +1.01 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
