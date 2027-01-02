@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1872 refus suivis jusqu'au bout : 700.0 auraient gagné, 1172.0 auraient perdu. 70 encore suivis.
+1873 refus suivis jusqu'au bout : 701.0 auraient gagné, 1172.0 auraient perdu. 65 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 636 | 238.0 | -0.16 % | ➖ ça ne change presque rien |
 | filtre de volume | 513 | 200.0 | -0.11 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 417 | 176.0 | -0.08 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 418 | 177.0 | -0.07 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 129 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 107 | 42.0 | -0.13 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 42 | 5.0 | -0.54 % | ⏳ trop tôt (7/12 moments) |
@@ -27,6 +27,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 08:30 | TRX Long (banc) | signal un peu trop faible | ▁▂▄▄▄▄▄▅▄▇▆▆▅▆█▇ | 🟢 +15.01 $ | il est monté à +0.84 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 02/01 08:24 | MET Long (B28) | filtre de volume | ▁▁▁▂▃▃▇▆▆▅▄▄▄▅▆█ | 🟢 +40.47 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
 | 02/01 08:22 | TRX Long (banc) | signal un peu trop faible | ▁▂▄▄▅▄▅▅▅▆▇▇▆▆▇█ | 🟢 +17.37 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
 | 02/01 08:22 | TRX Long (banc) | signal un peu trop faible | ▁▂▄▄▅▄▅▅▅▆▇▇▆▆▇█ | 🟢 +17.63 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
@@ -106,4 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 05:35 | AVAX Long (B28) | gain prévu trop faible | ▁▄▅▅█████▄▂▁▅▅▄▁ | 🔴 -0.85 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
 | 02/01 05:35 | XRP Long (B28) | gain prévu trop faible | ▅▃▂▁▄▅▇██▅▄▅▆▇▆▅ | 🔴 -1.23 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
 | 02/01 05:33 | XPL Short (banc) | confirmation absente | ▁▃▇▆▆▇▇▅▆▇▅▆▆▆▇█ | 🟢 +33.18 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
-| 02/01 05:33 | XPL Long (B28) | stratégie non validée sur cette crypto | ▆▇█▅▂▃▂▂▃▂▃▃▃▃▄▁ | 🔴 -23.81 $ | il a d'abord donné +0.70 %, puis s'est retourné ; avec la tendance, marché agité, volume normal |
