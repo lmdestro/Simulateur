@@ -1,6 +1,6 @@
 # Solde : 1000.00 $
 
-Départ : 1000 $ fictifs, le 01/01 11:45. Mis à jour à 02:30.
+Départ : 1000 $ fictifs, le 01/01 11:45. Mis à jour à 02:41.
 
 ✅ Trades gagnants : **0** &nbsp; ❌ Trades perdants : **0**
 
