@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1817 refus suivis jusqu'au bout : 685.0 auraient gagné, 1132.0 auraient perdu. 68 encore suivis.
+1818 refus suivis jusqu'au bout : 685.0 auraient gagné, 1133.0 auraient perdu. 71 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 623 | 233.0 | -0.16 % | ➖ ça ne change presque rien |
-| filtre de volume | 491 | 196.0 | -0.09 % | ➖ ça ne change presque rien |
+| filtre de volume | 492 | 196.0 | -0.09 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 405 | 170.0 | -0.07 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 129 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 99 | 42.0 | -0.07 % | ➖ ça ne change presque rien |
@@ -27,6 +27,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 06:10 | JUP Long (banc) | filtre de volume | ▄▆▆▆██▇▅▄▄▅▅▅▁▁▁ | 🔴 -14.14 $ | il a d'abord donné +0.87 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 02/01 06:01 | PUMP Long (B28) | filtre de volume | ▅▅▅▃▄▇█▇█▆▇▇▅▇▃▁ | 🔴 -23.63 $ | il a d'abord donné +0.83 %, puis s'est retourné ; avec la tendance, marché normal, volume faible |
 | 02/01 06:01 | TIA Long (B28) | signal un peu trop faible | ▄▆▅▆▇▇█▇▇▅▄▅▃▂▃▁ | 🔴 -24.04 $ | il a d'abord donné +1.20 %, puis s'est retourné ; sans tendance, marché agité, volume faible |
 | 02/01 05:57 | STRK Long (B28) | signal un peu trop faible | █▆▇█▆▆▇▇▇▆▅▅▄▄▁▁ | 🔴 -23.53 $ | il a d'abord donné +0.17 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
@@ -106,4 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 03:42 | MON Long (banc) | confirmation absente | ▃▂▂▃▃▂▁▂▃▃▂▃▄▆▅█ | 🟢 +33.20 $ | il a d'abord reculé de 0.47 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
 | 02/01 03:25 | ETHFI Long (banc) | filtre de volume | █████▇██▇█▇▅▅▄▃▁ | 🔴 -32.88 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché agité, volume normal |
 | 02/01 03:21 | ETHFI Long (B28) | filtre de volume | ██▇██████▇█▇▄▄▃▁ | 🔴 -23.97 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché agité, volume normal |
-| 02/01 03:18 | QNT Long (banc) | filtre de volume | █▄▃▃▂▃▃▃▃▁▁ | 🔴 -22.93 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume normal |
