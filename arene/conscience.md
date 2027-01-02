@@ -1,11 +1,11 @@
 # Conscience du bot
 
-80 trades vécus, 29 échecs expliqués, 0 règles en vigueur.
+81 trades vécus, 30 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Sur ses 40 dernières prévisions, il promettait **+0.166 %** par trade et a obtenu **-0.486 %**.
+Sur ses 40 dernières prévisions, il promettait **+0.166 %** par trade et a obtenu **-0.479 %**.
 Confiance qu'il s'accorde : **0 %**. Il réduit toutes ses prévisions d'autant.
 
 Mode actuel : **entraînement sans argent, le temps de redevenir fiable**.
@@ -20,6 +20,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 
 | Quand | Trade | Résultat | Pourquoi | Après la sortie |
 |---|---|---|---|---|
+| 16:40 | ETH Long (sans argent) | -20.49 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance de la dernière heure |  |
 | 09:38 | BNB Short (sans argent) | -8.78 $ | le prix est parti du mauvais côté dès l'entrée ; il jouait contre la tendance de la dernière heure |  |
 | 02:01 | ETH Short (sans argent) | -22.14 $ | le prix a à peine bougé en sa faveur ; il jouait contre la tendance de la dernière heure |  |
 | 02:01 | BTC Short (sans argent) | -22.14 $ | il était en gain (+0.47 % du prix) et l'a rendu ; il jouait contre la tendance de la dernière heure |  |
