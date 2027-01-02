@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1914 refus suivis jusqu'au bout : 717.0 auraient gagné, 1197.0 auraient perdu. 43 encore suivis.
+1916 refus suivis jusqu'au bout : 719.0 auraient gagné, 1197.0 auraient perdu. 40 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,8 +9,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 642 | 242.0 | -0.16 % | ✅ il a raison de refuser |
-| filtre de volume | 533 | 206.0 | -0.12 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 426 | 181.0 | -0.07 % | ➖ ça ne change presque rien |
+| filtre de volume | 534 | 207.0 | -0.12 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 427 | 182.0 | -0.07 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 130 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 113 | 44.0 | -0.15 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 42 | 5.0 | -0.54 % | ⏳ trop tôt (7/12 moments) |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 12:31 | ZEC Long (banc) | filtre de volume | ▁▁▂▁▄▄▆▆▆▅▆▅▇▆▆█ | 🟢 +33.90 $ | il est parti du bon côté et a tenu ; sans tendance, marché agité, volume normal |
+| 02/01 12:29 | HYPE Long (B28) | signal un peu trop faible | ▁▂▂▁▁▁▃▃▃▄▄▃▄▆▆█ | 🟢 +40.46 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
 | 02/01 12:27 | HYPE Long (banc) | signal un peu trop faible | ▁▂▂▁▁▁▃▃▄▅▅▃▄▆▇█ | 🟢 +36.24 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
 | 02/01 12:05 | CAKE Long (B28) | stratégie non validée sur cette crypto | ▆██▄▃▃▁▁▂▂▂▁▁▃▆█ | 🟢 +2.98 $ | il est monté à +0.38 %, puis en a rendu une partie ; sans tendance, marché agité, volume faible |
 | 02/01 12:04 | PYTH Long (B28) | stratégie non validée sur cette crypto | ▃▅█▄▁▂▁▃▇█▅▂▃▄█▇ | 🟢 +8.44 $ | il a d'abord reculé de 0.57 % avant de repartir du bon côté ; sans tendance, marché agité, volume normal |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 06:47 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▆▆▆▇█▇▇▆▅▅▅▄▄▂▁▁ | 🔴 -21.30 $ | il a d'abord donné +0.44 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 02/01 06:27 | AVAX Long (B28) | filtre de volume | ████▇▇▁▁ | 🔴 -23.46 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché agité, volume fort |
 | 02/01 06:27 | LTC Long (B28) | filtre de volume | ▆▇▇█████████▇▇▆▁ | 🔴 -23.56 $ | il a d'abord donné +0.40 %, puis s'est retourné ; sans tendance, marché agité, volume normal |
-| 02/01 06:27 | DASH Long (banc) | stratégie non validée sur cette crypto | ▆▆▆▇▆▅▆▅▇▆▆███▇▁ | 🔴 -22.91 $ | il a d'abord donné +0.29 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
-| 02/01 06:27 | DASH Long (banc) | stratégie non validée sur cette crypto | ▆▆▆▇▆▅▆▅▇▆▆███▇▁ | 🔴 -21.76 $ | il a d'abord donné +0.28 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
