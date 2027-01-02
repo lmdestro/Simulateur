@@ -53,6 +53,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Utiliser l'ADL et le volume historique pour confirmer la direction de la tendance. | jouer contre (repli dans la tendance 5 min et VWAP 120 min) | 0 % | 0 % |
+| ❌ réfutée | Jouer contre les cryptomonnaies en sortie de calme 120 minutes, confirmées par une forte volatilité 60 minutes et un volume ≥ 1.8 fois la normale, intégrer l'ADL. | jouer contre (repli dans la tendance 60 min et VWAP 120 min) | 3 % | 0 % |
+| ❌ réfutée | Identifier les sorties de calme sur 120 minutes, confirmées par une forte volatilité 60 minutes et un volume ≥ 1.8 fois la normale, intégrer l'ADL. | jouer contre (repli dans la tendance 60 min et VWAP 120 min) | 3 % | 0 % |
 | ❌ réfutée | Identifier la survolatilité et éviter les entrées dans des marchés agités. | suivre (accélération 60 min et flux d'ordres 60 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser un déséquilibre de volume d'ordres agressif suivi par une période de calme récente, confirmée par une moyenne mobile 10 minutes et le volume historique. | suivre (repli dans la tendance 20 min et moyennes mobiles 10 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser un volume ≥ 1.8 fois la normale, un déséquilibre de volume d'ordres s'installant, une période de calme récente et une moyenne mobile 10 min pour confirmer la direction, en | suivre (repli dans la tendance 5 min et moyennes mobiles 10 min) | 0 % | 0 % |
@@ -110,6 +113,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Jouer contre ((sortie de calme 120 min 90 min après VWAP 120 min) ou ((élan de tout le marché 30 min ou cassure (Donchian) 10 min) 20 min après élan de tout le marché 5 min)) (fo | jouer contre (élan 5 min ou cassure (Donchian) 10 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre ((sortie de calme 120 min 90 min après RSI 60 min) ou ((élan de tout le marché 30 min ou moyennes mobiles 10 min) 20 min après élan de tout le marché 5 min)) (force 1. | jouer contre (élan 5 min ou moyennes mobiles 10 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre ((sortie de calme 120 min 90 min après élan 60 min) ou ((élan de tout le marché 30 min ou cassure (Donchian) 5 min) 20 min après élan de tout le marché 5 min)) (force | jouer contre (élan 60 min ou cassure (Donchian) 5 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser un volume ≥ 1.8 fois la normale, un déséquilibre de volume d'ordres s'installant, une période de calme récente et une moyenne mobile 10 min pour confirmer la direction, en | suivre (accélération 5 min et moyennes mobiles 10 min) | 10 % | 7 % |
-| ❌ réfutée | Utiliser un volume ≥ 1.8 fois la normale, un déséquilibre de volume d'ordres s'installant, une période de calme récente et une moyenne mobile 10 min pour confirmer la direction, en | suivre (absorption 120 min et moyennes mobiles 10 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser un volume ≥ 1.8 fois la normale, un déséquilibre de volume d'ordres s'installant, une période de calme récente et une moyenne mobile 10 min pour confirmer la direction, en | suivre (sortie de calme 5 min et moyennes mobiles 10 min) | 3 % | 3 % |
