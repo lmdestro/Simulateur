@@ -1,6 +1,6 @@
 # Détails
 
-Résultat cumulé, toutes remises comprises : **+20.84 $** en 45 trades, dont 28.0 gagnants. 102.1 h simulées.
+Résultat cumulé, toutes remises comprises : **+20.84 $** en 45 trades, dont 28.0 gagnants. 102.2 h simulées.
 
 ## Stratégies en jeu
 
@@ -12,7 +12,7 @@ Il cherche une ouverture toutes les 15 minutes. Les trades ouverts sont surveill
 - **B30** : ✨ jouer contre ((sortie de calme 600 min plus mèches 30 min) plus (Chaikin 300 min ou (repli dans la tendance 120 min moins élan du Bitcoin 5 min))) (force 2.98), volume ≥ 1.8 fois la normale, confirmé par compression 5 min ≥ 0, ordre placé 0.1 % en retrait ; stop 1.2 %, objectif 1.492 %, suiveur 1.356 %, 249 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.590 % du prix par trade. Note 2.72. Sur les cryptos jamais étudiées : 476 trades, +0.158 %, donc elle joue seulement sur les dix de référence. Sur prix inédits : 76 trades, +0.717 % en moyenne.
 - **B31** : ✨ jouer contre ((sortie de calme 120 min 90 min après suite de bougies 300 min) ou ((élan de tout le marché 30 min ou accélération 20 min) 20 min après élan de tout le marché 5 min)) (force 1.97), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, sort si flux 60 min se retourne de 2.2, ordre placé 0.568 % en retrait ; stop 0.733 %, objectif 1.397 %, suiveur 1.141 %, 106 min maximum. Depuis son dernier réglage : 0 trades, +0.00 $. Corrections : 0. Attendu : +0.178 % du prix par trade. Note 3.27. Sur les cryptos jamais étudiées : 749 trades, -0.181 %, donc elle joue seulement sur les dix de référence. Sur prix inédits : 138 trades, +0.035 % en moyenne.
 
-🏆 = meilleure que la chance. Note à atteindre : 4.44. 5815080 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 671, réussis : 79 (12 %). Sur un faux marché, où tout est dû à la chance : 36 sur 800 (4 %).
+🏆 = meilleure que la chance. Note à atteindre : 4.44. 5827357 stratégies testées sur 90 jours de vrais prix, minute par minute. Examens passés : 671, réussis : 79 (12 %). Sur un faux marché, où tout est dû à la chance : 36 sur 800 (4 %).
 
 ## Banc d'essai
 
@@ -45,14 +45,14 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 
 | Règles | Note | Apprentissage | Contrôle | Trades par jour |
 |---|---|---|---|---|
+| ✨ jouer contre ((sortie de calme 120 min 90 min après sortie de calme 60 min) ou ((élan de tout le marché 30 min ou VWAP 5 min) 20 min après élan de tout le marché 5 min)) (force 1.98), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, sort si flux 60 min se retourne de 2.2, ordre placé 0.572 % en retrait ; stop 0.729 %, objectif 1.385 %, suiveur 1.019 %, 91 min maximum | 4.17 | +0.135 % | +0.245 % | 6 |
+| ✨ jouer contre ((sortie de calme 120 min 90 min après sortie de calme 60 min) ou ((élan de tout le marché 30 min ou moyennes mobiles 20 min) 20 min après élan de tout le marché 5 min)) (force 2), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, sort si flux 30 min se retourne de 2.2, ordre placé 0.572 % en retrait ; stop 0.73 %, objectif 1.385 %, suiveur 1.141 %, 93 min maximum | 4.12 | +0.172 % | +0.252 % | 6 |
 | ✨ jouer contre ((sortie de calme 120 min 90 min après sortie de calme 60 min) ou ((élan de tout le marché 30 min ou moyennes mobiles 20 min) 20 min après élan de tout le marché 5 min)) (force 2), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, sort si flux 30 min se retourne de 2.2, ordre placé 0.572 % en retrait ; stop 0.73 %, objectif 1.385 %, suiveur 1.142 %, 93 min maximum | 4.12 | +0.172 % | +0.252 % | 6 |
 | ✨ jouer contre ((sortie de calme 120 min 90 min après sortie de calme 60 min) ou ((élan de tout le marché 30 min ou moyennes mobiles 20 min) 20 min après élan de tout le marché 5 min)) (force 2), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, sort si flux 30 min se retourne de 2.2, ordre placé 0.572 % en retrait ; stop 0.73 %, objectif 1.41 %, suiveur 1.141 %, 93 min maximum | 4.12 | +0.171 % | +0.261 % | 6 |
+| ✨ jouer contre ((sortie de calme 120 min 90 min après sortie de calme 60 min) ou ((élan de tout le marché 30 min ou moyennes mobiles 20 min) 20 min après élan de tout le marché 5 min)) (force 2), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, sort si flux 30 min se retourne de 2.2, ordre placé 0.572 % en retrait ; stop 0.73 %, objectif 1.41 %, suiveur 1.142 %, 93 min maximum | 4.12 | +0.171 % | +0.261 % | 6 |
+| ✨ jouer contre ((sortie de calme 120 min 90 min après sortie de calme 60 min) ou ((élan de tout le marché 30 min ou moyennes mobiles 20 min) 20 min après élan de tout le marché 5 min)) (force 2), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, sort si flux 30 min se retourne de 2.2, ordre placé 0.572 % en retrait ; stop 0.729 %, objectif 1.385 %, suiveur 1.142 %, 93 min maximum | 4.12 | +0.169 % | +0.252 % | 6 |
 | ✨ jouer contre ((sortie de calme 120 min 90 min après sortie de calme 60 min) ou ((élan de tout le marché 30 min ou moyennes mobiles 20 min) 20 min après élan de tout le marché 5 min)) (force 2), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, sort si flux 30 min se retourne de 2.2, ordre placé 0.572 % en retrait ; stop 0.727 %, objectif 1.385 %, suiveur 1.142 %, 93 min maximum | 4.12 | +0.167 % | +0.253 % | 6 |
-| ✨ jouer contre ((sortie de calme 120 min 90 min après sortie de calme 60 min) ou ((élan de tout le marché 30 min ou moyennes mobiles 20 min) 20 min après élan de tout le marché 5 min)) (force 2), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, sort si flux 30 min se retourne de 2.2, ordre placé 0.572 % en retrait ; stop 0.734 %, objectif 1.385 %, suiveur 1.142 %, 93 min maximum | 4.10 | +0.170 % | +0.250 % | 6 |
-| ✨ jouer contre ((sortie de calme 120 min 90 min après sortie de calme 60 min) ou ((élan de tout le marché 30 min ou Keltner 10 min) 20 min après élan de tout le marché 5 min)) (force 2.02), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.572 % en retrait ; stop 0.729 %, objectif 1.41 %, suiveur 1.141 %, 93 min maximum | 4.10 | +0.156 % | +0.249 % | 6 |
-| ✨ jouer contre ((sortie de calme 120 min 90 min après sortie de calme 60 min) ou ((élan de tout le marché 30 min ou Keltner 10 min) 20 min après élan de tout le marché 5 min)) (force 2.02), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, ordre placé 0.572 % en retrait ; stop 0.727 %, objectif 1.41 %, suiveur 1.141 %, 93 min maximum | 4.10 | +0.154 % | +0.250 % | 6 |
-| ✨ jouer contre ((sortie de calme 120 min 90 min après sortie de calme 60 min) ou ((élan de tout le marché 30 min ou moyennes mobiles 20 min) 20 min après élan de tout le marché 5 min)) (force 2), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, sort si flux 30 min se retourne de 2.2, ordre placé 0.572 % en retrait ; stop 0.73 %, objectif 1.385 %, suiveur 1.541 %, 93 min maximum | 4.10 | +0.166 % | +0.252 % | 6 |
-| ✨ jouer contre ((sortie de calme 120 min 90 min après sortie de calme 60 min) ou ((élan de tout le marché 30 min ou moyennes mobiles 20 min) 20 min après élan de tout le marché 5 min)) (force 2), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, sort si flux 30 min se retourne de 2.2, ordre placé 0.572 % en retrait ; stop 0.73 %, objectif 1.385 %, suiveur 1.748 %, 93 min maximum | 4.10 | +0.166 % | +0.252 % | 6 |
+| ✨ jouer contre ((sortie de calme 120 min 90 min après sortie de calme 60 min) ou ((élan de tout le marché 30 min ou accélération 20 min) 20 min après élan de tout le marché 5 min)) (force 1.97), volume ≥ 1.8 fois la normale, confirmé par acceleration 5 min ≥ -1, sort si flux 30 min se retourne de 2.2, ordre placé 0.572 % en retrait ; stop 0.729 %, objectif 1.41 %, suiveur 1.142 %, 118 min maximum | 4.12 | +0.151 % | +0.221 % | 6 |
 
 ## Pourquoi les trades se ferment
 
@@ -182,9 +182,9 @@ Stratégies suivies sans argent, jugées sur 18 jours de prix cachés à la rech
 | 23:14:45 | BTC Short x50 (B4) | 8 min | durée | +0.45 $ | 🔴 -4.60 $ | bonne sortie, ça a encore baissé contre lui ; jamais en gain : mauvaise entrée, à contre-tendance |
 | 22:24:41 | ETH Short x50 (B5) | 2 min | stop suiveur | +0.01 $ | 🟢 +1.10 $ | bonne sortie, ça a encore baissé contre lui |
 
-Cryptos surveillées : 94, dont 56 assez peu chères à trader : BTC, ETH, SOL, XRP, BNB, DOGE, ADA, LINK, AVAX, LTC, TRX, HYPE, ZEC, BCH, NEAR, UNI, SUI, HBAR, TAO, QNT, AAVE, PUMP, JST, SKY, ASTER, WLD, ICP, NIGHT, ONDO, JUP, STRK, POL, CAKE, INJ, DASH, FIL, VET, ETHFI, AERO, APT, TIA, MON, CRV, PENGU, SEI, VIRTUAL, LUNC, SENT, CFX, GRT, FLOKI, AR, XPL, PREDICT, S, MET.
+Cryptos surveillées : 94, dont 55 assez peu chères à trader : BTC, ETH, SOL, XRP, BNB, DOGE, ADA, LINK, AVAX, LTC, TRX, HYPE, ZEC, BCH, NEAR, UNI, SUI, HBAR, TAO, QNT, AAVE, PUMP, JST, SKY, ASTER, MORPHO, WLD, ICP, NIGHT, ONDO, STRK, POL, CAKE, INJ, DASH, FIL, VET, ETHFI, AERO, PYTH, APT, TIA, MON, CRV, PENGU, SEI, VIRTUAL, LUNC, SENT, CFX, FLOKI, XPL, PREDICT, KMNO, S.
 
 Coût compté par trade, aller-retour : BTC 0.0750 %, ETH 0.0753 %, SOL 0.0838 %, XRP 0.0820 %, BNB 0.0862 %, DOGE 0.0866 %, ADA 0.1176 %, LINK 0.0822 %, AVAX 0.0845 %, LTC 0.0879 % de la position (entrée placée 0,02 % ou immédiate 0,055 % plus un demi-spread, sortie immédiate 0,055 % et moitié du spread ; objectif atteint : 0,04 % en tout). 13 ordres jamais servis. Un stop sort en plus 0,01 % moins bien que prévu.
 
-Technique : 5536 relevés, 0 erreurs. Labo : 217223 essais réels, 216803 sur faux marché. 
+Technique : 5822 relevés, 0 erreurs. Labo : 229500 essais réels, 229080 sur faux marché. 
 
