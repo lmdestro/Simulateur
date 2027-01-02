@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1863 refus suivis jusqu'au bout : 695.0 auraient gagné, 1168.0 auraient perdu. 78 encore suivis.
+1866 refus suivis jusqu'au bout : 696.0 auraient gagné, 1170.0 auraient perdu. 75 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 635 | 237.0 | -0.16 % | ➖ ça ne change presque rien |
 | filtre de volume | 511 | 199.0 | -0.12 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 412 | 173.0 | -0.08 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 415 | 174.0 | -0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 129 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 106 | 42.0 | -0.13 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 42 | 5.0 | -0.54 % | ⏳ trop tôt (7/12 moments) |
@@ -27,6 +27,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 08:08 | MON Short (banc) | signal un peu trop faible | █▆▅▅▄▃▃▁▁ | 🔴 -25.94 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 02/01 08:05 | MON Short (B29) | signal un peu trop faible | █▄▃▄▂▁ | 🔴 -18.94 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
+| 02/01 08:05 | HYPE Long (B28) | signal un peu trop faible | ▃▅████▇▅▅▃▁▁▄▅▄▅ | 🟢 +3.43 $ | il est monté à +0.97 %, puis en a rendu une partie ; contre la tendance, marché agité, volume normal |
 | 02/01 08:02 | SUI Short (banc) | signal un peu trop faible | ▁▁▂▁▁▁▃▄▅▇▇▆▇▇██ | 🟢 +19.35 $ | il est monté à +1.01 %, puis en a rendu une partie ; avec la tendance, marché agité, volume fort |
 | 02/01 08:00 | S Short (banc) | filtre de volume | ▂▁▂▃▂▃▂▄▆▇▇████▇ | 🟢 +26.10 $ | il est monté à +1.36 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
 | 02/01 08:00 | ASTER Short (banc) | filtre de volume | ▄▁▂▄▁▂▂▁▁███▇█▆█ | 🟢 +1.57 $ | il est parti du bon côté et a tenu ; sans tendance, marché agité, volume normal |
@@ -104,6 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 05:33 | ETH Long (B28) | signal un peu trop faible | ▁▁▂▅▇███▇█▅▆▇▇▅▄ | 🟢 +6.86 $ | il est monté à +1.28 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 02/01 05:33 | DOGE Long (B28) | gain prévu trop faible | ▁▁▂▃▅▆▇███▆▇▇▇▅▆ | 🟢 +17.89 $ | il est monté à +1.45 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 02/01 05:33 | SOL Long (B28) | gain prévu trop faible | ▂▁▂▅▇███▇█▅▅▅█▆▄ | 🟢 +8.80 $ | il est monté à +1.26 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 02/01 05:33 | BTC Long (B28) | gain prévu trop faible | ▁▁▃▄▆▇▇█▇█▆▇██▇▆ | 🟢 +22.27 $ | il est monté à +1.58 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 02/01 05:33 | ETH Long (banc) | confirmation absente | ▂▁▂▅▆███▇▇▇▆▇▇▆▃ | 🟢 +3.24 $ | il a d'abord reculé de 0.57 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
-| 02/01 05:31 | ZEC Long (B28) | confirmation absente | ▄▅▆▅▆█▇█▇█▇▆▅▅▄▁ | 🔴 -23.44 $ | il a d'abord donné +1.18 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |

@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [02/01 à 08:09 : le volume et le flux d'ordres](2027-01-02_08h09.md)
 - [02/01 à 07:03 : le retour après un excès](2027-01-02_07h03.md)
 - [02/01 à 05:42 : suivre la tendance](2027-01-02_05h42.md)
 - [02/01 à 04:31 : les frais et l'exécution](2027-01-02_04h31.md)
@@ -51,6 +52,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Identifier la survolatilité et éviter les entrées dans des marchés agités. | suivre (accélération 60 min et flux d'ordres 60 min) | 0 % | 0 % |
+| ❌ réfutée | Utiliser un déséquilibre de volume d'ordres agressif suivi par une période de calme récente, confirmée par une moyenne mobile 10 minutes et le volume historique. | suivre (repli dans la tendance 20 min et moyennes mobiles 10 min) | 0 % | 0 % |
+| ❌ réfutée | Utiliser un volume ≥ 1.8 fois la normale, un déséquilibre de volume d'ordres s'installant, une période de calme récente et une moyenne mobile 10 min pour confirmer la direction, en | suivre (repli dans la tendance 5 min et moyennes mobiles 10 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les cryptomonnaies en sortie de calme 120 minutes, confirmées par une forte volatilité 30 minutes et un volume ≥ 1.8 fois la normale, intégrer l'ADL. | jouer contre (accélération 30 min ou VWAP 30 min) | 0 % | 0 % |
 | ❌ réfutée | Identifier la survolatilité et éviter les entrées dans des marchés agités. | suivre (accélération 5 min ou flux d'ordres 60 min) | 0 % | 0 % |
 | ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par une croissance continue des volumes. | jouer contre (divergence prix et volume 5 min ou moyennes mobiles 10 min) | 0 % | 0 % |
@@ -108,6 +112,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Utiliser un volume ≥ 1.8 fois la normale, un déséquilibre de volume d'ordres s'installant, une période de calme récente et une moyenne mobile 10 min pour confirmer la direction, en | suivre (accélération 5 min et moyennes mobiles 10 min) | 10 % | 7 % |
 | ❌ réfutée | Utiliser un volume ≥ 1.8 fois la normale, un déséquilibre de volume d'ordres s'installant, une période de calme récente et une moyenne mobile 10 min pour confirmer la direction, en | suivre (absorption 120 min et moyennes mobiles 10 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser un volume ≥ 1.8 fois la normale, un déséquilibre de volume d'ordres s'installant, une période de calme récente et une moyenne mobile 10 min pour confirmer la direction, en | suivre (sortie de calme 5 min et moyennes mobiles 10 min) | 3 % | 3 % |
-| ❌ réfutée | Utiliser un volume ≥ 1.8 fois la normale, un déséquilibre de volume d'ordres s'installant, une période de calme récente et une moyenne mobile 10 min pour confirmer la direction. | suivre (stochastique 20 min et moyennes mobiles 10 min) | 0 % | 3 % |
-| ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par une croissance continue des volumes et une augmentation du prix. | jouer contre (sortie de calme 5 min et pente de régression 20 min) | 0 % | 0 % |
-| ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par une croissance continue des volumes. | jouer contre (sortie de calme 5 min et moyennes mobiles 10 min) | 0 % | 0 % |
