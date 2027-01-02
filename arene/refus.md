@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1874 refus suivis jusqu'au bout : 701.0 auraient gagné, 1173.0 auraient perdu. 64 encore suivis.
+1876 refus suivis jusqu'au bout : 701.0 auraient gagné, 1175.0 auraient perdu. 62 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,8 +9,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 636 | 238.0 | -0.16 % | ➖ ça ne change presque rien |
-| filtre de volume | 513 | 200.0 | -0.11 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 418 | 177.0 | -0.07 % | ➖ ça ne change presque rien |
+| filtre de volume | 514 | 200.0 | -0.12 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 419 | 177.0 | -0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 129 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 108 | 42.0 | -0.14 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 42 | 5.0 | -0.54 % | ⏳ trop tôt (7/12 moments) |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 08:40 | JUP Long (B28) | signal un peu trop faible | ▇▇██▆▂▂▁▂▁▄▃▅▄▃▁ | 🔴 -24.15 $ | il a d'abord donné +0.31 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
+| 02/01 08:40 | BCH Long (B28) | filtre de volume | ▇█▆█▄▄▄▄█▇▆▄▄▅▆▁ | 🔴 -24.02 $ | il a d'abord donné +0.26 %, puis s'est retourné ; contre la tendance, marché agité, volume faible |
 | 02/01 08:35 | ZEC Long (B28) | confirmation absente | ▄▇████▇▅▆▇▅▆▅▇█▁ | 🔴 -23.42 $ | il a d'abord donné +1.05 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 02/01 08:30 | TRX Long (banc) | signal un peu trop faible | ▁▂▄▄▄▄▄▅▄▇▆▆▅▆█▇ | 🟢 +15.01 $ | il est monté à +0.84 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 02/01 08:24 | MET Long (B28) | filtre de volume | ▁▁▁▂▃▃▇▆▆▅▄▄▄▅▆█ | 🟢 +40.47 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 05:39 | DOGE Long (banc) | signal un peu trop faible | ▁▁▂▃▅▆▇██▇▇▆▇▆▆▅ | 🟢 +18.64 $ | il est monté à +1.46 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 02/01 05:39 | ADA Long (B28) | signal un peu trop faible | ▁▃▄▁▇▆█▆▆▄▆▅█▇▄▁ | 🔴 -4.87 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
 | 02/01 05:36 | XPL Long (banc) | signal un peu trop faible | ▆▇█▅▃▄▃▄▄▄▅▄▄▃▅▁ | 🔴 -32.72 $ | il a d'abord donné +0.71 %, puis s'est retourné ; avec la tendance, marché agité, volume normal |
-| 02/01 05:35 | AVAX Long (B28) | gain prévu trop faible | ▁▄▅▅█████▄▂▁▅▅▄▁ | 🔴 -0.85 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
-| 02/01 05:35 | XRP Long (B28) | gain prévu trop faible | ▅▃▂▁▄▅▇██▅▄▅▆▇▆▅ | 🔴 -1.23 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
