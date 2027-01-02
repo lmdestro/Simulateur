@@ -51,6 +51,10 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Jouer contre les cryptomonnaies en sortie de calme 120 minutes, confirmées par une forte volatilité 30 minutes et un volume ≥ 1.8 fois la normale, intégrer l'ADL. | jouer contre (accélération 30 min ou VWAP 30 min) | 0 % | 0 % |
+| ❌ réfutée | Identifier la survolatilité et éviter les entrées dans des marchés agités. | suivre (accélération 5 min ou flux d'ordres 60 min) | 0 % | 0 % |
+| ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par une croissance continue des volumes. | jouer contre (divergence prix et volume 5 min ou moyennes mobiles 10 min) | 0 % | 0 % |
+| ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par une croissance continue des volumes et une augmentation du prix. | jouer contre (stochastique 5 min ou pente de régression 20 min) | 0 % | 0 % |
 | ❌ réfutée | Identifier la survolatilité et éviter les entrées dans des marchés agités (suivre (accélération du flux 60 min et suite de bougies 30 min)) | suivre (accélération 60 min et suite de bougies 30 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les cryptomonnaies en sortie de calme 120 minutes, confirmées par une forte volatilité 30 minutes et un volume ≥ 1.8 fois la normale, intégrer l'ADL et utiliser un MAC | jouer contre (MACD 30 min et mèches 30 min) | 5 % | 0 % |
 | ❌ réfutée | Jouer contre les cryptomonnaies en sortie de calme 120 minutes, confirmées par une forte volatilité 30 minutes et un volume ≥ 1.8 fois la normale, intégrer l'ADL et utiliser une pê | jouer contre (pente de régression 30 min et bougie englobante 5 min) | 0 % | 0 % |
@@ -107,7 +111,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Utiliser un volume ≥ 1.8 fois la normale, un déséquilibre de volume d'ordres s'installant, une période de calme récente et une moyenne mobile 10 min pour confirmer la direction. | suivre (stochastique 20 min et moyennes mobiles 10 min) | 0 % | 3 % |
 | ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par une croissance continue des volumes et une augmentation du prix. | jouer contre (sortie de calme 5 min et pente de régression 20 min) | 0 % | 0 % |
 | ❌ réfutée | Attendre une stabilisation de la liquidité et une reprise confirmée par une croissance continue des volumes. | jouer contre (sortie de calme 5 min et moyennes mobiles 10 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser des indicateurs de volatilité pour filtrer les entrées dans des périodes de forte volatilité. | suivre (accélération 5 min et VWAP 5 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser l'accélération du prix comme indicateur de force pour entrer dans les positions. | suivre (pente de régression 20 min et moyennes mobiles 10 min) | 0 % | 0 % |
-| ❌ réfutée | Suivre une crypto montrant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec un filtre de volatilité. | jouer contre (pente de régression 20 min et VWAP 120 min) | 0 % | 0 % |
-| ❌ réfutée | Combinaison d'indicateurs pour générer des signaux de trade. | jouer contre (cassure (Donchian) 30 min et VWAP 5 min) | 0 % | 3 % |

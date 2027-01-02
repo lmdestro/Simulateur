@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1849 refus suivis jusqu'au bout : 689.0 auraient gagné, 1160.0 auraient perdu. 90 encore suivis.
+1854 refus suivis jusqu'au bout : 691.0 auraient gagné, 1163.0 auraient perdu. 85 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,8 +8,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 632 | 236.0 | -0.16 % | ➖ ça ne change presque rien |
-| filtre de volume | 503 | 196.0 | -0.11 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 634 | 237.0 | -0.16 % | ➖ ça ne change presque rien |
+| filtre de volume | 506 | 197.0 | -0.11 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 410 | 171.0 | -0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 129 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 105 | 42.0 | -0.13 % | ➖ ça ne change presque rien |
@@ -27,6 +27,11 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 07:13 | NIGHT Short (banc) | filtre de volume | ██▆▅▂▁▂▁ | 🔴 -23.76 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
+| 02/01 07:13 | ONDO Long (banc) | filtre de volume | ▂▂▁▃▄▆▅▅▅▅▅▇▇▇██ | 🟢 +36.29 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 02/01 07:13 | ONDO Long (banc) | stratégie non validée sur cette crypto | ▃▁▁▂▂▃▂▃▅▅▅▅▅▇▇█ | 🟢 +33.20 $ | il a d'abord reculé de 0.49 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
+| 02/01 07:11 | NIGHT Short (B29) | filtre de volume | ██▆▄▁▁ | 🔴 -19.14 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
+| 02/01 07:09 | DASH Long (banc) | stratégie non validée sur cette crypto | ▇▇▆▆▄▆▇██▂▁▂▁▆▂▂ | 🔴 -14.72 $ | il a d'abord donné +0.27 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
 | 02/01 07:01 | STRK Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▃▆▅▅▆▆███ | 🟢 +36.05 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
 | 02/01 07:00 | STRK Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▃▆▅▅▆▆██ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
 | 02/01 07:00 | STRK Short (banc) | signal un peu trop faible | ▂▁▂▃▆▅▅▆▆██ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
@@ -102,8 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 05:22 | STRK Long (B28) | stratégie non validée sur cette crypto | ▂▁▂▁▁▂▁▃▂▃▃▂▃▂▃█ | 🟢 +40.50 $ | il a d'abord reculé de 0.38 % avant de repartir du bon côté ; avec la tendance, marché normal, volume normal |
 | 02/01 05:19 | UNI Long (banc) | confirmation absente | ▅▇█▇▇█▇▇▅▄▅▄▄▄▃▁ | 🔴 -32.49 $ | il a d'abord donné +1.08 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
 | 02/01 05:11 | ZAMA Long (banc) | filtre de volume | ██▁▁ | 🔴 -23.57 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 02/01 05:11 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ██▁▁ | 🔴 -22.99 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 02/01 05:11 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ██▂▁ | 🔴 -29.42 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 02/01 05:11 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ██▁▁ | 🔴 -21.84 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 02/01 05:11 | ZAMA Long (banc) | filtre de volume | █▇▁▂ | 🔴 -18.94 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 02/01 05:11 | ZAMA Long (B27) | stratégie non validée sur cette crypto | ██▂▁ | 🔴 -25.94 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
