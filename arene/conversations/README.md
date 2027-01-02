@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [02/01 à 11:45 : les heures de la journée](2027-01-02_11h45.md)
 - [02/01 à 10:20 : le Bitcoin et les autres cryptos](2027-01-02_10h20.md)
 - [02/01 à 09:14 : la volatilité](2027-01-02_09h14.md)
 - [02/01 à 08:09 : le volume et le flux d'ordres](2027-01-02_08h09.md)
