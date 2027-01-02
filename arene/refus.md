@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-2107 refus suivis jusqu'au bout : 846.0 auraient gagné, 1261.0 auraient perdu. 75 encore suivis.
+2116 refus suivis jusqu'au bout : 852.0 auraient gagné, 1264.0 auraient perdu. 61 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,9 +8,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 724 | 293.0 | -0.10 % | ➖ ça ne change presque rien |
-| filtre de volume | 561 | 226.0 | -0.08 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 461 | 209.0 | -0.00 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 729 | 298.0 | -0.09 % | ➖ ça ne change presque rien |
+| filtre de volume | 563 | 226.0 | -0.08 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 463 | 210.0 | -0.00 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 154 | 51.0 | -0.25 % | ✅ il a raison de refuser |
 | confirmation absente | 121 | 45.0 | -0.18 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 58 | 18.0 | -0.21 % | ⏳ trop tôt (9/12 moments) |
@@ -27,6 +27,15 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 18:30 | FF Long (banc) | signal un peu trop faible | ▃▂▃▄▄▂▁▂▃▅▄▆▆▇▇█ | 🟢 +33.90 $ | il a d'abord reculé de 0.71 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 02/01 18:30 | QNT Short (banc) | filtre de volume | ▅▄▅▃▅▃█▇▇▇██▇▅▃▁ | 🔴 -22.77 $ | il a d'abord donné +0.81 %, puis s'est retourné ; sans tendance, marché calme, volume normal |
+| 02/01 18:30 | QNT Short (banc) | filtre de volume | ▅▄▅▃▄▃█▇▇▇██▆▅▃▁ | 🔴 -21.62 $ | il a d'abord donné +0.81 %, puis s'est retourné ; sans tendance, marché calme, volume normal |
+| 02/01 18:29 | BCH Long (banc) | stratégie non validée sur cette crypto | ▃▁▁▆▇▇▆▆▆▅▅▅▆▇▇█ | 🟢 +33.87 $ | il a d'abord reculé de 0.64 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
+| 02/01 18:28 | FF Long (banc) | stratégie non validée sur cette crypto | ▃▂▃▄▄▄▁▁▂▄▄▆▇▇▇█ | 🟢 +33.91 $ | il a d'abord reculé de 0.59 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 02/01 18:28 | FF Long (banc) | stratégie non validée sur cette crypto | ▃▂▃▄▄▄▁▁▂▄▄▆▇▇▇█ | 🟢 +33.91 $ | il a d'abord reculé de 0.59 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 02/01 18:28 | FF Long (A19) | stratégie non validée sur cette crypto | ▃▂▃▄▄▄▁▁▂▄▄▆▇▇▇█ | 🟢 +33.61 $ | il a d'abord reculé de 0.58 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 02/01 18:28 | FF Long (B31) | stratégie non validée sur cette crypto | ▃▂▃▄▄▄▁▁▂▄▄▆▇▇▇█ | 🟢 +33.91 $ | il a d'abord reculé de 0.58 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
+| 02/01 18:27 | ETHFI Short (banc) | signal un peu trop faible | ▇█▃█▇▅█▇▇▇▇█▇▃▃▁ | 🔴 -26.19 $ | il a d'abord donné +0.30 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
 | 02/01 18:17 | DASH Short (banc) | stratégie non validée sur cette crypto | █▇▂▁ | 🔴 -25.89 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
 | 02/01 18:17 | DASH Short (banc) | stratégie non validée sur cette crypto | █▇▂▁ | 🔴 -21.36 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
 | 02/01 18:17 | DASH Short (banc) | stratégie non validée sur cette crypto | █▇▂▁ | 🔴 -21.39 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
@@ -98,12 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 17:16 | DASH Short (banc) | stratégie non validée sur cette crypto | ▁▃▇█ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 02/01 17:16 | DASH Short (banc) | stratégie non validée sur cette crypto | ▁▃▇█ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 02/01 17:16 | DASH Short (banc) | stratégie non validée sur cette crypto | ▁▂▇█ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
-| 02/01 17:16 | DASH Short (banc) | stratégie non validée sur cette crypto | ▁▂▇█ | 🟢 +32.25 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
-| 02/01 17:16 | DASH Short (A19) | stratégie non validée sur cette crypto | ▁▃▇█ | 🟢 +33.62 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
-| 02/01 17:16 | DASH Short (B31) | stratégie non validée sur cette crypto | ▁▃▇█ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
-| 02/01 17:13 | DASH Short (A19) | stratégie non validée sur cette crypto | ▃█▁█ | 🟢 +33.62 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 02/01 17:13 | DASH Short (B31) | stratégie non validée sur cette crypto | ▃█▁█ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 02/01 16:53 | CAKE Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▁▁▂▃▂▂▃▄▄█▇█ | 🟢 +36.62 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 02/01 16:53 | AVAX Long (banc) | filtre de volume | ▂▂▂▁▁▁▁▁▁▂▂▂▃▄▇█ | 🟢 +36.62 $ | il a d'abord reculé de 0.42 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:53 | AVAX Long (banc) | filtre de volume | ▂▂▂▁▁▁▁▁▁▂▂▂▃▅▇█ | 🟢 +36.04 $ | il a d'abord reculé de 0.43 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | WLD Short (B30) | confirmation absente | ██▇██▇▆▅▁▃ | 🔴 -32.71 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché calme, volume fort |
