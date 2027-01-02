@@ -1,12 +1,17 @@
-# Solde : 87.53 $
+# Solde : 87.23 $
 
-Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 03:01.
+Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 03:04.
 
 ✅ Trades gagnants : **24** &nbsp; ❌ Trades perdants : **61**
 
 ## Trades ouverts
 
-Aucun.
+| Jeton | Misé | PNL | Depuis | Idée |
+|---|---|---|---|---|
+| **UGR** | 5 $ | 🔴 **-0.07 $** | 3 min | Ce que son modèle a appris de tous les essais |
+| **SIR** | 5 $ | 🔴 **-0.10 $** | 1 min | Ce que son modèle a appris de tous les essais |
+| **UGR** | 5 $ | 🔴 **-0.07 $** | 1 min | Ce que son modèle a appris de tous les essais |
+| **DOR** | 5 $ | 🔴 **-0.07 $** | 0 min | Ce que son modèle a appris de tous les essais |
 
 ## Derniers trades fermés
 
@@ -41,4 +46,4 @@ Chaque idée est testée sans argent en continu. Il mise un peu sur celles à l'
 | Entrer quand le volume explose avant le prix | ⛔ écartée | 91 | 21 % | -3.0 % |
 | Suivre une hausse régulière avec beaucoup d'acheteurs | ⛔ écartée | 88 | 40 % | -3.8 % |
 
-150 jetons suivis en ce moment. [Détails](details.md)
+91 jetons suivis en ce moment. [Détails](details.md)

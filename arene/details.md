@@ -3,7 +3,7 @@
 ## Comment c'est compté
 
 - Seulement des jetons sortis de Pump.fun depuis plus de 30 minutes, avec au moins 100 SOL en réserve et des acheteurs actifs.
-- Vrais échanges lus sur la blockchain, avec environ 1.0 s de retard. Chaque ordre part 1.5 s après la décision, plus ce retard.
+- Vrais échanges lus sur la blockchain, avec environ 6.1 s de retard. Chaque ordre part 1.5 s après la décision, plus ce retard.
 - Frais réels de chaque jeton (0,3 à 1,25 % par ordre), plus 0.0003 SOL de réseau. L'effet de notre achat sur le prix est compté.
 - Si le prix prend plus de 5 % avant l'achat, il renonce : 24 fois.
 - Mises : 6 % du solde à l'essai, 8 % si l'idée est prometteuse, 15 % si elle est confirmée.
@@ -40,7 +40,7 @@
 | Suivre un nouveau plus haut d'une heure | coureur | 63 | 37 % | -12.7 % |
 | Ce que son modèle a appris de tous les essais | rapide | 1 | 0 % | -0.1 % |
 | Ce que son modèle a appris de tous les essais | moyenne | 20 | 35 % | -4.7 % |
-| Acheter au hasard (repère, jamais joué) | rapide | 1270 | 17 % | -2.0 % |
+| Acheter au hasard (repère, jamais joué) | rapide | 1271 | 17 % | -2.0 % |
 | Acheter au hasard (repère, jamais joué) | moyenne | 1192 | 30 % | -2.9 % |
 | Acheter au hasard (repère, jamais joué) | longue | 791 | 45 % | -6.6 % |
 | Acheter au hasard (repère, jamais joué) | coureur | 791 | 45 % | -6.1 % |
@@ -77,4 +77,4 @@ Arrêtée le 01/01 21:59.
 - 01/01 23:58 : « Copier les portefeuilles qui gagnent souvent » est maintenant écartée : -3.7 % par trade sur 30 essais.
 - 01/01 23:48 : « Suivre une hausse régulière avec beaucoup d'acheteurs » est maintenant écartée : -4.3 % par trade sur 32 essais.
 
-Technique : 0 longues coupures, 12932 portefeuilles notés dont 203 bons, 4044 essais pour le modèle (actif). api.mainnet-beta.solana.com 23572230, solana-rpc.publicnode.com 4463805, solana.drpc.org 0
+Technique : 0 longues coupures, 2517 portefeuilles notés dont 202 bons, 4045 essais pour le modèle (actif). api.mainnet-beta.solana.com 208108, solana-rpc.publicnode.com 96327, solana.drpc.org 0
