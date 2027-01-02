@@ -3,9 +3,9 @@
 ## Comment c'est compté
 
 - Seulement des jetons sortis de Pump.fun depuis plus de 30 minutes, avec au moins 100 SOL en réserve et des acheteurs actifs.
-- Vrais échanges lus sur la blockchain, avec environ 4.6 s de retard. Chaque ordre part 1.5 s après la décision, plus ce retard.
+- Vrais échanges lus sur la blockchain, avec environ 1.1 s de retard. Chaque ordre part 1.5 s après la décision, plus ce retard.
 - Frais réels de chaque jeton (0,3 à 1,25 % par ordre), plus 0.0003 SOL de réseau. L'effet de notre achat sur le prix est compté.
-- Si le prix prend plus de 5 % avant l'achat, il renonce : 104 fois.
+- Si le prix prend plus de 5 % avant l'achat, il renonce : 105 fois.
 - Mises : 6 % du solde à l'essai, 8 % si l'idée est prometteuse, 15 % si elle est confirmée.
 - Confirmée : au moins 60 essais sur 15 jetons différents, un gain trop régulier pour être de la chance, et toujours positif sans ses 2 meilleurs trades.
 - Tout est revendu à chaque changement de session, environ toutes les 5 heures.
@@ -14,10 +14,10 @@
 
 | Idée | Vente | Essais | Gagnants | Par trade |
 |---|---|---|---|---|
-| Suivre une hausse régulière avec beaucoup d'acheteurs | rapide | 371 | 39 % | -2.5 % |
-| Suivre une hausse régulière avec beaucoup d'acheteurs | moyenne | 342 | 36 % | -5.7 % |
-| Suivre une hausse régulière avec beaucoup d'acheteurs | longue | 240 | 25 % | -13.2 % |
-| Suivre une hausse régulière avec beaucoup d'acheteurs | coureur | 240 | 21 % | -18.1 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | rapide | 373 | 39 % | -2.8 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | moyenne | 343 | 36 % | -6.0 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | longue | 241 | 24 % | -13.5 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | coureur | 241 | 21 % | -18.5 % |
 | Acheter le rebond après une chute brutale | rapide | 77 | 38 % | -2.1 % |
 | Acheter le rebond après une chute brutale | moyenne | 72 | 36 % | -7.2 % |
 | Acheter le rebond après une chute brutale | longue | 53 | 34 % | -5.8 % |
@@ -86,4 +86,4 @@ Arrêtée le 01/01 21:59.
 - 01/01 23:58 : « Copier les portefeuilles qui gagnent souvent » est maintenant écartée : -3.7 % par trade sur 30 essais.
 - 01/01 23:48 : « Suivre une hausse régulière avec beaucoup d'acheteurs » est maintenant écartée : -4.3 % par trade sur 32 essais.
 
-Technique : 0 longues coupures, 12257 portefeuilles notés dont 530 bons, 14707 essais pour le modèle (actif). api.mainnet-beta.solana.com 12967143, solana-rpc.publicnode.com 8661790, solana.drpc.org 0
+Technique : 0 longues coupures, 5805 portefeuilles notés dont 525 bons, 14708 essais pour le modèle (actif). api.mainnet-beta.solana.com 105963, solana-rpc.publicnode.com 162130, solana.drpc.org 0
