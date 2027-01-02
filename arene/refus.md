@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1686 refus suivis jusqu'au bout : 602.0 auraient gagné, 1084.0 auraient perdu. 127 encore suivis.
+1690 refus suivis jusqu'au bout : 605.0 auraient gagné, 1085.0 auraient perdu. 123 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,9 +8,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 581 | 207.0 | -0.20 % | ✅ il a raison de refuser |
+| stratégie non validée sur cette crypto | 584 | 209.0 | -0.19 % | ✅ il a raison de refuser |
 | filtre de volume | 468 | 187.0 | -0.09 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 370 | 143.0 | -0.15 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 371 | 144.0 | -0.15 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 122 | 29.0 | -0.49 % | ✅ il a raison de refuser |
 | confirmation absente | 82 | 32.0 | -0.13 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 35 | 0.0 | -0.75 % | ⏳ trop tôt (4/12 moments) |
@@ -27,6 +27,10 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 02:06 | ENA Long (banc) | stratégie non validée sur cette crypto | ▃▂▂▃▃▁▁▄▅▅▃▃▄▅▆█ | 🟢 +36.28 $ | il a d'abord reculé de 0.58 % avant de repartir du bon côté ; contre la tendance, marché agité, volume normal |
+| 02/01 02:05 | AAVE Short (banc) | stratégie non validée sur cette crypto | ▂▂▃▇▄▆▅▄▇█▄▅▇▇▆▁ | 🔴 -5.60 $ | il a d'abord donné +0.99 %, puis s'est retourné ; avec la tendance, marché agité, volume fort |
+| 02/01 02:05 | SUI Short (banc) | stratégie non validée sur cette crypto | ▁▂▃▇▅▅▅▄██▄▄▅▅▅▂ | 🟢 +1.81 $ | il est monté à +1.36 %, puis en a rendu une partie ; avec la tendance, marché agité, volume fort |
+| 02/01 02:05 | DOGE Short (banc) | signal un peu trop faible | ▁▂▂█▅▅▅▄▇▇▃▄▅▅▅▂ | 🟢 +0.81 $ | il est monté à +1.29 %, puis en a rendu une partie ; sans tendance, marché agité, volume fort |
 | 02/01 01:49 | NEAR Long (banc) | filtre de volume | ▁▂▁▃▃▃▂▂▁▁▁▂▄▅▇█ | 🟢 +33.22 $ | il est monté à +1.63 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 02/01 01:49 | STRK Long (banc) | signal un peu trop faible | ▁▁▁▁▃▃▆▅▄▂▁▄▃▆▆█ | 🟢 +36.04 $ | il est monté à +1.66 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 02/01 01:49 | NEAR Long (banc) | filtre de volume | ▁▂▁▂▂▃▂▁▁▁▁▂▄▅▇█ | 🟢 +36.04 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
@@ -103,7 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 01:13 | ETH Long (B28) | filtre de volume | ██▇▇▇█▇▆▇▆▆▆▆▅▁▃ | 🔴 -23.24 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
 | 02/01 01:13 | XPL Long (B27) | stratégie non validée sur cette crypto | █▇▇▇▇▇▇███▇▇▅▁▅ | 🔴 -25.80 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
 | 02/01 01:13 | DASH Long (B27) | stratégie non validée sur cette crypto | ██▇▇▇▆▁▃ | 🔴 -25.73 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
-| 02/01 01:13 | INJ Long (B27) | signal un peu trop faible | ██▇█▇████▇▇▆▁▂ | 🔴 -25.52 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume normal |
-| 02/01 01:13 | MON Long (banc) | signal un peu trop faible | ▅▅▅▇█▇██▇▆▄█▇▅▅▁ | 🔴 -22.45 $ | il a d'abord donné +0.61 %, puis s'est retourné ; avec la tendance, marché calme, volume normal |
-| 02/01 01:13 | MON Long (banc) | signal un peu trop faible | ▅▅▅▇█▇██▇▆▃▇▇▅▄▁ | 🔴 -19.00 $ | il a d'abord donné +0.58 %, puis s'est retourné ; avec la tendance, marché calme, volume normal |
-| 02/01 01:13 | MON Long (B28) | stratégie non validée sur cette crypto | ▇▅▆▆▇▆▆█▇▅▂▇▇▄▄▁ | 🔴 -23.97 $ | il a d'abord donné +0.26 %, puis s'est retourné ; avec la tendance, marché calme, volume normal |
