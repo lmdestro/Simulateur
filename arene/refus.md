@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-2051 refus suivis jusqu'au bout : 814.0 auraient gagné, 1237.0 auraient perdu. 100 encore suivis.
+2067 refus suivis jusqu'au bout : 828.0 auraient gagné, 1239.0 auraient perdu. 84 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,12 +8,12 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 688 | 277.0 | -0.10 % | ➖ ça ne change presque rien |
-| filtre de volume | 558 | 225.0 | -0.08 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 452 | 202.0 | -0.02 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 698 | 285.0 | -0.09 % | ➖ ça ne change presque rien |
+| filtre de volume | 559 | 226.0 | -0.08 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 454 | 204.0 | -0.01 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 154 | 51.0 | -0.25 % | ✅ il a raison de refuser |
 | confirmation absente | 120 | 44.0 | -0.19 % | ➖ ça ne change presque rien |
-| gain prévu trop faible | 51 | 11.0 | -0.31 % | ⏳ trop tôt (8/12 moments) |
+| gain prévu trop faible | 54 | 14.0 | -0.27 % | ⏳ trop tôt (8/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -27,6 +27,22 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 17:35 | HYPE Short (banc) | stratégie non validée sur cette crypto | ▁▂▃▄▄▂▅▇█▇█▇▆▆▅█ | 🟢 +33.91 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 02/01 17:35 | STRK Short (banc) | signal un peu trop faible | ▂▂▂▂▃▄▁▂▁▃▄▆▅▇▅█ | 🟢 +33.91 $ | il a d'abord reculé de 0.41 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
+| 02/01 17:35 | STRK Short (banc) | signal un peu trop faible | ▂▂▂▂▃▄▁▂▁▃▄▆▅▇▅█ | 🟢 +33.91 $ | il a d'abord reculé de 0.41 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
+| 02/01 17:35 | HYPE Short (banc) | stratégie non validée sur cette crypto | ▁▂▃▄▄▂▆▇█▇█▇▆▆▆█ | 🟢 +33.21 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 02/01 17:35 | HYPE Short (banc) | stratégie non validée sur cette crypto | ▁▂▄▄▄▂▆▇███▇▆▆▆█ | 🟢 +32.23 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 02/01 17:35 | BCH Long (banc) | stratégie non validée sur cette crypto | ▃▂▁▂▃█▇▇▇▇█▆▇▇▇▅ | 🟢 +5.96 $ | il a d'abord reculé de 0.64 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
+| 02/01 17:35 | BCH Long (banc) | stratégie non validée sur cette crypto | ▃▂▁▂▃█▇▇▇▇█▆▇▇▇▅ | 🟢 +6.31 $ | il a d'abord reculé de 0.65 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
+| 02/01 17:35 | UNI Long (B29) | stratégie non validée sur cette crypto | ▃▂▁▂▃█▆▇█▇█▆▅▅▆▄ | 🟢 +2.94 $ | il a d'abord reculé de 0.56 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
+| 02/01 17:35 | AVAX Long (B29) | filtre de volume | ▃▁▁▂▃█▇██▇█▇▆▆▇▅ | 🟢 +10.12 $ | il a d'abord reculé de 0.45 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
+| 02/01 17:35 | LINK Long (B29) | gain prévu trop faible | ▂▁▁▂▃█▆▇███▇▆▆▇▅ | 🟢 +13.32 $ | il a d'abord reculé de 0.31 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
+| 02/01 17:35 | DOGE Long (B29) | gain prévu trop faible | ▁▁▁▂▃▇▆▇█▇█▇▇▆▇▅ | 🟢 +18.66 $ | il est monté à +1.60 %, puis en a rendu une partie ; contre la tendance, marché calme, volume fort |
+| 02/01 17:35 | XRP Long (B29) | gain prévu trop faible | ▃▂▁▂▂█▆▇███▇▅▅▆▄ | 🟢 +4.73 $ | il a d'abord reculé de 0.39 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
+| 02/01 17:33 | DASH Long (B30) | stratégie non validée sur cette crypto | █▆▆▅▁▅ | 🔴 -32.70 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
+| 02/01 17:32 | ZEC Short (banc) | stratégie non validée sur cette crypto | ▁▁▂▄▂▂▂▄▅▆▆▇▆▆▇█ | 🟢 +33.91 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
+| 02/01 17:32 | ZEC Short (banc) | stratégie non validée sur cette crypto | ▁▁▂▄▂▂▂▄▅▆▆▇▆▆▇█ | 🟢 +33.91 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
+| 02/01 17:31 | DASH Long (banc) | stratégie non validée sur cette crypto | █▂▁▁ | 🔴 -23.92 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
 | 02/01 17:25 | SUI Long (banc) | stratégie non validée sur cette crypto | ▄▂▂▁▁▃█▆▇▇█▇█▇▆▄ | 🟢 +0.39 $ | il a d'abord reculé de 0.88 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
 | 02/01 17:24 | HYPE Short (banc) | stratégie non validée sur cette crypto | ▁▁▃▄▄▅▅▄▄▆▇███▇█ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 02/01 17:24 | HYPE Short (banc) | stratégie non validée sur cette crypto | ▁▁▃▄▄▅▅▄▄▆▇███▇█ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
@@ -91,19 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 16:52 | BTC Long (banc) | stratégie pas encore admise | ▁▂▂▁▁▁▁▁▁▂▂▂▃▅▅█ | 🟢 +36.04 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
 | 02/01 16:52 | STRK Long (banc) | filtre de volume | ▃▂▂▂▃▃▂▁▃▂▂▂▁▂▇█ | 🟢 +32.24 $ | il a d'abord reculé de 0.46 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
 | 02/01 16:52 | UNI Long (banc) | stratégie non validée sur cette crypto | ▃▃▃▂▁▁▁▁▁▂▃▃▃▅▅█ | 🟢 +32.24 $ | il a d'abord reculé de 0.53 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | BCH Long (banc) | stratégie non validée sur cette crypto | ▃▃▂▂▁▁▁▁▁▂▂▂▃▄▄█ | 🟢 +32.24 $ | il a d'abord reculé de 0.64 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | AVAX Long (banc) | filtre de volume | ▂▂▂▁▁▁▁▁▂▂▃▂▃▅▅█ | 🟢 +32.24 $ | il a d'abord reculé de 0.42 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | SOL Long (banc) | stratégie pas encore admise | ▁▁▁▁▁▁▁▂▃▂▃▃▅▅██ | 🟢 +32.24 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | BTC Long (banc) | stratégie pas encore admise | ▁▂▂▁▁▁▁▁▁▂▃▂▃▆▅█ | 🟢 +32.24 $ | il est monté à +1.48 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | AAVE Long (A19) | stratégie non validée sur cette crypto | ▃▃▂▂▁▁▁▁▂▃▃▂▃▅▅█ | 🟢 +33.62 $ | il a d'abord reculé de 0.58 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | HBAR Long (A19) | stratégie non validée sur cette crypto | ▂▂▂▂▁▁▁▁▂▂▃▂▃▄▄█ | 🟢 +33.62 $ | il a d'abord reculé de 0.39 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
-| 02/01 16:52 | UNI Long (A19) | stratégie non validée sur cette crypto | ▂▃▃▂▁▁▁▁▁▂▃▃▄▅▅█ | 🟢 +33.62 $ | il a d'abord reculé de 0.40 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | LINK Long (A19) | signal un peu trop faible | ▁▁▂▁▁▁▁▁▂▂▂▂▃▅▅█ | 🟢 +33.62 $ | il est monté à +1.56 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | ADA Long (A19) | signal un peu trop faible | ▃▂▂▁▁▁▁▁▂▂▂▂▃▄▅█ | 🟢 +33.62 $ | il a d'abord reculé de 0.71 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | XRP Long (A19) | signal un peu trop faible | ▂▂▁▂▁▁▁▁▁▂▂▁▂▄▄█ | 🟢 +33.62 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | SKY Long (B31) | stratégie non validée sur cette crypto | ▁▁▁▁▁▁▁▁▁▂▃▃▄▆▇█ | 🟢 +33.92 $ | il est monté à +1.78 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | AAVE Long (B31) | stratégie non validée sur cette crypto | ▃▃▂▂▁▁▁▁▂▃▃▂▃▅▅█ | 🟢 +33.92 $ | il a d'abord reculé de 0.59 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | UNI Long (B31) | stratégie non validée sur cette crypto | ▂▃▃▂▁▁▁▁▁▂▃▃▃▅▅█ | 🟢 +33.92 $ | il a d'abord reculé de 0.40 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | ADA Long (B31) | signal un peu trop faible | ▃▂▂▁▁▁▁▁▂▂▂▂▃▄▅█ | 🟢 +33.92 $ | il a d'abord reculé de 0.72 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | XRP Long (B31) | signal un peu trop faible | ▂▂▁▂▁▁▁▁▁▂▂▁▂▄▄█ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | SOL Long (B31) | signal un peu trop faible | ▁▁▁▁▁▂▁▂▃▂▃▄▅▅██ | 🟢 +33.92 $ | il est monté à +1.57 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |

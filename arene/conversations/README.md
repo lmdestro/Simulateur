@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [02/01 à 17:32 : le retour après un excès](2027-01-02_17h32.md)
 - [02/01 à 16:38 : suivre la tendance](2027-01-02_16h38.md)
 - [02/01 à 15:25 : les frais et l'exécution](2027-01-02_15h25.md)
 - [02/01 à 14:31 : les erreurs de jugement](2027-01-02_14h31.md)
