@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1805 refus suivis jusqu'au bout : 684.0 auraient gagné, 1121.0 auraient perdu. 71 encore suivis.
+1807 refus suivis jusqu'au bout : 685.0 auraient gagné, 1122.0 auraient perdu. 69 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 616 | 233.0 | -0.15 % | ➖ ça ne change presque rien |
 | filtre de volume | 490 | 196.0 | -0.09 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 401 | 169.0 | -0.07 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 403 | 170.0 | -0.07 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 129 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 99 | 42.0 | -0.07 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 42 | 5.0 | -0.54 % | ⏳ trop tôt (7/12 moments) |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 05:49 | FIL Long (B28) | signal un peu trop faible | ▆▄▆▄▆█▇▇▄▄▄▁▄▄▂▁ | 🔴 -23.60 $ | il a d'abord donné +0.51 %, puis s'est retourné ; avec la tendance, marché agité, volume normal |
+| 02/01 05:47 | NIGHT Short (banc) | signal un peu trop faible | ▁▁▁▄▃▄▃▅▆▆▅▆▆▇██ | 🟢 +36.04 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 02/01 05:44 | NIGHT Short (banc) | signal un peu trop faible | ▁▁▂▂▃▃▄▄▅▇▇▆▇▇▇█ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 02/01 05:44 | NIGHT Short (banc) | signal un peu trop faible | ▁▁▂▂▃▃▄▄▅▇▇▆▇▇▇█ | 🟢 +32.24 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 02/01 05:41 | XRP Long (banc) | stratégie pas encore admise | ▅▃▂▁▅▅███▄▇▅▇▇▇▆ | 🔴 -0.02 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 03:07 | HYPE Long (banc) | filtre de volume | ▂▁▁▁▁▄▅▄▄▅▆█▆▅▆▅ | 🟢 +9.71 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
 | 02/01 03:05 | TIA Long (banc) | filtre de volume | ▂▃▃▁▂▁▁▂▃▄▄▄▄▅▅█ | 🟢 +36.27 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 02/01 03:05 | XRP Long (banc) | confirmation absente | ▃▆▃▁▅▁▂▆▂▁▄▅▅▅▅█ | 🟢 +10.44 $ | il a d'abord reculé de 0.33 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
-| 02/01 03:05 | SOL Long (banc) | confirmation absente | ▃▃▂▁▄▂▃▅▅▅▇█████ | 🟢 +21.58 $ | il a d'abord reculé de 0.70 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
-| 02/01 03:05 | BTC Long (banc) | confirmation absente | ▁▁▁▁▄▃▃▆▄▅▇▇▇▇▇█ | 🟢 +28.19 $ | il a d'abord reculé de 0.64 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
