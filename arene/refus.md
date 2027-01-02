@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1766 refus suivis jusqu'au bout : 667.0 auraient gagné, 1099.0 auraient perdu. 83 encore suivis.
+1768 refus suivis jusqu'au bout : 668.0 auraient gagné, 1100.0 auraient perdu. 81 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,9 +8,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 606 | 229.0 | -0.15 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 607 | 229.0 | -0.15 % | ➖ ça ne change presque rien |
 | filtre de volume | 485 | 196.0 | -0.08 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 391 | 162.0 | -0.09 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 392 | 163.0 | -0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 128 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 91 | 39.0 | -0.05 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 37 | 2.0 | -0.66 % | ⏳ trop tôt (6/12 moments) |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 05:04 | ZEC Short (banc) | stratégie non validée sur cette crypto | ▆▇▆▆█▇▇▅▃▅▃▂▄▄▁▄ | 🔴 -6.23 $ | il a d'abord donné +0.34 %, puis s'est retourné ; avec la tendance, marché agité, volume fort |
+| 02/01 05:01 | NIGHT Long (banc) | signal un peu trop faible | ▂▁▃▁▁▂▁▁▆▆▅▆▇▆▇█ | 🟢 +36.01 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
 | 02/01 04:44 | NIGHT Long (banc) | signal un peu trop faible | ▂▂▂▂▁▁▃▂▁▁▅▅▇▆▆█ | 🟢 +33.20 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
 | 02/01 04:44 | NIGHT Long (banc) | signal un peu trop faible | ▂▂▂▂▁▁▃▂▁▁▅▅█▆▇█ | 🟢 +32.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
 | 02/01 04:44 | NIGHT Long (B27) | signal un peu trop faible | ▂▂▂▂▁▁▃▂▁▁▅▅▇▆▆█ | 🟢 +33.20 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 02:11 | XPL Long (banc) | confirmation absente | ▁▁▃█ | 🟢 +36.30 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 02/01 02:06 | ENA Long (banc) | stratégie non validée sur cette crypto | ▃▂▂▃▃▁▁▄▅▅▃▃▄▅▆█ | 🟢 +36.28 $ | il a d'abord reculé de 0.58 % avant de repartir du bon côté ; contre la tendance, marché agité, volume normal |
 | 02/01 02:05 | AAVE Short (banc) | stratégie non validée sur cette crypto | ▂▂▃▇▄▆▅▄▇█▄▅▇▇▆▁ | 🔴 -5.60 $ | il a d'abord donné +0.99 %, puis s'est retourné ; avec la tendance, marché agité, volume fort |
-| 02/01 02:05 | SUI Short (banc) | stratégie non validée sur cette crypto | ▁▂▃▇▅▅▅▄██▄▄▅▅▅▂ | 🟢 +1.81 $ | il est monté à +1.36 %, puis en a rendu une partie ; avec la tendance, marché agité, volume fort |
-| 02/01 02:05 | DOGE Short (banc) | signal un peu trop faible | ▁▂▂█▅▅▅▄▇▇▃▄▅▅▅▂ | 🟢 +0.81 $ | il est monté à +1.29 %, puis en a rendu une partie ; sans tendance, marché agité, volume fort |
