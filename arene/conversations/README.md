@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [02/01 à 05:42 : suivre la tendance](2027-01-02_05h42.md)
 - [02/01 à 04:31 : les frais et l'exécution](2027-01-02_04h31.md)
 - [02/01 à 03:24 : les erreurs de jugement](2027-01-02_03h24.md)
 - [02/01 à 02:14 : les sorties](2027-01-02_02h14.md)
@@ -49,6 +50,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Identifier la survolatilité et éviter les entrées dans des marchés agités (suivre (accélération du flux 60 min et suite de bougies 30 min)) | suivre (accélération 60 min et suite de bougies 30 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les cryptomonnaies en sortie de calme 120 minutes, confirmées par une forte volatilité 30 minutes et un volume ≥ 1.8 fois la normale, intégrer l'ADL et utiliser un MAC | jouer contre (MACD 30 min et mèches 30 min) | 5 % | 0 % |
 | ❌ réfutée | Jouer contre les cryptomonnaies en sortie de calme 120 minutes, confirmées par une forte volatilité 30 minutes et un volume ≥ 1.8 fois la normale, intégrer l'ADL et utiliser une pê | jouer contre (pente de régression 30 min et bougie englobante 5 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les cryptomonnaies en sortie de calme 120 minutes, confirmées par une forte volatilité 30 minutes et un volume ≥ 1.8 fois la normale, intégrer l'ADL. | jouer contre (accélération du flux 30 min et VWAP 30 min) | 0 % | 0 % |
@@ -108,4 +110,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Utiliser l'accélération du prix comme indicateur de force pour entrer dans les positions. | suivre (pente de régression 20 min et moyennes mobiles 10 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre une crypto montrant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec un filtre de volatilité. | jouer contre (pente de régression 20 min et VWAP 120 min) | 0 % | 0 % |
 | ❌ réfutée | Combinaison d'indicateurs pour générer des signaux de trade. | jouer contre (cassure (Donchian) 30 min et VWAP 5 min) | 0 % | 3 % |
-| ❌ réfutée | Utiliser des indicateurs de volatilité pour filtrer les entrées dans des périodes de forte volatilité. | jouer contre (accélération 5 min et VWAP 5 min) | 0 % | 0 % |
