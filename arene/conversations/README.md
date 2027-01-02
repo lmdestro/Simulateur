@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [02/01 à 01:03 : les niveaux de prix](2027-01-02_01h03.md)
 - [01/01 à 23:49 : les heures de la journée](2027-01-01_23h49.md)
 - [01/01 à 22:33 : le Bitcoin et les autres cryptos](2027-01-01_22h33.md)
 - [01/01 à 21:23 : la volatilité](2027-01-01_21h23.md)
@@ -45,6 +46,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Jouer contre les sorties de calme 120 minutes 90 minutes après une sortie de calme 60 minutes, confirmées par un élan de tout le marché 30 minutes ou une bougie englobante 20 après | jouer contre (VWAP 60 min et Bollinger 60 min) | 0 % | 0 % |
+| ❌ réfutée | Jouer contre les supports et résistances de chiffre rond autour des supports et résistances importants | jouer contre (moyennes mobiles 10 min et pente de régression 60 min) | 0 % | 0 % |
+| ❌ réfutée | Jouer contre les sorties de calme 120 minutes 90 minutes après une sortie de calme 60 minutes, confirmées par un élan de tout le marché 30 minutes ou une bougie englobante 20 après | jouer contre (stochastique 5 min et cassure (Donchian) 120 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les sorties de calme 30 minutes, confirmées par une volatilité 60 minutes. | jouer contre (RSI 60 min et Bollinger 60 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre les cryptomonnaies avec un volume inférieur à la moyenne de 1.5 fois et un RSI inférieur à 25. | jouer contre (VWAP 120 min et RSI 60 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 10-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier. | jouer contre (écart au Bitcoin 60 min et VWAP 120 min) | 0 % | 0 % |
@@ -102,6 +106,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Jouer contre ((sortie de calme 120 min 90 min après élan 60 min) ou ((élan de tout le marché 30 min ou bougie englobante 20 min) 20 min après élan de tout le marché 5 min)) (force | jouer contre (stochastique 20 min renforcé par accélération 5 min) | 3 % | 0 % |
 | ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 10-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, et une sortie de calme. | jouer contre (cassure (Donchian) 120 min et VWAP 60 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 10-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, sur Bitcoin. | jouer contre (élan du Bitcoin 5 min et RSI 5 min) | 0 % | 0 % |
-| ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 10-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier. | jouer contre (VWAP 60 min et cassure (Donchian) 120 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser une moyenne mobile exponentielle de la volatilité intraday pour détecter les périodes de forte volatilité. | jouer contre (VWAP 60 min ou moyennes mobiles 120 min) | 0 % | 0 % |
-| ❌ réfutée | Attendre une accélération de la volatilité pour générer des signaux de trade, en utilisant des indicateurs comme la VIX. | jouer contre (accélération 5 min ou VWAP 30 min) | 0 % | 0 % |
