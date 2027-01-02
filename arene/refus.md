@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1775 refus suivis jusqu'au bout : 668.0 auraient gagné, 1107.0 auraient perdu. 81 encore suivis.
+1776 refus suivis jusqu'au bout : 668.0 auraient gagné, 1108.0 auraient perdu. 80 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -12,7 +12,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | filtre de volume | 487 | 196.0 | -0.09 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 392 | 163.0 | -0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 128 | 35.0 | -0.40 % | ✅ il a raison de refuser |
-| confirmation absente | 92 | 39.0 | -0.06 % | ➖ ça ne change presque rien |
+| confirmation absente | 93 | 39.0 | -0.07 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 37 | 2.0 | -0.66 % | ⏳ trop tôt (6/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
@@ -27,6 +27,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 05:19 | UNI Long (banc) | confirmation absente | ▅▇█▇▇█▇▇▅▄▅▄▄▄▃▁ | 🔴 -32.49 $ | il a d'abord donné +1.08 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
 | 02/01 05:11 | ZAMA Long (banc) | filtre de volume | ██▁▁ | 🔴 -23.57 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 02/01 05:11 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ██▁▁ | 🔴 -22.99 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 02/01 05:11 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ██▂▁ | 🔴 -29.42 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
@@ -106,4 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 02:29 | ASTER Long (banc) | stratégie non validée sur cette crypto | ▁▂▄▇▆▆▆▆▇█▇▇▅▄▅█ | 🟢 +27.32 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 02/01 02:29 | SOL Long (banc) | stratégie pas encore admise | ▁▁▂▃▂▂▂▄▅▆▅▆▅▅▆█ | 🟢 +30.34 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 02/01 02:29 | SOL Long (banc) | stratégie pas encore admise | ▁▁▂▃▂▂▂▄▅▆▅▆▅▅▆█ | 🟢 +32.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
-| 02/01 02:17 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▇▆▆▃▃▇██▆▆▅▅█▇▇▁ | 🔴 -28.88 $ | il a d'abord donné +0.63 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
