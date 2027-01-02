@@ -6,7 +6,7 @@ Chaque idée est jugée sur 8 ans de vrais prix, avec les frais d'OKX. La derni�
 
 | Idée | Verdict | Trades testés | Gagnants | Suivi sans argent |
 |---|---|---|---|---|
-| Chute brutale en 1 h avec un volume énorme : acheter le rebond pendant 4 h. | 🪦 perdante une fois les frais payés | 380 | 48 % | rien encore |
+| Chute brutale en 1 h avec un volume énorme : acheter le rebond pendant 4 h. | 🪦 perdante une fois les frais payés | 380 | 48 % | 1 trades, -5.00 $ |
 | Hausse brutale en 1 h avec un volume énorme : vendre l'excès pendant 4 h. | 🪦 perdante une fois les frais payés | 734 | 46 % | rien encore |
 | Chute de 8 % en 24 h, puis première heure verte après un gros volume : acheter 12 h. | 🪦 ne gagne que sur une période | 351 | 56 % | rien encore |
 | Chute de 15 % en 3 jours : acheter 3 jours. | 🪦 gains trop faibles face aux pertes (1.08 pour 1, il faut 1,20) | 159 | 56 % | rien encore |
