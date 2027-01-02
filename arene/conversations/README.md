@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [02/01 à 10:20 : le Bitcoin et les autres cryptos](2027-01-02_10h20.md)
 - [02/01 à 09:14 : la volatilité](2027-01-02_09h14.md)
 - [02/01 à 08:09 : le volume et le flux d'ordres](2027-01-02_08h09.md)
 - [02/01 à 07:03 : le retour après un excès](2027-01-02_07h03.md)
@@ -53,6 +54,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Utiliser le VWAP 120 minutes pour valider la faiblesse confirmée par le volume et le RSI. | jouer contre (VWAP 120 min ou RSI 60 min) | 0 % | 0 % |
+| ❌ réfutée | Intégrer l'ADL pour confirmer la divergence avec le Bitcoin, si nécessaire. | jouer contre (accélération du flux 60 min ou VWAP 120 min) | 0 % | 0 % |
+| ❌ réfutée | Utiliser un volume historique inférieur à la moyenne sur 120 minutes, confirmé par un RSI 60 min < 25 et une tendance baissière récente (dernière heure). | jouer contre (bougie englobante 5 min ou moyennes mobiles 120 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser l'ADL et le volume historique pour confirmer la direction de la tendance. | jouer contre (repli dans la tendance 5 min et VWAP 120 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les cryptomonnaies en sortie de calme 120 minutes, confirmées par une forte volatilité 60 minutes et un volume ≥ 1.8 fois la normale, intégrer l'ADL. | jouer contre (repli dans la tendance 60 min et VWAP 120 min) | 3 % | 0 % |
 | ❌ réfutée | Identifier les sorties de calme sur 120 minutes, confirmées par une forte volatilité 60 minutes et un volume ≥ 1.8 fois la normale, intégrer l'ADL. | jouer contre (repli dans la tendance 60 min et VWAP 120 min) | 3 % | 0 % |
@@ -110,6 +114,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❔ incertaine | Utiliser l'Ichimoku pour confirmer les tendances saisonnières. | suivre (Ichimoku 20 min et accélération 5 min) | 12 % | 3 % |
 | ❌ réfutée | Utiliser l'ADL pour détecter les cryptomonnaies qui divergent du Bitcoin. | jouer contre (RSI 60 min et cassure (Donchian) 5 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre l'ADL pour détecter les cryptomonnaies qui divergent significativement du Bitcoin. | jouer contre (VWAP 120 min et cassure (Donchian) 5 min) | 0 % | 0 % |
-| ❌ réfutée | Jouer contre ((sortie de calme 120 min 90 min après VWAP 120 min) ou ((élan de tout le marché 30 min ou cassure (Donchian) 10 min) 20 min après élan de tout le marché 5 min)) (fo | jouer contre (élan 5 min ou cassure (Donchian) 10 min) | 0 % | 0 % |
-| ❌ réfutée | Jouer contre ((sortie de calme 120 min 90 min après RSI 60 min) ou ((élan de tout le marché 30 min ou moyennes mobiles 10 min) 20 min après élan de tout le marché 5 min)) (force 1. | jouer contre (élan 5 min ou moyennes mobiles 10 min) | 0 % | 0 % |
-| ❌ réfutée | Jouer contre ((sortie de calme 120 min 90 min après élan 60 min) ou ((élan de tout le marché 30 min ou cassure (Donchian) 5 min) 20 min après élan de tout le marché 5 min)) (force | jouer contre (élan 60 min ou cassure (Donchian) 5 min) | 0 % | 0 % |
