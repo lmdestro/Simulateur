@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1794 refus suivis jusqu'au bout : 679.0 auraient gagné, 1115.0 auraient perdu. 83 encore suivis.
+1802 refus suivis jusqu'au bout : 682.0 auraient gagné, 1120.0 auraient perdu. 75 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,12 +8,12 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 615 | 232.0 | -0.15 % | ➖ ça ne change presque rien |
-| filtre de volume | 489 | 196.0 | -0.09 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 395 | 165.0 | -0.08 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 616 | 233.0 | -0.15 % | ➖ ça ne change presque rien |
+| filtre de volume | 490 | 196.0 | -0.09 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 399 | 167.0 | -0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 128 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 99 | 42.0 | -0.07 % | ➖ ça ne change presque rien |
-| gain prévu trop faible | 40 | 5.0 | -0.56 % | ⏳ trop tôt (7/12 moments) |
+| gain prévu trop faible | 42 | 5.0 | -0.54 % | ⏳ trop tôt (7/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -27,6 +27,14 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 05:39 | AAVE Long (banc) | filtre de volume | ▂▁▂██▇███▅▄▃▄▃▂▁ | 🔴 -5.54 $ | il a d'abord donné +1.30 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
+| 02/01 05:39 | HBAR Long (banc) | stratégie non validée sur cette crypto | ▁▁▃▆▇▆███▇▇█▇▆▃▃ | 🟢 +5.60 $ | il est monté à +1.38 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
+| 02/01 05:39 | LINK Long (banc) | signal un peu trop faible | ▂▁▃▅█▇███▇█▆█▅▅▃ | 🟢 +5.60 $ | il est monté à +1.35 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
+| 02/01 05:39 | DOGE Long (banc) | signal un peu trop faible | ▁▁▂▃▅▆▇██▇▇▆▇▆▆▅ | 🟢 +18.64 $ | il est monté à +1.46 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
+| 02/01 05:39 | ADA Long (B28) | signal un peu trop faible | ▁▃▄▁▇▆█▆▆▄▆▅█▇▄▁ | 🔴 -4.87 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
+| 02/01 05:36 | XPL Long (banc) | signal un peu trop faible | ▆▇█▅▃▄▃▄▄▄▅▄▄▃▅▁ | 🔴 -32.72 $ | il a d'abord donné +0.71 %, puis s'est retourné ; avec la tendance, marché agité, volume normal |
+| 02/01 05:35 | AVAX Long (B28) | gain prévu trop faible | ▁▄▅▅█████▄▂▁▅▅▄▁ | 🔴 -0.85 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
+| 02/01 05:35 | XRP Long (B28) | gain prévu trop faible | ▅▃▂▁▄▅▇██▅▄▅▆▇▆▅ | 🔴 -1.23 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
 | 02/01 05:33 | XPL Short (banc) | confirmation absente | ▁▃▇▆▆▇▇▅▆▇▅▆▆▆▇█ | 🟢 +33.18 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
 | 02/01 05:33 | XPL Long (B28) | stratégie non validée sur cette crypto | ▆▇█▅▂▃▂▂▃▂▃▃▃▃▄▁ | 🔴 -23.81 $ | il a d'abord donné +0.70 %, puis s'est retourné ; avec la tendance, marché agité, volume normal |
 | 02/01 05:33 | AAVE Long (B28) | filtre de volume | ▂▁▃██▇██▇█▅▃▅▄▃▁ | 🔴 -11.21 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
@@ -99,11 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 03:02 | HYPE Long (banc) | filtre de volume | ▃▂▁▅▂▃██▅▄███▇▆█ | 🟢 +14.42 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
 | 02/01 02:56 | FIL Long (B28) | confirmation absente | ▁▁▁▁▂▃▃▄▄▄▅▆▆▇▇█ | 🟢 +40.50 $ | il est parti du bon côté et a tenu ; sans tendance, marché agité, volume fort |
 | 02/01 02:55 | FIL Long (banc) | confirmation absente | ▁▁▁▁▂▄▄▃▄▅▅▆▅▇▇█ | 🟢 +36.28 $ | il est parti du bon côté et a tenu ; sans tendance, marché agité, volume fort |
-| 02/01 02:54 | PENGU Long (B28) | filtre de volume | ▁▁▁▂▃▁▁▃▄▂▁▄▃▆▆█ | 🟢 +40.48 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
-| 02/01 02:53 | ETH Long (banc) | signal un peu trop faible | ▁▂▂▁▃▂▃▄▆▅▅▆████ | 🟢 +28.95 $ | il est monté à +1.49 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 02/01 02:52 | PENGU Long (banc) | filtre de volume | ▁▂▂▁▄▃▂▄▃▃▁▄▄▇▇█ | 🟢 +36.26 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
-| 02/01 02:40 | SUI Long (banc) | stratégie non validée sur cette crypto | ▁▁▃▄▃▄▄▆▅▄▃▃▆▆▇█ | 🟢 +36.02 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
-| 02/01 02:40 | ASTER Long (banc) | stratégie non validée sur cette crypto | ▁▂▅▆▅▅▅▇▇▆▅▄▇▇▇█ | 🟢 +29.18 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
-| 02/01 02:39 | AERO Long (banc) | signal un peu trop faible | ▁▃▄▃▄▄▇▇▅▅▄▃▅▆▆█ | 🟢 +32.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
-| 02/01 02:39 | AERO Long (B27) | signal un peu trop faible | ▁▃▄▃▄▄▇▇▅▅▄▃▅▆▆█ | 🟢 +33.20 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
-| 02/01 02:38 | SUI Long (banc) | stratégie non validée sur cette crypto | ▁▁▄▄▄▄▅▇▆▆▄▃▅▇▇█ | 🟢 +33.19 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
