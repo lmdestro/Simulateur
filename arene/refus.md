@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1845 refus suivis jusqu'au bout : 685.0 auraient gagné, 1160.0 auraient perdu. 67 encore suivis.
+1849 refus suivis jusqu'au bout : 689.0 auraient gagné, 1160.0 auraient perdu. 90 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,9 +8,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 629 | 233.0 | -0.17 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 632 | 236.0 | -0.16 % | ➖ ça ne change presque rien |
 | filtre de volume | 503 | 196.0 | -0.11 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 409 | 170.0 | -0.08 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 410 | 171.0 | -0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 129 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 105 | 42.0 | -0.13 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 42 | 5.0 | -0.54 % | ⏳ trop tôt (7/12 moments) |
@@ -27,6 +27,10 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 07:01 | STRK Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▃▆▅▅▆▆███ | 🟢 +36.05 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
+| 02/01 07:00 | STRK Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▃▆▅▅▆▆██ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
+| 02/01 07:00 | STRK Short (banc) | signal un peu trop faible | ▂▁▂▃▆▅▅▆▆██ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
+| 02/01 07:00 | STRK Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▃▆▅▅▆▆██ | 🟢 +32.25 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
 | 02/01 06:58 | ZEC Long (B28) | confirmation absente | █▆▅▃▂▅▅▅▆▅█▄▆▄▂▁ | 🔴 -23.37 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
 | 02/01 06:48 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▇▇█████▇▆▆▇▅▃▃▁▁ | 🔴 -28.87 $ | il a d'abord donné +0.43 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 02/01 06:48 | PUMP Long (banc) | signal un peu trop faible | ▅▅█▇▇▇▇▇▇▇▇██▆▁▁ | 🔴 -23.24 $ | il a d'abord donné +0.76 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
@@ -103,7 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 05:11 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ██▁▁ | 🔴 -21.84 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 02/01 05:11 | ZAMA Long (banc) | filtre de volume | █▇▁▂ | 🔴 -18.94 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 02/01 05:11 | ZAMA Long (B27) | stratégie non validée sur cette crypto | ██▂▁ | 🔴 -25.94 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 02/01 05:08 | UNI Long (B28) | confirmation absente | ▄▆█▇▇█▇▅▆▃▂▃▄▃▂▁ | 🔴 -23.59 $ | il a d'abord donné +1.08 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
-| 02/01 05:04 | ZEC Short (banc) | stratégie non validée sur cette crypto | ▆▇▆▆█▇▇▅▃▅▃▂▄▄▁▄ | 🔴 -6.23 $ | il a d'abord donné +0.34 %, puis s'est retourné ; avec la tendance, marché agité, volume fort |
-| 02/01 05:01 | NIGHT Long (banc) | signal un peu trop faible | ▂▁▃▁▁▂▁▁▆▆▅▆▇▆▇█ | 🟢 +36.01 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
-| 02/01 04:44 | NIGHT Long (banc) | signal un peu trop faible | ▂▂▂▂▁▁▃▂▁▁▅▅▇▆▆█ | 🟢 +33.20 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
