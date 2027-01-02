@@ -3,7 +3,7 @@
 ## Comment c'est compté
 
 - Seulement des jetons sortis de Pump.fun depuis plus de 30 minutes, avec au moins 100 SOL en réserve et des acheteurs actifs.
-- Vrais échanges lus sur la blockchain, avec environ 1.6 s de retard. Chaque ordre part 1.5 s après la décision, plus ce retard.
+- Vrais échanges lus sur la blockchain, avec environ 5.9 s de retard. Chaque ordre part 1.5 s après la décision, plus ce retard.
 - Frais réels de chaque jeton (0,3 à 1,25 % par ordre), plus 0.0003 SOL de réseau. L'effet de notre achat sur le prix est compté.
 - Si le prix prend plus de 5 % avant l'achat, il renonce : 71 fois.
 - Mises : 6 % du solde à l'essai, 8 % si l'idée est prometteuse, 15 % si elle est confirmée.
@@ -14,27 +14,27 @@
 
 | Idée | Vente | Essais | Gagnants | Par trade |
 |---|---|---|---|---|
-| Suivre une hausse régulière avec beaucoup d'acheteurs | rapide | 262 | 40 % | -2.5 % |
-| Suivre une hausse régulière avec beaucoup d'acheteurs | moyenne | 244 | 38 % | -5.7 % |
-| Suivre une hausse régulière avec beaucoup d'acheteurs | longue | 171 | 26 % | -12.9 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | rapide | 263 | 40 % | -2.3 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | moyenne | 245 | 38 % | -5.5 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | longue | 172 | 27 % | -12.5 % |
 | Suivre une hausse régulière avec beaucoup d'acheteurs | coureur | 171 | 23 % | -17.8 % |
-| Acheter le rebond après une chute brutale | rapide | 58 | 38 % | -1.6 % |
+| Acheter le rebond après une chute brutale | rapide | 59 | 39 % | -1.4 % |
 | Acheter le rebond après une chute brutale | moyenne | 55 | 38 % | -6.2 % |
 | Acheter le rebond après une chute brutale | longue | 43 | 37 % | -2.8 % |
 | Acheter le rebond après une chute brutale | coureur | 43 | 37 % | -5.4 % |
-| Suivre plusieurs gros achats rapprochés | rapide | 177 | 29 % | -1.7 % |
+| Suivre plusieurs gros achats rapprochés | rapide | 178 | 29 % | -1.8 % |
 | Suivre plusieurs gros achats rapprochés | moyenne | 166 | 34 % | -2.5 % |
 | Suivre plusieurs gros achats rapprochés | longue | 113 | 33 % | -7.1 % |
 | Suivre plusieurs gros achats rapprochés | coureur | 113 | 29 % | -8.1 % |
-| Copier les portefeuilles qui gagnent souvent | rapide | 496 | 34 % | -1.9 % |
+| Copier les portefeuilles qui gagnent souvent | rapide | 499 | 33 % | -1.9 % |
 | Copier les portefeuilles qui gagnent souvent | moyenne | 464 | 34 % | -2.5 % |
 | Copier les portefeuilles qui gagnent souvent | longue | 315 | 34 % | -4.1 % |
 | Copier les portefeuilles qui gagnent souvent | coureur | 315 | 31 % | -5.5 % |
-| Entrer quand le volume explose avant le prix | rapide | 281 | 25 % | -1.8 % |
+| Entrer quand le volume explose avant le prix | rapide | 282 | 25 % | -1.8 % |
 | Entrer quand le volume explose avant le prix | moyenne | 255 | 25 % | -3.9 % |
 | Entrer quand le volume explose avant le prix | longue | 158 | 33 % | -5.9 % |
 | Entrer quand le volume explose avant le prix | coureur | 158 | 33 % | -5.6 % |
-| Suivre un nouveau plus haut d'une heure | rapide | 409 | 23 % | -2.4 % |
+| Suivre un nouveau plus haut d'une heure | rapide | 412 | 23 % | -2.4 % |
 | Suivre un nouveau plus haut d'une heure | moyenne | 371 | 37 % | -3.4 % |
 | Suivre un nouveau plus haut d'une heure | longue | 237 | 44 % | -6.6 % |
 | Suivre un nouveau plus haut d'une heure | coureur | 237 | 43 % | -7.4 % |
@@ -44,10 +44,10 @@
 | Ce que son modèle a appris de tous les essais | moyenne | 44 | 43 % | -1.9 % |
 | Ce que son modèle a appris de tous les essais | longue | 171 | 38 % | -4.7 % |
 | Ce que son modèle a appris de tous les essais | coureur | 72 | 75 % | -0.8 % |
-| Acheter au hasard (repère, jamais joué) | rapide | 1500 | 15 % | -1.6 % |
-| Acheter au hasard (repère, jamais joué) | moyenne | 1500 | 32 % | -2.3 % |
+| Acheter au hasard (repère, jamais joué) | rapide | 1500 | 15 % | -1.7 % |
+| Acheter au hasard (repère, jamais joué) | moyenne | 1500 | 32 % | -2.4 % |
 | Acheter au hasard (repère, jamais joué) | longue | 1500 | 54 % | -2.5 % |
-| Acheter au hasard (repère, jamais joué) | coureur | 1500 | 53 % | -3.1 % |
+| Acheter au hasard (repère, jamais joué) | coureur | 1500 | 53 % | -3.2 % |
 
 ## Résultat avec argent, par idée
 
@@ -86,4 +86,4 @@ Arrêtée le 01/01 21:59.
 - 01/01 23:58 : « Copier les portefeuilles qui gagnent souvent » est maintenant écartée : -3.7 % par trade sur 30 essais.
 - 01/01 23:48 : « Suivre une hausse régulière avec beaucoup d'acheteurs » est maintenant écartée : -4.3 % par trade sur 32 essais.
 
-Technique : 0 longues coupures, 5101 portefeuilles notés dont 462 bons, 11511 essais pour le modèle (actif). api.mainnet-beta.solana.com 145085, solana-rpc.publicnode.com 98748, solana.drpc.org 0
+Technique : 0 longues coupures, 5356 portefeuilles notés dont 465 bons, 11540 essais pour le modèle (actif). api.mainnet-beta.solana.com 618734, solana-rpc.publicnode.com 407535, solana.drpc.org 0
