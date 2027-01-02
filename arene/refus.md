@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1920 refus suivis jusqu'au bout : 720.0 auraient gagné, 1200.0 auraient perdu. 40 encore suivis.
+1925 refus suivis jusqu'au bout : 723.0 auraient gagné, 1202.0 auraient perdu. 35 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,10 +8,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 644 | 242.0 | -0.16 % | ✅ il a raison de refuser |
-| filtre de volume | 534 | 207.0 | -0.12 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 428 | 183.0 | -0.07 % | ➖ ça ne change presque rien |
-| stratégie pas encore admise | 130 | 35.0 | -0.40 % | ✅ il a raison de refuser |
+| stratégie non validée sur cette crypto | 645 | 242.0 | -0.16 % | ✅ il a raison de refuser |
+| filtre de volume | 535 | 207.0 | -0.12 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 429 | 184.0 | -0.07 % | ➖ ça ne change presque rien |
+| stratégie pas encore admise | 132 | 37.0 | -0.37 % | ✅ il a raison de refuser |
 | confirmation absente | 114 | 44.0 | -0.15 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 42 | 5.0 | -0.54 % | ⏳ trop tôt (7/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -27,6 +27,11 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 15:08 | LTC Short (banc) | stratégie pas encore admise | ▁▂▃▃▄▄▄▅▃▄▄▄▄▄▄█ | 🟢 +33.91 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
+| 02/01 15:08 | LTC Short (banc) | stratégie pas encore admise | ▁▂▃▃▄▄▄▅▃▄▄▄▄▄▄█ | 🟢 +33.91 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
+| 02/01 15:08 | WLD Long (banc) | filtre de volume | █▇▇▆▅▅▅▅▇█████▇▁ | 🔴 -23.45 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché calme, volume normal |
+| 02/01 15:08 | LTC Short (banc) | signal un peu trop faible | ▁▂▂▃▄▃▄▄▃▃▃▃▃▃▄█ | 🟢 +33.21 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
+| 02/01 15:08 | WLD Long (B29) | stratégie non validée sur cette crypto | ▇███▆▅▄▃▃▅▇▇▇▆▆▁ | 🔴 -18.82 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché calme, volume normal |
 | 02/01 14:51 | STX Long (B28) | signal un peu trop faible | ▁▁▄▆▇▆▇▇▅██▆▄▅▇▆ | 🟢 +24.16 $ | il a d'abord reculé de 0.40 % avant de repartir du bon côté ; sans tendance, marché normal, volume fort |
 | 02/01 14:14 | NIGHT Long (banc) | confirmation absente | ▆▃▂▃▄▆█▅▅▁▁▁█▇▇▄ | 🔴 -6.03 $ | il a d'abord donné +0.27 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
 | 02/01 13:41 | INJ Long (banc) | stratégie non validée sur cette crypto | ▄▅██▇▅▃▁▂▂▃▄▄▆▇▁ | 🔴 -13.48 $ | il a d'abord donné +0.87 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
@@ -102,8 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 07:00 | STRK Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▃▆▅▅▆▆██ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
 | 02/01 07:00 | STRK Short (banc) | signal un peu trop faible | ▂▁▂▃▆▅▅▆▆██ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
 | 02/01 07:00 | STRK Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▃▆▅▅▆▆██ | 🟢 +32.25 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
-| 02/01 06:58 | ZEC Long (B28) | confirmation absente | █▆▅▃▂▅▅▅▆▅█▄▆▄▂▁ | 🔴 -23.37 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
-| 02/01 06:48 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▇▇█████▇▆▆▇▅▃▃▁▁ | 🔴 -28.87 $ | il a d'abord donné +0.43 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 06:48 | PUMP Long (banc) | signal un peu trop faible | ▅▅█▇▇▇▇▇▇▇▇██▆▁▁ | 🔴 -23.24 $ | il a d'abord donné +0.76 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
-| 02/01 06:47 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▆▆▇▇██▇▆▆▅▆▄▄▃▂▁ | 🔴 -25.40 $ | il a d'abord donné +0.44 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 06:47 | ZEC Long (banc) | signal un peu trop faible | ▆▆▇▇██▇▆▅▅▅▄▄▂▂▁ | 🔴 -22.45 $ | il a d'abord donné +0.45 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
