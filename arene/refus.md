@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1882 refus suivis jusqu'au bout : 701.0 auraient gagné, 1181.0 auraient perdu. 55 encore suivis.
+1884 refus suivis jusqu'au bout : 702.0 auraient gagné, 1182.0 auraient perdu. 73 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,10 +9,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 637 | 238.0 | -0.16 % | ➖ ça ne change presque rien |
-| filtre de volume | 516 | 200.0 | -0.12 % | ➖ ça ne change presque rien |
+| filtre de volume | 517 | 201.0 | -0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 419 | 177.0 | -0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 130 | 35.0 | -0.40 % | ✅ il a raison de refuser |
-| confirmation absente | 110 | 42.0 | -0.15 % | ➖ ça ne change presque rien |
+| confirmation absente | 111 | 42.0 | -0.16 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 42 | 5.0 | -0.54 % | ⏳ trop tôt (7/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 09:02 | ADA Long (B28) | confirmation absente | ▄▄▄▅▆███▇▇▇▇▇▅▄▁ | 🔴 -24.36 $ | il a d'abord donné +1.19 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
+| 02/01 09:01 | MON Short (banc) | filtre de volume | ▃▃▂▁▂▃▂▃▃▃▇▆▅▆▇█ | 🟢 +33.91 $ | il a d'abord reculé de 0.62 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 02/01 08:58 | UNI Long (B28) | filtre de volume | ▆██▅▅▇▆▇█▆▃▃▆▇▃▁ | 🔴 -23.59 $ | il a d'abord donné +0.49 %, puis s'est retourné ; contre la tendance, marché agité, volume normal |
 | 02/01 08:51 | SUI Long (B28) | confirmation absente | ▆▇███▇▅▅▅▄▅▅▆▃▁▁ | 🔴 -23.52 $ | il a d'abord donné +0.55 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 02/01 08:48 | LUNC Long (B28) | stratégie non validée sur cette crypto | ████▄▂▃▅▆▇███▆▆▁ | 🔴 -23.91 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché agité, volume normal |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 05:49 | FIL Long (B28) | signal un peu trop faible | ▆▄▆▄▆█▇▇▄▄▄▁▄▄▂▁ | 🔴 -23.60 $ | il a d'abord donné +0.51 %, puis s'est retourné ; avec la tendance, marché agité, volume normal |
 | 02/01 05:47 | NIGHT Short (banc) | signal un peu trop faible | ▁▁▁▄▃▄▃▅▆▆▅▆▆▇██ | 🟢 +36.04 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 02/01 05:44 | NIGHT Short (banc) | signal un peu trop faible | ▁▁▂▂▃▃▄▄▅▇▇▆▇▇▇█ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 02/01 05:44 | NIGHT Short (banc) | signal un peu trop faible | ▁▁▂▂▃▃▄▄▅▇▇▆▇▇▇█ | 🟢 +32.24 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 02/01 05:41 | XRP Long (banc) | stratégie pas encore admise | ▅▃▂▁▅▅███▄▇▅▇▇▇▆ | 🔴 -0.02 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
