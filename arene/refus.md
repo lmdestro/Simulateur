@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1755 refus suivis jusqu'au bout : 658.0 auraient gagné, 1097.0 auraient perdu. 105 encore suivis.
+1757 refus suivis jusqu'au bout : 660.0 auraient gagné, 1097.0 auraient perdu. 81 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,8 +9,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 606 | 229.0 | -0.15 % | ➖ ça ne change presque rien |
-| filtre de volume | 483 | 195.0 | -0.09 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 383 | 155.0 | -0.11 % | ➖ ça ne change presque rien |
+| filtre de volume | 484 | 196.0 | -0.08 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 384 | 156.0 | -0.11 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 128 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 91 | 39.0 | -0.05 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 36 | 1.0 | -0.69 % | ⏳ trop tôt (5/12 moments) |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 04:11 | ZEC Long (B28) | signal un peu trop faible | ▁▁▂▁▁▂▅▆▇█▇█ | 🟢 +40.52 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 02/01 04:10 | PUMP Long (B28) | filtre de volume | ▁▁▃▂▄▃▄▄▂▁▃▃▄▄▄█ | 🟢 +40.50 $ | il est monté à +1.93 %, puis en a rendu une partie ; sans tendance, marché normal, volume faible |
 | 02/01 03:57 | XPL Long (B28) | stratégie non validée sur cette crypto | ▂▁▃▂▃▁▂▂▁▁▁▁▂▃▄█ | 🟢 +40.47 $ | il a d'abord reculé de 0.57 % avant de repartir du bon côté ; avec la tendance, marché agité, volume fort |
 | 02/01 03:56 | XPL Long (banc) | stratégie non validée sur cette crypto | ▂▁▄▃▂▂▂▂▃▁▂▂▃▄▆█ | 🟢 +33.17 $ | il est monté à +1.77 %, puis en a rendu une partie ; avec la tendance, marché agité, volume fort |
 | 02/01 03:56 | XPL Long (banc) | stratégie non validée sur cette crypto | ▂▁▃▂▃▁▂▂▁▁▁▁▂▃▄█ | 🟢 +36.25 $ | il a d'abord reculé de 0.56 % avant de repartir du bon côté ; avec la tendance, marché agité, volume fort |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 01:49 | NEAR Long (banc) | filtre de volume | ▁▂▁▃▃▃▂▂▁▁▁▂▄▆██ | 🟢 +32.24 $ | il est monté à +1.63 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 02/01 01:49 | STRK Long (B27) | signal un peu trop faible | ▁▁▁▁▃▃▆▆▄▂▁▄▄▇▆█ | 🟢 +33.22 $ | il est monté à +1.68 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 02/01 01:49 | NEAR Long (B27) | filtre de volume | ▁▂▁▃▃▃▂▂▁▁▁▂▄▅▇█ | 🟢 +33.22 $ | il est monté à +1.63 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 02/01 01:49 | PUMP Short (banc) | filtre de volume | ▅▆▆▃█▆▅▆██▇▇██▇▁ | 🔴 -21.64 $ | il a d'abord donné +0.73 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
-| 02/01 01:43 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▇█▇██▆▄▄▃▁▂▁ | 🔴 -24.52 $ | il a d'abord donné +0.22 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
