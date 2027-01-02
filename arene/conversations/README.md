@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [02/01 à 14:31 : les erreurs de jugement](2027-01-02_14h31.md)
 - [02/01 à 13:35 : les sorties](2027-01-02_13h35.md)
 - [02/01 à 12:40 : les niveaux de prix](2027-01-02_12h40.md)
 - [02/01 à 11:45 : les heures de la journée](2027-01-02_11h45.md)
@@ -57,6 +58,8 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Jouer contre l'Bitcoin lorsqu'une forte divergence de volume historique se produit entre BTC et ETH, confirmée par un élan de tout le marché 30 minutes. Utiliser un filtre de volum | jouer contre (VWAP 120 min et cassure (Donchian) 120 min) | 0 % | 0 % |
+| ❌ réfutée | Jouer contre l'Bitcoin lorsqu'une forte divergence de volume historique se produit entre BTC et ETH, confirmée par un élan de tout le marché 30 minutes. Utiliser un filtre de体积单位转换 | jouer contre (stochastique 30 min et cassure (Donchian) 120 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les sorties de calme 120 minutes 90 minutes après une sortie de calme 60 minutes, confirmées par un élan de tout le marché 30 minutes ou une accélération 20 minutes, à | jouer contre (MACD 30 min et accélération 5 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les sorties de calme 120 minutes 90 minutes après une sortie de calme 60 minutes, confirmées par un élan de tout le marché 30 minutes ou une accélération 20 minutes, à | jouer contre (VWAP 60 min et accélération 20 min) | 0 % | 3 % |
 | ❌ réfutée | Jouer contre les sorties de calme 120 minutes 90 minutes après une sortie de calme 60 minutes, confirmées par un élan de tout le marché 30 minutes ou une accélération 20 minutes, à | jouer contre (sortie de calme 5 min et VWAP 120 min) | 0 % | 0 % |
@@ -115,5 +118,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Utiliser un volume minimum de 1000 unités par minute pour réduire le risque. | jouer contre (cassure (Donchian) 10 min et VWAP 5 min) | 0 % | 3 % |
 | ❌ réfutée | Utiliser des sorties de calme, confirmées par une forte volatilité et un volume élevé. | jouer contre (cassure (Donchian) 10 min et accélération 5 min) | 0 % | 5 % |
 | ❌ réfutée | Jouer contre les cryptomonnaies montrant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec un filtre de volatilité et une corrélation. | jouer contre (cassure (Donchian) 120 min et VWAP 300 min) | 0 % | 0 % |
-| ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | jouer contre (cassure (Donchian) 10 min et Bollinger 60 min) | 0 % | 0 % |
-| ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | jouer contre (cassure (Donchian) 10 min et VWAP 120 min) | 0 % | 0 % |
