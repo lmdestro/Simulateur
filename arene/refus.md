@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1733 refus suivis jusqu'au bout : 646.0 auraient gagné, 1087.0 auraient perdu. 94 encore suivis.
+1734 refus suivis jusqu'au bout : 647.0 auraient gagné, 1087.0 auraient perdu. 78 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 598 | 222.0 | -0.17 % | ➖ ça ne change presque rien |
 | filtre de volume | 476 | 194.0 | -0.07 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 379 | 152.0 | -0.12 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 380 | 153.0 | -0.12 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 128 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 88 | 38.0 | -0.05 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 36 | 1.0 | -0.69 % | ⏳ trop tôt (5/12 moments) |
@@ -27,6 +27,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 03:13 | AERO Long (banc) | signal un peu trop faible | ▁▆▄▄▆▄▄▃▆▆█▇█▇▇▅ | 🟢 +18.51 $ | il est monté à +1.44 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 02/01 03:09 | ICP Long (B28) | stratégie non validée sur cette crypto | ▁▁▁▆▄▃▄▄▁▃▄▅▅▅▆█ | 🟢 +40.47 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 02/01 03:08 | SUI Long (banc) | stratégie non validée sur cette crypto | ▁▁▄▃▄▆▅▃▅▆▇▇▆▆▆█ | 🟢 +35.13 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 02/01 03:07 | HYPE Long (banc) | filtre de volume | ▂▁▁▁▁▄▅▄▄▅▆█▆▅▆▅ | 🟢 +9.46 $ | il est monté à +1.00 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
@@ -106,4 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 01:25 | TIA Short (banc) | filtre de volume | ▁▁▁▁▁▁▁▁▂▃█▆ | 🟢 +45.27 $ | il est monté à +3.00 %, puis en a rendu une partie ; avec la tendance, marché agité, volume faible |
 | 02/01 01:25 | LINK Short (banc) | stratégie pas encore admise | ▂▁▂▁▁▁▁▂▂▃▃▄▆▅▅█ | 🟢 +36.60 $ | il est monté à +1.82 %, puis en a rendu une partie ; avec la tendance, marché agité, volume fort |
 | 02/01 01:25 | BTC Short (banc) | signal un peu trop faible | ▁▁▁▁▁▁▁▂▂▂▃▃▅▅▅█ | 🟢 +45.25 $ | il est parti du bon côté et a tenu ; avec la tendance, marché agité, volume fort |
-| 02/01 01:25 | XRP Long (banc) | signal un peu trop faible | ▇██▆▆▇▇▇███▇▇▂▄▁ | 🔴 -32.33 $ | il a d'abord donné +0.51 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
