@@ -1,6 +1,6 @@
 # Solde : 1020.84 $
 
-Argent libre : **1020.84 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 02:40.
+Argent libre : **1020.84 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 02:45.
 
 ✅ Trades gagnants : **28.0** &nbsp; ❌ Trades perdants : **17.0**
 
@@ -29,7 +29,7 @@ Aucun trade ouvert. 2 stratégies guettent, 95 cryptos surveillées.
 
 ## Entraînement sans argent
 
-0 apprenties, 7 trades d'essai ouverts. Terminés : 24.0 gagnants, 52.0 perdants, résultat s'ils avaient été joués : -181.95 $.
+0 apprenties, 6 trades d'essai ouverts. Terminés : 24.0 gagnants, 52.0 perdants, résultat s'ils avaient été joués : -181.95 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
@@ -42,7 +42,7 @@ Aucun trade ouvert. 2 stratégies guettent, 95 cryptos surveillées.
 
 🧠 [Sa conscience](conscience.md) : 29 échecs expliqués, 0 règles apprises, confiance en lui 0 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 1717 suivis jusqu'au bout, 630.0 auraient gagné, 1087.0 auraient perdu. 93 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 1719 suivis jusqu'au bout, 632.0 auraient gagné, 1087.0 auraient perdu. 89 en cours.
 
 💬 [Conversations de Barjot et Nora](conversations/README.md) : 38 séances enregistrées.
 
