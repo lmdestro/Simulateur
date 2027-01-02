@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1807 refus suivis jusqu'au bout : 685.0 auraient gagné, 1122.0 auraient perdu. 69 encore suivis.
+1814 refus suivis jusqu'au bout : 685.0 auraient gagné, 1129.0 auraient perdu. 62 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 616 | 233.0 | -0.15 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 623 | 233.0 | -0.16 % | ➖ ça ne change presque rien |
 | filtre de volume | 490 | 196.0 | -0.09 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 403 | 170.0 | -0.07 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 129 | 35.0 | -0.40 % | ✅ il a raison de refuser |
@@ -27,6 +27,13 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 05:52 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ▄▅▆▆▅▆▇▆████▆▅▆▁ | 🔴 -21.49 $ | il a d'abord donné +1.13 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 05:52 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ▄▅▆▆▅▆▇▆████▆▅▆▁ | 🔴 -21.51 $ | il a d'abord donné +1.13 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 05:52 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ▄▅▆▆▅▆▇▆████▆▅▆▁ | 🔴 -23.64 $ | il a d'abord donné +1.01 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 05:52 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ▄▅▆▆▅▆▇▆████▆▅▆▁ | 🔴 -23.06 $ | il a d'abord donné +1.01 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 05:52 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ▄▅▆▆▅▆▆▆████▆▅▆▁ | 🔴 -21.91 $ | il a d'abord donné +1.01 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 05:52 | ZAMA Long (banc) | stratégie non validée sur cette crypto | ▄▄▆▆▅▅▆▅▇███▆▅▅▁ | 🔴 -19.01 $ | il a d'abord donné +0.98 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 05:52 | ZAMA Long (B27) | stratégie non validée sur cette crypto | ▄▅▆▆▅▆▇▆████▆▆▆▁ | 🔴 -26.01 $ | il a d'abord donné +1.01 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 02/01 05:49 | FIL Long (B28) | signal un peu trop faible | ▆▄▆▄▆█▇▇▄▄▄▁▄▄▂▁ | 🔴 -23.60 $ | il a d'abord donné +0.51 %, puis s'est retourné ; avec la tendance, marché agité, volume normal |
 | 02/01 05:47 | NIGHT Short (banc) | signal un peu trop faible | ▁▁▁▄▃▄▃▅▆▆▅▆▆▇██ | 🟢 +36.04 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 02/01 05:44 | NIGHT Short (banc) | signal un peu trop faible | ▁▁▂▂▃▃▄▄▅▇▇▆▇▇▇█ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
@@ -100,10 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 03:18 | AERO Long (banc) | signal un peu trop faible | ▁▄▃▅▇▅▃▅▇██████▆ | 🟢 +18.93 $ | il est monté à +1.43 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 02/01 03:16 | MON Short (banc) | signal un peu trop faible | ▂▃▄▃▃▂▂▂▃▂▁▄█▇▆█ | 🟢 +45.24 $ | il a d'abord reculé de 0.43 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
 | 02/01 03:15 | HYPE Long (banc) | filtre de volume | ▂▁▁▁▂▆▇▄▄▆█▆▅▆▆▄ | 🟢 +5.06 $ | il a d'abord reculé de 0.36 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
-| 02/01 03:13 | AERO Long (banc) | signal un peu trop faible | ▁▆▄▄▆▄▄▃▆▆█▇█▇▇▅ | 🟢 +18.51 $ | il est monté à +1.44 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 02/01 03:09 | ICP Long (B28) | stratégie non validée sur cette crypto | ▁▁▁▆▄▃▄▄▁▃▄▅▅▅▆█ | 🟢 +40.47 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
-| 02/01 03:08 | SUI Long (banc) | stratégie non validée sur cette crypto | ▁▁▄▃▄▆▅▃▅▆▇▇▆▆▆█ | 🟢 +35.13 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
-| 02/01 03:07 | HYPE Long (banc) | filtre de volume | ▂▁▁▁▁▄▅▄▄▅▆█▆▅▆▅ | 🟢 +9.46 $ | il est monté à +1.00 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 02/01 03:07 | HYPE Long (banc) | filtre de volume | ▂▁▁▁▁▄▅▄▄▅▆█▆▅▆▅ | 🟢 +9.71 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
-| 02/01 03:05 | TIA Long (banc) | filtre de volume | ▂▃▃▁▂▁▁▂▃▄▄▄▄▅▅█ | 🟢 +36.27 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
-| 02/01 03:05 | XRP Long (banc) | confirmation absente | ▃▆▃▁▅▁▂▆▂▁▄▅▅▅▅█ | 🟢 +10.44 $ | il a d'abord reculé de 0.33 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
