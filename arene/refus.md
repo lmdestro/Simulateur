@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1904 refus suivis jusqu'au bout : 710.0 auraient gagné, 1194.0 auraient perdu. 53 encore suivis.
+1906 refus suivis jusqu'au bout : 712.0 auraient gagné, 1194.0 auraient perdu. 50 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 640 | 240.0 | -0.16 % | ➖ ça ne change presque rien |
-| filtre de volume | 528 | 204.0 | -0.12 % | ➖ ça ne change presque rien |
+| filtre de volume | 530 | 206.0 | -0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 424 | 179.0 | -0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 130 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 112 | 43.0 | -0.16 % | ➖ ça ne change presque rien |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 10:48 | BNB Long (B28) | filtre de volume | ▂▃▇▄▅▅▆▅▃▁▂▃▁▇▇█ | 🟢 +7.34 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
+| 02/01 10:48 | ETH Long (B28) | filtre de volume | ▂▆█▇▃▄▇▅▁▁▁▃▁▆▆▄ | 🟢 +1.30 $ | il est monté à +0.53 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 02/01 10:39 | MON Long (banc) | filtre de volume | █▆▃▇▆▂▁ | 🔴 -21.79 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 02/01 10:39 | MON Long (banc) | filtre de volume | █▆▃▇▆▂▁ | 🔴 -21.81 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 02/01 10:33 | SOL Long (B28) | confirmation absente | ▁▂▅█▇▅▅▆▆▄▁▃▄▃█▇ | 🟢 +11.03 $ | il est monté à +0.79 %, puis en a rendu une partie ; contre la tendance, marché agité, volume normal |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 06:27 | AERO Long (B28) | confirmation absente | ▅▇█▆█▅▄▇▆▆▅▅▅▄▃▁ | 🔴 -23.91 $ | il a d'abord donné +0.79 %, puis s'est retourné ; sans tendance, marché agité, volume normal |
 | 02/01 06:27 | SEI Long (banc) | signal un peu trop faible | █▇▇▄▅▃▄▄▆▅▃▃▄▂▄▁ | 🔴 -33.02 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume normal |
 | 02/01 06:27 | APT Long (banc) | filtre de volume | ▇▆█▆▇▅█▇█▇▅▆▆▅▅▁ | 🔴 -32.65 $ | il a d'abord donné +0.69 %, puis s'est retourné ; avec la tendance, marché agité, volume normal |
-| 02/01 06:27 | PYTH Long (banc) | confirmation absente | █▆█▃▆▂▆▅▆▅▄▄▅▄▄▁ | 🔴 -32.95 $ | il a d'abord donné +0.37 %, puis s'est retourné ; avec la tendance, marché agité, volume fort |
-| 02/01 06:27 | APT Long (B28) | filtre de volume | ▆▅█▅▆▄█▇█▇▄▅▆▄▃▁ | 🔴 -23.75 $ | il a d'abord donné +0.68 %, puis s'est retourné ; avec la tendance, marché agité, volume normal |

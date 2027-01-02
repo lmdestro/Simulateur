@@ -1,6 +1,6 @@
 # Solde : 1020.84 $
 
-Argent libre : **1020.84 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 10:44.
+Argent libre : **1020.84 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 10:49.
 
 ✅ Trades gagnants : **28.0** &nbsp; ❌ Trades perdants : **17.0**
 
@@ -29,20 +29,20 @@ Aucun trade ouvert. 2 stratégies guettent, 93 cryptos surveillées.
 
 ## Entraînement sans argent
 
-1 apprenties, 1 trades d'essai ouverts. Terminés : 28.0 gagnants, 55.0 perdants, résultat s'ils avaient été joués : -147.95 $.
+1 apprenties, 0 trades d'essai ouverts. Terminés : 29.0 gagnants, 55.0 perdants, résultat s'ils avaient été joués : -136.45 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
+| 10:49 | DOGE Long (B28) | 🟢 +11.50 $ |
 | 06:28 | LTC Long (B28) | 🔴 -23.58 $ |
 | 05:36 | AVAX Long (B28) | 🔴 -0.85 $ |
 | 05:36 | XRP Long (B28) | 🔴 -1.23 $ |
 | 05:34 | DOGE Long (B28) | 🟢 +17.89 $ |
 | 05:34 | SOL Long (B28) | 🟢 +8.80 $ |
-| 05:34 | BTC Long (B28) | 🟢 +22.27 $ |
 
 🧠 [Sa conscience](conscience.md) : 29 échecs expliqués, 0 règles apprises, confiance en lui 0 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 1904 suivis jusqu'au bout, 710.0 auraient gagné, 1194.0 auraient perdu. 53 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 1906 suivis jusqu'au bout, 712.0 auraient gagné, 1194.0 auraient perdu. 50 en cours.
 
 💬 [Conversations de Barjot et Nora](conversations/README.md) : 45 séances enregistrées.
 
