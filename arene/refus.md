@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1666 refus suivis jusqu'au bout : 591.0 auraient gagné, 1075.0 auraient perdu. 147 encore suivis.
+1686 refus suivis jusqu'au bout : 602.0 auraient gagné, 1084.0 auraient perdu. 140 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,12 +8,12 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 576 | 207.0 | -0.19 % | ✅ il a raison de refuser |
-| filtre de volume | 461 | 182.0 | -0.10 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 362 | 137.0 | -0.17 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 581 | 207.0 | -0.20 % | ✅ il a raison de refuser |
+| filtre de volume | 468 | 187.0 | -0.09 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 370 | 143.0 | -0.15 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 122 | 29.0 | -0.49 % | ✅ il a raison de refuser |
 | confirmation absente | 82 | 32.0 | -0.13 % | ➖ ça ne change presque rien |
-| gain prévu trop faible | 35 | 0 | -0.75 % | ⏳ trop tôt (4/12 moments) |
+| gain prévu trop faible | 35 | 0.0 | -0.75 % | ⏳ trop tôt (4/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -27,6 +27,26 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 01:49 | NEAR Long (banc) | filtre de volume | ▁▂▁▃▃▃▂▂▁▁▁▂▄▅▇█ | 🟢 +33.22 $ | il est monté à +1.63 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
+| 02/01 01:49 | STRK Long (banc) | signal un peu trop faible | ▁▁▁▁▃▃▆▅▄▂▁▄▃▆▆█ | 🟢 +36.04 $ | il est monté à +1.66 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
+| 02/01 01:49 | NEAR Long (banc) | filtre de volume | ▁▂▁▂▂▃▂▁▁▁▁▂▄▅▇█ | 🟢 +36.04 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
+| 02/01 01:49 | STRK Long (banc) | signal un peu trop faible | ▁▁▁▁▂▃▅▅▄▂▁▄▃▆▅█ | 🟢 +40.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
+| 02/01 01:49 | NEAR Long (banc) | filtre de volume | ▁▂▁▂▂▃▂▁▁▁▁▂▃▅▆█ | 🟢 +40.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
+| 02/01 01:49 | STRK Long (banc) | signal un peu trop faible | ▁▁▁▁▃▃▆▆▄▂▁▄▄▇▆█ | 🟢 +32.24 $ | il est monté à +1.68 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
+| 02/01 01:49 | NEAR Long (banc) | filtre de volume | ▁▂▁▃▃▃▂▂▁▁▁▂▄▆██ | 🟢 +32.24 $ | il est monté à +1.63 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
+| 02/01 01:49 | STRK Long (B27) | signal un peu trop faible | ▁▁▁▁▃▃▆▆▄▂▁▄▄▇▆█ | 🟢 +33.22 $ | il est monté à +1.68 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
+| 02/01 01:49 | NEAR Long (B27) | filtre de volume | ▁▂▁▃▃▃▂▂▁▁▁▂▄▅▇█ | 🟢 +33.22 $ | il est monté à +1.63 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
+| 02/01 01:49 | PUMP Short (banc) | filtre de volume | ▅▆▆▃█▆▅▆██▇▇██▇▁ | 🔴 -21.64 $ | il a d'abord donné +0.73 %, puis s'est retourné ; avec la tendance, marché normal, volume fort |
+| 02/01 01:43 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▇█▇██▆▄▄▃▁▂▁ | 🔴 -24.52 $ | il a d'abord donné +0.22 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
+| 02/01 01:43 | ZEC Long (B27) | stratégie non validée sur cette crypto | ▇█▇██▆▄▄▃▂▂▁ | 🔴 -25.39 $ | il a d'abord donné +0.22 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
+| 02/01 01:43 | AERO Long (banc) | signal un peu trop faible | ▆▄▇██▇▇▇▇▆▆▆▄▂▁▁ | 🔴 -24.33 $ | il a d'abord donné +0.39 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 01:42 | UNI Long (banc) | signal un peu trop faible | █▇▅▁▁ | 🔴 -23.15 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
+| 02/01 01:42 | UNI Long (B28) | filtre de volume | █████▇███▇▅▃▁▃ | 🔴 -23.50 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
+| 02/01 01:42 | MORPHO Short (banc) | signal un peu trop faible | ▃▃▂▁▁▂▃▄▅▃▄▇▆▇▇█ | 🟢 +30.44 $ | il a d'abord reculé de 0.58 % avant de repartir du bon côté ; avec la tendance, marché agité, volume fort |
+| 02/01 01:42 | LINK Short (banc) | signal un peu trop faible | ▂▁▂▁▁▂▂▃▄▅▆█▇▆▇█ | 🟢 +32.50 $ | il a d'abord reculé de 0.35 % avant de repartir du bon côté ; avec la tendance, marché agité, volume fort |
+| 02/01 01:40 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▇█▆██▆▄▃▁ | 🔴 -22.44 $ | il a d'abord donné +0.22 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
+| 02/01 01:40 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▇█▆██▆▄▃▁ | 🔴 -21.84 $ | il a d'abord donné +0.22 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
+| 02/01 01:40 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▇█▆██▆▄▃▁ | 🔴 -21.29 $ | il a d'abord donné +0.22 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
 | 02/01 01:32 | ENA Long (B28) | stratégie non validée sur cette crypto | █▁▇▆ | 🔴 -5.88 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume normal |
 | 02/01 01:32 | LINK Long (B28) | gain prévu trop faible | ▁██▆ | 🔴 -0.60 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
 | 02/01 01:32 | BNB Long (B28) | gain prévu trop faible | ▁█▇▆ | 🔴 -0.11 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
@@ -87,23 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 01:13 | MON Long (banc) | signal un peu trop faible | ▅▅▅▇█▇██▇▆▄█▇▅▅▁ | 🔴 -22.45 $ | il a d'abord donné +0.61 %, puis s'est retourné ; avec la tendance, marché calme, volume normal |
 | 02/01 01:13 | MON Long (banc) | signal un peu trop faible | ▅▅▅▇█▇██▇▆▃▇▇▅▄▁ | 🔴 -19.00 $ | il a d'abord donné +0.58 %, puis s'est retourné ; avec la tendance, marché calme, volume normal |
 | 02/01 01:13 | MON Long (B28) | stratégie non validée sur cette crypto | ▇▅▆▆▇▆▆█▇▅▂▇▇▄▄▁ | 🔴 -23.97 $ | il a d'abord donné +0.26 %, puis s'est retourné ; avec la tendance, marché calme, volume normal |
-| 02/01 01:13 | INJ Long (B28) | filtre de volume | ▇▇▆▇█▇███▆▅▅▆▅▄▁ | 🔴 -23.50 $ | il a d'abord donné +0.28 %, puis s'est retourné ; contre la tendance, marché agité, volume normal |
-| 02/01 01:13 | JTO Short (banc) | signal un peu trop faible | ▁▁▁▂▁▂▃▁▁▃▁▂▂▄▃█ | 🟢 +36.28 $ | il est monté à +1.68 %, puis en a rendu une partie ; avec la tendance, marché agité, volume fort |
-| 02/01 01:13 | ETH Long (banc) | filtre de volume | ▅██▆▅▅▅▆▆█▇▇▆▅▅▁ | 🔴 -22.34 $ | il a d'abord donné +0.76 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 01:13 | PYTH Long (banc) | filtre de volume | ▆██▇▅▆▆▇▆███▇▆▅▁ | 🔴 -33.03 $ | il a d'abord donné +0.68 %, puis s'est retourné ; contre la tendance, marché agité, volume normal |
-| 02/01 01:13 | LTC Long (banc) | signal un peu trop faible | ▁▆▆▅▃▅▆▆▆▇████▇▂ | 🟢 +5.06 $ | il est monté à +1.26 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
-| 02/01 01:13 | AAVE Long (banc) | stratégie non validée sur cette crypto | ▄██▆▅▇▇▇▇▇██▇▆▆▁ | 🔴 -21.89 $ | il a d'abord donné +1.13 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 02/01 01:13 | ETH Long (banc) | filtre de volume | ▅██▆▅▅▅▆▆█▇▆▆▅▅▁ | 🔴 -21.74 $ | il a d'abord donné +0.76 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 01:13 | BTC Long (banc) | stratégie pas encore admise | ▅██▆▅▆▇▇▇███▇▇▆▁ | 🔴 -21.73 $ | il a d'abord donné +0.81 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 01:13 | LTC Long (banc) | signal un peu trop faible | ▁▆▆▅▃▅▆▆▆▇████▇▂ | 🟢 +4.67 $ | il est monté à +1.27 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
-| 02/01 01:13 | ETH Long (banc) | filtre de volume | ▅██▆▅▅▅▆▆▇▇▆▆▅▅▁ | 🔴 -21.19 $ | il a d'abord donné +0.76 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 01:13 | BTC Long (banc) | stratégie pas encore admise | ▅██▆▅▆▇▇▇███▇▇▆▁ | 🔴 -21.18 $ | il a d'abord donné +0.81 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 01:13 | AAVE Long (B28) | confirmation absente | ▅▄█▆▅▅▅▅▇▅▇▆▆▅▅▁ | 🔴 -23.42 $ | il a d'abord donné +0.78 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 02/01 01:13 | BCH Long (B28) | filtre de volume | ▆▇█▇▅▆▆▆▆▆██▇▆▆▁ | 🔴 -23.95 $ | il a d'abord donné +0.54 %, puis s'est retourné ; contre la tendance, marché agité, volume normal |
-| 02/01 01:13 | SOL Long (B28) | confirmation absente | ▆██▅▄▅▅▆▅▆▇▇▆▆▄▁ | 🔴 -23.47 $ | il a d'abord donné +0.61 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
-| 02/01 01:13 | LTC Long (B27) | signal un peu trop faible | ▁▆▆▅▃▅▆▆▆▇████▇▁ | 🟢 +0.67 $ | il est monté à +1.27 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
-| 02/01 01:13 | XRP Long (B28) | gain prévu trop faible | ▆▇██▅▆▆▆▇▇████▇▁ | 🔴 -23.43 $ | il a d'abord donné +0.51 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 01:13 | UNI Long (banc) | filtre de volume | ▆█▆▇▇▅▅▅▆▆▇▇▇▅▃▁ | 🔴 -24.68 $ | il a d'abord donné +0.53 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
-| 02/01 01:13 | LINK Long (banc) | stratégie pas encore admise | ▇█▇██▄▄▄▆▆▇██▆▅▁ | 🔴 -24.58 $ | il a d'abord donné +0.35 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 02/01 01:13 | BNB Long (banc) | filtre de volume | ▇▇▇██▆▆▅▇████▆▅▁ | 🔴 -24.69 $ | il a d'abord donné +0.35 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 01:13 | UNI Long (banc) | filtre de volume | ▆█▅▇▇▅▅▅▆▆▇▇▇▅▃▁ | 🔴 -22.60 $ | il a d'abord donné +0.53 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
