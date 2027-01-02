@@ -3,7 +3,7 @@
 ## Comment c'est compté
 
 - Seulement des jetons sortis de Pump.fun depuis plus de 30 minutes, avec au moins 100 SOL en réserve et des acheteurs actifs.
-- Vrais échanges lus sur la blockchain, avec environ 1.1 s de retard. Chaque ordre part 1.5 s après la décision, plus ce retard.
+- Vrais échanges lus sur la blockchain, avec environ 1.6 s de retard. Chaque ordre part 1.5 s après la décision, plus ce retard.
 - Frais réels de chaque jeton (0,3 à 1,25 % par ordre), plus 0.0003 SOL de réseau. L'effet de notre achat sur le prix est compté.
 - Si le prix prend plus de 5 % avant l'achat, il renonce : 71 fois.
 - Mises : 6 % du solde à l'essai, 8 % si l'idée est prometteuse, 15 % si elle est confirmée.
@@ -26,10 +26,10 @@
 | Suivre plusieurs gros achats rapprochés | moyenne | 166 | 34 % | -2.5 % |
 | Suivre plusieurs gros achats rapprochés | longue | 113 | 33 % | -7.1 % |
 | Suivre plusieurs gros achats rapprochés | coureur | 113 | 29 % | -8.1 % |
-| Copier les portefeuilles qui gagnent souvent | rapide | 495 | 34 % | -1.9 % |
-| Copier les portefeuilles qui gagnent souvent | moyenne | 463 | 35 % | -2.4 % |
-| Copier les portefeuilles qui gagnent souvent | longue | 314 | 34 % | -4.0 % |
-| Copier les portefeuilles qui gagnent souvent | coureur | 314 | 31 % | -5.5 % |
+| Copier les portefeuilles qui gagnent souvent | rapide | 496 | 34 % | -1.9 % |
+| Copier les portefeuilles qui gagnent souvent | moyenne | 464 | 34 % | -2.5 % |
+| Copier les portefeuilles qui gagnent souvent | longue | 315 | 34 % | -4.1 % |
+| Copier les portefeuilles qui gagnent souvent | coureur | 315 | 31 % | -5.5 % |
 | Entrer quand le volume explose avant le prix | rapide | 281 | 25 % | -1.8 % |
 | Entrer quand le volume explose avant le prix | moyenne | 255 | 25 % | -3.9 % |
 | Entrer quand le volume explose avant le prix | longue | 158 | 33 % | -5.9 % |
@@ -86,4 +86,4 @@ Arrêtée le 01/01 21:59.
 - 01/01 23:58 : « Copier les portefeuilles qui gagnent souvent » est maintenant écartée : -3.7 % par trade sur 30 essais.
 - 01/01 23:48 : « Suivre une hausse régulière avec beaucoup d'acheteurs » est maintenant écartée : -4.3 % par trade sur 32 essais.
 
-Technique : 0 longues coupures, 10021 portefeuilles notés dont 461 bons, 11510 essais pour le modèle (actif). api.mainnet-beta.solana.com 11264528, solana-rpc.publicnode.com 10369809, solana.drpc.org 0
+Technique : 0 longues coupures, 5101 portefeuilles notés dont 462 bons, 11511 essais pour le modèle (actif). api.mainnet-beta.solana.com 145085, solana-rpc.publicnode.com 98748, solana.drpc.org 0

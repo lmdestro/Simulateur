@@ -1,6 +1,6 @@
 # Solde : 82.88 $
 
-Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 12:38.
+Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 12:41.
 
 ✅ Trades gagnants : **29** &nbsp; ❌ Trades perdants : **74**
 
@@ -41,4 +41,4 @@ Chaque idée est testée sans argent en continu. Il mise un peu sur celles à l'
 | Suivre une hausse régulière avec beaucoup d'acheteurs | ⛔ écartée | 262 | 40 % | -2.5 % |
 | Ce que son modèle a appris de tous les essais | ⛔ écartée | 171 | 38 % | -4.7 % |
 
-105 jetons suivis en ce moment. [Détails](details.md)
+75 jetons suivis en ce moment. [Détails](details.md)
