@@ -1,6 +1,6 @@
 # Solde : 1020.84 $
 
-Argent libre : **1020.84 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 16:51.
+Argent libre : **1020.84 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 16:56.
 
 ✅ Trades gagnants : **28.0** &nbsp; ❌ Trades perdants : **17.0**
 
@@ -29,20 +29,20 @@ Aucun trade ouvert. 3 stratégies guettent, 94 cryptos surveillées.
 
 ## Entraînement sans argent
 
-1 apprenties, 24 trades d'essai ouverts. Terminés : 30.0 gagnants, 59.0 perdants, résultat s'ils avaient été joués : -181.37 $.
+1 apprenties, 14 trades d'essai ouverts. Terminés : 40.0 gagnants, 59.0 perdants, résultat s'ils avaient été joués : +179.31 $.
 
 | Heure | Essai | Résultat fictif |
 |---|---|---|
-| 16:40 | ETH Long (B29) | 🔴 -18.26 $ |
-| 16:40 | ETH Long (A19) | 🔴 -20.49 $ |
-| 16:36 | ADA Long (B29) | 🔴 -19.32 $ |
-| 16:36 | ETH Long (B31) | 🔴 -20.47 $ |
-| 15:09 | LTC Short (A19) | 🟢 +33.61 $ |
-| 10:49 | DOGE Long (B28) | 🟢 +11.50 $ |
+| 16:53 | LINK Long (B31) | 🟢 +33.92 $ |
+| 16:53 | DOGE Long (B31) | 🟢 +33.92 $ |
+| 16:53 | BNB Long (B31) | 🟢 +33.92 $ |
+| 16:53 | BTC Long (B31) | 🟢 +33.92 $ |
+| 16:53 | LTC Long (B29) | 🟢 +45.27 $ |
+| 16:53 | BTC Long (B29) | 🟢 +45.27 $ |
 
 🧠 [Sa conscience](conscience.md) : 30 échecs expliqués, 0 règles apprises, confiance en lui 0 %. Il s'entraîne sans argent.
 
-🚫 [Les trades qu'il n'a pas pris](refus.md) : 1963 suivis jusqu'au bout, 727.0 auraient gagné, 1236.0 auraient perdu. 147 en cours.
+🚫 [Les trades qu'il n'a pas pris](refus.md) : 2031 suivis jusqu'au bout, 794.0 auraient gagné, 1237.0 auraient perdu. 79 en cours.
 
 💬 [Conversations de Barjot et Nora](conversations/README.md) : 51 séances enregistrées.
 

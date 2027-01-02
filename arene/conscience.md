@@ -1,11 +1,11 @@
 # Conscience du bot
 
-81 trades vécus, 30 échecs expliqués, 0 règles en vigueur.
+85 trades vécus, 30 échecs expliqués, 0 règles en vigueur.
 
 
 ## Se connaît-il bien ?
 
-Sur ses 40 dernières prévisions, il promettait **+0.166 %** par trade et a obtenu **-0.479 %**.
+Sur ses 40 dernières prévisions, il promettait **+0.162 %** par trade et a obtenu **-0.148 %**.
 Confiance qu'il s'accorde : **0 %**. Il réduit toutes ses prévisions d'autant.
 
 Mode actuel : **entraînement sans argent, le temps de redevenir fiable**.
@@ -66,7 +66,7 @@ Aucune pour l'instant. Il faut au moins 6 expériences semblables, nettement per
 | volume fort avec la tendance | 6 | +1.549 % |
 | création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied sur AVAX | 3 | +1.548 % |
 | création Chaikin + mèches + sortie de calme + stochastique + élan de tout le marché à contre-pied avec volume fort | 9 | +1.428 % |
-| marché normal avec la tendance | 11 | +1.278 % |
+| création MFI + RSI + sortie de calme + élan + élan de tout le marché à contre-pied avec volume normal | 4 | +1.345 % |
 
 ## Ce qu'il surveille
 
