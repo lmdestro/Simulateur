@@ -1,6 +1,6 @@
 # Solde : 82.88 $
 
-Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 13:31.
+Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 13:41.
 
 ✅ Trades gagnants : **29** &nbsp; ❌ Trades perdants : **74**
 
@@ -32,13 +32,13 @@ Chaque idée est testée sans argent en continu. Il mise un peu sur celles à l'
 | Idée | Statut | Essais | Gagnants | Par trade |
 |---|---|---|---|---|
 | Copier le trader repéré dans l'application, achat et vente | 👀 observée | 1 | 0 % | -5.7 % |
-| Acheter le rebond après une chute brutale | ⛔ écartée | 60 | 40 % | -1.4 % |
-| Suivre plusieurs gros achats rapprochés | ⛔ écartée | 186 | 28 % | -1.9 % |
-| Entrer quand le volume explose avant le prix | ⛔ écartée | 288 | 25 % | -1.9 % |
-| Copier les portefeuilles qui gagnent souvent | ⛔ écartée | 519 | 34 % | -1.9 % |
-| Acheter au hasard (repère, jamais joué) | 🎲 repère | 1500 | 14 % | -1.9 % |
-| Suivre une hausse régulière avec beaucoup d'acheteurs | ⛔ écartée | 283 | 39 % | -2.4 % |
-| Suivre un nouveau plus haut d'une heure | ⛔ écartée | 422 | 23 % | -2.4 % |
+| Acheter le rebond après une chute brutale | ⛔ écartée | 62 | 39 % | -1.6 % |
+| Suivre plusieurs gros achats rapprochés | ⛔ écartée | 189 | 29 % | -1.8 % |
+| Entrer quand le volume explose avant le prix | ⛔ écartée | 289 | 25 % | -1.9 % |
+| Copier les portefeuilles qui gagnent souvent | ⛔ écartée | 521 | 34 % | -1.8 % |
+| Acheter au hasard (repère, jamais joué) | 🎲 repère | 1500 | 15 % | -2.0 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | ⛔ écartée | 286 | 39 % | -2.4 % |
+| Suivre un nouveau plus haut d'une heure | ⛔ écartée | 426 | 23 % | -2.4 % |
 | Ce que son modèle a appris de tous les essais | ⛔ écartée | 172 | 38 % | -5.2 % |
 
-103 jetons suivis en ce moment. [Détails](details.md)
+108 jetons suivis en ce moment. [Détails](details.md)
