@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1696 refus suivis jusqu'au bout : 610.0 auraient gagné, 1086.0 auraient perdu. 127 encore suivis.
+1699 refus suivis jusqu'au bout : 613.0 auraient gagné, 1086.0 auraient perdu. 111 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,10 +8,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 588 | 212.0 | -0.19 % | ✅ il a raison de refuser |
+| stratégie non validée sur cette crypto | 589 | 213.0 | -0.19 % | ✅ il a raison de refuser |
 | filtre de volume | 468 | 187.0 | -0.09 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 372 | 145.0 | -0.15 % | ➖ ça ne change presque rien |
-| stratégie pas encore admise | 122 | 29.0 | -0.49 % | ✅ il a raison de refuser |
+| stratégie pas encore admise | 124 | 31.0 | -0.46 % | ✅ il a raison de refuser |
 | confirmation absente | 83 | 33.0 | -0.12 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 35 | 0.0 | -0.75 % | ⏳ trop tôt (4/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -27,6 +27,9 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 02:29 | ASTER Long (banc) | stratégie non validée sur cette crypto | ▁▂▄▇▆▆▆▆▇█▇▇▅▄▅█ | 🟢 +27.32 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 02/01 02:29 | SOL Long (banc) | stratégie pas encore admise | ▁▁▂▃▂▂▂▄▅▆▅▆▅▅▆█ | 🟢 +30.34 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 02/01 02:29 | SOL Long (banc) | stratégie pas encore admise | ▁▁▂▃▂▂▂▄▅▆▅▆▅▅▆█ | 🟢 +32.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 02/01 02:17 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▇▆▆▃▃▇██▆▆▅▅█▇▇▁ | 🔴 -28.88 $ | il a d'abord donné +0.63 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
 | 02/01 02:17 | BCH Short (banc) | stratégie non validée sur cette crypto | ▁▁▃▇▇▇▇█▅▇█▇▇▅▆▆ | 🟢 +16.02 $ | il est monté à +1.19 %, puis en a rendu une partie ; avec la tendance, marché agité, volume normal |
 | 02/01 02:16 | S Short (banc) | signal un peu trop faible | ▁▁▁█████▅▆█▇█▆█▆ | 🟢 +17.23 $ | il est monté à +1.57 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
@@ -104,6 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 01:13 | DASH Long (banc) | stratégie non validée sur cette crypto | ██▇▇▇▆▁▄ | 🔴 -22.18 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
 | 02/01 01:13 | INJ Long (banc) | stratégie non validée sur cette crypto | ██▇█▇████▇▇▆▁▃ | 🔴 -21.97 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume normal |
 | 02/01 01:13 | SOL Long (banc) | filtre de volume | ███▇▇▆▁▃ | 🔴 -21.92 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 02/01 01:13 | LUNC Long (banc) | stratégie non validée sur cette crypto | ████▁▅ | 🔴 -21.92 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
-| 02/01 01:13 | DASH Long (banc) | stratégie non validée sur cette crypto | ██▇▇▇▆▁▄ | 🔴 -21.63 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
-| 02/01 01:13 | INJ Long (banc) | signal un peu trop faible | ██▇█▇████▇▇▆▁▃ | 🔴 -21.42 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume normal |
