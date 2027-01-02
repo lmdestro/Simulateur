@@ -56,6 +56,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Jouer contre les sorties de calme 120 minutes 90 minutes après une sortie de calme 60 minutes, confirmées par un élan de tout le marché 30 minutes ou une bougie englobante 20 après | jouer contre (cassure (Donchian) 120 min et Bollinger 60 min) | 0 % | 0 % |
+| ❌ réfutée | Jouer contre les supports et résistances de chiffre rond autour des supports et résistances importants, avec une confirmation MACD | jouer contre (support et résistance 60 min et MACD 120 min) | 3 % | 0 % |
+| ❌ réfutée | Jouer contre les sorties de calme 120 minutes 90 minutes après une élan 60 minutes, confirmés par un élan de tout le marché 30 minutes ou une accélération 20 minutes, avec unvolume | jouer contre (stochastique 30 min et MACD 20 min) | 0 % | 0 % |
 | ❌ réfutée | Intégrer une moyenne mobile pondérée (WMA) à 30 minutes pour filtrer les faux signaux. | jouer contre (élan 30 min et VWAP 120 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser le ratio de prix Bitcoin/Ethereum comme indicateur principal. | jouer contre (stochastique 60 min et moyennes mobiles 300 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser le VWAP 120 minutes pour valider la faiblesse confirmée par le volume et le RSI. | jouer contre (VWAP 120 min ou RSI 60 min) | 0 % | 0 % |
@@ -113,6 +116,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Suivre les cryptomonnaies présentant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec des seuils ajustés dynamiquement par rapport (j | jouer contre (chiffre rond 30 min et moyennes mobiles 10 min) | 0 % | 3 % |
 | ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | suivre (Bollinger 60 min ou écart au Bitcoin 600 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | suivre (RSI 60 min ou écart au Bitcoin 600 min) | 0 % | 0 % |
-| ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | suivre (Chaikin 300 min ou écart au Bitcoin 600 min) | 0 % | 0 % |
-| ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | suivre (stochastique 20 min ou VWAP 120 min) | 0 % | 0 % |
-| ❔ incertaine | Utiliser l'Ichimoku pour confirmer les tendances saisonnières. | suivre (Ichimoku 20 min et accélération 5 min) | 12 % | 3 % |
