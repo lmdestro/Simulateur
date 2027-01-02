@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1858 refus suivis jusqu'au bout : 691.0 auraient gagné, 1167.0 auraient perdu. 80 encore suivis.
+1859 refus suivis jusqu'au bout : 692.0 auraient gagné, 1167.0 auraient perdu. 79 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -10,7 +10,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 635 | 237.0 | -0.16 % | ➖ ça ne change presque rien |
 | filtre de volume | 508 | 197.0 | -0.12 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 410 | 171.0 | -0.08 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 411 | 172.0 | -0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 129 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 106 | 42.0 | -0.13 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 42 | 5.0 | -0.54 % | ⏳ trop tôt (7/12 moments) |
@@ -27,6 +27,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 07:52 | ZEC Short (banc) | signal un peu trop faible | ▅▄▃▁▄▁▃▁▁▆█▅▇█▆█ | 🟢 +4.81 $ | il a d'abord reculé de 0.51 % avant de repartir du bon côté ; avec la tendance, marché agité, volume fort |
 | 02/01 07:41 | JTO Long (B28) | stratégie non validée sur cette crypto | ██▇▆▆▄▄▅▅▄▄▄▁▁ | 🔴 -27.50 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché agité, volume normal |
 | 02/01 07:30 | AR Long (banc) | confirmation absente | ██▄▆▆██▇▇▃▅▅▁▄▅▇ | 🔴 -8.13 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché agité, volume normal |
 | 02/01 07:28 | ADA Short (B29) | filtre de volume | ▅▅█▇▄▅▆▆▅▅▃▃▂▃▂▁ | 🔴 -19.33 $ | il a d'abord donné +0.58 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
@@ -106,4 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 05:28 | BTC Long (banc) | confirmation absente | ▂▁▂▃▃▆▆███▇████▆ | 🟢 +13.80 $ | il a d'abord reculé de 0.98 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
 | 02/01 05:27 | SOL Long (banc) | confirmation absente | ▃▁▁▂▂▇▇██▇▄▆▄▇▆▄ | 🔴 -0.58 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
 | 02/01 05:23 | MON Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▂▂▂▁▁▃▃▃▅▅▆▅█ | 🟢 +36.28 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume fort |
-| 02/01 05:22 | ZAMA Long (banc) | confirmation absente | █▆▆▆▁▆ | 🔴 -22.80 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
