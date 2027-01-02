@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1925 refus suivis jusqu'au bout : 723.0 auraient gagné, 1202.0 auraient perdu. 46 encore suivis.
+1926 refus suivis jusqu'au bout : 723.0 auraient gagné, 1203.0 auraient perdu. 45 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 645 | 242.0 | -0.16 % | ✅ il a raison de refuser |
-| filtre de volume | 535 | 207.0 | -0.12 % | ➖ ça ne change presque rien |
+| filtre de volume | 536 | 207.0 | -0.12 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 429 | 184.0 | -0.07 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 132 | 37.0 | -0.37 % | ✅ il a raison de refuser |
 | confirmation absente | 114 | 44.0 | -0.15 % | ➖ ça ne change presque rien |
@@ -27,6 +27,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 16:03 | SENT Short (banc) | filtre de volume | ▆██▇██▆█▇▇▇▇▇▇▇▁ | 🔴 -26.33 $ | il a d'abord donné +0.44 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 02/01 15:08 | LTC Short (banc) | stratégie pas encore admise | ▁▂▃▃▄▄▄▅▃▄▄▄▄▄▄█ | 🟢 +33.91 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
 | 02/01 15:08 | LTC Short (banc) | stratégie pas encore admise | ▁▂▃▃▄▄▄▅▃▄▄▄▄▄▄█ | 🟢 +33.91 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
 | 02/01 15:08 | WLD Long (banc) | filtre de volume | █▇▇▆▅▅▅▅▇█████▇▁ | 🔴 -23.45 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché calme, volume normal |
@@ -106,4 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 07:01 | STRK Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▃▆▅▅▆▆███ | 🟢 +36.05 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
 | 02/01 07:00 | STRK Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▃▆▅▅▆▆██ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
 | 02/01 07:00 | STRK Short (banc) | signal un peu trop faible | ▂▁▂▃▆▅▅▆▆██ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
-| 02/01 07:00 | STRK Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▃▆▅▅▆▆██ | 🟢 +32.25 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
