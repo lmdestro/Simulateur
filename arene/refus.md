@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-2097 refus suivis jusqu'au bout : 846.0 auraient gagné, 1251.0 auraient perdu. 85 encore suivis.
+2107 refus suivis jusqu'au bout : 846.0 auraient gagné, 1261.0 auraient perdu. 75 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,7 +8,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 714 | 293.0 | -0.09 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 724 | 293.0 | -0.10 % | ➖ ça ne change presque rien |
 | filtre de volume | 561 | 226.0 | -0.08 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 461 | 209.0 | -0.00 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 154 | 51.0 | -0.25 % | ✅ il a raison de refuser |
@@ -27,6 +27,16 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 18:17 | DASH Short (banc) | stratégie non validée sur cette crypto | █▇▂▁ | 🔴 -25.89 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
+| 02/01 18:17 | DASH Short (banc) | stratégie non validée sur cette crypto | █▇▂▁ | 🔴 -21.36 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
+| 02/01 18:17 | DASH Short (banc) | stratégie non validée sur cette crypto | █▇▂▁ | 🔴 -21.39 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
+| 02/01 18:17 | DASH Short (banc) | stratégie non validée sur cette crypto | █▆▂▁ | 🔴 -23.51 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
+| 02/01 18:17 | DASH Short (banc) | stratégie non validée sur cette crypto | █▆▁▁ | 🔴 -22.94 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
+| 02/01 18:17 | DASH Short (banc) | stratégie non validée sur cette crypto | █▇▃▁ | 🔴 -29.36 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
+| 02/01 18:17 | DASH Short (banc) | stratégie non validée sur cette crypto | █▆▁▁ | 🔴 -21.79 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
+| 02/01 18:17 | DASH Short (A19) | stratégie non validée sur cette crypto | █▇▂▁ | 🔴 -21.11 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
+| 02/01 18:17 | DASH Short (B31) | stratégie non validée sur cette crypto | █▇▂▁ | 🔴 -21.09 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
+| 02/01 18:17 | DASH Short (B29) | stratégie non validée sur cette crypto | █▆▁▂ | 🔴 -18.89 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
 | 02/01 18:12 | JUP Short (B29) | filtre de volume | ▄▁▅▇▅▁▅█▇▇█▇███▁ | 🔴 -12.03 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché normal, volume normal |
 | 02/01 18:12 | ETH Short (B29) | gain prévu trop faible | ▁▂▆█▆▇█▆▆▇████▆▃ | 🟢 +5.00 $ | il est monté à +0.94 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
 | 02/01 18:10 | AAVE Short (banc) | signal un peu trop faible | ▁▃▁▅▆▅▅██▇▇▆▅▅▅▂ | 🟢 +2.25 $ | il est monté à +1.10 %, puis en a rendu une partie ; avec la tendance, marché normal, volume fort |
@@ -97,13 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 16:53 | AVAX Long (banc) | filtre de volume | ▂▂▂▁▁▁▁▁▁▂▂▂▃▄▇█ | 🟢 +36.62 $ | il a d'abord reculé de 0.42 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
 | 02/01 16:53 | AVAX Long (banc) | filtre de volume | ▂▂▂▁▁▁▁▁▁▂▂▂▃▅▇█ | 🟢 +36.04 $ | il a d'abord reculé de 0.43 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
 | 02/01 16:52 | WLD Short (B30) | confirmation absente | ██▇██▇▆▅▁▃ | 🔴 -32.71 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché calme, volume fort |
-| 02/01 16:52 | VET Long (banc) | filtre de volume | ▁▁▁▁▁▁▁▂▃▃▃▃▅▄██ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | STRK Long (banc) | filtre de volume | ▂▂▂▂▃▃▂▁▃▂▂▂▁▂▇█ | 🟢 +33.91 $ | il a d'abord reculé de 0.46 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | UNI Long (banc) | stratégie non validée sur cette crypto | ▃▃▃▂▁▁▁▁▁▂▃▃▃▅▅█ | 🟢 +33.92 $ | il a d'abord reculé de 0.53 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | AVAX Long (banc) | filtre de volume | ▂▂▂▁▁▁▁▁▂▂▃▂▃▅▅█ | 🟢 +33.92 $ | il a d'abord reculé de 0.42 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | SOL Long (banc) | stratégie pas encore admise | ▁▁▁▁▁▁▁▂▃▂▃▃▅▅██ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | BTC Long (banc) | stratégie pas encore admise | ▁▂▂▁▁▁▁▁▁▂▃▂▃▅▅█ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | VET Long (banc) | filtre de volume | ▁▁▁▁▃▃▃▃▄▅▅█▇ | 🟢 +33.92 $ | il est monté à +1.64 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | AAVE Long (banc) | stratégie non validée sur cette crypto | ▃▃▂▂▁▁▁▁▂▃▃▂▃▅▅█ | 🟢 +33.92 $ | il a d'abord reculé de 0.60 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | UNI Long (banc) | stratégie non validée sur cette crypto | ▂▃▃▂▁▁▁▁▁▂▃▃▃▅▅█ | 🟢 +33.92 $ | il a d'abord reculé de 0.41 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 16:52 | BCH Long (banc) | signal un peu trop faible | ▃▃▂▂▁▁▁▁▁▂▂▂▃▄▅█ | 🟢 +33.92 $ | il a d'abord reculé de 0.53 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
