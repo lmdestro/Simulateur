@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1920 refus suivis jusqu'au bout : 720.0 auraient gagné, 1200.0 auraient perdu. 42 encore suivis.
+1920 refus suivis jusqu'au bout : 720.0 auraient gagné, 1200.0 auraient perdu. 40 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
