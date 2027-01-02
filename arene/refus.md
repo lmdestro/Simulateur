@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-2116 refus suivis jusqu'au bout : 852.0 auraient gagné, 1264.0 auraient perdu. 61 encore suivis.
+2121 refus suivis jusqu'au bout : 852.0 auraient gagné, 1269.0 auraient perdu. 56 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,10 +9,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 729 | 298.0 | -0.09 % | ➖ ça ne change presque rien |
-| filtre de volume | 563 | 226.0 | -0.08 % | ➖ ça ne change presque rien |
+| filtre de volume | 564 | 226.0 | -0.08 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 463 | 210.0 | -0.00 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 154 | 51.0 | -0.25 % | ✅ il a raison de refuser |
-| confirmation absente | 121 | 45.0 | -0.18 % | ➖ ça ne change presque rien |
+| confirmation absente | 125 | 45.0 | -0.20 % | ✅ il a raison de refuser |
 | gain prévu trop faible | 58 | 18.0 | -0.21 % | ⏳ trop tôt (9/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
@@ -27,6 +27,11 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 18:34 | QNT Short (banc) | filtre de volume | ▆▅▅▄▆▄█▅▇█▇█▅▄▅▁ | 🔴 -29.20 $ | il a d'abord donné +0.80 %, puis s'est retourné ; sans tendance, marché calme, volume normal |
+| 02/01 18:31 | DASH Short (banc) | confirmation absente | █▅▁▂ | 🔴 -21.42 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
+| 02/01 18:31 | DASH Short (banc) | confirmation absente | █▅▁▂ | 🔴 -21.44 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
+| 02/01 18:31 | DASH Short (A19) | confirmation absente | █▅▁▂ | 🔴 -21.17 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
+| 02/01 18:31 | DASH Short (B31) | confirmation absente | █▅▁▃ | 🔴 -21.14 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
 | 02/01 18:30 | FF Long (banc) | signal un peu trop faible | ▃▂▃▄▄▂▁▂▃▅▄▆▆▇▇█ | 🟢 +33.90 $ | il a d'abord reculé de 0.71 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 02/01 18:30 | QNT Short (banc) | filtre de volume | ▅▄▅▃▅▃█▇▇▇██▇▅▃▁ | 🔴 -22.77 $ | il a d'abord donné +0.81 %, puis s'est retourné ; sans tendance, marché calme, volume normal |
 | 02/01 18:30 | QNT Short (banc) | filtre de volume | ▅▄▅▃▄▃█▇▇▇██▆▅▃▁ | 🔴 -21.62 $ | il a d'abord donné +0.81 %, puis s'est retourné ; sans tendance, marché calme, volume normal |
@@ -102,8 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 17:22 | HYPE Short (B31) | stratégie non validée sur cette crypto | ▁▁▃▄▄▅▅▅▃▄▆▇████ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
 | 02/01 17:22 | SUI Long (banc) | stratégie non validée sur cette crypto | ▅▃▃▁▂▂▅█▇█▇▇██▇▆ | 🟢 +4.39 $ | il a d'abord reculé de 0.89 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
 | 02/01 17:19 | SENT Short (A19) | stratégie non validée sur cette crypto | ▂▁▃▁▁▃▅▄▅▅▄▄▄███ | 🟢 +33.62 $ | il a d'abord reculé de 0.29 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
-| 02/01 17:17 | DASH Short (banc) | stratégie non validée sur cette crypto | ▁▂█▁▂ | 🟢 +2.84 $ | il est monté à +1.08 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 02/01 17:17 | DASH Short (banc) | stratégie non validée sur cette crypto | ▁▂█▁▃ | 🟢 +6.84 $ | il est monté à +1.07 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
-| 02/01 17:16 | DASH Short (banc) | stratégie non validée sur cette crypto | ▁▃▇█ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
-| 02/01 17:16 | DASH Short (banc) | stratégie non validée sur cette crypto | ▁▃▇█ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
-| 02/01 17:16 | DASH Short (banc) | stratégie non validée sur cette crypto | ▁▂▇█ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
