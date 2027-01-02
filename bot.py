@@ -1,7 +1,8 @@
 """Les survivants de Pump.fun : il ne joue que des jetons sortis du lancement et encore bien échangés. Argent fictif, vrais échanges.
 Plusieurs idées sont en concurrence. Chacune est testée sans argent en permanence ; l'argent va à celles qui gagnent et quitte celles qui perdent."""
-import asyncio, base64, datetime as dt, json, math, os, random, signal, statistics, subprocess, time, urllib.request
+import asyncio, base64, datetime as dt, json, math, os, random, signal, statistics, subprocess, time, unicodedata, urllib.parse, urllib.request
 from collections import deque
+from difflib import SequenceMatcher
 from pathlib import Path
 from zoneinfo import ZoneInfo
 import numpy as np
@@ -15,7 +16,9 @@ RESERVE, AGE, PAS = 100.0, 1800, 10                               # SOL dans la 
 # sorties : stop, objectif, part vendue à l'objectif, recul toléré ensuite, durée maximale
 SORTIES = {"rapide": (.08, .12, 1, 0, 600), "moyenne": (.15, .25, .5, .12, 1800), "longue": (.25, .50, .5, .20, 7200), "coureur": (.20, .20, 0, .25, 7200)}
 IDEES = {"elan": "Suivre une hausse régulière avec beaucoup d'acheteurs", "rebond": "Acheter le rebond après une chute brutale", "baleines": "Suivre plusieurs gros achats rapprochés", "malins": "Copier les portefeuilles qui gagnent souvent",
-         "volume": "Entrer quand le volume explose avant le prix", "cassure": "Suivre un nouveau plus haut d'une heure", "trader": "Copier le trader repéré dans l'application, achat et vente", "modele": "Ce que son modèle a appris de tous les essais", "hasard": "Acheter au hasard (repère, jamais joué)"}
+         "volume": "Entrer quand le volume explose avant le prix", "cassure": "Suivre un nouveau plus haut d'une heure", "trader": "Copier le trader repéré dans l'application, achat et vente", "modele": "Ce que son modèle a appris de tous les essais", "original": "Acheter le premier coin d'un nom que d'autres copient", "hasard": "Acheter au hasard (repère, jamais joué)"}
+OBSERVEES = ("trader", "original")                                 # jamais d'argent avant 30 essais
+JEUNE, COPIES, MARGE = 3 * 86400, 2, 900                          # âge maximal d'un original ; copies exigées ; avance en secondes pour dire qu'un autre était là avant
 MESURES = ["r1", "r5", "r15", "r60", "secousses", "sous_haut", "sur_bas", "achats1", "achats5", "vol5", "acceleration", "acheteurs", "reserve", "valeur", "frais", "gros", "malins", "echanges", "age"]
 TRADER = (lambda a: __import__("functools").reduce(lambda n, c: n * 58 + ABC.index(c), a, 0).to_bytes(32, "big"))("6WxiAPEuDrKncBDfm87zA1DiSbtCksSrM5oGgdN3HBug")      # adresse publique
 WSOL = "So11111111111111111111111111111111111111112"
@@ -33,6 +36,7 @@ class Jeton:
         s.L, s.B, s.qui = deque(maxlen=3000), deque(maxlen=725), {}
         s.t, s.vol, s.achats, s.nb, s.mint, s.sym, s.ne, s.ok = now, 0.0, 0.0, 0, None, "", None, None
         s.sortie_trader = 0.0
+        s.nom, s.orig, s.vu_orig = "", None, 0.0                 # orig : [est le premier de son nom, nombre de copies]
         s.dernier, s.prochain = {}, now + random.uniform(0, 600)
 
     @property
@@ -213,6 +217,11 @@ class Bot:
             t.append("cassure")
         return t
 
+    @staticmethod
+    def original(j, m, now):
+        """Le premier coin de son nom, récent, déjà copié, et encore acheté."""
+        return bool(j.orig and j.orig[0] and j.orig[1] >= COPIES and now - j.ne < JEUNE and m["acheteurs"] >= 8 and m["achats5"] > .55 and m["r15"] > 0)
+
     def vivant(s, j, now):
         return j.ok and j.q >= RESERVE and j.ne and now - j.ne >= AGE and now - j.t < 60 and len(j.B) > 30
 
@@ -249,6 +258,8 @@ class Bot:
                         s.signaler(j, "modele", m, now, g[0])
             if (a := j.avant(60)) and j.nb - a[4] >= 3:
                 m = m or s.mesures(j, now)
+                if s.original(j, m, now):
+                    s.signaler(j, "original", m, now)
                 for idee in s.signaux(m):
                     s.signaler(j, idee, m, now)
 
@@ -276,7 +287,7 @@ class Bot:
             n = max(b["n"] for b in B.values())
             r = max((r for r in B if B[r]["n"] >= n / 2), key=lambda r: B[r]["note"]) if n >= 10 else "moyenne"
             b = B[r]
-            st = "repère" if k == "hasard" else "observée" if k == "trader" and b["n"] < 30 else "essai" if b["n"] < 30 else "confirmée" if b["n"] >= 60 and b["sur"] >= 2.5 and b["sans"] > 0 and b["jetons"] >= 15 else "prometteuse" if b["moy"] > 0 and b["sans"] > 0 else "écartée"
+            st = "repère" if k == "hasard" else "observée" if k in OBSERVEES and b["n"] < 30 else "essai" if b["n"] < 30 else "confirmée" if b["n"] >= 60 and b["sur"] >= 2.5 and b["sans"] > 0 and b["jetons"] >= 15 else "prometteuse" if b["moy"] > 0 and b["sans"] > 0 else "écartée"
             a = s.etats.get(k, {}).get("statut", st if b["n"] < 30 else "essai")
             if st != a and k != "hasard":
                 s.noter(f"« {IDEES[k]} » est maintenant {st} : {b['moy'] * 100:+.1f} % par trade sur {b['n']} essais.")
@@ -289,7 +300,7 @@ class Bot:
         for r, v in SORTIES.items():
             if now + v[4] < s.fin - 60 and (regle is None or r == regle):
                 s.echos.setdefault(j.pool, []).append(Place(j, idee, r, ESSAI / s.solusd, now, x, "echo"))
-        e = s.etats.get(idee, {"statut": "observée" if idee == "trader" else "essai", "sortie": "moyenne"})
+        e = s.etats.get(idee, {"statut": "observée" if idee in OBSERVEES else "essai", "sortie": "moyenne"})
         r, t = regle or e["sortie"], s.total()
         if e["statut"] not in MISE or j.pool in s.places or any(p.j.mint == j.mint for p in s.places.values()) or len(s.places) >= OUVERTS or t < PLANCHER or s.fin - now < 1800 or (e["statut"] == "essai" and t < .8 * DEPART):
             return
@@ -341,7 +352,7 @@ class Bot:
 
     def memoire(s):
         """Les prix récents, pour que la session suivante reparte sans attendre une heure."""
-        return {"t": s.now, "jetons": {k.hex(): {"mint": j.mint, "sym": j.sym, "ne": j.ne, "b": j.b, "q": j.q, "frais": j.frais, "vol": j.vol, "achats": j.achats, "nb": j.nb, "B": [[round(x[0]), float(f"{x[1]:.6g}"), round(x[2], 2), round(x[3], 2), x[4]] for x in j.B]}
+        return {"t": s.now, "jetons": {k.hex(): {"mint": j.mint, "sym": j.sym, "nom": j.nom, "orig": j.orig, "vu_orig": j.vu_orig, "ne": j.ne, "b": j.b, "q": j.q, "frais": j.frais, "vol": j.vol, "achats": j.achats, "nb": j.nb, "B": [[round(x[0]), float(f"{x[1]:.6g}"), round(x[2], 2), round(x[3], 2), x[4]] for x in j.B]}
                                          for k, j in s.jetons.items() if s.vivant(j, s.now)}}
 
     def reprendre(s, M):
@@ -350,6 +361,7 @@ class Bot:
         for k, v in M["jetons"].items():
             j = s.jetons[bytes.fromhex(k)] = Jeton(bytes.fromhex(k), s.now)
             j.ok, j.mint, j.sym, j.ne, j.b, j.q, j.frais, j.vol, j.achats, j.nb = True, v["mint"], v["sym"], v["ne"], v["b"], v["q"], v["frais"], v["vol"], v["achats"], v["nb"]
+            j.nom, j.orig, j.vu_orig = v.get("nom", ""), v.get("orig"), v.get("vu_orig", 0.0)
             j.B.extend(tuple(x) for x in v["B"])
             for _ in range(min(90, int((s.now - M["t"]) / PAS))):
                 j.B.append(j.B[-1])
@@ -372,7 +384,7 @@ class Bot:
         ic = {"essai": "🧪 à l'essai", "prometteuse": "🌱 prometteuse", "confirmée": "🏆 confirmée", "écartée": "⛔ écartée", "repère": "🎲 repère", "observée": "👀 observée"}
         O += ["", "## Ses idées", "", "Chaque idée est testée sans argent en continu. Il mise un peu sur celles à l'essai, plus sur celles qui gagnent, et rien sur celles qui perdent.", "", "| Idée | Statut | Essais | Gagnants | Par trade |", "|---|---|---|---|---|"]
         for k in sorted(IDEES, key=lambda k: -s.etats.get(k, {}).get("note", 0)):
-            e = s.etats.get(k, {"statut": "observée" if k == "trader" else "essai", "n": 0, "gagnants": 0, "moy": 0})
+            e = s.etats.get(k, {"statut": "observée" if k in OBSERVEES else "essai", "n": 0, "gagnants": 0, "moy": 0})
             O.append(f"| {IDEES[k]} | {ic[e['statut'] if k != 'hasard' else 'repère']} | {e['n']} | {e['gagnants'] * 100:.0f} % | {e['moy'] * 100:+.1f} % |")
         O += ["", f"{sum(1 for j in s.jetons.values() if s.vivant(j, s.now))} jetons suivis en ce moment. [Détails](details.md)"]
         return "\n".join(O) + "\n"
@@ -394,6 +406,7 @@ class Bot:
         if s.ancien:
             N = {"regle": "Règle 50 → 100 détenteurs", "regle_stop": "Règle 50 → 100 + stop", "copie": "Copie du post", "nous": "Ancien bot", "hasard": "Hasard"}
             O += ["", "## Ancienne version, sur les jetons neufs", "", f"Arrêtée le {quand(s.ancien['fin'])}.", "", "| Joueur | Trades | Gagnants | Résultat |", "|---|---|---|---|"] + [f"| {N.get(k, k)} | {n} | {g} | {c:+.2f} $ |" for k, n, g, c in s.ancien["lignes"]]
+        O += ["", "## Coins originaux", "", f"Parmi les jetons suivis de moins de {JEUNE // 86400} jours : {sum(1 for j in s.jetons.values() if j.orig and j.orig[0])} premiers de leur nom, dont {sum(1 for j in s.jetons.values() if j.orig and j.orig[0] and j.orig[1] >= COPIES)} déjà copiés au moins {COPIES} fois, et {sum(1 for j in s.jetons.values() if j.orig and not j.orig[0])} copies. La recherche par nom vient de DexScreener : elle peut rater un coin très petit, et elle ne compare pas les images."]
         O += ["", "## Journal", ""] + ["- " + x for x in s.journal[::-1]] + ["", f"Technique : {s.trous} longues coupures, {len(s.porte)} portefeuilles notés dont {sum(map(s.malin, s.porte))} bons, {len(s.X)} essais pour le modèle{' (actif)' if s.modele else ''}. " + (", ".join(f"{k.split('/')[2]} {v}" for k, v in flux.etat.items()) if flux else "")]
         return "\n".join(O) + "\n"
 
@@ -433,9 +446,56 @@ async def identifier(b):
                 for j in J:
                     if (y := P.get(b58(j.pool))) and y.get("pairCreatedAt"):
                         j.ne, j.sym = y["pairCreatedAt"] / 1000, str(y.get("baseToken", {}).get("symbol", ""))[:20]
+                        j.nom = str(y.get("baseToken", {}).get("name", ""))[:40]
         except Exception as e:
             print("identifier", type(e).__name__, str(e)[:120], flush=True)
         await asyncio.sleep(5)
+
+
+def simple(x):
+    """« $Moo-Dèng » et « moodeng » deviennent le même nom."""
+    return "".join(c for c in unicodedata.normalize("NFKD", x or "").casefold() if c.isalnum())
+
+
+def pareil(a, b):
+    """Même nom, ou une lettre changée quand le nom est assez long."""
+    a, b = simple(a), simple(b)
+    return bool(a) and (a == b or min(len(a), len(b)) >= 6 and SequenceMatcher(None, a, b).ratio() >= .85)
+
+
+def chercher(texte):
+    with urllib.request.urlopen(urllib.request.Request("https://api.dexscreener.com/latest/dex/search?" + urllib.parse.urlencode({"q": texte}), headers={"User-Agent": "Mozilla/5.0"}), timeout=15) as r:
+        return json.load(r).get("pairs") or []
+
+
+def classer(mint, sym, nom, ne, paires):
+    """Compare les dates des coins du même nom sur Solana. Rend [est le premier, nombre de copies venues après]."""
+    T = {mint: ne}
+    for y in paires:
+        k = y.get("baseToken") or {}
+        if y.get("chainId") == "solana" and y.get("pairCreatedAt") and k.get("address") and (k["address"] == mint or pareil(sym, k.get("symbol")) or pareil(nom, k.get("name"))):
+            T[k["address"]] = min(T.get(k["address"], 1e18), y["pairCreatedAt"] / 1000)
+    autres = [t for a, t in T.items() if a != mint]
+    avant = sum(t < T[mint] - MARGE for t in autres)
+    return [avant == 0, len(autres) - avant]
+
+
+async def originaux(b):
+    """Cherche si chaque jeton récent est le premier de son nom. Revu toutes les 30 minutes, car les copies arrivent après."""
+    while True:
+        try:
+            now = time.time()
+            J = [j for j in b.jetons.values() if j.sym and b.vivant(j, now) and now - j.ne < JEUNE and now - j.vu_orig > 1800 and not (j.orig and not j.orig[0])]
+            if J:
+                j = min(J, key=lambda j: j.vu_orig)
+                j.vu_orig = now
+                P = []
+                for q in {simple(x): x for x in (j.nom, j.sym) if simple(x)}.values():
+                    P += await asyncio.to_thread(chercher, q)
+                j.orig = classer(j.mint, j.sym, j.nom, j.ne, P)
+        except Exception as e:
+            print("originaux", type(e).__name__, str(e)[:120], flush=True)
+        await asyncio.sleep(2)
 
 
 def lire_sol():
@@ -480,7 +540,7 @@ async def main():
     for x in (signal.SIGINT, signal.SIGTERM):
         asyncio.get_running_loop().add_signal_handler(x, stop.set)
     flux = Flux(b.recevoir)
-    taches = [asyncio.create_task(flux.noeud(n)) for n in NOEUDS] + [asyncio.create_task(identifier(b))]
+    taches = [asyncio.create_task(flux.noeud(n)) for n in NOEUDS] + [asyncio.create_task(identifier(b)), asyncio.create_task(originaux(b))]
     page, gros, prix, appr, envoi = time.time() - 420, time.time(), 0, 0, None
     while time.time() < fin and not stop.is_set():
         now = time.time()
