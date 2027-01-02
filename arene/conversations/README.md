@@ -59,6 +59,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Jouer contre les cryptomonnaies avec une croissance de la MMS 200 en dessous du prix actuel | jouer contre (accélération 20 min et écart au Bitcoin 5 min) | 3 % | 0 % |
+| ❌ réfutée | Jouer contre les cryptomonnaies avec un volume ≥ 1.8 fois la normale et une volatilité baissière | jouer contre (accélération 30 min et VWAP 30 min) | 0 % | 0 % |
+| ❌ réfutée | Jouer contre les cryptomonnaies en sortie de calme 120 minutes 90 minutes après une augmentation du RSI 60 minutes, confirmée par une accélération du marché 30 minutes ou une mèche | jouer contre (accélération du flux 30 min ou cassure (Donchian) 20 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre l'Bitcoin lorsqu'une forte divergence de volume historique se produit entre BTC et ETH, confirmée par un élan de tout le marché 30 minutes. Utiliser un filtre de volum | jouer contre (VWAP 120 min et cassure (Donchian) 120 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre l'Bitcoin lorsqu'une forte divergence de volume historique se produit entre BTC et ETH, confirmée par un élan de tout le marché 30 minutes. Utiliser un filtre de体积单位转换 | jouer contre (stochastique 30 min et cassure (Donchian) 120 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les sorties de calme 120 minutes 90 minutes après une sortie de calme 60 minutes, confirmées par un élan de tout le marché 30 minutes ou une accélération 20 minutes, à | jouer contre (MACD 30 min et accélération 5 min) | 0 % | 0 % |
@@ -116,6 +119,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❔ incertaine | Jouer contre les crypto-monnaies montrant une divergence volume-prix, confirmée par une moyenne mobile simple (MMS) 50 en croissance, avec un volume important et une volatilité baï | jouer contre (divergence prix et volume 5 min et moyennes mobiles 5 min) | 0 % | 0 % |
 | ❔ incertaine | Jouer contre les crypto-monnaies montrant une divergence volume-prix, confirmée par une moyenne mobile simple (MMS) 50 en croissance, avec un volume important et une volatilité baï | jouer contre (divergence prix et volume 5 min et moyennes mobiles 5 min) | 0 % | 0 % |
 | ❌ réfutée | Filtrer les cryptomonnaies en utilisant une divergence volume-prix et une forte volatilité. | jouer contre (divergence prix et volume 5 min et accélération 5 min) | 0 % | 0 % |
-| ❌ réfutée | Utiliser un volume minimum de 1000 unités par minute pour réduire le risque. | jouer contre (cassure (Donchian) 10 min et VWAP 5 min) | 0 % | 3 % |
-| ❌ réfutée | Utiliser des sorties de calme, confirmées par une forte volatilité et un volume élevé. | jouer contre (cassure (Donchian) 10 min et accélération 5 min) | 0 % | 5 % |
-| ❌ réfutée | Jouer contre les cryptomonnaies montrant un retard de 15-20% par rapport au Bitcoin, confirmé par un volume bas et un RSI baissier, avec un filtre de volatilité et une corrélation. | jouer contre (cassure (Donchian) 120 min et VWAP 300 min) | 0 % | 0 % |
