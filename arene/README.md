@@ -1,6 +1,6 @@
-# Solde : 87.23 $
+# Solde : 86.63 $
 
-Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 03:04.
+Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 03:14.
 
 ✅ Trades gagnants : **24** &nbsp; ❌ Trades perdants : **61**
 
@@ -8,10 +8,14 @@ Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 03:04.
 
 | Jeton | Misé | PNL | Depuis | Idée |
 |---|---|---|---|---|
-| **UGR** | 5 $ | 🔴 **-0.07 $** | 3 min | Ce que son modèle a appris de tous les essais |
-| **SIR** | 5 $ | 🔴 **-0.10 $** | 1 min | Ce que son modèle a appris de tous les essais |
-| **UGR** | 5 $ | 🔴 **-0.07 $** | 1 min | Ce que son modèle a appris de tous les essais |
-| **DOR** | 5 $ | 🔴 **-0.07 $** | 0 min | Ce que son modèle a appris de tous les essais |
+| **UGR** | 5 $ | 🔴 **-0.06 $** | 13 min | Ce que son modèle a appris de tous les essais |
+| **SIR** | 5 $ | 🔴 **-0.07 $** | 11 min | Ce que son modèle a appris de tous les essais |
+| **UGR** | 5 $ | 🔴 **-0.05 $** | 11 min | Ce que son modèle a appris de tous les essais |
+| **DOR** | 5 $ | 🔴 **-0.05 $** | 10 min | Ce que son modèle a appris de tous les essais |
+| **ANSEM** | 5 $ | 🔴 **-0.06 $** | 9 min | Ce que son modèle a appris de tous les essais |
+| **RAT** | 5 $ | 🔴 **-0.33 $** | 8 min | Ce que son modèle a appris de tous les essais |
+| **P27** | 5 $ | 🔴 **-0.05 $** | 8 min | Ce que son modèle a appris de tous les essais |
+| **dINU** | 5 $ | 🔴 **-0.17 $** | 5 min | Ce que son modèle a appris de tous les essais |
 
 ## Derniers trades fermés
 
@@ -38,12 +42,12 @@ Chaque idée est testée sans argent en continu. Il mise un peu sur celles à l'
 |---|---|---|---|---|
 | Acheter le rebond après une chute brutale | 🧪 à l'essai | 28 | 43 % | +1.1 % |
 | Copier le trader repéré dans l'application, achat et vente | 👀 observée | 0 | 0 % | +0.0 % |
-| Copier les portefeuilles qui gagnent souvent | ⛔ écartée | 101 | 40 % | -0.2 % |
-| Suivre plusieurs gros achats rapprochés | ⛔ écartée | 64 | 31 % | -1.1 % |
-| Suivre un nouveau plus haut d'une heure | ⛔ écartée | 124 | 22 % | -1.7 % |
-| Acheter au hasard (repère, jamais joué) | 🎲 repère | 1270 | 17 % | -2.0 % |
-| Ce que son modèle a appris de tous les essais | 🧪 à l'essai | 20 | 35 % | -4.7 % |
+| Copier les portefeuilles qui gagnent souvent | ⛔ écartée | 105 | 38 % | -0.5 % |
+| Suivre plusieurs gros achats rapprochés | ⛔ écartée | 65 | 31 % | -1.2 % |
+| Suivre un nouveau plus haut d'une heure | ⛔ écartée | 125 | 22 % | -1.7 % |
+| Acheter au hasard (repère, jamais joué) | 🎲 repère | 1278 | 17 % | -1.9 % |
 | Entrer quand le volume explose avant le prix | ⛔ écartée | 91 | 21 % | -3.0 % |
-| Suivre une hausse régulière avec beaucoup d'acheteurs | ⛔ écartée | 88 | 40 % | -3.8 % |
+| Ce que son modèle a appris de tous les essais | 🧪 à l'essai | 21 | 33 % | -5.2 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | ⛔ écartée | 89 | 40 % | -3.6 % |
 
-91 jetons suivis en ce moment. [Détails](details.md)
+124 jetons suivis en ce moment. [Détails](details.md)
