@@ -1,6 +1,6 @@
 # Solde : 1020.84 $
 
-Argent libre : **1020.84 $**. Remis à 1000 $ : **0 fois**. Relais entre deux sessions : les trades ouverts sont gardés.
+Argent libre : **1020.84 $**. Remis à 1000 $ : **0 fois**. Mis à jour à 06:44.
 
 ✅ Trades gagnants : **28.0** &nbsp; ❌ Trades perdants : **17.0**
 
@@ -10,7 +10,7 @@ Avec les vrais frais, depuis le 28/12 à 10:43 : **-15.71 $** en 8 trades
 
 ## Trades ouverts
 
-Aucun trade ouvert. 2 stratégies guettent, 95 cryptos surveillées.
+Aucun trade ouvert. 2 stratégies guettent, 93 cryptos surveillées.
 
 ## Derniers trades fermés
 
