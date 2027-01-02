@@ -1,6 +1,6 @@
-# Solde : 86.77 $
+# Solde : 86.49 $
 
-Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 01:36.
+Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 01:46.
 
 ✅ Trades gagnants : **19** &nbsp; ❌ Trades perdants : **56**
 
@@ -8,12 +8,12 @@ Départ : 109 $ fictifs, le 01/01 22:13. Mis à jour à 01:36.
 
 | Jeton | Misé | PNL | Depuis | Idée |
 |---|---|---|---|---|
-| **RONALDO** | 5 $ | 🔴 **-0.60 $** | 36 min | Ce que son modèle a appris de tous les essais |
-| **mewzilla** | 5 $ | 🟢 **+0.05 $** | 29 min | Ce que son modèle a appris de tous les essais |
-| **FCR** | 5 $ | 🔴 **-0.05 $** | 27 min | Ce que son modèle a appris de tous les essais |
-| **USQR** | 5 $ | 🔴 **-0.03 $** | 25 min | Ce que son modèle a appris de tous les essais |
-| **PCT** | 5 $ | 🔴 **-0.10 $** | 18 min | Ce que son modèle a appris de tous les essais |
-| **MERS-CoV** | 5 $ | 🔴 **-0.19 $** | 16 min | Ce que son modèle a appris de tous les essais |
+| **RONALDO** | 5 $ | 🔴 **-0.75 $** | 46 min | Ce que son modèle a appris de tous les essais |
+| **mewzilla** | 5 $ | 🔴 **-0.12 $** | 39 min | Ce que son modèle a appris de tous les essais |
+| **FCR** | 5 $ | 🔴 **-0.05 $** | 37 min | Ce que son modèle a appris de tous les essais |
+| **USQR** | 5 $ | 🔴 **-0.01 $** | 35 min | Ce que son modèle a appris de tous les essais |
+| **PCT** | 5 $ | 🟢 **+0.22 $** | 28 min | Ce que son modèle a appris de tous les essais |
+| **MERS-CoV** | 5 $ | 🔴 **-0.39 $** | 26 min | Ce que son modèle a appris de tous les essais |
 
 ## Derniers trades fermés
 
@@ -40,12 +40,12 @@ Chaque idée est testée sans argent en continu. Il mise un peu sur celles à l'
 |---|---|---|---|---|
 | Acheter le rebond après une chute brutale | 🧪 à l'essai | 21 | 43 % | +2.1 % |
 | Copier le trader repéré dans l'application, achat et vente | 👀 observée | 0 | 0 % | +0.0 % |
-| Copier les portefeuilles qui gagnent souvent | ⛔ écartée | 73 | 41 % | -0.4 % |
+| Copier les portefeuilles qui gagnent souvent | ⛔ écartée | 77 | 40 % | -0.5 % |
 | Ce que son modèle a appris de tous les essais | 🧪 à l'essai | 13 | 38 % | -2.2 % |
-| Suivre plusieurs gros achats rapprochés | ⛔ écartée | 50 | 28 % | -1.8 % |
-| Acheter au hasard (repère, jamais joué) | 🎲 repère | 908 | 17 % | -2.2 % |
-| Suivre un nouveau plus haut d'une heure | ⛔ écartée | 75 | 19 % | -3.0 % |
-| Entrer quand le volume explose avant le prix | ⛔ écartée | 58 | 16 % | -3.8 % |
-| Suivre une hausse régulière avec beaucoup d'acheteurs | ⛔ écartée | 70 | 37 % | -5.2 % |
+| Suivre plusieurs gros achats rapprochés | ⛔ écartée | 53 | 28 % | -1.7 % |
+| Acheter au hasard (repère, jamais joué) | 🎲 repère | 949 | 17 % | -2.2 % |
+| Suivre un nouveau plus haut d'une heure | ⛔ écartée | 80 | 18 % | -3.1 % |
+| Entrer quand le volume explose avant le prix | ⛔ écartée | 62 | 16 % | -3.8 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | ⛔ écartée | 74 | 38 % | -4.9 % |
 
-131 jetons suivis en ce moment. [Détails](details.md)
+129 jetons suivis en ce moment. [Détails](details.md)
