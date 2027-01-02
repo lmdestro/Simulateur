@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1724 refus suivis jusqu'au bout : 637.0 auraient gagné, 1087.0 auraient perdu. 103 encore suivis.
+1725 refus suivis jusqu'au bout : 638.0 auraient gagné, 1087.0 auraient perdu. 102 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 596 | 220.0 | -0.17 % | ➖ ça ne change presque rien |
-| filtre de volume | 472 | 190.0 | -0.08 % | ➖ ça ne change presque rien |
+| filtre de volume | 473 | 191.0 | -0.08 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 379 | 152.0 | -0.12 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 128 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 85 | 35.0 | -0.08 % | ➖ ça ne change presque rien |
@@ -27,6 +27,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 03:02 | HYPE Long (banc) | filtre de volume | ▃▂▁▅▂▃██▅▄███▇▆█ | 🟢 +14.42 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
 | 02/01 02:56 | FIL Long (B28) | confirmation absente | ▁▁▁▁▂▃▃▄▄▄▅▆▆▇▇█ | 🟢 +40.50 $ | il est parti du bon côté et a tenu ; sans tendance, marché agité, volume fort |
 | 02/01 02:55 | FIL Long (banc) | confirmation absente | ▁▁▁▁▂▄▄▃▄▅▅▆▅▇▇█ | 🟢 +36.28 $ | il est parti du bon côté et a tenu ; sans tendance, marché agité, volume fort |
 | 02/01 02:54 | PENGU Long (B28) | filtre de volume | ▁▁▁▂▃▁▁▃▄▂▁▄▃▆▆█ | 🟢 +40.48 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
@@ -106,4 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 01:24 | BTC Long (banc) | stratégie pas encore admise | ▅██▆▆▇▇▇███▇▆▅▄▁ | 🔴 -28.76 $ | il a d'abord donné +0.80 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 02/01 01:24 | BTC Long (B27) | gain prévu trop faible | ▅██▅▆▇▇▇███▇▆▅▃▁ | 🔴 -25.29 $ | il a d'abord donné +0.81 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 02/01 01:14 | ETH Long (banc) | filtre de volume | █████▇▇▆▁▄▁ | 🔴 -24.39 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
-| 02/01 01:14 | ETH Long (B27) | filtre de volume | █████▇▇▆▁▄▁ | 🔴 -25.26 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
