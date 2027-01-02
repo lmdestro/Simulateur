@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1707 refus suivis jusqu'au bout : 620.0 auraient gagné, 1087.0 auraient perdu. 103 encore suivis.
+1717 refus suivis jusqu'au bout : 630.0 auraient gagné, 1087.0 auraient perdu. 93 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,10 +8,10 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 589 | 213.0 | -0.19 % | ✅ il a raison de refuser |
+| stratégie non validée sur cette crypto | 594 | 218.0 | -0.18 % | ✅ il a raison de refuser |
 | filtre de volume | 470 | 188.0 | -0.09 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 375 | 148.0 | -0.14 % | ➖ ça ne change presque rien |
-| stratégie pas encore admise | 126 | 33.0 | -0.43 % | ✅ il a raison de refuser |
+| signal un peu trop faible | 378 | 151.0 | -0.12 % | ➖ ça ne change presque rien |
+| stratégie pas encore admise | 128 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 83 | 33.0 | -0.12 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 36 | 1.0 | -0.69 % | ⏳ trop tôt (5/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -27,6 +27,16 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 02:39 | AERO Long (banc) | signal un peu trop faible | ▁▃▄▃▄▄▇▇▅▅▄▃▅▆▆█ | 🟢 +32.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 02/01 02:39 | AERO Long (B27) | signal un peu trop faible | ▁▃▄▃▄▄▇▇▅▅▄▃▅▆▆█ | 🟢 +33.20 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 02/01 02:38 | SUI Long (banc) | stratégie non validée sur cette crypto | ▁▁▄▄▄▄▅▇▆▆▄▃▅▇▇█ | 🟢 +33.19 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 02/01 02:38 | SOL Long (banc) | stratégie pas encore admise | ▁▁▂▂▂▂▃▄▄▅▄▄▅▇▇█ | 🟢 +40.19 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 02/01 02:38 | SUI Long (banc) | stratégie non validée sur cette crypto | ▁▁▄▄▄▄▅▇▆▆▄▃▅▇██ | 🟢 +32.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 02/01 02:38 | SUI Long (B27) | stratégie non validée sur cette crypto | ▁▁▄▄▄▄▅▇▆▆▄▃▅▇▇█ | 🟢 +33.19 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 02/01 02:38 | ETH Long (banc) | signal un peu trop faible | ▁▃▃▂▁▃▃▂▃▅▅▅▅▆▇█ | 🟢 +36.01 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 02/01 02:37 | SOL Long (banc) | stratégie pas encore admise | ▁▁▃▂▂▂▃▅▅▆▅▄▅▇▇█ | 🟢 +36.02 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 02/01 02:36 | VET Long (banc) | stratégie non validée sur cette crypto | ▁▄▁▃▄▄▅▅█▆▄▄▄▆▇█ | 🟢 +23.77 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
+| 02/01 02:36 | CAKE Long (banc) | stratégie non validée sur cette crypto | ▁▂▂▄▃▄▄▄▅▅▅▆▆▆██ | 🟢 +36.26 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 02/01 02:33 | SOL Long (banc) | stratégie pas encore admise | ▁▁▃▄▂▂▃▄▅▅▅▅▅▆██ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 02/01 02:33 | SOL Long (B27) | gain prévu trop faible | ▁▁▃▄▂▂▃▄▅▅▅▅▅▆██ | 🟢 +33.20 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 02/01 02:33 | ETH Long (banc) | signal un peu trop faible | ▁▃▃▂▁▃▃▃▃▄▆▆▅▅▆█ | 🟢 +33.21 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
@@ -97,13 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 01:14 | DOGE Long (banc) | stratégie pas encore admise | ▄▄▅▅▇▆▆▆▆▇▇████▁ | 🔴 -22.02 $ | il a d'abord donné +1.04 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 02/01 01:14 | DOGE Long (banc) | stratégie pas encore admise | ▄▄▅▅▇▆▆▆▆▇▇████▁ | 🔴 -21.47 $ | il a d'abord donné +1.04 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 02/01 01:13 | XPL Long (banc) | stratégie non validée sur cette crypto | █▇▇▇▇▇▇███▇▇▅▁▅ | 🔴 -24.93 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
-| 02/01 01:13 | DASH Long (banc) | stratégie non validée sur cette crypto | ██▇▇▇▆▁▄ | 🔴 -24.85 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
-| 02/01 01:13 | INJ Long (banc) | signal un peu trop faible | ██▇█▇████▇▇▆▁▂ | 🔴 -24.64 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume normal |
-| 02/01 01:13 | BTC Long (banc) | filtre de volume | ███▇▁▁ | 🔴 -24.38 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
-| 02/01 01:13 | LUNC Long (banc) | signal un peu trop faible | ████▁▅ | 🔴 -23.65 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
-| 02/01 01:13 | XPL Long (banc) | stratégie non validée sur cette crypto | █▇▇▇▇▇▇███▇▇▅▁▅ | 🔴 -22.85 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
-| 02/01 01:13 | LUNC Long (banc) | stratégie non validée sur cette crypto | ████▁▅ | 🔴 -23.07 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
-| 02/01 01:13 | DASH Long (banc) | signal un peu trop faible | ██▇▇▇▆▁▄ | 🔴 -22.78 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
-| 02/01 01:13 | INJ Long (banc) | signal un peu trop faible | ██▇█▇████▇▇▆▁▃ | 🔴 -22.57 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume normal |
-| 02/01 01:13 | WLD Long (banc) | filtre de volume | ███▆▆█████▇▇▆▁▂ | 🔴 -22.88 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
-| 02/01 01:13 | SEI Long (banc) | filtre de volume | ████▇▇▇██▇▇▇▇▆▁▂ | 🔴 -32.57 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché normal, volume normal |
