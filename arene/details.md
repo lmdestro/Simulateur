@@ -5,7 +5,7 @@
 - Seulement des jetons sortis de Pump.fun depuis plus de 30 minutes, avec au moins 100 SOL en réserve et des acheteurs actifs.
 - Vrais échanges lus sur la blockchain, avec environ 1.1 s de retard. Chaque ordre part 1.5 s après la décision, plus ce retard.
 - Frais réels de chaque jeton (0,3 à 1,25 % par ordre), plus 0.0003 SOL de réseau. L'effet de notre achat sur le prix est compté.
-- Si le prix prend plus de 5 % avant l'achat, il renonce : 67 fois.
+- Si le prix prend plus de 5 % avant l'achat, il renonce : 69 fois.
 - Mises : 6 % du solde à l'essai, 8 % si l'idée est prometteuse, 15 % si elle est confirmée.
 - Confirmée : au moins 60 essais sur 15 jetons différents, un gain trop régulier pour être de la chance, et toujours positif sans ses 2 meilleurs trades.
 - Tout est revendu à chaque changement de session, environ toutes les 5 heures.
@@ -15,37 +15,37 @@
 | Idée | Vente | Essais | Gagnants | Par trade |
 |---|---|---|---|---|
 | Suivre une hausse régulière avec beaucoup d'acheteurs | rapide | 234 | 40 % | -2.7 % |
-| Suivre une hausse régulière avec beaucoup d'acheteurs | moyenne | 222 | 37 % | -6.1 % |
-| Suivre une hausse régulière avec beaucoup d'acheteurs | longue | 164 | 25 % | -13.5 % |
-| Suivre une hausse régulière avec beaucoup d'acheteurs | coureur | 165 | 22 % | -18.4 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | moyenne | 224 | 37 % | -6.1 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | longue | 165 | 25 % | -13.3 % |
+| Suivre une hausse régulière avec beaucoup d'acheteurs | coureur | 168 | 22 % | -18.1 % |
 | Acheter le rebond après une chute brutale | rapide | 58 | 38 % | -1.6 % |
 | Acheter le rebond après une chute brutale | moyenne | 55 | 38 % | -6.2 % |
 | Acheter le rebond après une chute brutale | longue | 41 | 39 % | -1.9 % |
 | Acheter le rebond après une chute brutale | coureur | 42 | 38 % | -3.2 % |
-| Suivre plusieurs gros achats rapprochés | rapide | 165 | 31 % | -1.5 % |
-| Suivre plusieurs gros achats rapprochés | moyenne | 157 | 34 % | -2.4 % |
+| Suivre plusieurs gros achats rapprochés | rapide | 167 | 31 % | -1.4 % |
+| Suivre plusieurs gros achats rapprochés | moyenne | 158 | 34 % | -2.5 % |
 | Suivre plusieurs gros achats rapprochés | longue | 107 | 34 % | -7.1 % |
 | Suivre plusieurs gros achats rapprochés | coureur | 107 | 30 % | -8.2 % |
-| Copier les portefeuilles qui gagnent souvent | rapide | 444 | 34 % | -1.5 % |
-| Copier les portefeuilles qui gagnent souvent | moyenne | 414 | 36 % | -2.1 % |
-| Copier les portefeuilles qui gagnent souvent | longue | 283 | 35 % | -4.5 % |
-| Copier les portefeuilles qui gagnent souvent | coureur | 287 | 31 % | -5.8 % |
-| Entrer quand le volume explose avant le prix | rapide | 249 | 27 % | -1.7 % |
-| Entrer quand le volume explose avant le prix | moyenne | 220 | 25 % | -4.0 % |
-| Entrer quand le volume explose avant le prix | longue | 131 | 34 % | -5.9 % |
-| Entrer quand le volume explose avant le prix | coureur | 131 | 35 % | -5.4 % |
-| Suivre un nouveau plus haut d'une heure | rapide | 370 | 22 % | -2.3 % |
-| Suivre un nouveau plus haut d'une heure | moyenne | 335 | 37 % | -3.4 % |
-| Suivre un nouveau plus haut d'une heure | longue | 197 | 42 % | -7.3 % |
-| Suivre un nouveau plus haut d'une heure | coureur | 204 | 40 % | -8.3 % |
-| Ce que son modèle a appris de tous les essais | rapide | 26 | 23 % | -4.2 % |
-| Ce que son modèle a appris de tous les essais | moyenne | 41 | 41 % | -2.2 % |
-| Ce que son modèle a appris de tous les essais | longue | 145 | 41 % | -4.8 % |
+| Copier les portefeuilles qui gagnent souvent | rapide | 447 | 34 % | -1.8 % |
+| Copier les portefeuilles qui gagnent souvent | moyenne | 422 | 35 % | -2.4 % |
+| Copier les portefeuilles qui gagnent souvent | longue | 285 | 35 % | -4.3 % |
+| Copier les portefeuilles qui gagnent souvent | coureur | 288 | 31 % | -5.7 % |
+| Entrer quand le volume explose avant le prix | rapide | 253 | 27 % | -1.7 % |
+| Entrer quand le volume explose avant le prix | moyenne | 224 | 25 % | -4.0 % |
+| Entrer quand le volume explose avant le prix | longue | 133 | 35 % | -5.9 % |
+| Entrer quand le volume explose avant le prix | coureur | 136 | 35 % | -5.5 % |
+| Suivre un nouveau plus haut d'une heure | rapide | 371 | 22 % | -2.3 % |
+| Suivre un nouveau plus haut d'une heure | moyenne | 341 | 37 % | -3.5 % |
+| Suivre un nouveau plus haut d'une heure | longue | 199 | 42 % | -7.3 % |
+| Suivre un nouveau plus haut d'une heure | coureur | 207 | 41 % | -8.1 % |
+| Ce que son modèle a appris de tous les essais | rapide | 27 | 22 % | -7.6 % |
+| Ce que son modèle a appris de tous les essais | moyenne | 42 | 40 % | -2.7 % |
+| Ce que son modèle a appris de tous les essais | longue | 149 | 40 % | -4.4 % |
 | Ce que son modèle a appris de tous les essais | coureur | 71 | 76 % | -0.6 % |
-| Acheter au hasard (repère, jamais joué) | rapide | 1500 | 17 % | -1.5 % |
-| Acheter au hasard (repère, jamais joué) | moyenne | 1500 | 34 % | -1.7 % |
-| Acheter au hasard (repère, jamais joué) | longue | 1500 | 54 % | -2.4 % |
-| Acheter au hasard (repère, jamais joué) | coureur | 1500 | 54 % | -2.6 % |
+| Acheter au hasard (repère, jamais joué) | rapide | 1500 | 16 % | -1.6 % |
+| Acheter au hasard (repère, jamais joué) | moyenne | 1500 | 34 % | -1.9 % |
+| Acheter au hasard (repère, jamais joué) | longue | 1500 | 54 % | -2.3 % |
+| Acheter au hasard (repère, jamais joué) | coureur | 1500 | 54 % | -2.5 % |
 
 ## Résultat avec argent, par idée
 
@@ -84,4 +84,4 @@ Arrêtée le 01/01 21:59.
 - 01/01 23:58 : « Copier les portefeuilles qui gagnent souvent » est maintenant écartée : -3.7 % par trade sur 30 essais.
 - 01/01 23:48 : « Suivre une hausse régulière avec beaucoup d'acheteurs » est maintenant écartée : -4.3 % par trade sur 32 essais.
 
-Technique : 0 longues coupures, 8059 portefeuilles notés dont 421 bons, 10194 essais pour le modèle (actif). api.mainnet-beta.solana.com 7694756, solana-rpc.publicnode.com 7058653, solana.drpc.org 0
+Technique : 0 longues coupures, 8304 portefeuilles notés dont 423 bons, 10343 essais pour le modèle (actif). api.mainnet-beta.solana.com 8074642, solana-rpc.publicnode.com 7387062, solana.drpc.org 0
