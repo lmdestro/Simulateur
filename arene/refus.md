@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1548 refus suivis jusqu'au bout : 577.0 auraient gagné, 971.0 auraient perdu. 140 encore suivis.
+1550 refus suivis jusqu'au bout : 577.0 auraient gagné, 973.0 auraient perdu. 138 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 543 | 202.0 | -0.16 % | ➖ ça ne change presque rien |
-| filtre de volume | 426 | 180.0 | -0.04 % | ➖ ça ne change presque rien |
+| filtre de volume | 428 | 180.0 | -0.05 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 340 | 131.0 | -0.15 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 108 | 28.0 | -0.45 % | ✅ il a raison de refuser |
 | confirmation absente | 74 | 32.0 | -0.04 % | ➖ ça ne change presque rien |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 01:11 | KAIA Long (banc) | filtre de volume | █▁▄█▃▁▂▄▆▂▁▃▃▇▆▄ | 🔴 -9.54 $ | il a d'abord donné +0.27 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 01:10 | PENGU Long (banc) | filtre de volume | ▇▇▇███▇███▅▅▄▃▃▁ | 🔴 -32.51 $ | il a d'abord donné +0.28 %, puis s'est retourné ; sans tendance, marché agité, volume normal |
 | 02/01 00:55 | LUNC Long (banc) | signal un peu trop faible | ██▇▅███▅▅▆▆▄▅▄▅▁ | 🔴 -23.46 $ | il a d'abord donné +0.23 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 02/01 00:54 | LUNC Long (banc) | stratégie non validée sur cette crypto | ██▇▅███▅▅▆▆▄▅▄▅▁ | 🔴 -22.88 $ | il a d'abord donné +0.23 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 02/01 00:54 | LUNC Long (banc) | stratégie non validée sur cette crypto | ██▇▄███▄▅▅▆▄▅▄▅▁ | 🔴 -22.28 $ | il a d'abord donné +0.23 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 01/01 23:43 | SKY Long (B27) | filtre de volume | ▅▇▇▅▅▇▇▆▆▅███▆▇▁ | 🔴 -25.57 $ | il a d'abord donné +0.58 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 23:43 | UNI Long (B27) | stratégie non validée sur cette crypto | ▅▅▅▅▅▇▇▅▅▅███▅█▁ | 🔴 -25.55 $ | il a d'abord donné +0.85 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 01/01 23:43 | LINK Long (B27) | gain prévu trop faible | ▅▅▅▅▆██▇▆▆███▆▇▁ | 🔴 -25.45 $ | il a d'abord donné +0.75 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 01/01 23:43 | BNB Long (B27) | gain prévu trop faible | ▆▆▅▅▅█▇▆▆▇███▇█▁ | 🔴 -25.56 $ | il a d'abord donné +0.42 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 01/01 23:42 | DOGE Long (banc) | signal un peu trop faible | ▇████▁▂ | 🔴 -24.66 $ | il a d'abord donné +0.29 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
