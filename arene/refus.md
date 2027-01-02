@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1926 refus suivis jusqu'au bout : 723.0 auraient gagné, 1203.0 auraient perdu. 51 encore suivis.
+1933 refus suivis jusqu'au bout : 723.0 auraient gagné, 1210.0 auraient perdu. 150 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,9 +9,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 645 | 242.0 | -0.16 % | ✅ il a raison de refuser |
-| filtre de volume | 536 | 207.0 | -0.12 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 429 | 184.0 | -0.07 % | ➖ ça ne change presque rien |
-| stratégie pas encore admise | 132 | 37.0 | -0.37 % | ✅ il a raison de refuser |
+| filtre de volume | 540 | 207.0 | -0.13 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 431 | 184.0 | -0.07 % | ➖ ça ne change presque rien |
+| stratégie pas encore admise | 133 | 37.0 | -0.37 % | ✅ il a raison de refuser |
 | confirmation absente | 114 | 44.0 | -0.15 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 42 | 5.0 | -0.54 % | ⏳ trop tôt (7/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
@@ -27,6 +27,13 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 16:24 | ETH Long (banc) | signal un peu trop faible | █▇▇▃▁ | 🔴 -22.31 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
+| 02/01 16:24 | ETH Long (banc) | stratégie pas encore admise | █▇▇▂▁ | 🔴 -21.16 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
+| 02/01 16:24 | ETH Long (banc) | filtre de volume | ▆▆▇██▇██████▆▄▄▁ | 🔴 -20.74 $ | il a d'abord donné +0.42 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 16:24 | ETH Long (banc) | filtre de volume | ▆▆▇██▇██████▆▄▄▁ | 🔴 -20.77 $ | il a d'abord donné +0.42 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 16:24 | ETH Long (A19) | filtre de volume | ▆▆▇██▇██████▆▄▄▁ | 🔴 -20.49 $ | il a d'abord donné +0.44 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 16:24 | ETH Long (B31) | filtre de volume | ▆▆▇██▇██████▆▄▄▁ | 🔴 -20.47 $ | il a d'abord donné +0.43 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
+| 02/01 16:22 | HBAR Long (B29) | signal un peu trop faible | ▅▆▇▆██▅▄▇▇▆▄▁▁▇▂ | 🔴 -8.47 $ | il a d'abord donné +0.32 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
 | 02/01 16:03 | SENT Short (banc) | filtre de volume | ▆██▇██▆█▇▇▇▇▇▇▇▁ | 🔴 -26.33 $ | il a d'abord donné +0.44 %, puis s'est retourné ; contre la tendance, marché normal, volume normal |
 | 02/01 15:08 | LTC Short (banc) | stratégie pas encore admise | ▁▂▃▃▄▄▄▅▃▄▄▄▄▄▄█ | 🟢 +33.91 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
 | 02/01 15:08 | LTC Short (banc) | stratégie pas encore admise | ▁▂▃▃▄▄▄▅▃▄▄▄▄▄▄█ | 🟢 +33.91 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
@@ -100,10 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 07:28 | ADA Short (B29) | filtre de volume | ▅▅█▇▄▅▆▆▅▅▃▃▂▃▂▁ | 🔴 -19.33 $ | il a d'abord donné +0.58 %, puis s'est retourné ; avec la tendance, marché normal, volume normal |
 | 02/01 07:16 | NIGHT Short (banc) | filtre de volume | ██▇▅▃▂▃▄▂▁▁ | 🔴 -26.14 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 02/01 07:13 | NIGHT Short (banc) | filtre de volume | ██▆▅▂▁▂▁ | 🔴 -23.76 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 02/01 07:13 | ONDO Long (banc) | filtre de volume | ▂▂▁▃▄▆▅▅▅▅▅▇▇▇██ | 🟢 +36.29 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 02/01 07:13 | ONDO Long (banc) | stratégie non validée sur cette crypto | ▃▁▁▂▂▃▂▃▅▅▅▅▅▇▇█ | 🟢 +33.20 $ | il a d'abord reculé de 0.49 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 07:11 | NIGHT Short (B29) | filtre de volume | ██▆▄▁▁ | 🔴 -19.14 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
-| 02/01 07:09 | DASH Long (banc) | stratégie non validée sur cette crypto | ▇▇▆▆▄▆▇██▂▁▂▁▆▂▂ | 🔴 -14.72 $ | il a d'abord donné +0.27 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
-| 02/01 07:01 | STRK Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▃▆▅▅▆▆███ | 🟢 +36.05 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
-| 02/01 07:00 | STRK Short (banc) | stratégie non validée sur cette crypto | ▂▁▂▃▆▅▅▆▆██ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
-| 02/01 07:00 | STRK Short (banc) | signal un peu trop faible | ▂▁▂▃▆▅▅▆▆██ | 🟢 +33.22 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume normal |
