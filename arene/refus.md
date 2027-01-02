@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1859 refus suivis jusqu'au bout : 692.0 auraient gagné, 1167.0 auraient perdu. 79 encore suivis.
+1863 refus suivis jusqu'au bout : 695.0 auraient gagné, 1168.0 auraient perdu. 78 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,8 +9,8 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 635 | 237.0 | -0.16 % | ➖ ça ne change presque rien |
-| filtre de volume | 508 | 197.0 | -0.12 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 411 | 172.0 | -0.08 % | ➖ ça ne change presque rien |
+| filtre de volume | 511 | 199.0 | -0.12 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 412 | 173.0 | -0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 129 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 106 | 42.0 | -0.13 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 42 | 5.0 | -0.54 % | ⏳ trop tôt (7/12 moments) |
@@ -27,6 +27,10 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 08:02 | SUI Short (banc) | signal un peu trop faible | ▁▁▂▁▁▁▃▄▅▇▇▆▇▇██ | 🟢 +19.35 $ | il est monté à +1.01 %, puis en a rendu une partie ; avec la tendance, marché agité, volume fort |
+| 02/01 08:00 | S Short (banc) | filtre de volume | ▂▁▂▃▂▃▂▄▆▇▇████▇ | 🟢 +26.10 $ | il est monté à +1.36 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
+| 02/01 08:00 | ASTER Short (banc) | filtre de volume | ▄▁▂▄▁▂▂▁▁███▇█▆█ | 🟢 +1.57 $ | il est parti du bon côté et a tenu ; sans tendance, marché agité, volume normal |
+| 02/01 07:59 | AERO Long (B28) | filtre de volume | ▅▄▆██▇▇▇▇▄▃▂▂▃▃▁ | 🔴 -23.95 $ | il a d'abord donné +0.66 %, puis s'est retourné ; sans tendance, marché normal, volume normal |
 | 02/01 07:52 | ZEC Short (banc) | signal un peu trop faible | ▅▄▃▁▄▁▃▁▁▆█▅▇█▆█ | 🟢 +4.81 $ | il a d'abord reculé de 0.51 % avant de repartir du bon côté ; avec la tendance, marché agité, volume fort |
 | 02/01 07:41 | JTO Long (B28) | stratégie non validée sur cette crypto | ██▇▆▆▄▄▅▅▄▄▄▁▁ | 🔴 -27.50 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché agité, volume normal |
 | 02/01 07:30 | AR Long (banc) | confirmation absente | ██▄▆▆██▇▇▃▅▅▁▄▅▇ | 🔴 -8.13 $ | il a hésité sans jamais payer ses frais ; sans tendance, marché agité, volume normal |
@@ -103,7 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 05:33 | BTC Long (B28) | gain prévu trop faible | ▁▁▃▄▆▇▇█▇█▆▇██▇▆ | 🟢 +22.27 $ | il est monté à +1.58 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 02/01 05:33 | ETH Long (banc) | confirmation absente | ▂▁▂▅▆███▇▇▇▆▇▇▆▃ | 🟢 +3.24 $ | il a d'abord reculé de 0.57 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
 | 02/01 05:31 | ZEC Long (B28) | confirmation absente | ▄▅▆▅▆█▇█▇█▇▆▅▅▄▁ | 🔴 -23.44 $ | il a d'abord donné +1.18 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 05:30 | ZEC Long (banc) | filtre de volume | ▇▇▆██▇▅▅▄▃▄▄▃▂▂▁ | 🔴 -32.28 $ | il a d'abord donné +0.33 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
-| 02/01 05:28 | BTC Long (banc) | confirmation absente | ▂▁▂▃▃▆▆███▇████▆ | 🟢 +13.80 $ | il a d'abord reculé de 0.98 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
-| 02/01 05:27 | SOL Long (banc) | confirmation absente | ▃▁▁▂▂▇▇██▇▄▆▄▇▆▄ | 🔴 -0.58 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
-| 02/01 05:23 | MON Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▂▂▂▁▁▃▃▃▅▅▆▅█ | 🟢 +36.28 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume fort |
