@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1722 refus suivis jusqu'au bout : 635.0 auraient gagné, 1087.0 auraient perdu. 86 encore suivis.
+1724 refus suivis jusqu'au bout : 637.0 auraient gagné, 1087.0 auraient perdu. 103 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -12,7 +12,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | filtre de volume | 472 | 190.0 | -0.08 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 379 | 152.0 | -0.12 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 128 | 35.0 | -0.40 % | ✅ il a raison de refuser |
-| confirmation absente | 83 | 33.0 | -0.12 % | ➖ ça ne change presque rien |
+| confirmation absente | 85 | 35.0 | -0.08 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 36 | 1.0 | -0.69 % | ⏳ trop tôt (5/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 02:56 | FIL Long (B28) | confirmation absente | ▁▁▁▁▂▃▃▄▄▄▅▆▆▇▇█ | 🟢 +40.50 $ | il est parti du bon côté et a tenu ; sans tendance, marché agité, volume fort |
+| 02/01 02:55 | FIL Long (banc) | confirmation absente | ▁▁▁▁▂▄▄▃▄▅▅▆▅▇▇█ | 🟢 +36.28 $ | il est parti du bon côté et a tenu ; sans tendance, marché agité, volume fort |
 | 02/01 02:54 | PENGU Long (B28) | filtre de volume | ▁▁▁▂▃▁▁▃▄▂▁▄▃▆▆█ | 🟢 +40.48 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
 | 02/01 02:53 | ETH Long (banc) | signal un peu trop faible | ▁▂▂▁▃▂▃▄▆▅▅▆████ | 🟢 +28.95 $ | il est monté à +1.49 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 02/01 02:52 | PENGU Long (banc) | filtre de volume | ▁▂▂▁▄▃▂▄▃▃▁▄▄▇▇█ | 🟢 +36.26 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume normal |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 01:24 | BTC Long (B27) | gain prévu trop faible | ▅██▅▆▇▇▇███▇▆▅▃▁ | 🔴 -25.29 $ | il a d'abord donné +0.81 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 02/01 01:14 | ETH Long (banc) | filtre de volume | █████▇▇▆▁▄▁ | 🔴 -24.39 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
 | 02/01 01:14 | ETH Long (B27) | filtre de volume | █████▇▇▆▁▄▁ | 🔴 -25.26 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
-| 02/01 01:14 | BTC Long (banc) | stratégie pas encore admise | ▅██▆▆▆▇▇▇███▇▇▆▁ | 🔴 -22.33 $ | il a d'abord donné +0.81 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 01:14 | ETH Long (banc) | filtre de volume | ▆██▆▆▅▅▇▆█▇▇▆▆▅▁ | 🔴 -28.76 $ | il a d'abord donné +0.75 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
