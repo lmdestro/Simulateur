@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1757 refus suivis jusqu'au bout : 660.0 auraient gagné, 1097.0 auraient perdu. 81 encore suivis.
+1758 refus suivis jusqu'au bout : 661.0 auraient gagné, 1097.0 auraient perdu. 80 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -13,7 +13,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | signal un peu trop faible | 384 | 156.0 | -0.11 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 128 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 91 | 39.0 | -0.05 % | ➖ ça ne change presque rien |
-| gain prévu trop faible | 36 | 1.0 | -0.69 % | ⏳ trop tôt (5/12 moments) |
+| gain prévu trop faible | 37 | 2.0 | -0.66 % | ⏳ trop tôt (6/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
 | déjà trop de trades dans le même sens | 3 | 0.0 | -0.27 % | ⏳ trop tôt (2/12 moments) |
@@ -27,6 +27,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 04:15 | XRP Long (B27) | gain prévu trop faible | ▁▁▁▃▁▂▄▄▄█▇▆█▇▅▆ | 🟢 +10.71 $ | il est monté à +0.83 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 02/01 04:11 | ZEC Long (B28) | signal un peu trop faible | ▁▁▂▁▁▂▅▆▇█▇█ | 🟢 +40.52 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 02/01 04:10 | PUMP Long (B28) | filtre de volume | ▁▁▃▂▄▃▄▄▂▁▃▃▄▄▄█ | 🟢 +40.50 $ | il est monté à +1.93 %, puis en a rendu une partie ; sans tendance, marché normal, volume faible |
 | 02/01 03:57 | XPL Long (B28) | stratégie non validée sur cette crypto | ▂▁▃▂▃▁▂▂▁▁▁▁▂▃▄█ | 🟢 +40.47 $ | il a d'abord reculé de 0.57 % avant de repartir du bon côté ; avec la tendance, marché agité, volume fort |
@@ -106,4 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 01:49 | STRK Long (banc) | signal un peu trop faible | ▁▁▁▁▃▃▆▆▄▂▁▄▄▇▆█ | 🟢 +32.24 $ | il est monté à +1.68 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 02/01 01:49 | NEAR Long (banc) | filtre de volume | ▁▂▁▃▃▃▂▂▁▁▁▂▄▆██ | 🟢 +32.24 $ | il est monté à +1.63 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
 | 02/01 01:49 | STRK Long (B27) | signal un peu trop faible | ▁▁▁▁▃▃▆▆▄▂▁▄▄▇▆█ | 🟢 +33.22 $ | il est monté à +1.68 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
-| 02/01 01:49 | NEAR Long (B27) | filtre de volume | ▁▂▁▃▃▃▂▂▁▁▁▂▄▅▇█ | 🟢 +33.22 $ | il est monté à +1.63 %, puis en a rendu une partie ; contre la tendance, marché normal, volume normal |
