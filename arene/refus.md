@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1844 refus suivis jusqu'au bout : 685.0 auraient gagné, 1159.0 auraient perdu. 68 encore suivis.
+1845 refus suivis jusqu'au bout : 685.0 auraient gagné, 1160.0 auraient perdu. 67 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -12,7 +12,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | filtre de volume | 503 | 196.0 | -0.11 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 409 | 170.0 | -0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 129 | 35.0 | -0.40 % | ✅ il a raison de refuser |
-| confirmation absente | 104 | 42.0 | -0.12 % | ➖ ça ne change presque rien |
+| confirmation absente | 105 | 42.0 | -0.13 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 42 | 5.0 | -0.54 % | ⏳ trop tôt (7/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
@@ -27,6 +27,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 06:58 | ZEC Long (B28) | confirmation absente | █▆▅▃▂▅▅▅▆▅█▄▆▄▂▁ | 🔴 -23.37 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
 | 02/01 06:48 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▇▇█████▇▆▆▇▅▃▃▁▁ | 🔴 -28.87 $ | il a d'abord donné +0.43 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 02/01 06:48 | PUMP Long (banc) | signal un peu trop faible | ▅▅█▇▇▇▇▇▇▇▇██▆▁▁ | 🔴 -23.24 $ | il a d'abord donné +0.76 %, puis s'est retourné ; sans tendance, marché normal, volume fort |
 | 02/01 06:47 | ZEC Long (banc) | stratégie non validée sur cette crypto | ▆▆▇▇██▇▆▆▅▆▄▄▃▂▁ | 🔴 -25.40 $ | il a d'abord donné +0.44 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
@@ -106,4 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 05:04 | ZEC Short (banc) | stratégie non validée sur cette crypto | ▆▇▆▆█▇▇▅▃▅▃▂▄▄▁▄ | 🔴 -6.23 $ | il a d'abord donné +0.34 %, puis s'est retourné ; avec la tendance, marché agité, volume fort |
 | 02/01 05:01 | NIGHT Long (banc) | signal un peu trop faible | ▂▁▃▁▁▂▁▁▆▆▅▆▇▆▇█ | 🟢 +36.01 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
 | 02/01 04:44 | NIGHT Long (banc) | signal un peu trop faible | ▂▂▂▂▁▁▃▂▁▁▅▅▇▆▆█ | 🟢 +33.20 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
-| 02/01 04:44 | NIGHT Long (banc) | signal un peu trop faible | ▂▂▂▂▁▁▃▂▁▁▅▅█▆▇█ | 🟢 +32.22 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume normal |
