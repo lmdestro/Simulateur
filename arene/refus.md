@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1738 refus suivis jusqu'au bout : 650.0 auraient gagné, 1088.0 auraient perdu. 74 encore suivis.
+1739 refus suivis jusqu'au bout : 650.0 auraient gagné, 1089.0 auraient perdu. 73 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 598 | 222.0 | -0.17 % | ➖ ça ne change presque rien |
-| filtre de volume | 478 | 195.0 | -0.08 % | ➖ ça ne change presque rien |
+| filtre de volume | 479 | 195.0 | -0.08 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 382 | 155.0 | -0.11 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 128 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 88 | 38.0 | -0.05 % | ➖ ça ne change presque rien |
@@ -27,6 +27,7 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 03:21 | ETHFI Long (B28) | filtre de volume | ██▇██████▇█▇▄▄▃▁ | 🔴 -23.97 $ | il a hésité sans jamais payer ses frais ; avec la tendance, marché agité, volume normal |
 | 02/01 03:18 | QNT Long (banc) | filtre de volume | █▄▃▃▂▃▃▃▃▁▁ | 🔴 -22.93 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume normal |
 | 02/01 03:18 | AERO Long (banc) | signal un peu trop faible | ▁▄▃▅▇▅▃▅▇██████▆ | 🟢 +18.93 $ | il est monté à +1.43 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
 | 02/01 03:16 | MON Short (banc) | signal un peu trop faible | ▂▃▄▃▃▂▂▂▃▂▁▄█▇▆█ | 🟢 +45.24 $ | il a d'abord reculé de 0.43 % avant de repartir du bon côté ; sans tendance, marché normal, volume normal |
@@ -106,4 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 01:27 | CAKE Long (B28) | stratégie non validée sur cette crypto | ▆▁█▄ | 🔴 -3.11 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
 | 02/01 01:26 | HYPE Long (B28) | stratégie non validée sur cette crypto | ▃▄▅▇█▅▃▁▁ | 🔴 -5.71 $ | il a d'abord donné +0.41 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
 | 02/01 01:26 | ETH Long (B28) | confirmation absente | █▄▁▂ | 🔴 -14.52 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
-| 02/01 01:25 | TIA Short (banc) | filtre de volume | ▁▁▁▁▁▁▁▁▂▃█▅ | 🟢 +36.62 $ | il est monté à +3.03 %, puis en a rendu une partie ; avec la tendance, marché agité, volume faible |
