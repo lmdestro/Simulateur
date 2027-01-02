@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1725 refus suivis jusqu'au bout : 638.0 auraient gagné, 1087.0 auraient perdu. 102 encore suivis.
+1733 refus suivis jusqu'au bout : 646.0 auraient gagné, 1087.0 auraient perdu. 94 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,11 +8,11 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 596 | 220.0 | -0.17 % | ➖ ça ne change presque rien |
-| filtre de volume | 473 | 191.0 | -0.08 % | ➖ ça ne change presque rien |
+| stratégie non validée sur cette crypto | 598 | 222.0 | -0.17 % | ➖ ça ne change presque rien |
+| filtre de volume | 476 | 194.0 | -0.07 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 379 | 152.0 | -0.12 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 128 | 35.0 | -0.40 % | ✅ il a raison de refuser |
-| confirmation absente | 85 | 35.0 | -0.08 % | ➖ ça ne change presque rien |
+| confirmation absente | 88 | 38.0 | -0.05 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 36 | 1.0 | -0.69 % | ⏳ trop tôt (5/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
@@ -27,6 +27,14 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 03:09 | ICP Long (B28) | stratégie non validée sur cette crypto | ▁▁▁▆▄▃▄▄▁▃▄▅▅▅▆█ | 🟢 +40.47 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 02/01 03:08 | SUI Long (banc) | stratégie non validée sur cette crypto | ▁▁▄▃▄▆▅▃▅▆▇▇▆▆▆█ | 🟢 +35.13 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 02/01 03:07 | HYPE Long (banc) | filtre de volume | ▂▁▁▁▁▄▅▄▄▅▆█▆▅▆▅ | 🟢 +9.46 $ | il est monté à +1.00 %, puis en a rendu une partie ; contre la tendance, marché agité, volume fort |
+| 02/01 03:07 | HYPE Long (banc) | filtre de volume | ▂▁▁▁▁▄▅▄▄▅▆█▆▅▆▅ | 🟢 +9.71 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
+| 02/01 03:05 | TIA Long (banc) | filtre de volume | ▂▃▃▁▂▁▁▂▃▄▄▄▄▅▅█ | 🟢 +36.27 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
+| 02/01 03:05 | XRP Long (banc) | confirmation absente | ▃▆▃▁▅▁▂▆▂▁▄▅▅▅▅█ | 🟢 +10.44 $ | il a d'abord reculé de 0.33 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
+| 02/01 03:05 | SOL Long (banc) | confirmation absente | ▃▃▂▁▄▂▃▅▅▅▇█████ | 🟢 +21.58 $ | il a d'abord reculé de 0.70 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
+| 02/01 03:05 | BTC Long (banc) | confirmation absente | ▁▁▁▁▄▃▃▆▄▅▇▇▇▇▇█ | 🟢 +28.19 $ | il a d'abord reculé de 0.64 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
 | 02/01 03:02 | HYPE Long (banc) | filtre de volume | ▃▂▁▅▂▃██▅▄███▇▆█ | 🟢 +14.42 $ | il a d'abord reculé de 0.37 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
 | 02/01 02:56 | FIL Long (B28) | confirmation absente | ▁▁▁▁▂▃▃▄▄▄▅▆▆▇▇█ | 🟢 +40.50 $ | il est parti du bon côté et a tenu ; sans tendance, marché agité, volume fort |
 | 02/01 02:55 | FIL Long (banc) | confirmation absente | ▁▁▁▁▂▄▄▃▄▅▅▆▅▇▇█ | 🟢 +36.28 $ | il est parti du bon côté et a tenu ; sans tendance, marché agité, volume fort |
@@ -99,11 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 01:25 | LINK Short (banc) | stratégie pas encore admise | ▂▁▂▁▁▁▁▂▂▃▃▄▆▅▅█ | 🟢 +36.60 $ | il est monté à +1.82 %, puis en a rendu une partie ; avec la tendance, marché agité, volume fort |
 | 02/01 01:25 | BTC Short (banc) | signal un peu trop faible | ▁▁▁▁▁▁▁▂▂▂▃▃▅▅▅█ | 🟢 +45.25 $ | il est parti du bon côté et a tenu ; avec la tendance, marché agité, volume fort |
 | 02/01 01:25 | XRP Long (banc) | signal un peu trop faible | ▇██▆▆▇▇▇███▇▇▂▄▁ | 🔴 -32.33 $ | il a d'abord donné +0.51 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 01:25 | LTC Long (banc) | signal un peu trop faible | ▄█▇▆▆▇▇█████▇▃▄▁ | 🔴 -22.06 $ | il a d'abord donné +1.27 %, puis s'est retourné ; contre la tendance, marché normal, volume fort |
-| 02/01 01:25 | DOGE Long (banc) | stratégie pas encore admise | ▅▅▅▇▇▆▇▆▇███▇▇▅▁ | 🔴 -29.05 $ | il a d'abord donné +1.03 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 01:25 | DOGE Long (B27) | gain prévu trop faible | ▄▅▅▇▇▆▇▆▆███▇▇▅▁ | 🔴 -25.58 $ | il a d'abord donné +1.04 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 01:25 | SOL Long (B28) | confirmation absente | ██▇▇▇█▆▂▁ | 🔴 -25.48 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché agité, volume fort |
-| 02/01 01:25 | BTC Long (B28) | confirmation absente | ▇████▇▂▁ | 🔴 -23.15 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
-| 02/01 01:24 | BTC Long (banc) | stratégie pas encore admise | ▅██▆▆▇▇▇███▇▆▅▄▁ | 🔴 -28.76 $ | il a d'abord donné +0.80 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 01:24 | BTC Long (B27) | gain prévu trop faible | ▅██▅▆▇▇▇███▇▆▅▃▁ | 🔴 -25.29 $ | il a d'abord donné +0.81 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 01:14 | ETH Long (banc) | filtre de volume | █████▇▇▆▁▄▁ | 🔴 -24.39 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
