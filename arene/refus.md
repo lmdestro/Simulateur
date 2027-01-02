@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-2125 refus suivis jusqu'au bout : 856.0 auraient gagné, 1269.0 auraient perdu. 52 encore suivis.
+2129 refus suivis jusqu'au bout : 860.0 auraient gagné, 1269.0 auraient perdu. 85 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 729 | 298.0 | -0.09 % | ➖ ça ne change presque rien |
-| filtre de volume | 564 | 226.0 | -0.08 % | ➖ ça ne change presque rien |
+| filtre de volume | 568 | 230.0 | -0.07 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 467 | 214.0 | +0.01 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 154 | 51.0 | -0.25 % | ✅ il a raison de refuser |
 | confirmation absente | 125 | 45.0 | -0.20 % | ✅ il a raison de refuser |
@@ -27,6 +27,10 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 18:45 | PREDICT Short (banc) | filtre de volume | ▁▂▁▁▁▁▃▃▂▃▂▁▃▂▄█ | 🟢 +33.90 $ | il est monté à +2.12 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
+| 02/01 18:45 | PREDICT Short (banc) | filtre de volume | ▁▂▁▁▁▁▃▃▂▃▂▁▃▂▄█ | 🟢 +33.90 $ | il est monté à +2.23 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
+| 02/01 18:45 | PREDICT Short (banc) | filtre de volume | ▁▂▁▁▁▁▃▃▂▃▂▁▃▂▄█ | 🟢 +33.90 $ | il est monté à +2.23 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
+| 02/01 18:45 | PREDICT Short (A19) | filtre de volume | ▁▂▁▁▁▁▃▃▂▃▂▁▃▃▄█ | 🟢 +33.60 $ | il est monté à +2.24 %, puis en a rendu une partie ; contre la tendance, marché normal, volume fort |
 | 02/01 18:38 | KAIA Long (banc) | signal un peu trop faible | ▁▂▃▃▁▁▁▂▁▄▅▇▆▆██ | 🟢 +32.22 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 02/01 18:37 | FIL Long (banc) | signal un peu trop faible | ▂▁▁▁▁▂▂▂▂▄▅▆▆▇▇█ | 🟢 +36.02 $ | il est parti du bon côté et a tenu ; avec la tendance, marché normal, volume fort |
 | 02/01 18:36 | FIL Long (banc) | signal un peu trop faible | ▂▁▁▁▁▂▂▂▁▄▆▇▇▇▇█ | 🟢 +33.89 $ | il a d'abord reculé de 0.39 % avant de repartir du bon côté ; avec la tendance, marché normal, volume fort |
@@ -103,7 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 17:31 | DASH Long (banc) | stratégie non validée sur cette crypto | █▂▁▁ | 🔴 -23.92 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
 | 02/01 17:25 | SUI Long (banc) | stratégie non validée sur cette crypto | ▄▂▂▁▁▃█▆▇▇█▇█▇▆▄ | 🟢 +0.39 $ | il a d'abord reculé de 0.88 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
 | 02/01 17:24 | HYPE Short (banc) | stratégie non validée sur cette crypto | ▁▁▃▄▄▅▅▄▄▆▇███▇█ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 02/01 17:24 | HYPE Short (banc) | stratégie non validée sur cette crypto | ▁▁▃▄▄▅▅▄▄▆▇███▇█ | 🟢 +33.92 $ | il est parti du bon côté et a tenu ; contre la tendance, marché normal, volume fort |
-| 02/01 17:24 | HBAR Long (banc) | stratégie non validée sur cette crypto | ▂▁▁▁▂▄▇▆▇██▇██▇█ | 🟢 +26.24 $ | il a d'abord reculé de 0.52 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
-| 02/01 17:24 | BCH Long (banc) | filtre de volume | ▃▁▁▁▁▄█▇▇▇▇▇█▇▇▆ | 🟢 +15.64 $ | il a d'abord reculé de 0.64 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
-| 02/01 17:24 | XRP Long (banc) | stratégie pas encore admise | ▂▁▁▁▁▄█▆█████▇▅▄ | 🟢 +9.38 $ | il a d'abord reculé de 0.36 % avant de repartir du bon côté ; contre la tendance, marché normal, volume normal |
