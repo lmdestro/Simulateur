@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1958 refus suivis jusqu'au bout : 725.0 auraient gagné, 1233.0 auraient perdu. 125 encore suivis.
+1960 refus suivis jusqu'au bout : 725.0 auraient gagné, 1235.0 auraient perdu. 150 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -8,9 +8,9 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
-| stratégie non validée sur cette crypto | 651 | 242.0 | -0.17 % | ✅ il a raison de refuser |
+| stratégie non validée sur cette crypto | 652 | 242.0 | -0.17 % | ✅ il a raison de refuser |
 | filtre de volume | 540 | 207.0 | -0.13 % | ➖ ça ne change presque rien |
-| signal un peu trop faible | 435 | 186.0 | -0.07 % | ➖ ça ne change presque rien |
+| signal un peu trop faible | 436 | 186.0 | -0.07 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 140 | 37.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 119 | 44.0 | -0.18 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 45 | 5.0 | -0.55 % | ⏳ trop tôt (8/12 moments) |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 16:41 | SUI Long (banc) | stratégie non validée sur cette crypto | ███▅▄▃▅▂▃▁▁ | 🔴 -22.55 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
+| 02/01 16:41 | QNT Long (banc) | signal un peu trop faible | ▅█▆▇▆▆▇██▇▆▆▅▅▃▁ | 🔴 -25.77 $ | il a d'abord donné +0.90 %, puis s'est retourné ; contre la tendance, marché calme, volume normal |
 | 02/01 16:39 | ETH Long (banc) | stratégie pas encore admise | ██▇▅▆▃▁ | 🔴 -20.74 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 02/01 16:39 | ETH Long (banc) | stratégie pas encore admise | ██▇▅▆▃▁ | 🔴 -20.76 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
 | 02/01 16:39 | ETH Long (banc) | stratégie pas encore admise | █▇▆▅▅▂▁ | 🔴 -22.89 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume fort |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 09:01 | MON Short (banc) | filtre de volume | ▃▃▂▁▂▃▂▃▃▃▇▆▅▆▇█ | 🟢 +33.91 $ | il a d'abord reculé de 0.62 % avant de repartir du bon côté ; contre la tendance, marché normal, volume fort |
 | 02/01 08:58 | UNI Long (B28) | filtre de volume | ▆██▅▅▇▆▇█▆▃▃▆▇▃▁ | 🔴 -23.59 $ | il a d'abord donné +0.49 %, puis s'est retourné ; contre la tendance, marché agité, volume normal |
 | 02/01 08:51 | SUI Long (B28) | confirmation absente | ▆▇███▇▅▅▅▄▅▅▆▃▁▁ | 🔴 -23.52 $ | il a d'abord donné +0.55 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 08:48 | LUNC Long (B28) | stratégie non validée sur cette crypto | ████▄▂▃▅▆▇███▆▆▁ | 🔴 -23.91 $ | il est parti tout de suite du mauvais côté ; sans tendance, marché agité, volume normal |
-| 02/01 08:47 | ZEC Long (banc) | confirmation absente | ▅▇██▇▆▆▆▇▆▆▆▇▇▂▁ | 🔴 -32.33 $ | il a d'abord donné +1.05 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
