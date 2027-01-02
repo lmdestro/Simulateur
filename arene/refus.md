@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1895 refus suivis jusqu'au bout : 707.0 auraient gagné, 1188.0 auraient perdu. 52 encore suivis.
+1897 refus suivis jusqu'au bout : 709.0 auraient gagné, 1188.0 auraient perdu. 48 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -9,7 +9,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | Pourquoi il a dit non | Refus | Auraient gagné | Moyenne | Verdict |
 |---|---|---|---|---|
 | stratégie non validée sur cette crypto | 640 | 240.0 | -0.16 % | ➖ ça ne change presque rien |
-| filtre de volume | 521 | 202.0 | -0.12 % | ➖ ça ne change presque rien |
+| filtre de volume | 523 | 204.0 | -0.11 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 423 | 179.0 | -0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 130 | 35.0 | -0.40 % | ✅ il a raison de refuser |
 | confirmation absente | 111 | 42.0 | -0.16 % | ➖ ça ne change presque rien |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 10:02 | ZEC Long (banc) | filtre de volume | ▃▃▂▁▂▁▁▁▁▁▁▂▂▄▄█ | 🟢 +36.28 $ | il a d'abord reculé de 0.61 % avant de repartir du bon côté ; contre la tendance, marché agité, volume normal |
+| 02/01 10:02 | ZEC Long (B28) | filtre de volume | ▂▂▁▁▂▁▁▁▁▁▁▂▂▄▄█ | 🟢 +40.51 $ | il a d'abord reculé de 0.61 % avant de repartir du bon côté ; contre la tendance, marché agité, volume normal |
 | 02/01 09:54 | AAVE Long (banc) | stratégie non validée sur cette crypto | ▄▄▅▁▁▅█▇▃▆█▆▃▂▅▆ | 🟢 +3.65 $ | il est monté à +0.78 %, puis en a rendu une partie ; sans tendance, marché agité, volume normal |
 | 02/01 09:53 | INJ Short (banc) | signal un peu trop faible | █▇▆▇▃▂▅▆▅▅▅▂▂▁▂▁ | 🔴 -23.19 $ | il est parti tout de suite du mauvais côté ; avec la tendance, marché agité, volume fort |
 | 02/01 09:50 | DOGE Long (B28) | filtre de volume | ▅▆▇▃▁▅▇▇▆▅█▃▂▂▂▃ | 🔴 -6.82 $ | il a d'abord donné +0.39 %, puis s'est retourné ; sans tendance, marché agité, volume faible |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 06:22 | ENA Long (B28) | filtre de volume | █▆▇██▆██▇▇▇▅▄▆▆▁ | 🔴 -24.32 $ | il a d'abord donné +0.26 %, puis s'est retourné ; sans tendance, marché agité, volume faible |
 | 02/01 06:20 | ZEC Long (B27) | filtre de volume | ███▇▇▇▅▅▆▅▃▄▆▄▂▁ | 🔴 -25.41 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume normal |
 | 02/01 06:10 | JUP Long (banc) | filtre de volume | ▄▆▆▆██▇▅▄▄▅▅▅▁▁▁ | 🔴 -14.14 $ | il a d'abord donné +0.87 %, puis s'est retourné ; contre la tendance, marché agité, volume fort |
-| 02/01 06:01 | PUMP Long (B28) | filtre de volume | ▅▅▅▃▄▇█▇█▆▇▇▅▇▃▁ | 🔴 -23.63 $ | il a d'abord donné +0.83 %, puis s'est retourné ; avec la tendance, marché normal, volume faible |
-| 02/01 06:01 | TIA Long (B28) | signal un peu trop faible | ▄▆▅▆▇▇█▇▇▅▄▅▃▂▃▁ | 🔴 -24.04 $ | il a d'abord donné +1.20 %, puis s'est retourné ; sans tendance, marché agité, volume faible |
