@@ -61,6 +61,9 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Suivre les cryptomonnaies qui sortent d'une phase de calme 60 minutes, confirmées par une accélération des ordres 30 minutes et un volume ≥ 1.2 fois la normale. | suivre (suite de bougies 300 min et accélération 5 min) | 3 % | 0 % |
+| ❌ réfutée | Suivre les cryptomonnaies qui sortent d'une phase de calme 60 minutes, confirmées par une accélération des ordres 30 minutes et un volume ≥ 1.2 fois la normale. | suivre (flux d'ordres 60 min et accélération 30 min) | 3 % | 0 % |
+| ❌ réfutée | Suivre les cryptomonnaies qui sortent d'une phase de calme 60 minutes, confirmées par une accélération des ordres 30 minutes et un volume ≥ 1.2 fois la normale. | suivre (pente de régression 60 min et accélération 30 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre les accélérations de prix confirmées par un volume élevé à court terme | suivre (accélération 30 min et VWAP 5 min) | 0 % | 0 % |
 | ❔ incertaine | Jouer contre (sortie de calme 120 min 90 min après sortie de calme 60 min) avec un volume ≥ 1.2x la normale | suivre (repli dans la tendance 120 min et cassure (Donchian) 60 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les cryptomonnaies avec une croissance de la MMS 200 en dessous du prix actuel | jouer contre (accélération 20 min et écart au Bitcoin 5 min) | 3 % | 0 % |
@@ -118,6 +121,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Utiliser l'ADL et le volume historique pour confirmer les accélérations de prix. | suivre (stochastique 30 min et moyennes mobiles 5 min) | 3 % | 0 % |
 | ❌ réfutée | Identifier la survolatilité et éviter les entrées dans des marchés agités. | suivre (accélération du flux 60 min et suite de bougies 30 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre les accélérations de prix confirmées par un volume élevé à court terme. | jouer contre (stochastique 30 min et moyennes mobiles 5 min) | 0 % | 0 % |
-| ❔ incertaine | Jouer contre les crypto-monnaies montrant une divergence volume-prix, confirmée par une moyenne mobile simple (MMS) 50 en croissance, avec un volume important et une volatilité baï | jouer contre (divergence prix et volume 5 min et moyennes mobiles 5 min) | 0 % | 0 % |
-| ❔ incertaine | Jouer contre les crypto-monnaies montrant une divergence volume-prix, confirmée par une moyenne mobile simple (MMS) 50 en croissance, avec un volume important et une volatilité baï | jouer contre (divergence prix et volume 5 min et moyennes mobiles 5 min) | 0 % | 0 % |
-| ❔ incertaine | Jouer contre les crypto-monnaies montrant une divergence volume-prix, confirmée par une moyenne mobile simple (MMS) 50 en croissance, avec un volume important et une volatilité baï | jouer contre (divergence prix et volume 5 min et moyennes mobiles 5 min) | 0 % | 0 % |
