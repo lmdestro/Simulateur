@@ -4,6 +4,7 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 ## Séances
 
+- [02/01 à 18:25 : le volume et le flux d'ordres](2027-01-02_18h25.md)
 - [02/01 à 17:32 : le retour après un excès](2027-01-02_17h32.md)
 - [02/01 à 16:38 : suivre la tendance](2027-01-02_16h38.md)
 - [02/01 à 15:25 : les frais et l'exécution](2027-01-02_15h25.md)
@@ -61,6 +62,8 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❔ incertaine | Utiliser un déséquilibre de volume d'ordres agressif suivi par une période de calme récente, confirmée par une moyenne mobile 10 minutes et le volume historique. | suivre (repli dans la tendance 60 min et moyennes mobiles 10 min) | 0 % | 0 % |
+| ❌ réfutée | Suivre les cryptomonnaies qui sortent d'une phase de calme 60 minutes, confirmées par une accélération des ordres 30 minutes et un volume ≥ 1.2 fois la normale. | suivre (repli dans la tendance 60 min et accélération 30 min) | 0 % | 0 % |
 | ❌ réfutée | Suivre les cryptomonnaies qui sortent d'une phase de calme 60 minutes, confirmées par une accélération des ordres 30 minutes et un volume ≥ 1.2 fois la normale. | suivre (suite de bougies 300 min et accélération 5 min) | 3 % | 0 % |
 | ❌ réfutée | Suivre les cryptomonnaies qui sortent d'une phase de calme 60 minutes, confirmées par une accélération des ordres 30 minutes et un volume ≥ 1.2 fois la normale. | suivre (flux d'ordres 60 min et accélération 30 min) | 3 % | 0 % |
 | ❌ réfutée | Suivre les cryptomonnaies qui sortent d'une phase de calme 60 minutes, confirmées par une accélération des ordres 30 minutes et un volume ≥ 1.2 fois la normale. | suivre (pente de régression 60 min et accélération 30 min) | 0 % | 0 % |
@@ -119,5 +122,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Identifier la survolatilité et éviter les entrées dans des marchés agités. | jouer contre (accélération 5 min et flux d'ordres 60 min) | 0 % | 0 % |
 | ❔ incertaine | Attendre une stabilisation de la liquidité et une reprise confirmée par une croissance continue des volumes. | jouer contre (divergence prix et volume 5 min et moyennes mobiles 10 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser l'ADL et le volume historique pour confirmer les accélérations de prix. | suivre (stochastique 30 min et moyennes mobiles 5 min) | 3 % | 0 % |
-| ❌ réfutée | Identifier la survolatilité et éviter les entrées dans des marchés agités. | suivre (accélération du flux 60 min et suite de bougies 30 min) | 0 % | 0 % |
-| ❌ réfutée | Suivre les accélérations de prix confirmées par un volume élevé à court terme. | jouer contre (stochastique 30 min et moyennes mobiles 5 min) | 0 % | 0 % |
