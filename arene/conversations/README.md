@@ -55,6 +55,8 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 
 | Verdict | Hypothèse | Test | Réglages rentables | Au hasard |
 |---|---|---|---|---|
+| ❌ réfutée | Intégrer une moyenne mobile pondérée (WMA) à 30 minutes pour filtrer les faux signaux. | jouer contre (élan 30 min et VWAP 120 min) | 0 % | 0 % |
+| ❌ réfutée | Utiliser le ratio de prix Bitcoin/Ethereum comme indicateur principal. | jouer contre (stochastique 60 min et moyennes mobiles 300 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser le VWAP 120 minutes pour valider la faiblesse confirmée par le volume et le RSI. | jouer contre (VWAP 120 min ou RSI 60 min) | 0 % | 0 % |
 | ❌ réfutée | Intégrer l'ADL pour confirmer la divergence avec le Bitcoin, si nécessaire. | jouer contre (accélération du flux 60 min ou VWAP 120 min) | 0 % | 0 % |
 | ❌ réfutée | Utiliser un volume historique inférieur à la moyenne sur 120 minutes, confirmé par un RSI 60 min < 25 et une tendance baissière récente (dernière heure). | jouer contre (bougie englobante 5 min ou moyennes mobiles 120 min) | 0 % | 0 % |
@@ -113,5 +115,3 @@ Barjot cherche des idées, Nora cherche la faille, le labo tranche. Une séance 
 | ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | suivre (Chaikin 300 min ou écart au Bitcoin 600 min) | 0 % | 0 % |
 | ❌ réfutée | Jouer contre les mouvements après une sortie de calme de 120 minutes suivie d'un élan de 60 minutes ou d'une cassure Donchian de 10 minutes, confirmé par une forte volatilité sur 2 | suivre (stochastique 20 min ou VWAP 120 min) | 0 % | 0 % |
 | ❔ incertaine | Utiliser l'Ichimoku pour confirmer les tendances saisonnières. | suivre (Ichimoku 20 min et accélération 5 min) | 12 % | 3 % |
-| ❌ réfutée | Utiliser l'ADL pour détecter les cryptomonnaies qui divergent du Bitcoin. | jouer contre (RSI 60 min et cassure (Donchian) 5 min) | 0 % | 0 % |
-| ❌ réfutée | Suivre l'ADL pour détecter les cryptomonnaies qui divergent significativement du Bitcoin. | jouer contre (VWAP 120 min et cassure (Donchian) 5 min) | 0 % | 0 % |
