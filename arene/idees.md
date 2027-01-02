@@ -17,13 +17,13 @@ Chaque idée est jugée sur 8 ans de vrais prix, avec les frais d'OKX. La derni�
 | Mouvement de plus de 3 % pendant le week-end : jouer le retour 24 h à partir du dimanche soir. | 🪦 perdante une fois les frais payés | 322 | 50 % | rien encore |
 | Le prix du dimanche soir est à plus de 1 % de la clôture de Chicago du vendredi : jouer le retour 24 h. | 🪦 perdante une fois les frais payés | 281 | 45 % | rien encore |
 | Le prix dépasse un nombre rond puis clôture de l'autre côté : jouer le retour 8 h. | 🪦 perdante une fois les frais payés | 2585 | 47 % | 1 trades, -4.98 $ |
-| Le prix casse franchement un nombre rond avec du volume : suivre 12 h. | 🪦 perdante une fois les frais payés | 2272 | 43 % | rien encore |
+| Le prix casse franchement un nombre rond avec du volume : suivre 12 h. | 🪦 perdante une fois les frais payés | 2272 | 43 % | 1 trades, +2.39 $ |
 | Nouveau plus haut de 20 jours en fin de journée : suivre 5 jours. | ⏳ seulement 14 cas cachés sur 30 | 145 | 52 % | rien encore |
 | Nouveau plus bas de 20 jours en fin de journée : vendre 5 jours. | 🪦 pas assez de cas : 85 sur 90 | 85 | 48 % | rien encore |
 | Chaque lundi, acheter la crypto la plus forte du mois si elle monte, pendant 7 jours. | 🪦 le hasard fait aussi bien 44 fois sur 100 | 178 | 48 % | rien encore |
 | Le bitcoin casse son plus haut de 7 jours avec du volume : l'acheter 48 h. | ⏳ seulement 29 cas cachés sur 30 | 259 | 46 % | rien encore |
 | Le bitcoin bouge fort en 1 h et une autre crypto n'a pas encore suivi : la jouer 3 h. | 🪦 gains trop faibles face aux pertes (1.04 pour 1, il faut 1,20) | 521 | 46 % | rien encore |
-| Après 24 h très calmes, le prix sort de sa fourchette avec du volume : suivre 12 h. | 🪦 gains trop faibles face aux pertes (1.15 pour 1, il faut 1,20) | 1138 | 46 % | rien encore |
+| Après 24 h très calmes, le prix sort de sa fourchette avec du volume : suivre 12 h. | 🪦 gains trop faibles face aux pertes (1.15 pour 1, il faut 1,20) | 1138 | 46 % | 1 trades, +1.81 $ |
 | Acheter le bitcoin à 21 h UTC pendant 2 h. | 🪦 perdante une fois les frais payés | 2524 | 42 % | 1 trades, -4.97 $ |
 | Crypto en hausse sur 30 jours qui perd 5 % en 24 h : acheter le repli 48 h. | 🪦 un faux signal décalé fait aussi bien | 456 | 52 % | rien encore |
 | Une crypto a perdu 12 % de plus que le bitcoin en 7 jours : l'acheter 3 jours. | 🪦 perdante une fois les frais payés | 238 | 48 % | rien encore |
