@@ -1,6 +1,6 @@
 # Les trades qu'il n'a pas pris
 
-1780 refus suivis jusqu'au bout : 671.0 auraient gagné, 1109.0 auraient perdu. 76 encore suivis.
+1782 refus suivis jusqu'au bout : 672.0 auraient gagné, 1110.0 auraient perdu. 95 encore suivis.
 
 Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 
@@ -12,7 +12,7 @@ Chaque refus est rejoué sans argent sur les vrais prix, frais compris.
 | filtre de volume | 487 | 196.0 | -0.09 % | ➖ ça ne change presque rien |
 | signal un peu trop faible | 393 | 164.0 | -0.08 % | ➖ ça ne change presque rien |
 | stratégie pas encore admise | 128 | 35.0 | -0.40 % | ✅ il a raison de refuser |
-| confirmation absente | 94 | 39.0 | -0.08 % | ➖ ça ne change presque rien |
+| confirmation absente | 96 | 40.0 | -0.08 % | ➖ ça ne change presque rien |
 | gain prévu trop faible | 37 | 2.0 | -0.66 % | ⏳ trop tôt (6/12 moments) |
 | filtre de tendance | 10 | 1.0 | -0.40 % | ⏳ trop tôt (6/12 moments) |
 | ordre placé, jamais servi | 9 | 1 | -0.31 % | ⏳ trop tôt (4/12 moments) |
@@ -27,6 +27,8 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 
 | Quand | Trade | Pourquoi non | Courbe | Aurait donné | Ce que montre le graphique |
 |---|---|---|---|---|---|
+| 02/01 05:28 | BTC Long (banc) | confirmation absente | ▂▁▂▃▃▆▆███▇████▆ | 🟢 +13.80 $ | il a d'abord reculé de 0.98 % avant de repartir du bon côté ; contre la tendance, marché agité, volume fort |
+| 02/01 05:27 | SOL Long (banc) | confirmation absente | ▃▁▁▂▂▇▇██▇▄▆▄▇▆▄ | 🔴 -0.58 $ | il a hésité sans jamais payer ses frais ; contre la tendance, marché agité, volume fort |
 | 02/01 05:23 | MON Long (banc) | stratégie non validée sur cette crypto | ▁▁▁▂▂▂▁▁▃▃▃▅▅▆▅█ | 🟢 +36.28 $ | il est parti du bon côté et a tenu ; sans tendance, marché normal, volume fort |
 | 02/01 05:22 | ZAMA Long (banc) | confirmation absente | █▆▆▆▁▆ | 🔴 -22.80 $ | il est parti tout de suite du mauvais côté ; contre la tendance, marché normal, volume normal |
 | 02/01 05:22 | ZAMA Short (banc) | signal un peu trop faible | ▁▂▄▄▄█▅ | 🟢 +45.27 $ | il est monté à +3.45 %, puis en a rendu une partie ; avec la tendance, marché normal, volume normal |
@@ -105,5 +107,3 @@ Quand un filtre écarte trop de bons trades, il fait tester la stratégie sans c
 | 02/01 02:33 | ETH Long (banc) | signal un peu trop faible | ▁▃▃▂▁▃▃▃▃▄▆▆▅▅▆█ | 🟢 +33.21 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 02/01 02:33 | ETH Long (banc) | stratégie pas encore admise | ▁▃▃▂▁▃▃▃▃▄▆▆▅▅▆█ | 🟢 +33.19 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
 | 02/01 02:33 | TAO Short (banc) | filtre de volume | ▅▃█▆▅▇▅▄▅▅▅▅▆▆▄▁ | 🔴 -22.06 $ | il a d'abord donné +0.85 %, puis s'est retourné ; sans tendance, marché agité, volume fort |
-| 02/01 02:33 | QNT Short (banc) | filtre de volume | ▃▁▃▁▄▄▃▁▃▃▂▂▃▆▅█ | 🟢 +32.21 $ | il a d'abord reculé de 0.71 % avant de repartir du bon côté ; sans tendance, marché agité, volume faible |
-| 02/01 02:33 | ETH Long (banc) | signal un peu trop faible | ▁▃▃▂▁▃▃▃▃▄▆▆▅▅▆█ | 🟢 +32.21 $ | il est parti du bon côté et a tenu ; contre la tendance, marché agité, volume fort |
